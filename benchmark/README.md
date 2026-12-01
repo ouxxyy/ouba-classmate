@@ -17,9 +17,9 @@
 | 仓库（点击访问） | 赛道定位 | Star (11-06) | 脚本数 / 模板数 / 单测 | D1 证据引用 | D2 可复算性 | D3 PDF排版模板 | D4 隐私脱敏 | D5 中文生态 | D6 可安装性 | 总分 (/12) | 一句话选型建议 |
 | --- | --- | ---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | ---: | --- |
 | **[Claycui828/ASu-resume-skills](https://github.com/Claycui828/ASu-resume-skills)** | 简历审计 + PDF 生成 | 426 | 5 / 6 / ✅ | **2** | 1 | **2** | 1 | **2** | **2** | **10** | **中文技术简历排版与审计首选**：兼顾事实审计与高密度 PDF 导出 |
-| **[ouxxyy/jd-resume-match](https://github.com/ouxxyy/jd-resume-match)** `[自家·利益相关]` | 简历 vs JD 可复算体检 | 0 | 10 / 2 / ✅ | **2** | **2** | **0** ❌ | **2** | **2** | **2** | **10** | **投前证据核对与算分首选**：唯一带确定性公式复算 + MCP Server；**但不导出排版 PDF** |
+| **[ouxxyy/jd-resume-match](https://github.com/ouxxyy/jd-resume-match)** `[自家·利益相关]` | 简历 vs JD 可复算体检 | 0 | 10 / 2 / ✅ | **2** | **2** | **0** ❌ | **2** | **2** | **2** | **10** | **投前证据核对与算分首选**：唯一带确定性公式复算 + MCP Server；**但不导出排版 PDF** · [在线体验](https://albertou.redboook.cn/tools/resume-jd-check.html?utm_source=github&utm_medium=benchmark) |
 | **[ouxxyy/job-search](https://github.com/ouxxyy/job-search)** `[自家·利益相关]` | 多平台招聘筛选短名单 | 0 | 8 / 1 / ✅ | **2** | **2** | 0 | **2** | **2** | **2** | **10** | **跨平台找岗首选**：覆盖 BOSS/猎聘/脉脉等 5 平台，生成带来源 HTML+Excel |
-| **[ouxxyy/ai-interviewer](https://github.com/ouxxyy/ai-interviewer)** `[自家·利益相关]` | 中文语音/文字经历面试 | 3 | 12 / 3 / ✅ | **2** | **2** | 0 | **2** | **2** | **2** | **10** | **经历面试追问首选**：按 JD 追问、逐句引用原话五维点评、支持重答对比 |
+| **[ouxxyy/ai-interviewer](https://github.com/ouxxyy/ai-interviewer)** `[自家·利益相关]` | 中文语音/文字经历面试 | 3 | 12 / 3 / ✅ | **2** | **2** | 0 | **2** | **2** | **2** | **10** | **经历面试追问首选**：按 JD 追问、逐句引用原话五维点评、支持重答对比 · [在线体验](https://interview.redboook.cn/?utm_source=github&utm_medium=benchmark) |
 | **[StoneLL1/resume-builder](https://github.com/StoneLL1/resume-builder)** | 采访式写作 + RenderCV | 127 | 6 / 8 / ❌ | 1 | 1 | **2** | **2** | **2** | 1 | **9** | **从零写简历 + 经典 LaTeX/RenderCV 风格导出首选** |
 | **[CJlovetypo/job-search-skill-pack](https://github.com/CJlovetypo/job-search-skill-pack)** | 3000+ 中国招聘主体雷达 | 9 | 5 / 0 / ✅ | 1 | **2** | 0 | **2** | **2** | **2** | **9** | **批量检索国企/大厂招聘主体名录首选** |
 | **[wangyafu/resume-skills](https://github.com/wangyafu/resume-skills)** | 一站式简历编写与 PDF | 232 | 3 / 5 / ❌ | 1 | 1 | **2** | 1 | **2** | 1 | **8** | **快速套用中文配色模板（极简纯白/典雅酒红）生成 PDF 简历** |
@@ -39,7 +39,7 @@
 
 仓库保留三组合成简历与 JD，以及自家 `jd-resume-match` 评分器的运行记录；生成脚本没有逐个执行表中外部工具。因此这些记录不支持“所有纯 Prompt 工具会产生某种幻觉”或“分数波动 12–20 分”等普遍结论。历史原始 JSON、CSV 和运行记录保持原样，可直接查看并复核。
 
-选型时先看任务：证据核对、PDF 排版、岗位搜索和面试练习是不同用途。D3=0 仅表示该口径下不提供 PDF 排版，不代表工具总体无用。需要模板排版可看表中对应项目，需要中文语音追问可进入 [欧八面试陪练](https://interview.redboook.cn/)。模型费用与数据流向分别核对。
+选型时先看任务：证据核对、PDF 排版、岗位搜索和面试练习是不同用途。D3=0 仅表示该口径下不提供 PDF 排版，不代表工具总体无用。需要模板排版可看表中对应项目，需要中文语音追问可进入 [欧八面试陪练](https://interview.redboook.cn/?utm_source=github&utm_medium=benchmark)。模型费用与数据流向分别核对。
 
 ---
 
