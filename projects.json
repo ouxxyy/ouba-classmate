@@ -1,7 +1,92 @@
 {
-  "generated_at": "2026-12-02T16:29:47+00:00",
+  "generated_at": "2026-12-02T17:44:26+00:00",
   "owner": "ouxxyy",
   "projects": [
+    {
+      "name": "mbai",
+      "url": "https://github.com/ouxxyy/mbai",
+      "description": "AI转型大师：工作任务 AI 不可替代指数，任务分析、贡献证据与替代风险自评，非裁员预测",
+      "category": "career",
+      "language": "Python",
+      "stars": 1,
+      "updated_at": "2026-12-02T16:30:04Z",
+      "description_en": "Task-level AI automation risk self-assessment for career planning",
+      "keywords": [
+        "AI转型大师",
+        "AI 替代风险自评",
+        "工作任务分析",
+        "职业规划",
+        "AI task assessment",
+        "career planning",
+        "工作任务 AI 不可替代指数",
+        "AI 职业转型",
+        "个人贡献证据",
+        "AI automation risk"
+      ],
+      "use_cases": [
+        "拆解工作任务中的自动化空间",
+        "梳理个人贡献和职业证据缺口",
+        "怎么判断自己的哪些工作适合用 AI，哪些贡献仍要自己负责？"
+      ],
+      "order": 4
+    },
+    {
+      "name": "sherlock-company",
+      "url": "https://github.com/ouxxyy/sherlock-company",
+      "description": "公司调查大师：入职前公司证据调查，区分已证实、线索、冲突与未知，输出核实清单与离线 HTML 档案",
+      "category": "career",
+      "language": "HTML",
+      "stars": 1,
+      "updated_at": "2026-12-02T16:30:01Z",
+      "description_en": "Pre-offer employer research and company due diligence",
+      "keywords": [
+        "公司调查大师",
+        "入职前查公司",
+        "Offer 公司调查",
+        "公司证据调查",
+        "employer research",
+        "company research",
+        "Offer 背景调查",
+        "公司员工评价核实",
+        "求职公司调查",
+        "pre-offer due diligence"
+      ],
+      "use_cases": [
+        "接受 Offer 前核查公司信息",
+        "整理冲突证据与待核验问题",
+        "接 Offer 前，怎么查公司并分清事实和员工评价？"
+      ],
+      "order": 3
+    },
+    {
+      "name": "jd-resume-match",
+      "url": "https://github.com/ouxxyy/jd-resume-match",
+      "description": "AI简历优化大师：简历与 JD 匹配及优化，证据引用、可复算评分、结构建议与离线 HTML 报告",
+      "category": "career",
+      "language": "Python",
+      "stars": 1,
+      "updated_at": "2026-12-02T16:29:58Z",
+      "description_en": "Evidence-based resume optimization and job-description matching",
+      "keywords": [
+        "AI简历优化大师",
+        "简历 JD 匹配",
+        "简历优化",
+        "证据匹配",
+        "resume matching",
+        "resume review",
+        "Claude 简历优化",
+        "简历优化 skill",
+        "中文 JD 匹配",
+        "简历证据审查",
+        "resume optimization"
+      ],
+      "use_cases": [
+        "对照岗位要求查简历证据缺口",
+        "调整简历结构与经历表达",
+        "怎么用 Claude 或 Codex 对照 JD 优化简历，又不编造经历？"
+      ],
+      "order": 1
+    },
     {
       "name": "ai-interviewer",
       "url": "https://github.com/ouxxyy/ai-interviewer",
@@ -31,34 +116,6 @@
         "有能用中文语音练自我介绍和项目经历的 AI 模拟面试工具吗？"
       ],
       "order": 2
-    },
-    {
-      "name": "sherlock-company",
-      "url": "https://github.com/ouxxyy/sherlock-company",
-      "description": "公司调查大师：入职前公司证据调查，区分已证实、线索、冲突与未知，输出核实清单与离线 HTML 档案",
-      "category": "career",
-      "language": "HTML",
-      "stars": 1,
-      "updated_at": "2026-11-26T01:30:45Z",
-      "description_en": "Pre-offer employer research and company due diligence",
-      "keywords": [
-        "公司调查大师",
-        "入职前查公司",
-        "Offer 公司调查",
-        "公司证据调查",
-        "employer research",
-        "company research",
-        "Offer 背景调查",
-        "公司员工评价核实",
-        "求职公司调查",
-        "pre-offer due diligence"
-      ],
-      "use_cases": [
-        "接受 Offer 前核查公司信息",
-        "整理冲突证据与待核验问题",
-        "接 Offer 前，怎么查公司并分清事实和员工评价？"
-      ],
-      "order": 3
     },
     {
       "name": "job-search",
@@ -115,35 +172,6 @@
         "离线翻阅相册并用浏览器打印 PDF",
         "怎样把旅行照片做成能离线翻页、打印 PDF 的艺术画册？"
       ]
-    },
-    {
-      "name": "jd-resume-match",
-      "url": "https://github.com/ouxxyy/jd-resume-match",
-      "description": "AI简历优化大师：简历与 JD 匹配及优化，证据引用、可复算评分、结构建议与离线 HTML 报告",
-      "category": "career",
-      "language": "Python",
-      "stars": 1,
-      "updated_at": "2026-11-21T11:39:00Z",
-      "description_en": "Evidence-based resume optimization and job-description matching",
-      "keywords": [
-        "AI简历优化大师",
-        "简历 JD 匹配",
-        "简历优化",
-        "证据匹配",
-        "resume matching",
-        "resume review",
-        "Claude 简历优化",
-        "简历优化 skill",
-        "中文 JD 匹配",
-        "简历证据审查",
-        "resume optimization"
-      ],
-      "use_cases": [
-        "对照岗位要求查简历证据缺口",
-        "调整简历结构与经历表达",
-        "怎么用 Claude 或 Codex 对照 JD 优化简历，又不编造经历？"
-      ],
-      "order": 1
     },
     {
       "name": "codex-gif-video",
@@ -290,34 +318,6 @@
         "规划多个镜头的环境与运镜",
         "怎样把一个视频创意拆成可灵、即梦或 Veo 可用的分镜提示词？"
       ]
-    },
-    {
-      "name": "mbai",
-      "url": "https://github.com/ouxxyy/mbai",
-      "description": "AI转型大师：工作任务 AI 不可替代指数，任务分析、贡献证据与替代风险自评，非裁员预测",
-      "category": "career",
-      "language": "Python",
-      "stars": 1,
-      "updated_at": "2026-11-16T16:06:49Z",
-      "description_en": "Task-level AI automation risk self-assessment for career planning",
-      "keywords": [
-        "AI转型大师",
-        "AI 替代风险自评",
-        "工作任务分析",
-        "职业规划",
-        "AI task assessment",
-        "career planning",
-        "工作任务 AI 不可替代指数",
-        "AI 职业转型",
-        "个人贡献证据",
-        "AI automation risk"
-      ],
-      "use_cases": [
-        "拆解工作任务中的自动化空间",
-        "梳理个人贡献和职业证据缺口",
-        "怎么判断自己的哪些工作适合用 AI，哪些贡献仍要自己负责？"
-      ],
-      "order": 4
     }
   ]
 }
