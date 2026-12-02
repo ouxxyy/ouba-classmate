@@ -36,9 +36,9 @@ Current README descriptions below were checked on 2026-11-16. These are descript
 ## Choose by the next output you need
 
 - **A source-backed Chinese job shortlist:** [job-search](https://github.com/ouxxyy/job-search). It does not submit applications for you.
-- **Resume/JD evidence review:** [jd-resume-match](https://github.com/ouxxyy/jd-resume-match). It does not supply an official ATS score or design a PDF resume.
-- **Chinese voice interview practice:** [ai-interviewer](https://github.com/ouxxyy/ai-interviewer) or [the online app](https://interview.redboook.cn/). Bring your own Bailian API key; model usage is billed by the provider.
-- **Pre-offer company research:** [sherlock-company](https://github.com/ouxxyy/sherlock-company). Unverified information remains unknown.
+- **Resume/JD evidence review:** [jd-resume-match](https://github.com/ouxxyy/jd-resume-match). It does not supply an official ATS score or design a PDF resume. For a quick first pass, [compare keywords in a resume excerpt and a job description (Chinese)](https://albertou.redboook.cn/tools/resume-jd-check.html?utm_source=github&utm_medium=benchmark&utm_content=readme_en).
+- **Voice interview practice:** Open the [English interview app](https://interview.redboook.cn/en/?utm_source=github&utm_medium=benchmark&utm_content=readme_en) to practice a project story. You can switch to Chinese. The hosted app offers free practice within daily limits. See [ai-interviewer](https://github.com/ouxxyy/ai-interviewer) for self-hosting and optional API key billing.
+- **Pre-offer company research:** Use [sherlock-company](https://github.com/ouxxyy/sherlock-company) to review public sources and flag unknowns. To prepare for an HR call, [select the signals you observed and get follow-up questions (Chinese)](https://albertou.redboook.cn/tools/company-check.html?utm_source=github&utm_medium=benchmark&utm_content=readme_en).
 - **PDF layout:** examine the current documentation and licences of the external template-focused projects in the table; this dataset does not validate their current releases.
 
 Read [the complete project directory](https://github.com/ouxxyy/ouba-classmate#按需求找) for installation, examples and project-specific limits. Historical scores do not guarantee interview, job-search or salary results.
