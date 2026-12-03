@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-02T17:44:26+00:00",
+  "generated_at": "2026-12-03T21:42:30+00:00",
   "owner": "ouxxyy",
   "projects": [
+    {
+      "name": "storyboard-scavenger",
+      "url": "https://github.com/ouxxyy/storyboard-scavenger",
+      "description": "AI 视频分镜与提示词生成 Skill：提供可灵 Kling／即梦 Seedance 工作流与七要素分镜",
+      "category": "skill",
+      "language": "HTML",
+      "stars": 7,
+      "updated_at": "2026-12-03T10:17:15Z",
+      "description_en": "AI video storyboard and prompts for Kling, Seedance, Veo and Sora",
+      "keywords": [
+        "AI 视频分镜",
+        "可灵提示词",
+        "即梦分镜",
+        "AI video storyboard",
+        "Kling",
+        "Seedance",
+        "可灵 Kling 提示词",
+        "即梦 Seedance 分镜",
+        "Veo 视频提示词",
+        "Sora 分镜",
+        "AI storyboard prompts"
+      ],
+      "use_cases": [
+        "把创意拆成逐镜头提示词",
+        "规划多个镜头的环境与运镜",
+        "怎样把一个视频创意拆成可灵、即梦或 Veo 可用的分镜提示词？"
+      ]
+    },
     {
       "name": "mbai",
       "url": "https://github.com/ouxxyy/mbai",
@@ -289,34 +317,6 @@
         "查看一天的专注与分心模式",
         "分析任务切换和持续专注时段",
         "ActivityWatch 记录了电脑活动，怎么看一天的任务切换与专注时间？"
-      ]
-    },
-    {
-      "name": "storyboard-scavenger",
-      "url": "https://github.com/ouxxyy/storyboard-scavenger",
-      "description": "AI 视频分镜与提示词生成 Skill：提供可灵 Kling／即梦 Seedance 工作流与七要素分镜",
-      "category": "skill",
-      "language": "HTML",
-      "stars": 6,
-      "updated_at": "2026-11-16T16:06:53Z",
-      "description_en": "AI video storyboard and prompts for Kling, Seedance, Veo and Sora",
-      "keywords": [
-        "AI 视频分镜",
-        "可灵提示词",
-        "即梦分镜",
-        "AI video storyboard",
-        "Kling",
-        "Seedance",
-        "可灵 Kling 提示词",
-        "即梦 Seedance 分镜",
-        "Veo 视频提示词",
-        "Sora 分镜",
-        "AI storyboard prompts"
-      ],
-      "use_cases": [
-        "把创意拆成逐镜头提示词",
-        "规划多个镜头的环境与运镜",
-        "怎样把一个视频创意拆成可灵、即梦或 Veo 可用的分镜提示词？"
       ]
     }
   ]
