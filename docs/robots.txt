@@ -37,4 +37,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://ouxxyy.github.io/ouba-classmate/sitemap.xml
+Sitemap: https://oubacareer.com/sitemap.xml

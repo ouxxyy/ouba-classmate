@@ -2,8 +2,8 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>职势雷达 — 雇主招聘要求与职场变化情报</title>
-    <link>https://ouxxyy.github.io/ouba-classmate/radar/</link>
-    <atom:link href="https://ouxxyy.github.io/ouba-classmate/radar/feed.xml" rel="self" type="application/rss+xml"/>
+    <link>https://oubacareer.com/radar/</link>
+    <atom:link href="https://oubacareer.com/radar/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日追踪真实雇主官网招聘板、人社局薪酬基准与核心职场动态。</description>
     <language>zh-CN</language>
     <item>

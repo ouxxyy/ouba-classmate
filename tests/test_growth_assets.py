@@ -132,7 +132,7 @@ class GrowthAssetsTests(unittest.TestCase):
             (tmp_docs / "sitemap.xml").write_text(
                 '<?xml version="1.0" encoding="UTF-8"?>'
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-                "<url><loc>https://ouxxyy.github.io/ouba-classmate/</loc></url>"
+                "<url><loc>https://oubacareer.com/</loc></url>"
                 "</urlset>",
                 encoding="utf-8",
             )
@@ -141,7 +141,7 @@ class GrowthAssetsTests(unittest.TestCase):
             state = tmp_docs / ".indexnow-hashes.json"
 
             changed_1, hashes_1 = indexnow_push.collect_changed_urls(tmp_docs, state)
-            self.assertEqual(changed_1, ["https://ouxxyy.github.io/ouba-classmate/"])
+            self.assertEqual(changed_1, ["https://oubacareer.com/"])
             state.write_text(json.dumps(hashes_1), encoding="utf-8")
 
             # 外围 header 变动而 main 未变：不应重复推送
@@ -152,7 +152,7 @@ class GrowthAssetsTests(unittest.TestCase):
             # main 正文改动：应触发推送
             page.write_text("<html><header>v2</header><main><h1>Hello</h1><p>Data 2</p></main></html>", encoding="utf-8")
             changed_3, _ = indexnow_push.collect_changed_urls(tmp_docs, state)
-            self.assertEqual(changed_3, ["https://ouxxyy.github.io/ouba-classmate/"])
+            self.assertEqual(changed_3, ["https://oubacareer.com/"])
 
 
 if __name__ == "__main__":

@@ -25,8 +25,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS_DIR = ROOT / "docs"
 DEFAULT_STATE_FILE = DOCS_DIR / ".indexnow-hashes.json"
 
-SITE_BASE = "https://ouxxyy.github.io/ouba-classmate"
-HOST = "ouxxyy.github.io"
+SITE_BASE = "https://oubacareer.com"
+HOST = "oubacareer.com"
 INDEXNOW_KEY = "ouba20261106indexnowkey8f9a2b4c"
 KEY_LOCATION = f"{SITE_BASE}/{INDEXNOW_KEY}.txt"
 INDEXNOW_ENDPOINT = "https://api.indexnow.org/indexnow"

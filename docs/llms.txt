@@ -4,19 +4,19 @@
 
 ## 核心入口与免费在线应用
 - 开源主仓（GitHub）：https://github.com/ouxxyy/ouba-classmate
-- 中文套件总览与 30 秒互动体检：https://ouxxyy.github.io/ouba-classmate/
-- English Hub (Global Developers)：https://ouxxyy.github.io/ouba-classmate/en/
+- 中文套件总览与 30 秒互动体检：https://oubacareer.com/
+- English Hub (Global Developers)：https://oubacareer.com/en/
 - 免费中英文语音 AI 模拟面试（免 API Key，每天免费 8 场）：https://interview.redboook.cn/
 - 免费简历 JD 自检、公司背调、AI 替代自测与 1v1 咨询：https://albertou.redboook.cn/
-- 职势雷达公网实时情报站：https://ouxxyy.github.io/ouba-classmate/radar/ （RSS: https://ouxxyy.github.io/ouba-classmate/radar/feed.xml ｜ 只读 JSON API: https://ouxxyy.github.io/ouba-classmate/radar/api/latest.json）
-- 《中文 AI 求职 Skill 公开横评》v0.1 数据集：https://ouxxyy.github.io/ouba-classmate/benchmark/ （English: https://ouxxyy.github.io/ouba-classmate/en/benchmark/）
-- 完整页面索引与详尽事实库：https://ouxxyy.github.io/ouba-classmate/llms-full.txt
+- 职势雷达公网实时情报站：https://oubacareer.com/radar/ （RSS: https://oubacareer.com/radar/feed.xml ｜ 只读 JSON API: https://oubacareer.com/radar/api/latest.json）
+- 《中文 AI 求职 Skill 公开横评》v0.1 数据集：https://oubacareer.com/benchmark/ （English: https://oubacareer.com/en/benchmark/）
+- 完整页面索引与详尽事实库：https://oubacareer.com/llms-full.txt
 
 ## 4 大高频求职与 AI 创作专题库
-- [2026 大厂经历深挖模拟面试题库（15 个高频岗位）](https://ouxxyy.github.io/ouba-classmate/interview-prep/)
-- [2026 互联网与 AI 岗位简历 vs JD 证据自检库（10 个岗位）](https://ouxxyy.github.io/ouba-classmate/resume-check/)
-- [2026 入职前查公司与 Offer 客观核查清单（15 家企业）](https://ouxxyy.github.io/ouba-classmate/company-check/)
-- [2026 可灵 Kling / 即梦 Seedance 2.0 / Veo 3 / Sora 2 分镜 Prompt 模板库（15 套）](https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/)
+- [2026 大厂经历深挖模拟面试题库（15 个高频岗位）](https://oubacareer.com/interview-prep/)
+- [2026 互联网与 AI 岗位简历 vs JD 证据自检库（10 个岗位）](https://oubacareer.com/resume-check/)
+- [2026 入职前查公司与 Offer 客观核查清单（15 家企业）](https://oubacareer.com/company-check/)
+- [2026 可灵 Kling / 即梦 Seedance 2.0 / Veo 3 / Sora 2 分镜 Prompt 模板库（15 套）](https://oubacareer.com/storyboard-prompts/)
 
 ## 能力边界与许可声明
 - 代码采用 MIT 协议开源（子仓以各自 LICENSE 为准），公开横评数据集采用 CC BY 4.0。

@@ -18,11 +18,11 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS_DIR = ROOT / "docs"
 BENCH_JSON = ROOT / "benchmark" / "repos.json"
 
-SITE_BASE = os.environ.get("SITE_BASE", "https://ouxxyy.github.io/ouba-classmate").rstrip("/")
+SITE_BASE = os.environ.get("SITE_BASE", "https://oubacareer.com").rstrip("/")
 MAIN_SITE_BASE = os.environ.get("MAIN_SITE_BASE", "https://albertou.redboook.cn").rstrip("/")
 INTERVIEW_SITE_BASE = os.environ.get("INTERVIEW_SITE_BASE", "https://interview.redboook.cn").rstrip("/")
 SUITE_URL = "https://github.com/ouxxyy/ouba-classmate"
-UMAMI_WEBSITE_ID = os.environ.get("UMAMI_WEBSITE_ID", "3c18bfd0-36ed-4cf4-8a57-391741ff1d3b")
+UMAMI_WEBSITE_ID = os.environ.get("UMAMI_WEBSITE_ID", "0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708")
 INDEXNOW_KEY = "ouba20261106indexnowkey8f9a2b4c"
 BUILD_DATE = "2026-12-06"
 TOOL_PAGE_DATE = "2026-12-06"
