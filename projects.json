@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:22:31+00:00",
+  "generated_at": "2026-12-06T10:25:18+00:00",
   "owner": "ouxxyy",
   "projects": [
     {
@@ -9,7 +9,7 @@
       "category": "skill",
       "language": "HTML",
       "stars": 7,
-      "updated_at": "2026-12-03T10:17:15Z",
+      "updated_at": "2026-12-06T10:22:39Z",
       "description_en": "AI video storyboard and prompts for Kling, Seedance, Veo and Sora",
       "keywords": [
         "AI 视频分镜",
@@ -29,6 +29,36 @@
         "规划多个镜头的环境与运镜",
         "怎样把一个视频创意拆成可灵、即梦或 Veo 可用的分镜提示词？"
       ]
+    },
+    {
+      "name": "ai-interviewer",
+      "url": "https://github.com/ouxxyy/ai-interviewer",
+      "description": "AI面试大师：中文语音 AI 面试陪练，基于 JD 与经历追问、引用原话点评、初答重答对比",
+      "category": "career",
+      "language": "TypeScript",
+      "stars": 6,
+      "updated_at": "2026-12-06T10:22:37Z",
+      "description_en": "Chinese voice mock interview and interview preparation",
+      "keywords": [
+        "AI面试大师",
+        "AI 面试官",
+        "中文语音模拟面试",
+        "面试陪练",
+        "AI mock interview",
+        "voice interview practice",
+        "AI 面试陪练",
+        "AI 模拟面试中文",
+        "中文语音面试",
+        "产品经理模拟面试",
+        "interview prep",
+        "Chinese mock interview"
+      ],
+      "use_cases": [
+        "练习自我介绍与经历面试",
+        "通过原话点评和重答改进回答",
+        "有能用中文语音练自我介绍和项目经历的 AI 模拟面试工具吗？"
+      ],
+      "order": 2
     },
     {
       "name": "mbai",
@@ -114,36 +144,6 @@
         "怎么用 Claude 或 Codex 对照 JD 优化简历，又不编造经历？"
       ],
       "order": 1
-    },
-    {
-      "name": "ai-interviewer",
-      "url": "https://github.com/ouxxyy/ai-interviewer",
-      "description": "AI面试大师：中文语音 AI 面试陪练，基于 JD 与经历追问、引用原话点评、初答重答对比",
-      "category": "career",
-      "language": "TypeScript",
-      "stars": 6,
-      "updated_at": "2026-11-26T11:49:55Z",
-      "description_en": "Chinese voice mock interview and interview preparation",
-      "keywords": [
-        "AI面试大师",
-        "AI 面试官",
-        "中文语音模拟面试",
-        "面试陪练",
-        "AI mock interview",
-        "voice interview practice",
-        "AI 面试陪练",
-        "AI 模拟面试中文",
-        "中文语音面试",
-        "产品经理模拟面试",
-        "interview prep",
-        "Chinese mock interview"
-      ],
-      "use_cases": [
-        "练习自我介绍与经历面试",
-        "通过原话点评和重答改进回答",
-        "有能用中文语音练自我介绍和项目经历的 AI 模拟面试工具吗？"
-      ],
-      "order": 2
     },
     {
       "name": "job-search",
