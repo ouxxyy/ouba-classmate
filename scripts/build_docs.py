@@ -1439,6 +1439,10 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
     (DOCS_DIR / "llms-full.txt").write_text("\n".join(llms_full_lines) + "\n", encoding="utf-8")
 
     (DOCS_DIR / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY + "\n", encoding="utf-8")
+    (DOCS_DIR / "BingSiteAuth.xml").write_text(
+        '<?xml version="1.0"?>\n<users>\n\t<user>C316681443454EF2B581C101745AAB10</user>\n</users>\n',
+        encoding="utf-8",
+    )
     (DOCS_DIR / ".nojekyll").write_text("", encoding="utf-8")
 
     print(f"✔ 已生成 GitHub Pages 站点（共 {len(urls)} 个 HTML 页面 + 诚实护栏校验 + Umami + OG 图 + 职势雷达 RSS/JSON + llms-full.txt + sitemap.xml + AI Bot robots.txt）")
