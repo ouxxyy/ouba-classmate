@@ -2,23 +2,23 @@
 
 <p align="center">
   <a href="README_EN.md">🌐 English README</a> ·
-  <a href="https://ouxxyy.github.io/ouba-classmate/radar/">📡 职势雷达（实时雇主在招）</a> ·
+  <a href="https://oubacareer.com/radar/">📡 职势雷达（实时雇主在招）</a> ·
   <a href="https://interview.redboook.cn/?utm_source=github&utm_medium=readme_top">🎙️ 免费语音 AI 面试（免 API Key）</a> ·
-  <a href="https://ouxxyy.github.io/ouba-classmate/interview-prep/">📘 15 岗位大厂深挖面试库</a> ·
-  <a href="https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/">🎬 可灵/即梦分镜库</a> ·
+  <a href="https://oubacareer.com/interview-prep/">📘 15 岗位大厂深挖面试库</a> ·
+  <a href="https://oubacareer.com/storyboard-prompts/">🎬 可灵/即梦分镜库</a> ·
   <a href="https://albertou.redboook.cn/?utm_source=github&utm_medium=readme_top">💼 欧八咨询与免费自测站</a>
 </p>
 
 <!-- discovery:start -->
 ## 中文求职 Agent Skills：岗位搜索、简历优化、AI 模拟面试与职势雷达
 
-**想用 Claude Code、Cursor 或 Codex 找岗位、改简历、练中文面试、查公司背调？** 一行命令安装 `ouxxyy/ouba-classmate`，即刻获得 8 大开源 Agent Skills、本地零上传 MCP Server、12 仓公开横评数据集与实时更新的[职势雷达公网情报站](https://ouxxyy.github.io/ouba-classmate/radar/)。
+**想用 Claude Code、Cursor 或 Codex 找岗位、改简历、练中文面试、查公司背调？** 一行命令安装 `ouxxyy/ouba-classmate`，即刻获得 8 大开源 Agent Skills、本地零上传 MCP Server、12 仓公开横评数据集与实时更新的[职势雷达公网情报站](https://oubacareer.com/radar/)。
 
 Chinese & English career agent skills for finding verified open roles, deterministic resume-to-JD matching (MCP), free voice mock interviews, and pre-offer employer due diligence.
 
 **10 秒立刻上手：**
 - **直接开口练面试（免安装、免 API Key、每天免费 8 场）**：[打开欧八中英文语音 AI 面试陪练](https://interview.redboook.cn/?utm_source=github&utm_medium=readme)
-- **查看最新真实雇主在招岗位与职场周报**：[打开职势雷达公网情报站](https://ouxxyy.github.io/ouba-classmate/radar/)（附 15 岗位大厂深挖题库、15 家科技公司核查清单与 15 套可灵/即梦分镜 Prompt）
+- **查看最新真实雇主在招岗位与职场周报**：[打开职势雷达公网情报站](https://oubacareer.com/radar/)（附 15 岗位大厂深挖题库、15 家科技公司核查清单与 15 套可灵/即梦分镜 Prompt）
 - **装进 Claude Code / Cursor / Codex**：跳至下方[一行安装命令](#install)或[按需求选项目](#按需求找)
 
 <sub>边界说明：各子项目按各自 MIT / 开源协议使用；云模型或宿主可能产生调用费用；横评数据为公开材料对比，不构成录用或薪资保证。</sub>
@@ -32,7 +32,7 @@ Chinese & English career agent skills for finding verified open roles, determini
 <p align="center">
   <a href="#install"><img src="assets/badges/suite-install.svg" alt="Agent Skills Suite Install"></a>
   <a href="benchmark/README.md"><img src="assets/badges/benchmark-top-tier.svg" alt="Chinese AI Career Benchmark"></a>
-  <a href="https://ouxxyy.github.io/ouba-classmate/#career-radar"><img src="assets/badges/benchmark-verified.svg" alt="30秒在线职业战力与简历体检机"></a>
+  <a href="https://oubacareer.com/#career-radar"><img src="assets/badges/benchmark-verified.svg" alt="30秒在线职业战力与简历体检机"></a>
 </p>
 
 我是欧八同学，一个人在做 AI 产品。这里收集了我的 AI Skills、跳槽涨薪工具和本地应用：按求职条件找岗位、对照 JD 改简历、练习面试、查公司，也有视频分镜、原生 GIF 动画、旅行画册与专注力工具。先按下方需求表直接选项目，或运行 `npx skills add ouxxyy/ouba-classmate` 一键安装整套 Skills（[查看 Claude Code / Cursor / MCP 全部安装方式 ↓](#install)）。
@@ -43,7 +43,7 @@ Chinese & English career agent skills for finding verified open roles, determini
 
 > [!TIP]
 > 🎁 扫码关注公众号「欧八同学」，免费领取 AI 案例与 Skill《大厂产品AI经验编程 200 套》→ [去扫码](#author)
-> 🛡️ **不用装代码也能直接防身**：👉 **[《2026 求职防身情报库：24道大厂深挖母题 × JD黑话解码 × 接Offer背调18问》(`radar/`)](radar/README.md)** ｜ **[⚡ 30秒在线速测：你的岗位 AI 不可替代指数 & 简历含金量诊断小票](https://ouxxyy.github.io/ouba-classmate/#career-radar)**（建议先点右上角 ★ Star 收藏防丢；终端用户 1 秒加星：`gh api -X PUT /user/starred/ouxxyy/ouba-classmate`）
+> 🛡️ **不用装代码也能直接防身**：👉 **[《2026 求职防身情报库：24道大厂深挖母题 × JD黑话解码 × 接Offer背调18问》(`radar/`)](radar/README.md)** ｜ **[⚡ 30秒在线速测：你的岗位 AI 不可替代指数 & 简历含金量诊断小票](https://oubacareer.com/#career-radar)**（建议先点右上角 ★ Star 收藏防丢；终端用户 1 秒加星：`gh api -X PUT /user/starred/ouxxyy/ouba-classmate`）
 
 ## 按需求找
 
@@ -60,7 +60,7 @@ Chinese & English career agent skills for finding verified open roles, determini
 | 旅行照片画册（offline flipbook） | [重拍画册 · 离线翻页相册](https://github.com/ouxxyy/travel-art-album-skill) | [`skills/travel-art-album-skill`](skills/travel-art-album-skill/SKILL.md) |
 | ActivityWatch 仪表盘与专注力分析 | [Attention · 本地仪表盘](https://github.com/ouxxyy/Attention) | 本地桌面 Web 应用 |
 | Chrome 坐姿提醒（posture reminder） | [姿势企鹅 Posture Penguin](https://github.com/ouxxyy/postapp) | Chrome 浏览器本地扩展 |
-| **【免安装收藏】24道面试深挖母题 + JD黑话解码 + 接Offer背调18问** | **[🛡️ 2026 求职防身情报库 (`radar/`)](radar/README.md)** | **[在线 30 秒生成职业诊断小票 →](https://ouxxyy.github.io/ouba-classmate/#career-radar)** |
+| **【免安装收藏】24道面试深挖母题 + JD黑话解码 + 接Offer背调18问** | **[🛡️ 2026 求职防身情报库 (`radar/`)](radar/README.md)** | **[在线 30 秒生成职业诊断小票 →](https://oubacareer.com/#career-radar)** |
 
 <!-- complementary:start -->
 ## Claude 求职 Skills 与完整求职框架怎样搭配？
@@ -211,7 +211,7 @@ uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-r
 ## 📊 附：《中文 AI 求职 Skill 公开横评》v0.1（前 5 名速览）
 
 > 完整 12 个仓库六维实测数据、3 组合成简历用例、利益冲突与自家短板披露（如自家 `jd-resume-match` 不做 PDF 排版，D3 得 0 分）：
-> 👉 **[查看完整横评报告 (`benchmark/README.md`)](benchmark/README.md)** · **[下载 CSV 原始数据 (`benchmark/results.csv`)](benchmark/results.csv)** · **[在线独立数据站](https://ouxxyy.github.io/ouba-classmate/benchmark/)**
+> 👉 **[查看完整横评报告 (`benchmark/README.md`)](benchmark/README.md)** · **[下载 CSV 原始数据 (`benchmark/results.csv`)](benchmark/results.csv)** · **[在线独立数据站](https://oubacareer.com/benchmark/)**
 
 | 仓库 | 赛道定位 | Star (11-06) | D1 证据引用 | D2 可复算性 | D3 PDF排版 | 总分 (/12) | 实测选型结论 |
 | --- | --- | ---: | :---: | :---: | :---: | ---: | --- |
