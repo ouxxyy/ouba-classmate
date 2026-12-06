@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- 2026-09-28：与 AI面试官 web 右上角 brand-mark 同源的「8」徽标（cocoa 底 + cream 数字） -->
+  <rect width="64" height="64" rx="16" fill="#1E1714"/>
+  <text x="32" y="47" text-anchor="middle" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="42" font-weight="900" fill="#EEF4F6">8</text>
+</svg>

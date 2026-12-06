@@ -96,7 +96,10 @@ class GrowthAssetsTests(unittest.TestCase):
         indexnow_push = _load_script("scripts/indexnow_push.py", "indexnow_push")
 
         # 1. 全站 80+ HTML 页面均包含可引用头、<details> 折叠、JSON-LD、Umami 统计与 OG 分享图
-        html_files = sorted((ROOT / "docs").rglob("*.html"))
+        html_files = [
+            p for p in sorted((ROOT / "docs").rglob("*.html"))
+            if not p.name.startswith("baidu_verify_")
+        ]
         self.assertGreaterEqual(len(html_files), 80, "Must generate 80+ high-intent SEO/GEO pages")
         for p in html_files:
             text = p.read_text(encoding="utf-8")

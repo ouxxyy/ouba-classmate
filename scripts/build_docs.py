@@ -12,11 +12,14 @@ import json
 import os
 import pathlib
 import re
+import shutil
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS_DIR = ROOT / "docs"
+SITE_ASSETS_SRC = ROOT / "assets" / "site"
 BENCH_JSON = ROOT / "benchmark" / "repos.json"
+ASSET_VERSION = "20261206"
 
 SITE_BASE = os.environ.get("SITE_BASE", "https://oubacareer.com").rstrip("/")
 MAIN_SITE_BASE = os.environ.get("MAIN_SITE_BASE", "https://albertou.redboook.cn").rstrip("/")
@@ -36,221 +39,15 @@ FORBIDDEN_OVERCLAIMS = (
     "秒过面试",
 )
 
-STYLE_CSS = """
-:root {
-  --bg: #f8fafc;
-  --card: #ffffff;
-  --text: #0f172a;
-  --muted: #475569;
-  --border: #e2e8f0;
-  --accent: #0284c7;
-  --accent-dark: #0369a1;
-  --code-bg: #0f172a;
-  --code-fg: #f8fafc;
-}
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-  background: var(--bg);
-  color: var(--text);
-  line-height: 1.65;
-}
-.container { max-width: 1080px; margin: 0 auto; padding: 24px 20px 64px; }
-header.nav {
-  background: var(--card);
-  border-bottom: 1px solid var(--border);
-  padding: 14px 20px;
-  position: sticky;
-  top: 0;
-  z-index: 10;
-}
-header.nav .inner {
-  max-width: 1080px;
-  margin: 0 auto;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-}
-.brand { font-weight: 700; font-size: 1.05rem; color: var(--text); text-decoration: none; }
-.nav-links { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
-.nav-links a { color: var(--muted); text-decoration: none; font-size: 0.94rem; }
-.nav-links a:hover { color: var(--accent); }
-.btn-star {
-  background: var(--accent);
-  color: #fff !important;
-  padding: 7px 14px;
-  border-radius: 6px;
-  font-weight: 600;
-  text-decoration: none;
-  display: inline-block;
-}
-.btn-star:hover { background: var(--accent-dark); }
-.card {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 22px 24px;
-  margin-bottom: 22px;
-  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
-}
-h1 { font-size: 1.85rem; margin: 0 0 12px; line-height: 1.3; }
-h2 { font-size: 1.35rem; margin: 28px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
-h3 { font-size: 1.1rem; margin: 18px 0 8px; }
-pre {
-  background: var(--code-bg);
-  color: var(--code-fg);
-  padding: 14px 16px;
-  border-radius: 8px;
-  overflow-x: auto;
-  font-size: 0.9rem;
-}
-code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-.table-wrap { overflow-x: auto; }
-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; margin: 12px 0; }
-th, td { border: 1px solid var(--border); padding: 10px 12px; text-align: left; vertical-align: top; }
-th { background: #f1f5f9; font-weight: 600; }
-.badge {
-  display: inline-block;
-  padding: 2px 8px;
-  border-radius: 999px;
-  font-size: 0.78rem;
-  background: #e0f2fe;
-  color: #0369a1;
-  font-weight: 600;
-}
-.badge-warn { background: #fef3c7; color: #92400e; }
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
-footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; }
-.radar-box {
-  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-  color: #f8fafc;
-  border-radius: 12px;
-  padding: 26px;
-  margin-bottom: 24px;
-  border: 1px solid #334155;
-}
-.radar-box h2 { color: #38bdf8; border-bottom-color: #334155; margin-top: 0; }
-.radar-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 22px; align-items: start; }
-@media (max-width: 780px) { .radar-grid { grid-template-columns: 1fr; } }
-.radar-field { margin-bottom: 14px; }
-.radar-field label { display: block; font-size: 0.9rem; font-weight: 600; color: #cbd5e1; margin-bottom: 6px; }
-.radar-field select {
-  width: 100%;
-  padding: 9px 12px;
-  border-radius: 6px;
-  border: 1px solid #475569;
-  background: #0f172a;
-  color: #f8fafc;
-  font-size: 0.92rem;
-}
-.receipt-card {
-  background: #fffbeb;
-  color: #0f172a;
-  border: 2px dashed #d97706;
-  border-radius: 10px;
-  padding: 18px 20px;
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-}
-.receipt-header { text-align: center; border-bottom: 1px dashed #cbd5e1; padding-bottom: 10px; margin-bottom: 12px; }
-.receipt-score { font-size: 1.9rem; font-weight: 800; color: #0284c7; margin: 4px 0; }
-.receipt-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
-.btn-action {
-  cursor: pointer;
-  border: none;
-  border-radius: 6px;
-  padding: 9px 14px;
-  font-weight: 600;
-  font-size: 0.88rem;
-  background: #0284c7;
-  color: #fff;
-}
-.btn-action.secondary { background: #059669; }
-.btn-action:hover { opacity: 0.92; }
-.evidence-checker {
-  margin-top: 22px;
-  padding-top: 20px;
-  border-top: 1px dashed #334155;
-}
-.evidence-checker textarea {
-  width: 100%;
-  min-height: 88px;
-  padding: 12px;
-  border-radius: 8px;
-  border: 1px solid #475569;
-  background: #0f172a;
-  color: #f8fafc;
-  font-size: 0.9rem;
-  line-height: 1.55;
-  font-family: inherit;
-  resize: vertical;
-}
-.evidence-result {
-  margin-top: 12px;
-  background: rgba(15, 23, 42, 0.72);
-  border: 1px solid #334155;
-  border-radius: 8px;
-  padding: 14px 16px;
-  font-size: 0.88rem;
-}
-.ev-tag {
-  display: inline-block;
-  padding: 2px 7px;
-  border-radius: 4px;
-  font-size: 0.78rem;
-  margin: 2px 4px 2px 0;
-  font-weight: 600;
-}
-.ev-tag.bad { background: rgba(239, 68, 68, 0.2); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.4); }
-.ev-tag.good { background: rgba(16, 185, 129, 0.2); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.4); }
-.ev-tag.warn { background: rgba(245, 158, 11, 0.2); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.4); }
-.quotable-summary {
-  background: #f8fafc;
-  border: 1px solid #cbd5e1;
-  border-left: 4px solid var(--accent);
-  border-radius: 8px;
-  padding: 16px 18px;
-  margin: 14px 0 18px;
-}
-.quotable-kicker {
-  font-size: 0.92rem;
-  font-weight: 700;
-  color: #0369a1;
-  margin: 0 0 8px;
-}
-.quotable-summary ul { margin: 6px 0 0; padding-left: 20px; }
-details.faq-item {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 12px 16px;
-  margin-bottom: 10px;
-}
-details.faq-item summary {
-  cursor: pointer;
-  font-weight: 600;
-  color: var(--text);
-}
-details.faq-item p { margin: 10px 0 0; color: var(--muted); }
-.sibling-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 8px;
-}
-.sibling-nav a {
-  background: #f1f5f9;
-  color: var(--text);
-  padding: 6px 12px;
-  border-radius: 6px;
-  text-decoration: none;
-  font-size: 0.88rem;
-  border: 1px solid var(--border);
-}
-.sibling-nav a:hover { border-color: var(--accent); color: var(--accent); }
-"""
+def sync_site_assets() -> None:
+    """将统一黑曜石暗金设计系统资源同步到 docs/assets/（保留已有 OG 卡片）。"""
+    dst_dir = DOCS_DIR / "assets"
+    dst_dir.mkdir(parents=True, exist_ok=True)
+    for name in ("site.css", "site.js", "favicon.svg", "avatar.webp"):
+        src = SITE_ASSETS_SRC / name
+        if not src.is_file():
+            raise FileNotFoundError(f"缺少站点设计资源文件：{src}")
+        shutil.copy2(src, dst_dir / name)
 
 
 def check_guardrails(page_slug: str, html_text: str) -> None:
@@ -582,6 +379,56 @@ def write_guarded_html(path: pathlib.Path, page_slug: str, html_text: str) -> No
     path.write_text(html_text, encoding="utf-8")
 
 
+def _render_breadcrumb(canonical_path: str, is_en: bool) -> str:
+    """为二级及以上页面生成位于 <main> 外部的极简面包屑导航（不干扰正文哈希）。"""
+    clean = canonical_path.strip("/")
+    if not clean or clean == "en":
+        return ""
+    section_labels = {
+        "radar": "职势雷达",
+        "benchmark": "公开横评",
+        "tools": "核心工具",
+        "interview-prep": "大厂面试深挖库",
+        "resume-check": "简历自检库",
+        "company-check": "入职前查公司库",
+        "storyboard-prompts": "AI 分镜 Prompt 库",
+        "en": "English Hub",
+        "boards": "雇主招聘板",
+        "topics": "主题频道",
+        "weekly": "本周周报",
+        "daily": "今日日报",
+        "hot": "近 7 天热点榜",
+    }
+    parts = clean.split("/")
+    crumbs: list[str] = []
+    if is_en:
+        crumbs.append(f'<a href="{SITE_BASE}/en/">Ouba Classmate</a>')
+        start_idx = 1 if parts[0] == "en" else 0
+    else:
+        crumbs.append(f'<a href="{SITE_BASE}/">套件首页</a>')
+        start_idx = 0
+
+    acc = "en" if (is_en and parts[0] == "en") else ""
+    for i in range(start_idx, len(parts)):
+        seg = parts[i]
+        acc = f"{acc}/{seg}" if acc else seg
+        label = section_labels.get(seg, seg)
+        if i < len(parts) - 1:
+            if seg == "tools":
+                crumbs.append(f'<a href="{SITE_BASE}/#core-tools">{html.escape(label)}</a>')
+            else:
+                crumbs.append(f'<a href="{SITE_BASE}/{acc}/">{html.escape(label)}</a>')
+        else:
+            crumbs.append(f'<span>{html.escape(label)}</span>')
+
+    joined = '<span class="bc-sep" aria-hidden="true">/</span>'.join(crumbs)
+    return (
+        '<div class="sub-breadcrumb-wrap">'
+        f'<nav class="breadcrumb" aria-label="Breadcrumb">{joined}</nav>'
+        "</div>"
+    )
+
+
 def layout(
     title: str,
     description: str,
@@ -605,6 +452,75 @@ def layout(
     ld_script = ""
     if json_ld:
         ld_script = f'<script type="application/ld+json">\n{json.dumps(json_ld, ensure_ascii=False, indent=2)}\n</script>'
+
+    is_en = lang.lower().startswith("en")
+    clean_path = canonical_path.strip("/")
+    top_seg = clean_path.split("/")[0] if clean_path else ""
+
+    arrow_svg = (
+        '<span class="btn-icon-circle" aria-hidden="true">'
+        '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+        'stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'
+        '<line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span>'
+    )
+
+    if is_en:
+        brand_href = f"{SITE_BASE}/en/"
+        brand_name = "Ouba Classmate"
+        brand_sub = "AI CAREER AGENT SUITE"
+        nav_items = [
+            ("Suite Home", f"{SITE_BASE}/en/", clean_path == "en"),
+            ("Benchmark", f"{SITE_BASE}/en/benchmark/", clean_path == "en/benchmark"),
+            ("Career Radar", f"{SITE_BASE}/radar/", False),
+            ("Voice Interview", f"{INTERVIEW_SITE_BASE}/en/?utm_source=ouba_pages&amp;utm_medium=nav", False),
+            ("Advisory", f"{MAIN_SITE_BASE}/en/?utm_source=ouba_pages&amp;utm_medium=nav", False),
+        ]
+        drawer_extra: list[tuple[str, str]] = []
+        lang_href = f"{SITE_BASE}/"
+        lang_label = "中文"
+        cta_label = "★ Star GitHub"
+        skip_text = "Skip to content"
+        nav_aria = "Primary navigation"
+        burger_aria = "Toggle menu"
+    else:
+        brand_href = f"{SITE_BASE}/"
+        brand_name = "欧八同学"
+        brand_sub = "OUBA CAREER · OPEN SUITE"
+        nav_items = [
+            ("套件首页", f"{SITE_BASE}/", clean_path == ""),
+            ("职势雷达", f"{SITE_BASE}/radar/", top_seg == "radar"),
+            ("公开横评", f"{SITE_BASE}/benchmark/", top_seg == "benchmark"),
+            ("面试深挖", f"{SITE_BASE}/interview-prep/", top_seg == "interview-prep"),
+            ("简历自检", f"{SITE_BASE}/resume-check/", top_seg == "resume-check"),
+            ("查公司", f"{SITE_BASE}/company-check/", top_seg == "company-check"),
+            ("分镜库", f"{SITE_BASE}/storyboard-prompts/", top_seg == "storyboard-prompts"),
+        ]
+        drawer_extra = [
+            ("免费语音面试", f"{INTERVIEW_SITE_BASE}/?utm_source=ouba_pages&amp;utm_medium=nav"),
+            ("欧八咨询站", f"{MAIN_SITE_BASE}/?utm_source=ouba_pages&amp;utm_medium=nav"),
+        ]
+        lang_href = f"{SITE_BASE}/en/"
+        lang_label = "EN"
+        cta_label = "★ Star 合集"
+        skip_text = "跳至正文"
+        nav_aria = "主导航"
+        burger_aria = "展开导航菜单"
+
+    desktop_links = "\n        ".join(
+        f'<a href="{href}"{" class=\"is-active\"" if active else ""}>{label}</a>'
+        for label, href, active in nav_items
+    )
+    drawer_links_list = [
+        f'<a href="{href}"{" class=\"is-active\"" if active else ""}>{label}</a>'
+        for label, href, active in nav_items
+    ]
+    for label, href in drawer_extra:
+        drawer_links_list.append(f'<a href="{href}">{label}</a>')
+    drawer_links_list.append(f'<a class="btn btn-primary drawer-cta" href="{SUITE_URL}">{cta_label}</a>')
+    drawer_links = "\n  ".join(drawer_links_list)
+
+    breadcrumb_html = _render_breadcrumb(canonical_path, is_en)
+
     return f"""<!DOCTYPE html>
 <html lang="{html.escape(lang)}">
 <head>
@@ -615,6 +531,8 @@ def layout(
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
   <link rel="canonical" href="{canonical}">{hreflang_tags}
   <link rel="alternate" type="application/rss+xml" title="职势雷达 — 雇主招聘与职场变化" href="{SITE_BASE}/radar/feed.xml">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/site.css?v={ASSET_VERSION}">
   <meta property="og:site_name" content="欧八同学 · ouba-classmate">
   <meta property="og:title" content="{html.escape(title)}">
   <meta property="og:description" content="{html.escape(description)}">
@@ -627,42 +545,62 @@ def layout(
   <meta name="twitter:title" content="{html.escape(title)}">
   <meta name="twitter:description" content="{html.escape(description)}">
   <meta name="twitter:image" content="{og_img}">
+  <meta name="baidu-site-verification" content="codeva-NkSHQYMFtp">
   <script defer src="https://stats.redboook.cn/script.js" data-website-id="{UMAMI_WEBSITE_ID}"></script>
-  <style>{STYLE_CSS}</style>
   {ld_script}
 </head>
 <body>
-  <header class="nav">
-    <div class="inner">
-      <a class="brand" href="{SITE_BASE}/">欧八同学 · ouba-classmate</a>
-      <nav class="nav-links">
-        <a href="{SITE_BASE}/">套件首页</a>
-        <a href="{SITE_BASE}/radar/">📡 职势雷达</a>
-        <a href="{SITE_BASE}/interview-prep/">🎙️ 大厂面试库</a>
-        <a href="{SITE_BASE}/resume-check/">📝 简历自检库</a>
-        <a href="{SITE_BASE}/company-check/">🔍 查公司库</a>
-        <a href="{SITE_BASE}/storyboard-prompts/">🎬 分镜Prompt</a>
-        <a href="{SITE_BASE}/benchmark/">📊 公开横评</a>
-        <a href="{SITE_BASE}/en/">EN</a>
-        <a href="{INTERVIEW_SITE_BASE}/?utm_source=ouba_pages&amp;utm_medium=nav">免费语音面试</a>
-        <a href="{MAIN_SITE_BASE}/?utm_source=ouba_pages&amp;utm_medium=nav">欧八咨询站</a>
-        <a class="btn-star" href="{SUITE_URL}">★ Star 合集</a>
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="hero-grid-bg" aria-hidden="true"></div>
+  <a href="#main-content" class="skip-link">{skip_text}</a>
+
+  <div class="nav-dock-wrap">
+    <header class="nav-island">
+      <a class="brand-link" href="{brand_href}">
+        <div class="brand-logo" aria-hidden="true">8</div>
+        <div class="brand-text">
+          <span class="brand-name">{brand_name}</span>
+          <span class="brand-sub">{brand_sub}</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="{nav_aria}">
+        {desktop_links}
       </nav>
-    </div>
-  </header>
-  <main class="container">
+      <div class="nav-actions">
+        <a class="lang-pill" href="{lang_href}">{lang_label}</a>
+        <a class="btn btn-primary btn-sm btn-island nav-cta-desktop" href="{SUITE_URL}">
+          <span>{cta_label}</span>
+          {arrow_svg}
+        </a>
+        <button type="button" id="nav-burger" class="nav-burger" aria-expanded="false" aria-controls="mobile-drawer" aria-label="{burger_aria}">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <nav id="mobile-drawer" class="mobile-drawer" aria-hidden="true" aria-label="移动端菜单">
+    {drawer_links}
+  </nav>
+
+  {breadcrumb_html}
+
+  <main id="main-content" class="container">
     {body_html}
-    <footer>
-      <p><strong>欧八同学全矩阵入口：</strong>
-        <a href="{MAIN_SITE_BASE}/">AI 转型与跳槽涨薪咨询站</a> ｜
-        <a href="{INTERVIEW_SITE_BASE}/">免费中英文语音 AI 面试陪练</a> ｜
-        <a href="{SITE_BASE}/radar/">职势雷达实时招聘情报</a>（<a href="{SITE_BASE}/radar/feed.xml">RSS</a> / <a href="{SITE_BASE}/radar/api/latest.json">JSON API</a>） ｜
-        <a href="{SITE_BASE}/en/">English Hub</a> ｜
+    <footer class="site-footer">
+      <div class="footer-links">
+        <a href="{MAIN_SITE_BASE}/?utm_source=ouba_pages&amp;utm_medium=footer">AI 转型与跳槽涨薪咨询站</a>
+        <a href="{INTERVIEW_SITE_BASE}/?utm_source=ouba_pages&amp;utm_medium=footer">免费中英文语音 AI 面试陪练</a>
+        <a href="{SITE_BASE}/radar/">职势雷达实时招聘情报</a>
+        <a href="{SITE_BASE}/radar/feed.xml">RSS 订阅</a>
+        <a href="{SITE_BASE}/radar/api/latest.json">JSON API</a>
+        <a href="{SITE_BASE}/en/">English Hub</a>
         <a href="{SUITE_URL}">GitHub 开源主仓</a>
-      </p>
-      <p>数据许可：<a href="{SUITE_URL}/blob/main/benchmark/LICENSE-data">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="{SUITE_URL}">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
+      </div>
+      <p class="footer-meta">数据许可：<a href="{SUITE_URL}/blob/main/benchmark/LICENSE-data">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="{SUITE_URL}">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
     </footer>
   </main>
+  <script defer src="/assets/site.js?v={ASSET_VERSION}"></script>
 </body>
 </html>
 """
@@ -719,6 +657,7 @@ def render_benchmark_table(repos: list[dict]) -> str:
 
 
 def main() -> int:
+    sync_site_assets()
     bench_data = json.loads(BENCH_JSON.read_text(encoding="utf-8"))
     repos = bench_data["repositories"]
     table_html = render_benchmark_table(repos)
@@ -736,12 +675,19 @@ def main() -> int:
         tool["highlights"] = [item["answer"], item["en"], item["boundary"]]
         tool["faqs"] = [{"q": item["question"], "a": item["answer"]},
                         {"q": "开始使用前需要了解哪些限制？", "a": item["boundary"]}]
-    directory = '<section id="all-projects"><h2>按任务选全部项目 / All projects by task</h2>'
+    directory = (
+        '<section id="all-projects" class="chapter">'
+        '<div class="chapter-head">'
+        '<span class="chapter-kicker">ALL OPEN-SOURCE PROJECTS · BY TASK</span>'
+        '<h2>按任务选全部项目 / All projects by task</h2>'
+        '</div>'
+        '<div class="all-projects-grid">'
+    )
     for name, item in discovery.items():
         if name == "ouba-classmate":
             continue
         directory += ('<div class="card"><h3><a href="https://github.com/ouxxyy/' + name + '">' + html.escape(item["zh"]) + '</a></h3><p lang="en">' + html.escape(item["en"]) + '</p><details><summary>' + html.escape(item["question"]) + '</summary><p>' + html.escape(item["answer"]) + '</p><p>使用边界：' + html.escape(item["boundary"]) + '</p></details></div>')
-    directory += '</section>'
+    directory += '</div></section>'
     english_benchmark = (ROOT / "content/benchmark-english.html").read_text(encoding="utf-8")
 
     # 1. docs/index.html
@@ -765,18 +711,61 @@ def main() -> int:
     )
 
     index_body = f"""
-    <div class="card" style="background: #f0f9ff; border-color: #bae6fd;">
-      <strong>🎁 扫码关注公众号「欧八同学」</strong>，免费领取 AI 案例与 Skill《大厂产品AI经验编程 200 套》→ <a href="{SUITE_URL}#author"><strong>去 GitHub 主页底部扫码领取</strong></a>
-    </div>
+    <section class="hero-section" aria-labelledby="hero-heading">
+      <div class="hero-grid">
+        <div>
+          <div class="identity-pill">
+            <img src="/assets/avatar.webp" alt="欧八同学头像" width="36" height="36" decoding="async">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="id-text">按任务选择：中文求职、创作与本地效率工具 · 更新于 {BUILD_DATE}</span>
+          </div>
+          <h1 id="hero-heading" class="hero-h1">欧八同学（ouba-classmate）｜一行安装的中文求职与创作 Agent Skills 套件</h1>
+          {index_quotable}
+          <p class="hero-lead">如果你正在找工作、改简历、准备面试或核查 Offer 公司，可以先按实际任务选择工具。我们将 <strong>岗位搜索、简历与 JD 可复算匹配、中文经历面试追问、Offer 前公司证据调查、视频分镜与旅行画册</strong> 打包为可一键安装的 <code>ouxxyy/ouba-classmate</code> 套件 —— 各子项目按自身许可证使用；云模型或宿主可能收费，使用前请核对材料与音频的数据流向。</p>
 
-    <div class="card">
-      <span class="badge">按任务选择：中文求职、创作与本地效率工具 · 更新于 {BUILD_DATE}</span>
-      <h1>欧八同学（ouba-classmate）｜一行安装的中文求职与创作 Agent Skills 套件</h1>
-      {index_quotable}
-      <p>如果你正在找工作、改简历、准备面试或核查 Offer 公司，可以先按实际任务选择工具。我们将 <strong>岗位搜索、简历与 JD 可复算匹配、中文经历面试追问、Offer 前公司证据调查、视频分镜与旅行画册</strong> 打包为可一键安装的 <code>ouxxyy/ouba-classmate</code> 套件 —— 各子项目按自身许可证使用；云模型或宿主可能收费，使用前请核对材料与音频的数据流向。</p>
-      <p><a class="btn-star" href="{SUITE_URL}">★ 前往 GitHub 主仓 ouxxyy/ouba-classmate 点 Star 与安装</a></p>
-      <h3>一行命令安装整套 Skills（Claude Code / Cursor / Codex / GitHub CLI / skills CLI / MCP）</h3>
-      <pre><code># 方式 1：作为 Claude Code / Cursor / Codex 插件市场添加并按需安装
+          <div class="hero-cta-pair">
+            <a class="btn btn-primary btn-island" href="{SUITE_URL}">
+              <span>★ 前往 GitHub 主仓点 Star 与安装</span>
+              <span class="btn-icon-circle" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span>
+            </a>
+            <a class="btn btn-gold" href="#career-radar">⚡ 30 秒测职业战力</a>
+            <a class="btn btn-ghost" href="{INTERVIEW_SITE_BASE}/?utm_source=ouba_pages&amp;utm_medium=hero">🎙️ 免费语音模拟面试</a>
+          </div>
+
+          <div class="hero-promo-bar">
+            <span>🎁 关注公众号「<strong>欧八同学</strong>」免费领《大厂产品AI经验编程 200 套》</span>
+            <span><a href="{SUITE_URL}#author">去 GitHub 底部扫码 →</a> ｜ <a href="{MAIN_SITE_BASE}/?utm_source=ouba_pages&amp;utm_medium=hero_promo">1v1 转型咨询站 →</a></span>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="hero-metric"><div class="metric-val">8 套</div><div class="metric-lbl">求职与创作 Agent Skills</div></div>
+            <div class="hero-metric"><div class="metric-val">12 仓</div><div class="metric-lbl">CC BY 4.0 公开横评数据</div></div>
+            <div class="hero-metric"><div class="metric-val">14 家</div><div class="metric-lbl">职势雷达实时雇主官网</div></div>
+            <div class="hero-metric"><div class="metric-val">95 页</div><div class="metric-lbl">面试 / 简历 / 背调专题库</div></div>
+          </div>
+        </div>
+
+        <aside class="bezel-shell is-gold" aria-label="一行命令安装终端">
+          <div class="bezel-core">
+            <div class="diag-head">
+              <span class="diag-kicker">ONE-COMMAND INSTALL · MULTI-HOST &amp; MCP</span>
+              <span class="status-dot" aria-hidden="true"></span>
+            </div>
+            <div>
+              <h3 class="install-title">一行命令安装整套 Skills（Claude Code / Cursor / Codex / GitHub CLI / skills CLI / MCP）</h3>
+              <p class="install-desc">点击切换常用宿主命令一键复制，下方完整命令清单可直接粘贴到终端执行：</p>
+            </div>
+            <div class="install-tabs" role="tablist">
+              <button type="button" class="install-tab is-active" role="tab" aria-selected="true" data-install-cmd="npx skills add ouxxyy/ouba-classmate">Agent Skills CLI</button>
+              <button type="button" class="install-tab" role="tab" aria-selected="false" data-install-cmd="claude plugin marketplace add ouxxyy/ouba-classmate">Claude / Cursor 插件</button>
+              <button type="button" class="install-tab" role="tab" aria-selected="false" data-install-cmd="gh skill install ouxxyy/ouba-classmate jd-resume-match">GitHub CLI (gh)</button>
+              <button type="button" class="install-tab" role="tab" aria-selected="false" data-install-cmd='uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-resume-match-mcp --self-test'>本地 MCP 算分</button>
+            </div>
+            <div class="install-quick-cmd">
+              <code id="quick-install-cmd">npx skills add ouxxyy/ouba-classmate</code>
+              <button type="button" id="quick-install-copy" class="install-copy-btn">复制</button>
+            </div>
+            <pre><code># 方式 1：作为 Claude Code / Cursor / Codex 插件市场添加并按需安装
 claude plugin marketplace add ouxxyy/ouba-classmate
 
 # 方式 2：使用 GitHub CLI (gh skill install) 或 Agent Skills CLI 一键安装全部或指定子技能
@@ -788,88 +777,99 @@ uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-r
 
 # 方式 4：觉得有用？在终端 1 秒为开源主仓点亮一颗 Star（无需打开浏览器）
 gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
-    </div>
+          </div>
+        </aside>
+      </div>
+    </section>
 
-    <div class="radar-box" id="career-radar">
-      <h2>⚡ 30 秒互动速测：你的岗位 AI 不可替代指数 & 简历证据含金量体检机</h2>
-      <p style="color:#cbd5e1; margin-top:0;">基于本套件 <code>mbai</code>（工作任务不可替代模型）与 <code>jd-resume-match</code>（<code>jd-match-rubric/0.1.0</code> 确定性算分公式），零网络上传、纯浏览器本地计算，一键生成你的 <strong>2026 打工人 AI 职业战力诊断小票（Career Receipt）</strong>：</p>
-      <div class="radar-grid">
-        <div>
-          <div class="radar-field">
-            <label for="r-role">1. 你的当前/目标岗位赛道：</label>
-            <select id="r-role" onchange="updateReceipt()">
-              <option value="pm">产品经理 / AI Agent 产品经理</option>
-              <option value="swe">后端研发 / 架构 / 全栈工程</option>
-              <option value="data">数据分析 / 算法与数据工程</option>
-              <option value="growth">运营 / 增长 / 市场与商业化</option>
-              <option value="qa">测试工程 / 质量保障与 Eval</option>
-              <option value="creative">设计 / 视频分镜与视觉创意</option>
-            </select>
+    <section class="radar-box bezel-shell is-gold" id="career-radar" aria-labelledby="career-radar-heading">
+      <div class="bezel-core">
+        <div class="radar-box-head">
+          <div>
+            <span class="chapter-kicker">INTERACTIVE DIAGNOSTIC · LOCAL BROWSER ONLY</span>
+            <h2 id="career-radar-heading">⚡ 30 秒互动速测：你的岗位 AI 不可替代指数 &amp; 简历证据含金量体检机</h2>
           </div>
-          <div class="radar-field">
-            <label for="r-task">2. 你每周耗时最多的日常任务形态（决定 AI 替代风险）：</label>
-            <select id="r-task" onchange="updateReceipt()">
-              <option value="88">A. 定义复杂业务边界、建立评测集(Eval)、跨团队博弈与对结果担责 (+88)</option>
-              <option value="65" selected>B. 核心模块开发/方案设计为主，但仍有 40% 时间在写常规文档或跑固定流程 (+65)</option>
-              <option value="38">C. 大量时间在做传话筒写 PRD、常规 CRUD 样板代码、固定报表跑数或套模板 (+38)</option>
-              <option value="20">D. 高度重复的信息搬运、手工点页面回归、无明确个人决策权 (+20)</option>
-            </select>
-          </div>
-          <div class="radar-field">
-            <label for="r-resume">3. 你当前简历的项目经历写法（决定 JD 匹配分与防幻觉等级）：</label>
-            <select id="r-resume" onchange="updateReceipt()">
-              <option value="92">A. 严格绑定个人独立动作 + 改版前后基线分母 + 护栏代价指标 (+92)</option>
-              <option value="62" selected>B. 有结果数字（如提升30%），但主语常写“我们”，缺分母基线与对比口径 (+62)</option>
-              <option value="35">C. 偏岗位职责罗列（“负责XX系统维护、参与XX项目开发”），缺量化证据 (+35)</option>
-              <option value="25">D. 曾用通用大模型一键润色，里面有自己都没把握圆回来的夸大词 (+25)</option>
-            </select>
-          </div>
-          <div class="radar-field">
-            <label for="r-prep">4. 面对业务主管“连环追问细节”与 Offer 背调准备度：</label>
-            <select id="r-prep" onchange="updateReceipt()">
-              <option value="90">A. 已备好 24 道深挖母题反杀证据链，且接 Offer 前必查合同主体与四态风险 (+90)</option>
-              <option value="58" selected>B. 准备过常规自我介绍，但被追问“去掉队友哪块只有你做了才成立”容易卡壳 (+58)</option>
-              <option value="30">C. 裸面为主，较少核对招聘方主体、社保基数与试用期量化转正口径 (+30)</option>
-            </select>
-          </div>
-          <p style="font-size:0.85rem; color:#94a3b8; margin:8px 0 0;">
-            🛡️ 配套静态速查手册：<a href="{SUITE_URL}/blob/main/radar/README.md" style="color:#38bdf8; font-weight:600;">《2026 求职防身情报库：24道大厂深挖母题 × JD黑话解码 × 接Offer背调18问》→</a>
-          </p>
+          <span class="status-dot" aria-hidden="true"></span>
         </div>
-        <div>
-          <div class="receipt-card" id="receipt-box">
-            <div class="receipt-header">
-              <div style="font-weight:700; font-size:0.95rem;">🧾 2026 AI 职业战力诊断小票</div>
-              <div style="font-size:0.75rem; color:#64748b;">Powered by github.com/ouxxyy/ouba-classmate</div>
+        <p class="radar-sub">基于本套件 <code>mbai</code>（工作任务不可替代模型）与 <code>jd-resume-match</code>（<code>jd-match-rubric/0.1.0</code> 确定性算分公式），零网络上传、纯浏览器本地计算，一键生成你的 <strong>2026 打工人 AI 职业战力诊断小票（Career Receipt）</strong>：</p>
+        <div class="radar-grid">
+          <div>
+            <div class="radar-field">
+              <label for="r-role">1. 你的当前/目标岗位赛道：</label>
+              <select id="r-role" onchange="updateReceipt()">
+                <option value="pm">产品经理 / AI Agent 产品经理</option>
+                <option value="swe">后端研发 / 架构 / 全栈工程</option>
+                <option value="data">数据分析 / 算法与数据工程</option>
+                <option value="growth">运营 / 增长 / 市场与商业化</option>
+                <option value="qa">测试工程 / 质量保障与 Eval</option>
+                <option value="creative">设计 / 视频分镜与视觉创意</option>
+              </select>
             </div>
-            <div style="display:flex; justify-content:space-between; align-items:baseline;">
-              <span>综合防身与不可替代分：</span>
-              <span class="receipt-score" id="rc-total">62 / 100</span>
+            <div class="radar-field">
+              <label for="r-task">2. 你每周耗时最多的日常任务形态（决定 AI 替代风险）：</label>
+              <select id="r-task" onchange="updateReceipt()">
+                <option value="88">A. 定义复杂业务边界、建立评测集(Eval)、跨团队博弈与对结果担责 (+88)</option>
+                <option value="65" selected>B. 核心模块开发/方案设计为主，但仍有 40% 时间在写常规文档或跑固定流程 (+65)</option>
+                <option value="38">C. 大量时间在做传话筒写 PRD、常规 CRUD 样板代码、固定报表跑数或套模板 (+38)</option>
+                <option value="20">D. 高度重复的信息搬运、手工点页面回归、无明确个人决策权 (+20)</option>
+              </select>
             </div>
-            <div style="font-size:0.84rem; margin:6px 0;"><strong>段位判定：</strong><span id="rc-tier">B 级 · 转型跃迁临界区</span></div>
-            <div style="font-size:0.84rem; margin:6px 0;"><strong>面试必考母题预警：</strong><span id="rc-question">“去掉队友工作，哪个具体决策是只有你做了才成立的？基线分母是多少？”</span></div>
-            <div style="font-size:0.84rem; margin:6px 0;"><strong>优先装配武器：</strong><code id="rc-cmd" style="background:#fef3c7; color:#92400e; padding:2px 4px; border-radius:4px;">npx skills add ouxxyy/ouba-classmate</code></div>
-            <div class="receipt-actions">
-              <button type="button" class="btn-action" onclick="copyReceiptText()">📋 一键复制诊断战报</button>
-              <button type="button" class="btn-action secondary" onclick="downloadReceiptPng()">🖼️ 导出小票海报 (PNG)</button>
-              <a class="btn-action" style="background:#0f172a; text-decoration:none;" href="{SUITE_URL}">★ 去 GitHub 点 Star 防丢</a>
+            <div class="radar-field">
+              <label for="r-resume">3. 你当前简历的项目经历写法（决定 JD 匹配分与防幻觉等级）：</label>
+              <select id="r-resume" onchange="updateReceipt()">
+                <option value="92">A. 严格绑定个人独立动作 + 改版前后基线分母 + 护栏代价指标 (+92)</option>
+                <option value="62" selected>B. 有结果数字（如提升30%），但主语常写“我们”，缺分母基线与对比口径 (+62)</option>
+                <option value="35">C. 偏岗位职责罗列（“负责XX系统维护、参与XX项目开发”），缺量化证据 (+35)</option>
+                <option value="25">D. 曾用通用大模型一键润色，里面有自己都没把握圆回来的夸大词 (+25)</option>
+              </select>
             </div>
-            <div id="rc-toast" style="font-size:0.8rem; color:#059669; margin-top:8px; display:none; font-weight:600;"></div>
+            <div class="radar-field">
+              <label for="r-prep">4. 面对业务主管“连环追问细节”与 Offer 背调准备度：</label>
+              <select id="r-prep" onchange="updateReceipt()">
+                <option value="90">A. 已备好 24 道深挖母题反杀证据链，且接 Offer 前必查合同主体与四态风险 (+90)</option>
+                <option value="58" selected>B. 准备过常规自我介绍，但被追问“去掉队友哪块只有你做了才成立”容易卡壳 (+58)</option>
+                <option value="30">C. 裸面为主，较少核对招聘方主体、社保基数与试用期量化转正口径 (+30)</option>
+              </select>
+            </div>
+            <p class="radar-handbook-note">
+              🛡️ 配套静态速查手册：<a href="{SUITE_URL}/blob/main/radar/README.md"><strong>《2026 求职防身情报库：24道大厂深挖母题 × JD黑话解码 × 接Offer背调18问》→</strong></a>
+            </p>
           </div>
+          <div>
+            <div class="receipt-card" id="receipt-box">
+              <div class="receipt-header">
+                <div class="receipt-title">🧾 2026 AI 职业战力诊断小票</div>
+                <div class="receipt-powered">Powered by oubacareer.com · ouxxyy/ouba-classmate</div>
+              </div>
+              <div class="receipt-score-row">
+                <span class="receipt-score-label">综合防身与不可替代分</span>
+                <span class="receipt-score" id="rc-total">62 / 100</span>
+              </div>
+              <div class="receipt-row"><strong>段位判定：</strong><span id="rc-tier">B 级 · 转型跃迁临界区</span></div>
+              <div class="receipt-row"><strong>面试必考母题预警：</strong><span id="rc-question">“去掉队友工作，哪个具体决策是只有你做了才成立的？基线分母是多少？”</span></div>
+              <div class="receipt-row"><strong>优先装配武器：</strong><br><code class="receipt-cmd" id="rc-cmd">npx skills add ouxxyy/ouba-classmate</code></div>
+              <div class="receipt-actions">
+                <button type="button" class="btn-action" onclick="copyReceiptText()">📋 一键复制战报</button>
+                <button type="button" class="btn-action secondary" onclick="downloadReceiptPng()">🖼️ 导出暗金海报 (PNG)</button>
+                <a class="btn-action ghost" href="{SUITE_URL}">★ 去 GitHub 点 Star</a>
+              </div>
+              <div id="rc-toast" class="receipt-toast"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="evidence-checker" id="resume-evidence-checker">
+          <h3>🔍 10 秒简历经历水分与证据密度实时检测器（纯浏览器本地正则运算 · 0 网络上传）</h3>
+          <p class="radar-sub">直接粘贴你简历里的一段项目经历（不上传服务器），即刻揪出容易被大厂面试官一秒打穿的「弱主语水分词」与「缺失分母基线」：</p>
+          <textarea id="re-input">负责订单中心微服务重构，参与高并发性能优化，配合产品团队完成需求落地，系统稳定性得到显著提升，转化率提升30%。</textarea>
+          <div class="receipt-actions">
+            <button type="button" class="btn-action" onclick="checkResumeEvidence()">🔍 立即扫描这段经历的水分词与证据缺口</button>
+            <a class="btn-action ghost" href="{SITE_BASE}/tools/jd-resume-match/">用完整版 jd-resume-match 绑定 L1..Ln 复算 →</a>
+          </div>
+          <div class="evidence-result" id="re-output"></div>
         </div>
       </div>
-
-      <div class="evidence-checker" id="resume-evidence-checker">
-        <h3 style="color:#38bdf8; margin:0 0 6px;">🔍 10 秒简历经历水分与证据密度实时检测器（纯浏览器本地正则运算 · 0 网络上传）</h3>
-        <p style="color:#cbd5e1; font-size:0.88rem; margin:0 0 10px;">直接粘贴你简历里的一段项目经历（不上传服务器），即刻揪出容易被大厂面试官一秒打穿的「弱主语水分词」与「缺失分母基线」：</p>
-        <textarea id="re-input">负责订单中心微服务重构，参与高并发性能优化，配合产品团队完成需求落地，系统稳定性得到显著提升，转化率提升30%。</textarea>
-        <div class="receipt-actions" style="margin-top:10px;">
-          <button type="button" class="btn-action" onclick="checkResumeEvidence()">🔍 立即扫描这段经历的水分词与证据缺口</button>
-          <a class="btn-action" style="background:#0f172a; border:1px solid #475569; text-decoration:none;" href="{SITE_BASE}/tools/jd-resume-match/">用完整版 jd-resume-match 绑定 L1..Ln 复算 →</a>
-        </div>
-        <div class="evidence-result" id="re-output"></div>
-      </div>
-    </div>
+    </section>
     <script>
     const ROLE_MAP = {{
       pm: {{ name: "产品经理 / AI PM", q: "“当时除了这个方案，备选方案 B 是什么？为什么用 Agent 而不是确定性规则？”", skill: "jd-resume-match + ai-interviewer" }},
@@ -904,7 +904,7 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
         "▸ 赛道：" + info.name + "\\n" +
         "▸ 综合防身得分：" + total + "（" + tier + "）\\n" +
         "▸ 面试必考追问预警：" + info.q + "\\n" +
-        "▸ 30秒在线自测 & 12仓开源求职 Skill 横评：https://ouxxyy.github.io/ouba-classmate/#career-radar\\n" +
+        "▸ 30秒在线自测 & 12仓开源求职 Skill 横评：{SITE_BASE}/#career-radar\\n" +
         "▸ GitHub 开源套件（Star 收藏防丢）：https://github.com/ouxxyy/ouba-classmate";
       navigator.clipboard.writeText(text).then(() => {{
         const toast = document.getElementById('rc-toast');
@@ -916,25 +916,27 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
       const canvas = document.createElement('canvas');
       canvas.width = 720; canvas.height = 440;
       const ctx = canvas.getContext('2d');
-      ctx.fillStyle = '#0f172a'; ctx.fillRect(0, 0, 720, 440);
-      ctx.strokeStyle = '#38bdf8'; ctx.lineWidth = 3; ctx.strokeRect(18, 18, 684, 404);
-      ctx.fillStyle = '#38bdf8'; ctx.font = 'bold 24px sans-serif';
-      ctx.fillText('🧾 2026 AI 职业战力与简历含金量诊断小票', 40, 62);
-      ctx.fillStyle = '#f8fafc'; ctx.font = 'bold 44px monospace';
-      ctx.fillText('得分: ' + document.getElementById('rc-total').textContent, 40, 125);
-      ctx.fillStyle = '#fde047'; ctx.font = 'bold 20px sans-serif';
-      ctx.fillText('段位: ' + document.getElementById('rc-tier').textContent, 40, 170);
-      ctx.fillStyle = '#cbd5e1'; ctx.font = '16px sans-serif';
+      ctx.fillStyle = '#0C0B0A'; ctx.fillRect(0, 0, 720, 440);
+      ctx.fillStyle = '#161412'; ctx.fillRect(20, 20, 680, 400);
+      ctx.strokeStyle = '#D8B26E'; ctx.lineWidth = 2; ctx.strokeRect(20, 20, 680, 400);
+      ctx.fillStyle = '#E26D47'; ctx.fillRect(20, 20, 680, 6);
+      ctx.fillStyle = '#E5C282'; ctx.font = 'bold 23px sans-serif';
+      ctx.fillText('🧾 2026 AI 职业战力与简历含金量诊断小票', 42, 68);
+      ctx.fillStyle = '#F4EFE6'; ctx.font = 'bold 44px monospace';
+      ctx.fillText('得分: ' + document.getElementById('rc-total').textContent, 42, 130);
+      ctx.fillStyle = '#E26D47'; ctx.font = 'bold 20px sans-serif';
+      ctx.fillText('段位: ' + document.getElementById('rc-tier').textContent, 42, 174);
+      ctx.fillStyle = '#BEB6A9'; ctx.font = '16px sans-serif';
       const q = document.getElementById('rc-question').textContent;
-      ctx.fillText('面试高频追问预警:', 40, 215);
-      ctx.fillStyle = '#ffffff'; ctx.fillText(q.slice(0, 38), 40, 245);
-      if (q.length > 38) ctx.fillText(q.slice(38), 40, 270);
-      ctx.fillStyle = '#94a3b8'; ctx.font = '15px monospace';
-      ctx.fillText('一键安装求职套件: npx skills add ouxxyy/ouba-classmate', 40, 325);
-      ctx.fillStyle = '#38bdf8'; ctx.font = 'bold 16px monospace';
-      ctx.fillText('★ GitHub 开源主仓: github.com/ouxxyy/ouba-classmate', 40, 365);
-      ctx.fillStyle = '#64748b'; ctx.font = '14px sans-serif';
-      ctx.fillText('含：岗位搜索 / 简历vsJD确定性算分MCP / 经历面试追问 / 查公司 / 12仓公开横评', 40, 395);
+      ctx.fillText('面试高频追问预警:', 42, 218);
+      ctx.fillStyle = '#F4EFE6'; ctx.fillText(q.slice(0, 38), 42, 248);
+      if (q.length > 38) ctx.fillText(q.slice(38), 42, 274);
+      ctx.fillStyle = '#8C8478'; ctx.font = '15px monospace';
+      ctx.fillText('一键安装求职套件: npx skills add ouxxyy/ouba-classmate', 42, 328);
+      ctx.fillStyle = '#D8B26E'; ctx.font = 'bold 16px monospace';
+      ctx.fillText('★ oubacareer.com · github.com/ouxxyy/ouba-classmate', 42, 366);
+      ctx.fillStyle = '#8C8478'; ctx.font = '13px sans-serif';
+      ctx.fillText('含：岗位搜索 / 简历vsJD确定性算分MCP / 经历面试追问 / 查公司 / 12仓公开横评', 42, 398);
       const link = document.createElement('a');
       link.download = 'ouba-career-receipt-2026.png';
       link.href = canvas.toDataURL('image/png');
@@ -966,13 +968,13 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
       const baseTag = baseHits.length ? '<span class="ev-tag good">✔ 含前后基线/对比分母（' + baseHits.join('、') + '）</span>' : '<span class="ev-tag bad">❌ 缺少改版前基线与分母口径（面试官必追问）</span>';
       const metricTag = metricHits.length ? '<span class="ev-tag good">✔ 含可验证数值：' + Array.from(new Set(metricHits)).join('、') + '</span>' : '<span class="ev-tag bad">❌ 缺少可核查量化指标</span>';
       out.innerHTML =
-        '<div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:8px;">' +
-          '<strong style="font-size:1rem; color:#38bdf8;">原文证据含金量得分：' + score + ' / 100</strong>' +
-          '<span style="color:#94a3b8; font-size:0.8rem;">终端 1 秒点亮开源主仓 Star：<code>gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></span>' +
+        '<div class="ev-head">' +
+          '<strong class="ev-score">原文证据含金量得分：' + score + ' / 100</strong>' +
+          '<span class="ev-star-hint">终端 1 秒点亮开源主仓 Star：<code>gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></span>' +
         '</div>' +
-        '<div style="margin-bottom:6px;">' + weakTags + ' ' + strongTags + '</div>' +
-        '<div style="margin-bottom:8px;">' + metricTag + ' ' + baseTag + '</div>' +
-        '<div style="color:#cbd5e1; font-size:0.84rem;">💡 <strong>整改建议：</strong>去掉「' + (weakUnique.join('、') || '泛泛描述') + '」，用「在什么约束下 → 你本人做对了哪个关键取舍 → 基线从 X 到 Y 的代价/收益指标」重写；装上 <code>npx skills add ouxxyy/ouba-classmate --skill jd-resume-match</code> 即可自动按原文行号 L1..Ln 复算得分。</div>';
+        '<div class="ev-row">' + weakTags + ' ' + strongTags + '</div>' +
+        '<div class="ev-row">' + metricTag + ' ' + baseTag + '</div>' +
+        '<div class="ev-advice">💡 <strong>整改建议：</strong>去掉「' + (weakUnique.join('、') || '泛泛描述') + '」，用「在什么约束下 → 你本人做对了哪个关键取舍 → 基线从 X 到 Y 的代价/收益指标」重写；装上 <code>npx skills add ouxxyy/ouba-classmate --skill jd-resume-match</code> 即可自动按原文行号 L1..Ln 复算得分。</div>';
       const resumeSelect = document.getElementById('r-resume');
       if (resumeSelect) {{
         resumeSelect.value = score >= 82 ? '92' : (score >= 58 ? '62' : (score >= 32 ? '35' : '25'));
@@ -984,52 +986,81 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
     }});
     </script>
 
-    <h2>零、实时招聘情报与 4 大高频实战专题库（90+ 免费专题页）</h2>
-    <div class="grid">
-      <div class="card">
-        <h3><a href="{SITE_BASE}/radar/">📡 职势雷达（实时雇主招聘与职场变化）</a></h3>
-        <p>每日追踪腾讯、SelectDB、云简业财、统信软件等 14 个真实雇主官网在招岗位、1,770+ 条职场动态与人社局官方薪酬基准。</p>
-        <p><a href="{SITE_BASE}/radar/">进入职势雷达首页 →</a> ｜ <a href="{SITE_BASE}/radar/weekly/">本周职场周报</a></p>
+    <section class="chapter">
+      <div class="chapter-head">
+        <span class="chapter-kicker">LIVE RADAR &amp; HIGH-INTENT PLAYBOOKS</span>
+        <h2>零、实时招聘情报与 4 大高频实战专题库（90+ 免费专题页）</h2>
       </div>
-      <div class="card">
-        <h3><a href="{SITE_BASE}/interview-prep/">🎙️ 大厂经历深挖模拟面试库（15 岗位）</a></h3>
-        <p>覆盖 AI 产品经理、大模型算法、AI Agent、Java/Go 后端、前端、数据分析等 15 个岗位三层连环追问与高分重答对照。</p>
-        <p><a href="{SITE_BASE}/interview-prep/">查看 15 岗位深挖库 →</a> ｜ <a href="{INTERVIEW_SITE_BASE}/?utm_source=ouba_pages">免费语音模拟面试 →</a></p>
+      <div class="grid">
+        <div class="card">
+          <span class="badge">实时同步 · 每日 23:25</span>
+          <h3><a href="{SITE_BASE}/radar/">📡 职势雷达（实时雇主招聘与职场变化）</a></h3>
+          <p>每日追踪腾讯、SelectDB、云简业财、统信软件等 14 个真实雇主官网在招岗位、1,770+ 条职场动态与人社局官方薪酬基准。</p>
+          <p><a href="{SITE_BASE}/radar/">进入职势雷达首页 →</a> ｜ <a href="{SITE_BASE}/radar/weekly/">本周职场周报</a></p>
+        </div>
+        <div class="card">
+          <span class="badge">15 岗位 · 三层连环追问</span>
+          <h3><a href="{SITE_BASE}/interview-prep/">🎙️ 大厂经历深挖模拟面试库（15 岗位）</a></h3>
+          <p>覆盖 AI 产品经理、大模型算法、AI Agent、Java/Go 后端、前端、数据分析等 15 个岗位三层连环追问与高分重答对照。</p>
+          <p><a href="{SITE_BASE}/interview-prep/">查看 15 岗位深挖库 →</a> ｜ <a href="{INTERVIEW_SITE_BASE}/?utm_source=ouba_pages">免费语音模拟面试 →</a></p>
+        </div>
+        <div class="card">
+          <span class="badge">15 家企业 · 四态证据矩阵</span>
+          <h3><a href="{SITE_BASE}/company-check/">🔍 15 家大厂与 AI 公司入职前核查清单</a></h3>
+          <p>覆盖字节、腾讯、阿里、美团、拼多多、小红书、华为、米哈游、Kimi、智谱、MiniMax 四态核验矩阵与 6 条 HR 必反问。</p>
+          <p><a href="{SITE_BASE}/company-check/">查看 15 家企业核查清单 →</a> ｜ <a href="{MAIN_SITE_BASE}/tools/company-check.html">在线核查器 →</a></p>
+        </div>
+        <div class="card">
+          <span class="badge">15 套脚本 · 4 大视频模型</span>
+          <h3><a href="{SITE_BASE}/storyboard-prompts/">🎬 可灵 / 即梦 / Veo 3 / Sora 2 分镜 Prompt 库</a></h3>
+          <p>15 套可直接复制的电影级七要素视频分镜脚本与运镜参数，覆盖短剧、电商广告、武侠、MV 与科技发布片。</p>
+          <p><a href="{SITE_BASE}/storyboard-prompts/">浏览 15 套实战模板 →</a> ｜ <a href="{SITE_BASE}/resume-check/">10 岗位简历自检库 →</a></p>
+        </div>
       </div>
-      <div class="card">
-        <h3><a href="{SITE_BASE}/company-check/">🔍 15 家大厂与 AI 公司入职前核查清单</a></h3>
-        <p>覆盖字节、腾讯、阿里、美团、拼多多、小红书、华为、米哈游、Kimi、智谱、MiniMax 四态核验矩阵与 6 条 HR 必反问。</p>
-        <p><a href="{SITE_BASE}/company-check/">查看 15 家企业核查清单 →</a> ｜ <a href="{MAIN_SITE_BASE}/tools/company-check.html">在线核查器 →</a></p>
+    </section>
+
+    <section id="core-tools" class="chapter">
+      <div class="chapter-head">
+        <span class="chapter-kicker">OPEN-SOURCE AGENT SKILLS · CORE MODULES</span>
+        <h2>一、套件内 6 大核心工具详情</h2>
       </div>
-      <div class="card">
-        <h3><a href="{SITE_BASE}/storyboard-prompts/">🎬 可灵 / 即梦 / Veo 3 / Sora 2 分镜 Prompt 库</a></h3>
-        <p>15 套可直接复制的电影级七要素视频分镜脚本与运镜参数，覆盖短剧、电商广告、武侠、MV 与科技发布片。</p>
-        <p><a href="{SITE_BASE}/storyboard-prompts/">浏览 15 套实战模板 →</a> ｜ <a href="{SITE_BASE}/resume-check/">10 岗位简历自检库 →</a></p>
+      <div class="grid cols-3">
+        {''.join(tool_cards)}
       </div>
-    </div>
+    </section>
 
-    <h2>一、套件内 6 大核心工具详情</h2>
-    <div class="grid">
-      {''.join(tool_cards)}
-    </div>
+    <section class="chapter">
+      <div class="chapter-head">
+        <span class="chapter-kicker">HONEST SELECTION GUIDE · ZERO HYPE</span>
+        <h2>二、中文 AI 求职 Skill 怎么选？（基于 12 仓历史快照数据的直接结论）</h2>
+      </div>
+      <div class="card card-gold">
+        <ul>
+          <li><strong>如果你需要直接生成高颜值、可投递的排版级 PDF 简历</strong>：优先选 <a href="https://github.com/Claycui828/ASu-resume-skills">Claycui828/ASu-resume-skills</a>（高密度技术履历 + 事实审计）、<a href="https://github.com/KevinYoung-Kw/vibe-resume-skill">KevinYoung-Kw/vibe-resume-skill</a>（12 套 HTML/PDF 视觉模板）或 <a href="https://github.com/StoneLL1/resume-builder">StoneLL1/resume-builder</a>（RenderCV 模板）。<strong>注意：我们自家的 <code>jd-resume-match</code> 不做 PDF 简历视觉排版（D3 维度得 0 分）。</strong></li>
+          <li><strong>如果你需要在投递前核对简历与 JD 的证据缺口、拿到可复算的客观匹配分且严防 AI 编造经历</strong>：使用本套件的 <a href="{SITE_BASE}/tools/jd-resume-match/">ouxxyy/jd-resume-match</a>（带确定性算分脚本、行号证据引用与本地 MCP Server）。</li>
+          <li><strong>如果你需要跨 BOSS直聘/猎聘/脉脉等 5 大平台筛出带来源链接的投递短名单</strong>：使用本套件的 <a href="{SITE_BASE}/tools/job-search/">ouxxyy/job-search</a>。</li>
+          <li><strong>如果你需要按目标 JD 练习经历面试追问、看引用自己原话的五维反馈</strong>：使用本套件的 <a href="{SITE_BASE}/tools/ai-interviewer/">ouxxyy/ai-interviewer</a>。</li>
+          <li><strong>如果你在接 Offer 前需要核查签约主体、加班口碑与三类公司预警</strong>：使用本套件的 <a href="{SITE_BASE}/tools/sherlock-company/">ouxxyy/sherlock-company</a>。</li>
+        </ul>
+        <p><a class="btn btn-gold btn-sm" href="{SITE_BASE}/benchmark/">👉 查看完整 12 仓横评对比表、评测方法论与 CSV 原始数据下载</a></p>
+      </div>
+    </section>
 
-    <h2>二、中文 AI 求职 Skill 怎么选？（基于 12 仓历史快照数据的直接结论）</h2>
-    <div class="card">
-      <ul>
-        <li><strong>如果你需要直接生成高颜值、可投递的排版级 PDF 简历</strong>：优先选 <a href="https://github.com/Claycui828/ASu-resume-skills">Claycui828/ASu-resume-skills</a>（高密度技术履历 + 事实审计）、<a href="https://github.com/KevinYoung-Kw/vibe-resume-skill">KevinYoung-Kw/vibe-resume-skill</a>（12 套 HTML/PDF 视觉模板）或 <a href="https://github.com/StoneLL1/resume-builder">StoneLL1/resume-builder</a>（RenderCV 模板）。<strong>注意：我们自家的 <code>jd-resume-match</code> 不做 PDF 简历视觉排版（D3 维度得 0 分）。</strong></li>
-        <li><strong>如果你需要在投递前核对简历与 JD 的证据缺口、拿到可复算的客观匹配分且严防 AI 编造经历</strong>：使用本套件的 <a href="{SITE_BASE}/tools/jd-resume-match/">ouxxyy/jd-resume-match</a>（带确定性算分脚本、行号证据引用与本地 MCP Server）。</li>
-        <li><strong>如果你需要跨 BOSS直聘/猎聘/脉脉等 5 大平台筛出带来源链接的投递短名单</strong>：使用本套件的 <a href="{SITE_BASE}/tools/job-search/">ouxxyy/job-search</a>。</li>
-        <li><strong>如果你需要按目标 JD 练习经历面试追问、看引用自己原话的五维反馈</strong>：使用本套件的 <a href="{SITE_BASE}/tools/ai-interviewer/">ouxxyy/ai-interviewer</a>。</li>
-        <li><strong>如果你在接 Offer 前需要核查签约主体、加班口碑与三类公司预警</strong>：使用本套件的 <a href="{SITE_BASE}/tools/sherlock-company/">ouxxyy/sherlock-company</a>。</li>
-      </ul>
-      <p><a href="{SITE_BASE}/benchmark/"><strong>👉 查看完整 12 仓横评对比表、评测方法论与 CSV 原始数据下载</strong></a></p>
-    </div>
+    <section class="chapter">
+      <div class="chapter-head">
+        <span class="chapter-kicker">PUBLIC BENCHMARK DATASET · CC BY 4.0</span>
+        <h2>三、附：《中文 AI 求职 Skill 公开横评》v0.1 核心总表</h2>
+      </div>
+      {table_html}
+    </section>
 
-    <h2>三、附：《中文 AI 求职 Skill 公开横评》v0.1 核心总表</h2>
-    {table_html}
-
-    <h2>四、高频细分问答与选型速查（FAQ · 与页面 Schema 同源）</h2>
-    {render_faq_details(INDEX_FAQS)}
+    <section class="chapter">
+      <div class="chapter-head">
+        <span class="chapter-kicker">FREQUENTLY ASKED QUESTIONS · SCHEMA SYNCED</span>
+        <h2>四、高频细分问答与选型速查（FAQ · 与页面 Schema 同源）</h2>
+      </div>
+      {render_faq_details(INDEX_FAQS)}
+    </section>
     """
 
     index_ld = {
@@ -1441,6 +1472,10 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
     (DOCS_DIR / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY + "\n", encoding="utf-8")
     (DOCS_DIR / "BingSiteAuth.xml").write_text(
         '<?xml version="1.0"?>\n<users>\n\t<user>C316681443454EF2B581C101745AAB10</user>\n</users>\n',
+        encoding="utf-8",
+    )
+    (DOCS_DIR / "baidu_verify_codeva-NkSHQYMFtp.html").write_text(
+        "72f4b69898e978feff141e8efb9fdc1f",
         encoding="utf-8",
     )
     (DOCS_DIR / ".nojekyll").write_text("", encoding="utf-8")

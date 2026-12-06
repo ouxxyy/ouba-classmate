@@ -8,6 +8,8 @@
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
   <link rel="canonical" href="https://oubacareer.com/company-check/">
   <link rel="alternate" type="application/rss+xml" title="职势雷达 — 雇主招聘与职场变化" href="https://oubacareer.com/radar/feed.xml">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/site.css?v=20261206">
   <meta property="og:site_name" content="欧八同学 · ouba-classmate">
   <meta property="og:title" content="2026 入职前查公司与 Offer 核验指南（15 家热门互联网与 AI 公司客观核查清单）｜欧八同学">
   <meta property="og:description" content="面向准备接 Offer 的互联网与 AI 求职者：覆盖字节、腾讯、阿里、美团、拼多多、小红书、快手、华为、米哈游、Kimi、智谱、MiniMax 等 15 家企业的四态客观核查框架与面试反问清单。">
@@ -20,222 +22,8 @@
   <meta name="twitter:title" content="2026 入职前查公司与 Offer 核验指南（15 家热门互联网与 AI 公司客观核查清单）｜欧八同学">
   <meta name="twitter:description" content="面向准备接 Offer 的互联网与 AI 求职者：覆盖字节、腾讯、阿里、美团、拼多多、小红书、快手、华为、米哈游、Kimi、智谱、MiniMax 等 15 家企业的四态客观核查框架与面试反问清单。">
   <meta name="twitter:image" content="https://oubacareer.com/assets/og-main.png">
+  <meta name="baidu-site-verification" content="codeva-NkSHQYMFtp">
   <script defer src="https://stats.redboook.cn/script.js" data-website-id="0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708"></script>
-  <style>
-:root {
-  --bg: #f8fafc;
-  --card: #ffffff;
-  --text: #0f172a;
-  --muted: #475569;
-  --border: #e2e8f0;
-  --accent: #0284c7;
-  --accent-dark: #0369a1;
-  --code-bg: #0f172a;
-  --code-fg: #f8fafc;
-}
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-  background: var(--bg);
-  color: var(--text);
-  line-height: 1.65;
-}
-.container { max-width: 1080px; margin: 0 auto; padding: 24px 20px 64px; }
-header.nav {
-  background: var(--card);
-  border-bottom: 1px solid var(--border);
-  padding: 14px 20px;
-  position: sticky;
-  top: 0;
-  z-index: 10;
-}
-header.nav .inner {
-  max-width: 1080px;
-  margin: 0 auto;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-}
-.brand { font-weight: 700; font-size: 1.05rem; color: var(--text); text-decoration: none; }
-.nav-links { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
-.nav-links a { color: var(--muted); text-decoration: none; font-size: 0.94rem; }
-.nav-links a:hover { color: var(--accent); }
-.btn-star {
-  background: var(--accent);
-  color: #fff !important;
-  padding: 7px 14px;
-  border-radius: 6px;
-  font-weight: 600;
-  text-decoration: none;
-  display: inline-block;
-}
-.btn-star:hover { background: var(--accent-dark); }
-.card {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 22px 24px;
-  margin-bottom: 22px;
-  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
-}
-h1 { font-size: 1.85rem; margin: 0 0 12px; line-height: 1.3; }
-h2 { font-size: 1.35rem; margin: 28px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
-h3 { font-size: 1.1rem; margin: 18px 0 8px; }
-pre {
-  background: var(--code-bg);
-  color: var(--code-fg);
-  padding: 14px 16px;
-  border-radius: 8px;
-  overflow-x: auto;
-  font-size: 0.9rem;
-}
-code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-.table-wrap { overflow-x: auto; }
-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; margin: 12px 0; }
-th, td { border: 1px solid var(--border); padding: 10px 12px; text-align: left; vertical-align: top; }
-th { background: #f1f5f9; font-weight: 600; }
-.badge {
-  display: inline-block;
-  padding: 2px 8px;
-  border-radius: 999px;
-  font-size: 0.78rem;
-  background: #e0f2fe;
-  color: #0369a1;
-  font-weight: 600;
-}
-.badge-warn { background: #fef3c7; color: #92400e; }
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
-footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; }
-.radar-box {
-  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-  color: #f8fafc;
-  border-radius: 12px;
-  padding: 26px;
-  margin-bottom: 24px;
-  border: 1px solid #334155;
-}
-.radar-box h2 { color: #38bdf8; border-bottom-color: #334155; margin-top: 0; }
-.radar-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 22px; align-items: start; }
-@media (max-width: 780px) { .radar-grid { grid-template-columns: 1fr; } }
-.radar-field { margin-bottom: 14px; }
-.radar-field label { display: block; font-size: 0.9rem; font-weight: 600; color: #cbd5e1; margin-bottom: 6px; }
-.radar-field select {
-  width: 100%;
-  padding: 9px 12px;
-  border-radius: 6px;
-  border: 1px solid #475569;
-  background: #0f172a;
-  color: #f8fafc;
-  font-size: 0.92rem;
-}
-.receipt-card {
-  background: #fffbeb;
-  color: #0f172a;
-  border: 2px dashed #d97706;
-  border-radius: 10px;
-  padding: 18px 20px;
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-}
-.receipt-header { text-align: center; border-bottom: 1px dashed #cbd5e1; padding-bottom: 10px; margin-bottom: 12px; }
-.receipt-score { font-size: 1.9rem; font-weight: 800; color: #0284c7; margin: 4px 0; }
-.receipt-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
-.btn-action {
-  cursor: pointer;
-  border: none;
-  border-radius: 6px;
-  padding: 9px 14px;
-  font-weight: 600;
-  font-size: 0.88rem;
-  background: #0284c7;
-  color: #fff;
-}
-.btn-action.secondary { background: #059669; }
-.btn-action:hover { opacity: 0.92; }
-.evidence-checker {
-  margin-top: 22px;
-  padding-top: 20px;
-  border-top: 1px dashed #334155;
-}
-.evidence-checker textarea {
-  width: 100%;
-  min-height: 88px;
-  padding: 12px;
-  border-radius: 8px;
-  border: 1px solid #475569;
-  background: #0f172a;
-  color: #f8fafc;
-  font-size: 0.9rem;
-  line-height: 1.55;
-  font-family: inherit;
-  resize: vertical;
-}
-.evidence-result {
-  margin-top: 12px;
-  background: rgba(15, 23, 42, 0.72);
-  border: 1px solid #334155;
-  border-radius: 8px;
-  padding: 14px 16px;
-  font-size: 0.88rem;
-}
-.ev-tag {
-  display: inline-block;
-  padding: 2px 7px;
-  border-radius: 4px;
-  font-size: 0.78rem;
-  margin: 2px 4px 2px 0;
-  font-weight: 600;
-}
-.ev-tag.bad { background: rgba(239, 68, 68, 0.2); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.4); }
-.ev-tag.good { background: rgba(16, 185, 129, 0.2); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.4); }
-.ev-tag.warn { background: rgba(245, 158, 11, 0.2); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.4); }
-.quotable-summary {
-  background: #f8fafc;
-  border: 1px solid #cbd5e1;
-  border-left: 4px solid var(--accent);
-  border-radius: 8px;
-  padding: 16px 18px;
-  margin: 14px 0 18px;
-}
-.quotable-kicker {
-  font-size: 0.92rem;
-  font-weight: 700;
-  color: #0369a1;
-  margin: 0 0 8px;
-}
-.quotable-summary ul { margin: 6px 0 0; padding-left: 20px; }
-details.faq-item {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 12px 16px;
-  margin-bottom: 10px;
-}
-details.faq-item summary {
-  cursor: pointer;
-  font-weight: 600;
-  color: var(--text);
-}
-details.faq-item p { margin: 10px 0 0; color: var(--muted); }
-.sibling-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 8px;
-}
-.sibling-nav a {
-  background: #f1f5f9;
-  color: var(--text);
-  padding: 6px 12px;
-  border-radius: 6px;
-  text-decoration: none;
-  font-size: 0.88rem;
-  border: 1px solid var(--border);
-}
-.sibling-nav a:hover { border-color: var(--accent); color: var(--accent); }
-</style>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -271,25 +59,57 @@ details.faq-item p { margin: 10px 0 0; color: var(--muted); }
 </script>
 </head>
 <body>
-  <header class="nav">
-    <div class="inner">
-      <a class="brand" href="https://oubacareer.com/">欧八同学 · ouba-classmate</a>
-      <nav class="nav-links">
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="hero-grid-bg" aria-hidden="true"></div>
+  <a href="#main-content" class="skip-link">跳至正文</a>
+
+  <div class="nav-dock-wrap">
+    <header class="nav-island">
+      <a class="brand-link" href="https://oubacareer.com/">
+        <div class="brand-logo" aria-hidden="true">8</div>
+        <div class="brand-text">
+          <span class="brand-name">欧八同学</span>
+          <span class="brand-sub">OUBA CAREER · OPEN SUITE</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
         <a href="https://oubacareer.com/">套件首页</a>
-        <a href="https://oubacareer.com/radar/">📡 职势雷达</a>
-        <a href="https://oubacareer.com/interview-prep/">🎙️ 大厂面试库</a>
-        <a href="https://oubacareer.com/resume-check/">📝 简历自检库</a>
-        <a href="https://oubacareer.com/company-check/">🔍 查公司库</a>
-        <a href="https://oubacareer.com/storyboard-prompts/">🎬 分镜Prompt</a>
-        <a href="https://oubacareer.com/benchmark/">📊 公开横评</a>
-        <a href="https://oubacareer.com/en/">EN</a>
-        <a href="https://interview.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=nav">免费语音面试</a>
-        <a href="https://albertou.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=nav">欧八咨询站</a>
-        <a class="btn-star" href="https://github.com/ouxxyy/ouba-classmate">★ Star 合集</a>
+        <a href="https://oubacareer.com/radar/">职势雷达</a>
+        <a href="https://oubacareer.com/benchmark/">公开横评</a>
+        <a href="https://oubacareer.com/interview-prep/">面试深挖</a>
+        <a href="https://oubacareer.com/resume-check/">简历自检</a>
+        <a href="https://oubacareer.com/company-check/" class="is-active">查公司</a>
+        <a href="https://oubacareer.com/storyboard-prompts/">分镜库</a>
       </nav>
-    </div>
-  </header>
-  <main class="container">
+      <div class="nav-actions">
+        <a class="lang-pill" href="https://oubacareer.com/en/">EN</a>
+        <a class="btn btn-primary btn-sm btn-island nav-cta-desktop" href="https://github.com/ouxxyy/ouba-classmate">
+          <span>★ Star 合集</span>
+          <span class="btn-icon-circle" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span>
+        </a>
+        <button type="button" id="nav-burger" class="nav-burger" aria-expanded="false" aria-controls="mobile-drawer" aria-label="展开导航菜单">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <nav id="mobile-drawer" class="mobile-drawer" aria-hidden="true" aria-label="移动端菜单">
+    <a href="https://oubacareer.com/">套件首页</a>
+  <a href="https://oubacareer.com/radar/">职势雷达</a>
+  <a href="https://oubacareer.com/benchmark/">公开横评</a>
+  <a href="https://oubacareer.com/interview-prep/">面试深挖</a>
+  <a href="https://oubacareer.com/resume-check/">简历自检</a>
+  <a href="https://oubacareer.com/company-check/" class="is-active">查公司</a>
+  <a href="https://oubacareer.com/storyboard-prompts/">分镜库</a>
+  <a href="https://interview.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=nav">免费语音面试</a>
+  <a href="https://albertou.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=nav">欧八咨询站</a>
+  <a class="btn btn-primary drawer-cta" href="https://github.com/ouxxyy/ouba-classmate">★ Star 合集</a>
+  </nav>
+
+  <div class="sub-breadcrumb-wrap"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://oubacareer.com/">套件首页</a><span class="bc-sep" aria-hidden="true">/</span><span>入职前查公司库</span></nav></div>
+
+  <main id="main-content" class="container">
     
         <div class="card">
           <span class="badge">Offer 前公司背调库 · 15 家热门企业 · 四态客观核验框架 · 更新 2026-12-06</span>
@@ -302,16 +122,19 @@ details.faq-item p { margin: 10px 0 0; color: var(--muted); }
         <details class="faq-item"><summary>入职前查公司（Offer 背调）怎么做到客观不轻信匿名情绪帖？</summary><p>采用 sherlock-company 的四态证据法：把所有信息严格拆分为「已证实事实（财报/工商/官网）」「有线索」「说法冲突」「还不知道」，只把未证实项转化为给 HR 与用人经理的礼貌反问。</p></details>
 <details class="faq-item"><summary>如何用 AI 自动整理某家公司的四态核查档案？</summary><p>可直接使用在线清单 https://albertou.redboook.cn/tools/company-check.html，或在 Claude Code 运行 `npx skills add ouxxyy/ouba-classmate --skill sherlock-company` 输出离线 HTML 档案。</p></details>
         
-    <footer>
-      <p><strong>欧八同学全矩阵入口：</strong>
-        <a href="https://albertou.redboook.cn/">AI 转型与跳槽涨薪咨询站</a> ｜
-        <a href="https://interview.redboook.cn/">免费中英文语音 AI 面试陪练</a> ｜
-        <a href="https://oubacareer.com/radar/">职势雷达实时招聘情报</a>（<a href="https://oubacareer.com/radar/feed.xml">RSS</a> / <a href="https://oubacareer.com/radar/api/latest.json">JSON API</a>） ｜
-        <a href="https://oubacareer.com/en/">English Hub</a> ｜
+    <footer class="site-footer">
+      <div class="footer-links">
+        <a href="https://albertou.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=footer">AI 转型与跳槽涨薪咨询站</a>
+        <a href="https://interview.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=footer">免费中英文语音 AI 面试陪练</a>
+        <a href="https://oubacareer.com/radar/">职势雷达实时招聘情报</a>
+        <a href="https://oubacareer.com/radar/feed.xml">RSS 订阅</a>
+        <a href="https://oubacareer.com/radar/api/latest.json">JSON API</a>
+        <a href="https://oubacareer.com/en/">English Hub</a>
         <a href="https://github.com/ouxxyy/ouba-classmate">GitHub 开源主仓</a>
-      </p>
-      <p>数据许可：<a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/LICENSE-data">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="https://github.com/ouxxyy/ouba-classmate">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
+      </div>
+      <p class="footer-meta">数据许可：<a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/LICENSE-data">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="https://github.com/ouxxyy/ouba-classmate">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
     </footer>
   </main>
+  <script defer src="/assets/site.js?v=20261206"></script>
 </body>
 </html>
