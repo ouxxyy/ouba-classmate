@@ -22,8 +22,8 @@ claude plugin marketplace add ouxxyy/ouba-classmate
 # Option 2: Agent Skills CLI (installs all 8 skills)
 npx skills add ouxxyy/ouba-classmate
 
-# Option 3: Local Zero-Upload Resume-to-JD MCP Server (Python stdio)
-uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-resume-match-mcp --self-test
+# Option 3: Local Zero-Upload Resume-to-JD MCP Server (Official PyPI package)
+uvx jd-resume-match-mcp --self-test
 ```
 
 ---

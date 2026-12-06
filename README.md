@@ -193,8 +193,8 @@ gh skill install ouxxyy/ouba-classmate jd-resume-match
 npx skills add ouxxyy/ouba-classmate --list
 npx skills add ouxxyy/ouba-classmate --skill jd-resume-match
 
-# 3. MCP Server（零依赖本地运行，按 jd-match-rubric/0.1.0 公式确定性复算简历 vs JD 分数）
-uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-resume-match-mcp --self-test
+# 3. MCP Server（已上架 PyPI，零依赖本地运行，按 jd-match-rubric/0.1.0 公式确定性复算简历 vs JD 分数）
+uvx jd-resume-match-mcp --self-test
 
 ```
 
@@ -251,7 +251,7 @@ uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-r
 
 Installable Chinese Career & Creative Agent Skills Suite by 欧八同学 (ouxxyy), plus the open **Chinese AI Job-Seeking & Resume Skills Benchmark (`benchmark/`)**:
 - **One-line install**: `claude plugin marketplace add ouxxyy/ouba-classmate` or `npx skills add ouxxyy/ouba-classmate`
-- **MCP Server**: `uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-resume-match-mcp`
+- **MCP Server (PyPI)**: `uvx jd-resume-match-mcp` ([PyPI](https://pypi.org/project/jd-resume-match-mcp/))
 - **Benchmark Dataset (CC BY 4.0)**: [benchmark/README.md](benchmark/README.md) and [benchmark/results.csv](benchmark/results.csv)
 
 ## 关于欧八同学
