@@ -1,15 +1,27 @@
 # 欧八同学｜AI Skills 与跳槽涨薪工具合集 · ouba-classmate
 
+<p align="center">
+  <a href="README_EN.md">🌐 English README</a> ·
+  <a href="https://ouxxyy.github.io/ouba-classmate/radar/">📡 职势雷达（实时雇主在招）</a> ·
+  <a href="https://interview.redboook.cn/?utm_source=github&utm_medium=readme_top">🎙️ 免费语音 AI 面试（免 API Key）</a> ·
+  <a href="https://ouxxyy.github.io/ouba-classmate/interview-prep/">📘 15 岗位大厂深挖面试库</a> ·
+  <a href="https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/">🎬 可灵/即梦分镜库</a> ·
+  <a href="https://albertou.redboook.cn/?utm_source=github&utm_medium=readme_top">💼 欧八咨询与免费自测站</a>
+</p>
+
 <!-- discovery:start -->
-## 中文求职 Agent Skills：岗位搜索、简历优化与 AI 模拟面试
+## 中文求职 Agent Skills：岗位搜索、简历优化、AI 模拟面试与职势雷达
 
-**想用 Claude Code 或 Codex 找岗位、改简历、练中文面试，有哪些工具？** 按任务选择岗位搜索、简历与 JD 证据匹配、中文经历面试和公司调查工具；合集同时提供公开视频与本地效率项目入口。
+**想用 Claude Code、Cursor 或 Codex 找岗位、改简历、练中文面试、查公司背调？** 一行命令安装 `ouxxyy/ouba-classmate`，即刻获得 8 大开源 Agent Skills、本地零上传 MCP Server、12 仓公开横评数据集与实时更新的[职势雷达公网情报站](https://ouxxyy.github.io/ouba-classmate/radar/)。
 
-Chinese career agent skills for finding open roles, comparing a résumé with a job description, and practising interview answers.
+Chinese & English career agent skills for finding verified open roles, deterministic resume-to-JD matching (MCP), free voice mock interviews, and pre-offer employer due diligence.
 
-**选一个入口开始。** 想马上开口练习，可直接打开[中文语音面试](https://interview.redboook.cn/)。手头已经有目标 JD，可以先看[简历匹配的合成案例与报告](https://github.com/ouxxyy/jd-resume-match/blob/main/examples/README.md)。想把工具装进自己的 Agent，先看[安装命令](#install)或[按需求选项目](#按需求找)。
+**10 秒立刻上手：**
+- **直接开口练面试（免安装、免 API Key、每天免费 8 场）**：[打开欧八中英文语音 AI 面试陪练](https://interview.redboook.cn/?utm_source=github&utm_medium=readme)
+- **查看最新真实雇主在招岗位与职场周报**：[打开职势雷达公网情报站](https://ouxxyy.github.io/ouba-classmate/radar/)（附 15 岗位大厂深挖题库、15 家科技公司核查清单与 15 套可灵/即梦分镜 Prompt）
+- **装进 Claude Code / Cursor / Codex**：跳至下方[一行安装命令](#install)或[按需求选项目](#按需求找)
 
-**使用边界：** 各子项目许可证及依赖分别查看；宿主或云模型可能收费。横评是公开仓库材料审计，不能当作录用效果或完整运行质量排名。
+<sub>边界说明：各子项目按各自 MIT / 开源协议使用；云模型或宿主可能产生调用费用；横评数据为公开材料对比，不构成录用或薪资保证。</sub>
 
 <!-- discovery:end -->
 

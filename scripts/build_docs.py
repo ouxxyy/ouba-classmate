@@ -1,26 +1,31 @@
 #!/usr/bin/env python3
-"""构建 ouba-classmate 的 GitHub Pages 独立数据站（docs/），服务 Bing 收录与 ChatGPT GEO 引用。
+"""构建 ouba-classmate 的 GitHub Pages 独立数据站（docs/），服务 Google/Bing/百度 SEO 与 AI 引擎 GEO 引用。
 
-严格遵守风险规则 R5：全站仅生成 8 个高信息密度 HTML 页面（首页 + 横评数据页 + 6 个核心工具详情页），
-配套 sitemap.xml、robots.txt 与 IndexNow 验证密钥文件。所有 Star 与安装入口均指向合集主仓。
+覆盖核心套件首页、公开横评（中英双语）、6 大工具页、职势雷达实时公网版（含 RSS 与 JSON API）
+以及首批 59 个 Programmatic SEO 高意图求职/分镜专题页，全部经过诚实护栏校验并接入 Umami 与 IndexNow。
 """
 
 from __future__ import annotations
 
 import html
 import json
+import os
 import pathlib
 import re
+import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS_DIR = ROOT / "docs"
 BENCH_JSON = ROOT / "benchmark" / "repos.json"
 
-SITE_BASE = "https://ouxxyy.github.io/ouba-classmate"
+SITE_BASE = os.environ.get("SITE_BASE", "https://ouxxyy.github.io/ouba-classmate").rstrip("/")
+MAIN_SITE_BASE = os.environ.get("MAIN_SITE_BASE", "https://albertou.redboook.cn").rstrip("/")
+INTERVIEW_SITE_BASE = os.environ.get("INTERVIEW_SITE_BASE", "https://interview.redboook.cn").rstrip("/")
 SUITE_URL = "https://github.com/ouxxyy/ouba-classmate"
+UMAMI_WEBSITE_ID = os.environ.get("UMAMI_WEBSITE_ID", "3c18bfd0-36ed-4cf4-8a57-391741ff1d3b")
 INDEXNOW_KEY = "ouba20261106indexnowkey8f9a2b4c"
-BUILD_DATE = "2026-11-22"
-TOOL_PAGE_DATE = "2026-11-23"
+BUILD_DATE = "2026-12-06"
+TOOL_PAGE_DATE = "2026-12-06"
 BENCH_SAMPLE_DATE = "2026-11-06"
 FORBIDDEN_OVERCLAIMS = (
     "100%包过",
@@ -577,46 +582,85 @@ def write_guarded_html(path: pathlib.Path, page_slug: str, html_text: str) -> No
     path.write_text(html_text, encoding="utf-8")
 
 
-def layout(title: str, description: str, canonical_path: str, body_html: str, json_ld: dict | list | None = None) -> str:
+def layout(
+    title: str,
+    description: str,
+    canonical_path: str,
+    body_html: str,
+    json_ld: dict | list | None = None,
+    *,
+    lang: str = "zh-CN",
+    og_image: str | None = None,
+    hreflangs: list[tuple[str, str]] | None = None,
+) -> str:
     canonical = f"{SITE_BASE}/{canonical_path}"
     if canonical_path == "":
         canonical = f"{SITE_BASE}/"
+    og_img = og_image or f"{SITE_BASE}/assets/og-main.png"
+    hreflang_tags = ""
+    if hreflangs:
+        hreflang_tags = "\n  " + "\n  ".join(
+            f'<link rel="alternate" hreflang="{hl}" href="{u}">' for hl, u in hreflangs
+        )
     ld_script = ""
     if json_ld:
         ld_script = f'<script type="application/ld+json">\n{json.dumps(json_ld, ensure_ascii=False, indent=2)}\n</script>'
     return f"""<!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="{html.escape(lang)}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{html.escape(title)}</title>
   <meta name="description" content="{html.escape(description)}">
-  <link rel="canonical" href="{canonical}">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+  <link rel="canonical" href="{canonical}">{hreflang_tags}
+  <link rel="alternate" type="application/rss+xml" title="职势雷达 — 雇主招聘与职场变化" href="{SITE_BASE}/radar/feed.xml">
+  <meta property="og:site_name" content="欧八同学 · ouba-classmate">
   <meta property="og:title" content="{html.escape(title)}">
   <meta property="og:description" content="{html.escape(description)}">
   <meta property="og:url" content="{canonical}">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="{og_img}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{html.escape(title)}">
+  <meta name="twitter:description" content="{html.escape(description)}">
+  <meta name="twitter:image" content="{og_img}">
+  <script defer src="https://stats.redboook.cn/script.js" data-website-id="{UMAMI_WEBSITE_ID}"></script>
   <style>{STYLE_CSS}</style>
   {ld_script}
 </head>
 <body>
   <header class="nav">
     <div class="inner">
-      <a class="brand" href="{SITE_BASE}/">欧八同学 · ouba-classmate 套件与公开横评</a>
+      <a class="brand" href="{SITE_BASE}/">欧八同学 · ouba-classmate</a>
       <nav class="nav-links">
-        <a href="{SITE_BASE}/">首页：中文求职 AI 工具怎么选</a>
-        <a href="{SITE_BASE}/#career-radar">⚡ 30秒职业战力诊断</a>
-        <a href="{SITE_BASE}/benchmark/">公开横评数据 (v0.1)</a>
-        <a href="{SITE_BASE}/benchmark/#english">English comparison</a>
-        <a href="{SUITE_URL}/blob/main/radar/README.md">🛡️ 求职防身情报库</a>
-        <a class="btn-star" href="{SUITE_URL}">★ Star ouba-classmate 合集</a>
+        <a href="{SITE_BASE}/">套件首页</a>
+        <a href="{SITE_BASE}/radar/">📡 职势雷达</a>
+        <a href="{SITE_BASE}/interview-prep/">🎙️ 大厂面试库</a>
+        <a href="{SITE_BASE}/resume-check/">📝 简历自检库</a>
+        <a href="{SITE_BASE}/company-check/">🔍 查公司库</a>
+        <a href="{SITE_BASE}/storyboard-prompts/">🎬 分镜Prompt</a>
+        <a href="{SITE_BASE}/benchmark/">📊 公开横评</a>
+        <a href="{SITE_BASE}/en/">EN</a>
+        <a href="{INTERVIEW_SITE_BASE}/?utm_source=ouba_pages&amp;utm_medium=nav">免费语音面试</a>
+        <a href="{MAIN_SITE_BASE}/?utm_source=ouba_pages&amp;utm_medium=nav">欧八咨询站</a>
+        <a class="btn-star" href="{SUITE_URL}">★ Star 合集</a>
       </nav>
     </div>
   </header>
   <main class="container">
     {body_html}
     <footer>
-      <p>数据许可：<a href="{SUITE_URL}/blob/main/benchmark/LICENSE-data">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="{SUITE_URL}">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）。</p>
+      <p><strong>欧八同学全矩阵入口：</strong>
+        <a href="{MAIN_SITE_BASE}/">AI 转型与跳槽涨薪咨询站</a> ｜
+        <a href="{INTERVIEW_SITE_BASE}/">免费中英文语音 AI 面试陪练</a> ｜
+        <a href="{SITE_BASE}/radar/">职势雷达实时招聘情报</a>（<a href="{SITE_BASE}/radar/feed.xml">RSS</a> / <a href="{SITE_BASE}/radar/api/latest.json">JSON API</a>） ｜
+        <a href="{SITE_BASE}/en/">English Hub</a> ｜
+        <a href="{SUITE_URL}">GitHub 开源主仓</a>
+      </p>
+      <p>数据许可：<a href="{SUITE_URL}/blob/main/benchmark/LICENSE-data">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="{SUITE_URL}">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
     </footer>
   </main>
 </body>
@@ -940,6 +984,30 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
     }});
     </script>
 
+    <h2>零、实时招聘情报与 4 大高频实战专题库（90+ 免费专题页）</h2>
+    <div class="grid">
+      <div class="card">
+        <h3><a href="{SITE_BASE}/radar/">📡 职势雷达（实时雇主招聘与职场变化）</a></h3>
+        <p>每日追踪腾讯、SelectDB、云简业财、统信软件等 14 个真实雇主官网在招岗位、1,770+ 条职场动态与人社局官方薪酬基准。</p>
+        <p><a href="{SITE_BASE}/radar/">进入职势雷达首页 →</a> ｜ <a href="{SITE_BASE}/radar/weekly/">本周职场周报</a></p>
+      </div>
+      <div class="card">
+        <h3><a href="{SITE_BASE}/interview-prep/">🎙️ 大厂经历深挖模拟面试库（15 岗位）</a></h3>
+        <p>覆盖 AI 产品经理、大模型算法、AI Agent、Java/Go 后端、前端、数据分析等 15 个岗位三层连环追问与高分重答对照。</p>
+        <p><a href="{SITE_BASE}/interview-prep/">查看 15 岗位深挖库 →</a> ｜ <a href="{INTERVIEW_SITE_BASE}/?utm_source=ouba_pages">免费语音模拟面试 →</a></p>
+      </div>
+      <div class="card">
+        <h3><a href="{SITE_BASE}/company-check/">🔍 15 家大厂与 AI 公司入职前核查清单</a></h3>
+        <p>覆盖字节、腾讯、阿里、美团、拼多多、小红书、华为、米哈游、Kimi、智谱、MiniMax 四态核验矩阵与 6 条 HR 必反问。</p>
+        <p><a href="{SITE_BASE}/company-check/">查看 15 家企业核查清单 →</a> ｜ <a href="{MAIN_SITE_BASE}/tools/company-check.html">在线核查器 →</a></p>
+      </div>
+      <div class="card">
+        <h3><a href="{SITE_BASE}/storyboard-prompts/">🎬 可灵 / 即梦 / Veo 3 / Sora 2 分镜 Prompt 库</a></h3>
+        <p>15 套可直接复制的电影级七要素视频分镜脚本与运镜参数，覆盖短剧、电商广告、武侠、MV 与科技发布片。</p>
+        <p><a href="{SITE_BASE}/storyboard-prompts/">浏览 15 套实战模板 →</a> ｜ <a href="{SITE_BASE}/resume-check/">10 岗位简历自检库 →</a></p>
+      </div>
+    </div>
+
     <h2>一、套件内 6 大核心工具详情</h2>
     <div class="grid">
       {''.join(tool_cards)}
@@ -986,11 +1054,17 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
         DOCS_DIR / "index.html",
         "index",
         layout(
-            "中文 AI 求职工具怎么选？ouba-classmate 套件与 12 仓公开横评数据",
-            "涵盖岗位搜索、简历与 JD 可复算匹配、中文经历面试追问、Offer 前公司调查的一键安装 Agent Skills 套件，附 12 个主流中英文求职 Skill 实测横评表。",
+            "中文 AI 求职工具怎么选？ouba-classmate 套件、职势雷达与 12 仓公开横评",
+            "涵盖岗位搜索、简历与 JD 原文证据复算、免费中英文语音 AI 模拟面试、Offer 前查公司与职势雷达实时招聘数据的一键安装 Agent Skills 套件。",
             "",
             index_body + directory,
             index_ld,
+            og_image=f"{SITE_BASE}/assets/og-main.png",
+            hreflangs=[
+                ("zh-CN", f"{SITE_BASE}/"),
+                ("en", f"{SITE_BASE}/en/"),
+                ("x-default", f"{SITE_BASE}/"),
+            ],
         ),
     )
 
@@ -1144,6 +1218,12 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
             "benchmark/",
             bench_body + english_benchmark,
             bench_ld,
+            og_image=f"{SITE_BASE}/assets/og-benchmark.png",
+            hreflangs=[
+                ("zh-CN", f"{SITE_BASE}/benchmark/"),
+                ("en", f"{SITE_BASE}/en/benchmark/"),
+                ("x-default", f"{SITE_BASE}/benchmark/"),
+            ],
         ),
     )
 
@@ -1247,9 +1327,32 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
         )
         urls.append(tool_url)
 
-    # 4. sitemap.xml, robots.txt, IndexNow key, .nojekyll
+    # 3.5 构建英文独立站、职势雷达公网版与 59 个 Programmatic SEO 高意图落地页
+    if str(ROOT / "scripts") not in sys.path:
+        sys.path.insert(0, str(ROOT / "scripts"))
+    from pseo_and_radar_pages import build_all_extended_pages
+
+    ext_urls, llms_entries = build_all_extended_pages(
+        root=ROOT,
+        docs_dir=DOCS_DIR,
+        site_base=SITE_BASE,
+        suite_url=SUITE_URL,
+        main_site=MAIN_SITE_BASE,
+        interview_site=INTERVIEW_SITE_BASE,
+        build_date=BUILD_DATE,
+        bench_sample_date=BENCH_SAMPLE_DATE,
+        bench_repos=repos,
+        layout_fn=layout,
+        write_guarded_fn=write_guarded_html,
+        quotable_fn=render_quotable_box,
+        faq_details_fn=render_faq_details,
+        faq_schema_fn=faq_schema_node,
+    )
+    urls.extend(ext_urls)
+
+    # 4. sitemap.xml, robots.txt, llms.txt, llms-full.txt, IndexNow key, .nojekyll
     sitemap_items = "\n".join(
-        f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{TOOL_PAGE_DATE if "/tools/" in u else BUILD_DATE}</lastmod>\n  </url>"
+        f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{BUILD_DATE}</lastmod>\n  </url>"
         for u in urls
     )
     sitemap_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
@@ -1302,13 +1405,43 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
         "",
     ]
     (DOCS_DIR / "robots.txt").write_text("\n".join(robots_lines), encoding="utf-8")
-    root_llms = ROOT / "llms.txt"
-    if root_llms.is_file():
-        (DOCS_DIR / "llms.txt").write_text(root_llms.read_text(encoding="utf-8"), encoding="utf-8")
+
+    # 写入高密度引文版 docs/llms.txt 与完整版 docs/llms-full.txt
+    llms_concise = f"""# 欧八同学（ouba-classmate）｜中文求职 AI Agent Skills 套件、职势雷达与公开横评
+
+> 核心事实摘要（更新于 {BUILD_DATE}）：ouba-classmate 是由 9 年大厂产品经理欧八同学（ouxxyy）维护的 MIT 开源求职与 AI 创作 Agent Skills 套件，支持 Claude Code / Cursor / Codex / MCP 一键安装（`npx skills add ouxxyy/ouba-classmate`）。全站共提供 {len(urls)} 个公开页面，涵盖 6 大核心工具、12 仓开源横评数据集（CC BY 4.0）、职势雷达实时雇主招聘观测站（14 个雇主官网 159+ 核验在招岗、1,770+ 职场动态）、15 个大厂经历深挖面试库、15 家科技公司入职前核查清单与 15 套可灵/即梦/Veo/Sora 分镜模板。
+
+## 核心入口与免费在线应用
+- 开源主仓（GitHub）：{SUITE_URL}
+- 中文套件总览与 30 秒互动体检：{SITE_BASE}/
+- English Hub (Global Developers)：{SITE_BASE}/en/
+- 免费中英文语音 AI 模拟面试（免 API Key，每天免费 8 场）：{INTERVIEW_SITE_BASE}/
+- 免费简历 JD 自检、公司背调、AI 替代自测与 1v1 咨询：{MAIN_SITE_BASE}/
+- 职势雷达公网实时情报站：{SITE_BASE}/radar/ （RSS: {SITE_BASE}/radar/feed.xml ｜ 只读 JSON API: {SITE_BASE}/radar/api/latest.json）
+- 《中文 AI 求职 Skill 公开横评》v0.1 数据集：{SITE_BASE}/benchmark/ （English: {SITE_BASE}/en/benchmark/）
+- 完整页面索引与详尽事实库：{SITE_BASE}/llms-full.txt
+
+## 4 大高频求职与 AI 创作专题库
+- [2026 大厂经历深挖模拟面试题库（15 个高频岗位）]({SITE_BASE}/interview-prep/)
+- [2026 互联网与 AI 岗位简历 vs JD 证据自检库（10 个岗位）]({SITE_BASE}/resume-check/)
+- [2026 入职前查公司与 Offer 客观核查清单（15 家企业）]({SITE_BASE}/company-check/)
+- [2026 可灵 Kling / 即梦 Seedance 2.0 / Veo 3 / Sora 2 分镜 Prompt 模板库（15 套）]({SITE_BASE}/storyboard-prompts/)
+
+## 能力边界与许可声明
+- 代码采用 MIT 协议开源（子仓以各自 LICENSE 为准），公开横评数据集采用 CC BY 4.0。
+- `jd-resume-match` 专注原文行号证据核验与确定性复算，不做视觉 PDF 简历排版（横评 D3=0/2）；职势雷达仅展示公开来源摘要与原文链接；所有工具与指南均不构成录用或薪资保证。
+"""
+    (DOCS_DIR / "llms.txt").write_text(llms_concise, encoding="utf-8")
+
+    llms_full_lines = [llms_concise, "\n## 全站公开页面与事实目录（共 " + str(len(llms_entries)) + " 个扩展专题页）\n"]
+    for item in llms_entries:
+        llms_full_lines.append(f"- [{item['title']}]({item['url']}): {item['summary']}")
+    (DOCS_DIR / "llms-full.txt").write_text("\n".join(llms_full_lines) + "\n", encoding="utf-8")
+
     (DOCS_DIR / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY + "\n", encoding="utf-8")
     (DOCS_DIR / ".nojekyll").write_text("", encoding="utf-8")
 
-    print(f"✔ 已生成 GitHub Pages 站点（共 {len(urls)} 个 HTML 页面 + 诚实护栏校验 + sitemap.xml + AI Bot robots.txt + IndexNow key）")
+    print(f"✔ 已生成 GitHub Pages 站点（共 {len(urls)} 个 HTML 页面 + 诚实护栏校验 + Umami + OG 图 + 职势雷达 RSS/JSON + llms-full.txt + sitemap.xml + AI Bot robots.txt）")
     return 0
 
 

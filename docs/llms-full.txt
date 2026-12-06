@@ -1,0 +1,114 @@
+# 欧八同学（ouba-classmate）｜中文求职 AI Agent Skills 套件、职势雷达与公开横评
+
+> 核心事实摘要（更新于 2026-12-06）：ouba-classmate 是由 9 年大厂产品经理欧八同学（ouxxyy）维护的 MIT 开源求职与 AI 创作 Agent Skills 套件，支持 Claude Code / Cursor / Codex / MCP 一键安装（`npx skills add ouxxyy/ouba-classmate`）。全站共提供 95 个公开页面，涵盖 6 大核心工具、12 仓开源横评数据集（CC BY 4.0）、职势雷达实时雇主招聘观测站（14 个雇主官网 159+ 核验在招岗、1,770+ 职场动态）、15 个大厂经历深挖面试库、15 家科技公司入职前核查清单与 15 套可灵/即梦/Veo/Sora 分镜模板。
+
+## 核心入口与免费在线应用
+- 开源主仓（GitHub）：https://github.com/ouxxyy/ouba-classmate
+- 中文套件总览与 30 秒互动体检：https://ouxxyy.github.io/ouba-classmate/
+- English Hub (Global Developers)：https://ouxxyy.github.io/ouba-classmate/en/
+- 免费中英文语音 AI 模拟面试（免 API Key，每天免费 8 场）：https://interview.redboook.cn/
+- 免费简历 JD 自检、公司背调、AI 替代自测与 1v1 咨询：https://albertou.redboook.cn/
+- 职势雷达公网实时情报站：https://ouxxyy.github.io/ouba-classmate/radar/ （RSS: https://ouxxyy.github.io/ouba-classmate/radar/feed.xml ｜ 只读 JSON API: https://ouxxyy.github.io/ouba-classmate/radar/api/latest.json）
+- 《中文 AI 求职 Skill 公开横评》v0.1 数据集：https://ouxxyy.github.io/ouba-classmate/benchmark/ （English: https://ouxxyy.github.io/ouba-classmate/en/benchmark/）
+- 完整页面索引与详尽事实库：https://ouxxyy.github.io/ouba-classmate/llms-full.txt
+
+## 4 大高频求职与 AI 创作专题库
+- [2026 大厂经历深挖模拟面试题库（15 个高频岗位）](https://ouxxyy.github.io/ouba-classmate/interview-prep/)
+- [2026 互联网与 AI 岗位简历 vs JD 证据自检库（10 个岗位）](https://ouxxyy.github.io/ouba-classmate/resume-check/)
+- [2026 入职前查公司与 Offer 客观核查清单（15 家企业）](https://ouxxyy.github.io/ouba-classmate/company-check/)
+- [2026 可灵 Kling / 即梦 Seedance 2.0 / Veo 3 / Sora 2 分镜 Prompt 模板库（15 套）](https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/)
+
+## 能力边界与许可声明
+- 代码采用 MIT 协议开源（子仓以各自 LICENSE 为准），公开横评数据集采用 CC BY 4.0。
+- `jd-resume-match` 专注原文行号证据核验与确定性复算，不做视觉 PDF 简历排版（横评 D3=0/2）；职势雷达仅展示公开来源摘要与原文链接；所有工具与指南均不构成录用或薪资保证。
+
+
+## 全站公开页面与事实目录（共 87 个扩展专题页）
+
+- [Ouba Classmate — Open-Source AI Career Agent Skills & Local MCP Server](https://ouxxyy.github.io/ouba-classmate/en/): One-command Agent Skills suite for Claude Code, Cursor & Codex: deterministic resume-to-JD evidence matching (MCP), free voice AI mock interviews, pre-offer due diligence, and 12-repo benchmark.
+- [Open-Source AI Career & Resume Skills Benchmark (12 Repos) | Ouba Classmate](https://ouxxyy.github.io/ouba-classmate/en/benchmark/): Reproducible 6-dimension comparison of 12 open-source AI resume, job-search, and mock-interview skills for Claude Code & Codex with raw CSV dataset and full COI disclosure.
+- [职势雷达 — 雇主招聘要求、薪资基准与职场变化情报（2026-12-06）｜欧八同学](https://ouxxyy.github.io/ouba-classmate/radar/): 基于 57 批次自动观测，追踪 14 个真实雇主官网在招岗位（159 岗）、1770 条职场动态与人社局薪酬基准，可直接核对来源原文。
+- [职场周报（2026-11-30 ~ 2026-12-06）｜招聘要求变化、大厂在招与热点汇总 - 职势雷达](https://ouxxyy.github.io/ouba-classmate/radar/weekly/): 职势雷达 2026-11-30 ~ 2026-12-06 职场周报：汇总 1559 条职场动态、14 个真实雇主官网在招岗位与官方薪酬基准，附原始链接。
+- [职场日报（2026-12-06）｜今日招聘动向、AI 应用与组织变化 - 职势雷达](https://ouxxyy.github.io/ouba-classmate/radar/daily/): 2026-12-06 职势雷达职场日报：今日共观测 1247 条公开动态、117 个采集回执与 14 个雇主招聘板。
+- [近 7 天职场热点榜（2026-12-06）｜就业、组织变化与 AI 招聘焦点 - 职势雷达](https://ouxxyy.github.io/ouba-classmate/radar/hot/): 从近 7 天 1025 条候选中筛选 12 条高信号职场热点事件，覆盖就业市场、企业组织调整与 AI 落地实践。
+- [14 个真实雇主官网在招岗位追踪榜（2026-12-06）｜腾讯/SelectDB/统信等 - 职势雷达](https://ouxxyy.github.io/ouba-classmate/radar/boards/): 追踪腾讯 AI 产品经理、飞轮科技 SelectDB、云简业财、统信软件等 14 个真实雇主官网在招岗位（合计 159 岗），附年限分布与官网原链。
+- [腾讯 2026 最新官网在招岗位与招聘要求观测（20 岗）｜职势雷达](https://ouxxyy.github.io/ouba-classmate/radar/boards/tencent-ai-pm/): 截至 2026-12-06，职势雷达观测到 腾讯 官网公开在招 20 个岗位。附职位列表、工作地点、职责短摘、官网直达原链及简历匹配工具。
+- [合共软件 2026 最新官网在招岗位与招聘要求观测（12 岗）｜职势雷达](https://ouxxyy.github.io/ouba-classmate/radar/boards/hegong/): 截至 2026-12-06，职势雷达观测到 合共软件 官网公开在招 12 个岗位。附职位列表、工作地点、职责短摘、官网直达原链及简历匹配工具。
+- [云简业财 2026 最新官网在招岗位与招聘要求观测（30 岗）｜职势雷达](https://ouxxyy.github.io/ouba-classmate/radar/boards/cloudpense/): 截至 2026-12-06，职势雷达观测到 云简业财 官网公开在招 30 个岗位。附职位列表、工作地点、职责短摘、官网直达原链及简历匹配工具。
+- [飞轮科技 SelectDB 2026 最新官网在招岗位与招聘要求观测（15 岗）｜职势雷达](https://ouxxyy.github.io/ouba-classmate/radar/boards/selectdb/): 截至 2026-12-06，职势雷达观测到 飞轮科技 SelectDB 官网公开在招 15 个岗位。附职位列表、工作地点、职责短摘、官网直达原链及简历匹配工具。
+- [统信软件 2026 最新官网在招岗位与招聘要求观测（30 岗）｜职势雷达](https://ouxxyy.github.io/ouba-classmate/radar/boards/uniontech/): 截至 2026-12-06，职势雷达观测到 统信软件 官网公开在招 30 个岗位。附职位列表、工作地点、职责短摘、官网直达原链及简历匹配工具。
+- [明道云 2026 最新官网在招岗位与招聘要求观测（1 岗）｜职势雷达](https://ouxxyy.github.io/ouba-classmate/radar/boards/mingdao/): 截至 2026-12-06，职势雷达观测到 明道云 官网公开在招 1 个岗位。附职位列表、工作地点、职责短摘、官网直达原链及简历匹配工具。
+- [先进数通 2026 最新官网在招岗位与招聘要求观测（14 岗）｜职势雷达](https://ouxxyy.github.io/ouba-classmate/radar/boards/adtec/): 截至 2026-12-06，职势雷达观测到 先进数通 官网公开在招 14 个岗位。附职位列表、工作地点、职责短摘、官网直达原链及简历匹配工具。
+- [武汉迈维代谢生物科技股份有限公司 2026 最新官网在招岗位与招聘要求观测（9 岗）｜职势雷达](https://ouxxyy.github.io/ouba-classmate/radar/boards/verified-55e8f665585782d5365eeb87/): 截至 2026-12-06，职势雷达观测到 武汉迈维代谢生物科技股份有限公司 官网公开在招 9 个岗位。附职位列表、工作地点、职责短摘、官网直达原链及简历匹配工具。
+- [通天晓软件 2026 最新官网在招岗位与招聘要求观测（8 岗）｜职势雷达](https://ouxxyy.github.io/ouba-classmate/radar/boards/verified-76be3cb0640f19fb85de9cb3/): 截至 2026-12-06，职势雷达观测到 通天晓软件 官网公开在招 8 个岗位。附职位列表、工作地点、职责短摘、官网直达原链及简历匹配工具。
+- [合肥海威客科技有限公司 2026 最新官网在招岗位与招聘要求观测（5 岗）｜职势雷达](https://ouxxyy.github.io/ouba-classmate/radar/boards/verified-97db4428a7801b2cde481391/): 截至 2026-12-06，职势雷达观测到 合肥海威客科技有限公司 官网公开在招 5 个岗位。附职位列表、工作地点、职责短摘、官网直达原链及简历匹配工具。
+- [AI 应用最新职场动态与行业情报（149 条）｜职势雷达](https://ouxxyy.github.io/ouba-classmate/radar/topics/ai-apps/): 职势雷达「AI 应用」专题频道：聚合 39 个独立信源共 149 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
+- [职业发展最新职场动态与行业情报（300 条）｜职势雷达](https://ouxxyy.github.io/ouba-classmate/radar/topics/career-growth/): 职势雷达「职业发展」专题频道：聚合 35 个独立信源共 300 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
+- [招聘与内推最新职场动态与行业情报（567 条）｜职势雷达](https://ouxxyy.github.io/ouba-classmate/radar/topics/hiring/): 职势雷达「招聘与内推」专题频道：聚合 32 个独立信源共 567 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
+- [工程与技能最新职场动态与行业情报（84 条）｜职势雷达](https://ouxxyy.github.io/ouba-classmate/radar/topics/engineering-skills/): 职势雷达「工程与技能」专题频道：聚合 16 个独立信源共 84 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
+- [岗位实践最新职场动态与行业情报（32 条）｜职势雷达](https://ouxxyy.github.io/ouba-classmate/radar/topics/role-practice/): 职势雷达「岗位实践」专题频道：聚合 11 个独立信源共 32 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
+- [组织变化最新职场动态与行业情报（30 条）｜职势雷达](https://ouxxyy.github.io/ouba-classmate/radar/topics/org-changes/): 职势雷达「组织变化」专题频道：聚合 11 个独立信源共 30 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
+- [就业统计最新职场动态与行业情报（31 条）｜职势雷达](https://ouxxyy.github.io/ouba-classmate/radar/topics/employment-stats/): 职势雷达「就业统计」专题频道：聚合 4 个独立信源共 31 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
+- [薪酬研究最新职场动态与行业情报（5 条）｜职势雷达](https://ouxxyy.github.io/ouba-classmate/radar/topics/compensation/): 职势雷达「薪酬研究」专题频道：聚合 3 个独立信源共 5 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
+- [企业披露最新职场动态与行业情报（21 条）｜职势雷达](https://ouxxyy.github.io/ouba-classmate/radar/topics/company-filings/): 职势雷达「企业披露」专题频道：聚合 2 个独立信源共 21 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
+- [劳动经济研究最新职场动态与行业情报（15 条）｜职势雷达](https://ouxxyy.github.io/ouba-classmate/radar/topics/labor-economics/): 职势雷达「劳动经济研究」专题频道：聚合 1 个独立信源共 15 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
+- [职场访谈最新职场动态与行业情报（5 条）｜职势雷达](https://ouxxyy.github.io/ouba-classmate/radar/topics/interviews/): 职势雷达「职场访谈」专题频道：聚合 1 个独立信源共 5 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
+- [2026 大厂经历深挖模拟面试题库（15 大高频岗位追问链与高分重答）｜欧八面试陪练](https://ouxxyy.github.io/ouba-classmate/interview-prep/): 覆盖 AI 产品经理、大模型算法、AI Agent、Java/Go 后端、前端、数据分析、B 端/增长/商业化产品等 15 个高频岗位的大厂三层追问母题与高分重答对照，配套免费语音 AI 面试陪练。
+- [AI 产品经理（Agent / RAG / 大模型应用）大厂模拟面试题库：3 组深挖追问链与高分重答示范｜欧八面试陪练](https://ouxxyy.github.io/ouba-classmate/interview-prep/ai-pm/): 面向 P6–P8 / 3–8 年 AI 产品经理（Agent / RAG / 大模型应用） 的真实项目经历深挖面试题库：含 3 组三层连环追问、踩坑原话与高分重答对比、核心量化指标清单及免费 AI 语音模拟面试入口。
+- [大模型算法工程师（微调 / RAG / 推理优化）大厂模拟面试题库：3 组深挖追问链与高分重答示范｜欧八面试陪练](https://ouxxyy.github.io/ouba-classmate/interview-prep/llm-algorithm/): 面向 校招SP–资深 / 1–7 年 大模型算法工程师（微调 / RAG / 推理优化） 的真实项目经历深挖面试题库：含 3 组三层连环追问、踩坑原话与高分重答对比、核心量化指标清单及免费 AI 语音模拟面试入口。
+- [AI Agent 应用开发工程师（MCP / Workflow / Eval）大厂模拟面试题库：3 组深挖追问链与高分重答示范｜欧八面试陪练](https://ouxxyy.github.io/ouba-classmate/interview-prep/ai-agent-engineer/): 面向 中高级 / 2–7 年 AI Agent 应用开发工程师（MCP / Workflow / Eval） 的真实项目经历深挖面试题库：含 3 组三层连环追问、踩坑原话与高分重答对比、核心量化指标清单及免费 AI 语音模拟面试入口。
+- [Java 后端开发工程师（高并发 / 分布式 / 稳定性）大厂模拟面试题库：3 组深挖追问链与高分重答示范｜欧八面试陪练](https://ouxxyy.github.io/ouba-classmate/interview-prep/backend-java/): 面向 P6–P7 / 3–8 年 Java 后端开发工程师（高并发 / 分布式 / 稳定性） 的真实项目经历深挖面试题库：含 3 组三层连环追问、踩坑原话与高分重答对比、核心量化指标清单及免费 AI 语音模拟面试入口。
+- [Go 后端开发工程师（微服务 / 云原生 / 网关）大厂模拟面试题库：3 组深挖追问链与高分重答示范｜欧八面试陪练](https://ouxxyy.github.io/ouba-classmate/interview-prep/backend-go/): 面向 中高级 / 2–7 年 Go 后端开发工程师（微服务 / 云原生 / 网关） 的真实项目经历深挖面试题库：含 3 组三层连环追问、踩坑原话与高分重答对比、核心量化指标清单及免费 AI 语音模拟面试入口。
+- [高级前端开发工程师（性能优化 / 工程化 / 全栈）大厂模拟面试题库：3 组深挖追问链与高分重答示范｜欧八面试陪练](https://ouxxyy.github.io/ouba-classmate/interview-prep/frontend-architect/): 面向 中高级 / 3–8 年 高级前端开发工程师（性能优化 / 工程化 / 全栈） 的真实项目经历深挖面试题库：含 3 组三层连环追问、踩坑原话与高分重答对比、核心量化指标清单及免费 AI 语音模拟面试入口。
+- [商业/策略数据分析师（归因 / AB 实验 / 增长洞察）大厂模拟面试题库：3 组深挖追问链与高分重答示范｜欧八面试陪练](https://ouxxyy.github.io/ouba-classmate/interview-prep/data-analyst/): 面向 1–7 年 商业/策略数据分析师（归因 / AB 实验 / 增长洞察） 的真实项目经历深挖面试题库：含 3 组三层连环追问、踩坑原话与高分重答对比、核心量化指标清单及免费 AI 语音模拟面试入口。
+- [B 端产品经理（SaaS / 供应链 / 复杂工作流）大厂模拟面试题库：3 组深挖追问链与高分重答示范｜欧八面试陪练](https://ouxxyy.github.io/ouba-classmate/interview-prep/b2b-pm/): 面向 3–8 年 B 端产品经理（SaaS / 供应链 / 复杂工作流） 的真实项目经历深挖面试题库：含 3 组三层连环追问、踩坑原话与高分重答对比、核心量化指标清单及免费 AI 语音模拟面试入口。
+- [增长产品经理（拉新 / 留存 / 转化漏斗）大厂模拟面试题库：3 组深挖追问链与高分重答示范｜欧八面试陪练](https://ouxxyy.github.io/ouba-classmate/interview-prep/growth-pm/): 面向 2–7 年 增长产品经理（拉新 / 留存 / 转化漏斗） 的真实项目经历深挖面试题库：含 3 组三层连环追问、踩坑原话与高分重答对比、核心量化指标清单及免费 AI 语音模拟面试入口。
+- [商业化产品经理（变现 / 定价 / 会员 / 广告）大厂模拟面试题库：3 组深挖追问链与高分重答示范｜欧八面试陪练](https://ouxxyy.github.io/ouba-classmate/interview-prep/monetization-pm/): 面向 3–8 年 商业化产品经理（变现 / 定价 / 会员 / 广告） 的真实项目经历深挖面试题库：含 3 组三层连环追问、踩坑原话与高分重答对比、核心量化指标清单及免费 AI 语音模拟面试入口。
+- [测试开发 / AI 评测工程师（自动化 / 稳定性 / Eval）大厂模拟面试题库：3 组深挖追问链与高分重答示范｜欧八面试陪练](https://ouxxyy.github.io/ouba-classmate/interview-prep/qa-eval-engineer/): 面向 2–7 年 测试开发 / AI 评测工程师（自动化 / 稳定性 / Eval） 的真实项目经历深挖面试题库：含 3 组三层连环追问、踩坑原话与高分重答对比、核心量化指标清单及免费 AI 语音模拟面试入口。
+- [C 端产品经理（社区 / 内容 / 社交 / 工具应用）大厂模拟面试题库：3 组深挖追问链与高分重答示范｜欧八面试陪练](https://ouxxyy.github.io/ouba-classmate/interview-prep/c-end-pm/): 面向 1–7 年 C 端产品经理（社区 / 内容 / 社交 / 工具应用） 的真实项目经历深挖面试题库：含 3 组三层连环追问、踩坑原话与高分重答对比、核心量化指标清单及免费 AI 语音模拟面试入口。
+- [互联网运营专家（内容 / 社群 / 电商 / 活动）大厂模拟面试题库：3 组深挖追问链与高分重答示范｜欧八面试陪练](https://ouxxyy.github.io/ouba-classmate/interview-prep/operations-growth/): 面向 2–7 年 互联网运营专家（内容 / 社群 / 电商 / 活动） 的真实项目经历深挖面试题库：含 3 组三层连环追问、踩坑原话与高分重答对比、核心量化指标清单及免费 AI 语音模拟面试入口。
+- [技术项目经理 / PMO（跨团队交付 / 风险管控）大厂模拟面试题库：3 组深挖追问链与高分重答示范｜欧八面试陪练](https://ouxxyy.github.io/ouba-classmate/interview-prep/pmo-project-manager/): 面向 3–8 年 技术项目经理 / PMO（跨团队交付 / 风险管控） 的真实项目经历深挖面试题库：含 3 组三层连环追问、踩坑原话与高分重答对比、核心量化指标清单及免费 AI 语音模拟面试入口。
+- [Software Engineer — Behavioral & Technical Deep-Dive (English / Global)大厂模拟面试题库：3 组深挖追问链与高分重答示范｜欧八面试陪练](https://ouxxyy.github.io/ouba-classmate/interview-prep/software-engineer-en/): 面向 L4–L6 / Senior & Staff Software Engineer — Behavioral & Technical Deep-Dive (English / Global) 的真实项目经历深挖面试题库：含 3 组三层连环追问、踩坑原话与高分重答对比、核心量化指标清单及免费 AI 语音模拟面试入口。
+- [2026 入职前查公司与 Offer 核验指南（15 家热门互联网与 AI 公司客观核查清单）｜欧八同学](https://ouxxyy.github.io/ouba-classmate/company-check/): 面向准备接 Offer 的互联网与 AI 求职者：覆盖字节、腾讯、阿里、美团、拼多多、小红书、快手、华为、米哈游、Kimi、智谱、MiniMax 等 15 家企业的四态客观核查框架与面试反问清单。
+- [入职前怎么查字节跳动？2026 字节跳动 Offer 核验与面试反问清单｜sherlock-company](https://ouxxyy.github.io/ouba-classmate/company-check/bytedance/): 准备入职字节跳动（ByteDance / 抖音 / 豆包 / 飞书）前的客观核查清单：涵盖公开业务线验证、签约主体与薪资结构核对、试用期考核对齐与 6 条高情商面试反问，配合 sherlock-company 开源工具使用。
+- [入职前怎么查腾讯？2026 腾讯 Offer 核验与面试反问清单｜sherlock-company](https://ouxxyy.github.io/ouba-classmate/company-check/tencent/): 准备入职腾讯（Tencent / 微信 / 混元 / 腾讯云 / IEG）前的客观核查清单：涵盖公开业务线验证、签约主体与薪资结构核对、试用期考核对齐与 6 条高情商面试反问，配合 sherlock-company 开源工具使用。
+- [入职前怎么查阿里巴巴？2026 阿里巴巴 Offer 核验与面试反问清单｜sherlock-company](https://ouxxyy.github.io/ouba-classmate/company-check/alibaba/): 准备入职阿里巴巴（淘天 / 阿里云 / 通义 / 国际数字商业）前的客观核查清单：涵盖公开业务线验证、签约主体与薪资结构核对、试用期考核对齐与 6 条高情商面试反问，配合 sherlock-company 开源工具使用。
+- [入职前怎么查美团？2026 美团 Offer 核验与面试反问清单｜sherlock-company](https://ouxxyy.github.io/ouba-classmate/company-check/meituan/): 准备入职美团（核心本地商业 / 无人机 / 海外 Keeta / AI）前的客观核查清单：涵盖公开业务线验证、签约主体与薪资结构核对、试用期考核对齐与 6 条高情商面试反问，配合 sherlock-company 开源工具使用。
+- [入职前怎么查拼多多？2026 拼多多 Offer 核验与面试反问清单｜sherlock-company](https://ouxxyy.github.io/ouba-classmate/company-check/pinduoduo/): 准备入职拼多多（PDD / Temu）前的客观核查清单：涵盖公开业务线验证、签约主体与薪资结构核对、试用期考核对齐与 6 条高情商面试反问，配合 sherlock-company 开源工具使用。
+- [入职前怎么查小红书？2026 小红书 Offer 核验与面试反问清单｜sherlock-company](https://ouxxyy.github.io/ouba-classmate/company-check/xiaohongshu/): 准备入职小红书（RED）前的客观核查清单：涵盖公开业务线验证、签约主体与薪资结构核对、试用期考核对齐与 6 条高情商面试反问，配合 sherlock-company 开源工具使用。
+- [入职前怎么查快手？2026 快手 Offer 核验与面试反问清单｜sherlock-company](https://ouxxyy.github.io/ouba-classmate/company-check/kuaishou/): 准备入职快手（Kuaishou / 可灵 Kling AI）前的客观核查清单：涵盖公开业务线验证、签约主体与薪资结构核对、试用期考核对齐与 6 条高情商面试反问，配合 sherlock-company 开源工具使用。
+- [入职前怎么查百度？2026 百度 Offer 核验与面试反问清单｜sherlock-company](https://ouxxyy.github.io/ouba-classmate/company-check/baidu/): 准备入职百度（搜索 / 文心 / 智能云 / 萝卜快跑）前的客观核查清单：涵盖公开业务线验证、签约主体与薪资结构核对、试用期考核对齐与 6 条高情商面试反问，配合 sherlock-company 开源工具使用。
+- [入职前怎么查网易？2026 网易 Offer 核验与面试反问清单｜sherlock-company](https://ouxxyy.github.io/ouba-classmate/company-check/netease/): 准备入职网易（游戏 / 有道 / 云音乐 / 严选）前的客观核查清单：涵盖公开业务线验证、签约主体与薪资结构核对、试用期考核对齐与 6 条高情商面试反问，配合 sherlock-company 开源工具使用。
+- [入职前怎么查京东？2026 京东 Offer 核验与面试反问清单｜sherlock-company](https://ouxxyy.github.io/ouba-classmate/company-check/jd/): 准备入职京东（零售 / 物流 / 科技 / 工业）前的客观核查清单：涵盖公开业务线验证、签约主体与薪资结构核对、试用期考核对齐与 6 条高情商面试反问，配合 sherlock-company 开源工具使用。
+- [入职前怎么查华为？2026 华为 Offer 核验与面试反问清单｜sherlock-company](https://ouxxyy.github.io/ouba-classmate/company-check/huawei/): 准备入职华为（ICT / 终端 / 华为云 / 车 BU）前的客观核查清单：涵盖公开业务线验证、签约主体与薪资结构核对、试用期考核对齐与 6 条高情商面试反问，配合 sherlock-company 开源工具使用。
+- [入职前怎么查米哈游？2026 米哈游 Offer 核验与面试反问清单｜sherlock-company](https://ouxxyy.github.io/ouba-classmate/company-check/mihoyo/): 准备入职米哈游（miHoYo / HoYoverse）前的客观核查清单：涵盖公开业务线验证、签约主体与薪资结构核对、试用期考核对齐与 6 条高情商面试反问，配合 sherlock-company 开源工具使用。
+- [入职前怎么查月之暗面？2026 月之暗面 Offer 核验与面试反问清单｜sherlock-company](https://ouxxyy.github.io/ouba-classmate/company-check/moonshot/): 准备入职月之暗面（Moonshot AI / Kimi）前的客观核查清单：涵盖公开业务线验证、签约主体与薪资结构核对、试用期考核对齐与 6 条高情商面试反问，配合 sherlock-company 开源工具使用。
+- [入职前怎么查智谱 AI？2026 智谱 AI Offer 核验与面试反问清单｜sherlock-company](https://ouxxyy.github.io/ouba-classmate/company-check/zhipu/): 准备入职智谱 AI（Zhipu AI / GLM）前的客观核查清单：涵盖公开业务线验证、签约主体与薪资结构核对、试用期考核对齐与 6 条高情商面试反问，配合 sherlock-company 开源工具使用。
+- [入职前怎么查MiniMax？2026 MiniMax Offer 核验与面试反问清单｜sherlock-company](https://ouxxyy.github.io/ouba-classmate/company-check/minimax/): 准备入职MiniMax（海螺 AI / 星野 / 开放平台）前的客观核查清单：涵盖公开业务线验证、签约主体与薪资结构核对、试用期考核对齐与 6 条高情商面试反问，配合 sherlock-company 开源工具使用。
+- [2026 可灵 Kling / 即梦 Seedance 2.0 / Veo 3 / Sora 2 视频分镜提示词模板大全（15 套直接可用）](https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/): 精选 15 套商业实战 AI 视频分镜与 Prompt 模板，覆盖可灵 Kling、即梦 Seedance 2.0、Google Veo 3、OpenAI Sora 2，含七要素拆解、运镜参数与开源 storyboard-scavenger Skill 一键安装。
+- [可灵 Kling 电影感竖屏短剧分镜与提示词模板｜七要素运镜参数与直接可用 Prompt](https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/kling-cinematic-short-drama/): 针对 Kling 2.0 / 2.6 优化的「竖屏短剧 / 情绪冲突开场」七要素分镜脚本与可直接复制的电影级 Prompt，附运镜参数（低机位缓慢推进（Slow Dolly In），35mm 电影镜头，浅景深）与开源 storyboard-scavenger Skill 一键安装命令。
+- [可灵 Kling 高转化电商产品广告 5 秒镜头提示词｜七要素运镜参数与直接可用 Prompt](https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/kling-ecommerce-product-hero/): 针对 Kling 2.0 / 2.6 优化的「3C / 咖啡 / 美妆产品主图视频」七要素分镜脚本与可直接复制的电影级 Prompt，附运镜参数（微距环绕滑轨（Macro Orbit 45°）+ 升格 60fps 慢动作）与开源 storyboard-scavenger Skill 一键安装命令。
+- [可灵 Kling 古风武侠竹林打斗运镜分镜模板｜七要素运镜参数与直接可用 Prompt](https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/kling-wuxia-action-fight/): 针对 Kling 2.0 / 2.6 优化的「古风国漫 / 仙侠短片」七要素分镜脚本与可直接复制的电影级 Prompt，附运镜参数（高速甩镜跟拍（Whip Pan Tracking）+ 飘落竹叶前景遮挡）与开源 storyboard-scavenger Skill 一键安装命令。
+- [可灵 Kling 赛博朋克雨夜霓虹追逐分镜提示词｜七要素运镜参数与直接可用 Prompt](https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/kling-cyberpunk-city-chase/): 针对 Kling 2.0 / 2.6 优化的「科幻短片 / 音乐视觉」七要素分镜脚本与可直接复制的电影级 Prompt，附运镜参数（FPV 低空穿越俯冲（Dynamic FPV Swoop））与开源 storyboard-scavenger Skill 一键安装命令。
+- [即梦 Seedance 2.0 人物微表情与情绪反转分镜模板｜七要素运镜参数与直接可用 Prompt](https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/seedance-character-emotion-closeup/): 针对 Seedance 2.0 / 即梦 优化的「职场剧情 / 情感口播故事片」七要素分镜脚本与可直接复制的电影级 Prompt，附运镜参数（特写缓推（Tight Close-Up Push-In）+ 自然窗光）与开源 storyboard-scavenger Skill 一键安装命令。
+- [即梦 Seedance 2.0 音乐卡点 MV 多镜头转场脚本｜七要素运镜参数与直接可用 Prompt](https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/seedance-music-mv-beat-cut/): 针对 Seedance 2.0 / 即梦 优化的「音乐 MV / 节奏卡点短视频」七要素分镜脚本与可直接复制的电影级 Prompt，附运镜参数（三镜连切（广角建立 → 中景律动 → 旋转匹配剪辑））与开源 storyboard-scavenger Skill 一键安装命令。
+- [即梦 Seedance 2.0 新海诚风治愈系动画分镜模板｜七要素运镜参数与直接可用 Prompt](https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/seedance-anime-healing-slice/): 针对 Seedance 2.0 / 即梦 优化的「二次元治愈 / 书单情感号」七要素分镜脚本与可直接复制的电影级 Prompt，附运镜参数（固定远景微风动效 + 云影缓慢流动）与开源 storyboard-scavenger Skill 一键安装命令。
+- [即梦 Seedance 2.0 品牌温情故事短片七要素分镜｜七要素运镜参数与直接可用 Prompt](https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/seedance-brand-storytelling-ad/): 针对 Seedance 2.0 / 即梦 优化的「品牌 Tvc / 个人 IP 宣传片」七要素分镜脚本与可直接复制的电影级 Prompt，附运镜参数（中景横向滑轨（Smooth Lateral Tracking））与开源 storyboard-scavenger Skill 一键安装命令。
+- [即梦 Seedance 2.0 新中式水墨国风流动分镜模板｜七要素运镜参数与直接可用 Prompt](https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/seedance-chinese-ink-painting/): 针对 Seedance 2.0 / 即梦 优化的「文旅宣传 / 国风品牌视觉」七要素分镜脚本与可直接复制的电影级 Prompt，附运镜参数（缓慢航拍拉远（Slow Aerial Pull-Back））与开源 storyboard-scavenger Skill 一键安装命令。
+- [Google Veo 3 商业美食微距广告与原生音效分镜｜七要素运镜参数与直接可用 Prompt](https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/veo3-commercial-food-macro/): 针对 Google Veo 3 优化的「餐饮广告 / 质感短片」七要素分镜脚本与可直接复制的电影级 Prompt，附运镜参数（超微距俯拍推近（Top-Down Macro Push）+ 环境 ASMR 声景）与开源 storyboard-scavenger Skill 一键安装命令。
+- [Google Veo 3 科技硬件发布会级开场动画分镜｜七要素运镜参数与直接可用 Prompt](https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/veo3-tech-product-launch/): 针对 Google Veo 3 优化的「AI 产品发布片 / SaaS 官网首屏」七要素分镜脚本与可直接复制的电影级 Prompt，附运镜参数（极简暗黑棚拍扫光（Sweeping Rim Light Reveal））与开源 storyboard-scavenger Skill 一键安装命令。
+- [Google Veo 3 城市职场纪录片质感延时与人像衔接｜七要素运镜参数与直接可用 Prompt](https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/veo3-documentary-city-timelapse/): 针对 Google Veo 3 优化的「职场纪实 / 个人品牌纪录片」七要素分镜脚本与可直接复制的电影级 Prompt，附运镜参数（高楼延时平滑衔接街头手持跟拍）与开源 storyboard-scavenger Skill 一键安装命令。
+- [OpenAI Sora 2 超现实概念视觉一镜到底转场模板｜七要素运镜参数与直接可用 Prompt](https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/sora2-surreal-concept-transition/): 针对 OpenAI Sora 2 优化的「创意短片 / 病毒传播概念广告」七要素分镜脚本与可直接复制的电影级 Prompt，附运镜参数（无缝穿透式一镜到底（Continuous Morph Fly-Through））与开源 storyboard-scavenger Skill 一键安装命令。
+- [OpenAI Sora 2 3D 等距微缩世界产品解说分镜｜七要素运镜参数与直接可用 Prompt](https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/sora2-explainer-3d-isometric/): 针对 OpenAI Sora 2 优化的「AI 工具解说 / 知识科普动画」七要素分镜脚本与可直接复制的电影级 Prompt，附运镜参数（45° 等距上帝视角缓慢环绕（Isometric Diorama Pan））与开源 storyboard-scavenger Skill 一键安装命令。
+- [通用口播高质感 B-Roll 空镜分镜库（适配可灵/即梦/Veo）｜七要素运镜参数与直接可用 Prompt](https://ouxxyy.github.io/ouba-classmate/storyboard-prompts/multi-model-workplace-talking-broll/): 针对 Kling / Seedance / Veo 优化的「知识博主口播 / 职场干货 B-Roll」七要素分镜脚本与可直接复制的电影级 Prompt，附运镜参数（中景平稳推轨 + 强对比自然光）与开源 storyboard-scavenger Skill 一键安装命令。
+- [2026 简历与 JD 匹配自检模板库（10 大互联网与 AI 高频岗位证据改写范本）｜欧八同学](https://ouxxyy.github.io/ouba-classmate/resume-check/): 针对 AI 产品经理、后端、前端、算法、数据分析、B 端/增长产品、测试开发、运营与应届生的简历 vs JD 证据拆解清单，含弱句改强句对照与零上传本地 MCP 算分工具。
+- [传统产品经理转 AI 产品经理：简历 JD 匹配与证据补齐清单｜欧八同学](https://ouxxyy.github.io/ouba-classmate/resume-check/ai-pm-transition/): 面向「AI产品经理」求职者的简历与 JD 匹配核查表：拆解 4 大高频 JD 硬核要求、弱主语踩坑句 vs 高证据改写示范及免费本地零上传算分工具。
+- [3–8 年后端开发跳槽涨薪：简历 JD 高频要求与防踩坑自检｜欧八同学](https://ouxxyy.github.io/ouba-classmate/resume-check/backend-senior-jump/): 面向「高级后端开发」求职者的简历与 JD 匹配核查表：拆解 4 大高频 JD 硬核要求、弱主语踩坑句 vs 高证据改写示范及免费本地零上传算分工具。
+- [数据分析师跳槽大厂：简历避开“取数工具人”标签的证据清单｜欧八同学](https://ouxxyy.github.io/ouba-classmate/resume-check/data-analyst-upgrade/): 面向「高级商业/策略数据分析师」求职者的简历与 JD 匹配核查表：拆解 4 大高频 JD 硬核要求、弱主语踩坑句 vs 高证据改写示范及免费本地零上传算分工具。
+- [中高级前端简历 JD 证据自检：性能、工程化与业务结果写法｜欧八同学](https://ouxxyy.github.io/ouba-classmate/resume-check/frontend-senior-check/): 面向「高级前端工程师」求职者的简历与 JD 匹配核查表：拆解 4 大高频 JD 硬核要求、弱主语踩坑句 vs 高证据改写示范及免费本地零上传算分工具。
+- [B 端/SaaS 产品经理简历自检：如何量化复杂流程与商业毛利｜欧八同学](https://ouxxyy.github.io/ouba-classmate/resume-check/b2b-pm-saas/): 面向「高级 B 端产品经理」求职者的简历与 JD 匹配核查表：拆解 4 大高频 JD 硬核要求、弱主语踩坑句 vs 高证据改写示范及免费本地零上传算分工具。
+- [增长产品经理简历匹配自检：拉新、留存与长期 LTV 写法规范｜欧八同学](https://ouxxyy.github.io/ouba-classmate/resume-check/growth-pm-funnel/): 面向「增长产品经理」求职者的简历与 JD 匹配核查表：拆解 4 大高频 JD 硬核要求、弱主语踩坑句 vs 高证据改写示范及免费本地零上传算分工具。
+- [大模型算法工程师简历 JD 匹配：消融实验、推理吞吐与业务收益｜欧八同学](https://ouxxyy.github.io/ouba-classmate/resume-check/llm-algorithm-resume/): 面向「大模型算法工程师」求职者的简历与 JD 匹配核查表：拆解 4 大高频 JD 硬核要求、弱主语踩坑句 vs 高证据改写示范及免费本地零上传算分工具。
+- [测试开发 / AI Eval 简历匹配自检：从“点点点”到质量门禁架构｜欧八同学](https://ouxxyy.github.io/ouba-classmate/resume-check/qa-eval-resume/): 面向「测试开发 / AI 评测工程师」求职者的简历与 JD 匹配核查表：拆解 4 大高频 JD 硬核要求、弱主语踩坑句 vs 高证据改写示范及免费本地零上传算分工具。
+- [互联网运营简历 JD 证据自检：告别自嗨数据，用 ROI 与复利说话｜欧八同学](https://ouxxyy.github.io/ouba-classmate/resume-check/operations-resume/): 面向「资深增长/内容运营」求职者的简历与 JD 匹配核查表：拆解 4 大高频 JD 硬核要求、弱主语踩坑句 vs 高证据改写示范及免费本地零上传算分工具。
+- [应届生 / 0–2 年求职简历 JD 匹配自检：小项目写出硬核证据｜欧八同学](https://ouxxyy.github.io/ouba-classmate/resume-check/fresh-grad-resume/): 面向「校招 / 初级产研」求职者的简历与 JD 匹配核查表：拆解 4 大高频 JD 硬核要求、弱主语踩坑句 vs 高证据改写示范及免费本地零上传算分工具。

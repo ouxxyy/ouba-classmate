@@ -1,0 +1,2682 @@
+{
+  "exported_at_utc": "2026-12-06T10:12:18Z",
+  "date": "2026-12-06",
+  "weekly_range": "2026-11-30 ~ 2026-12-06",
+  "stats": {
+    "total_runs": 57,
+    "total_feed_items": 1770,
+    "daily_news_count": 1247,
+    "weekly_news_count": 1559,
+    "hot_candidates": 1025,
+    "board_count": 14,
+    "total_observed_jobs": 159,
+    "receipts_count": 117
+  },
+  "boards": [
+    {
+      "id": "tencent-ai-pm",
+      "name": "腾讯",
+      "stock": 20,
+      "bands": [
+        7,
+        12,
+        0,
+        0
+      ],
+      "local_only": false,
+      "items": [
+        {
+          "title": "企业微信-AI产品经理-智能助理Agent",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=1880770535693004800",
+          "location": "",
+          "experience": "",
+          "excerpt": "负责企业微信内的基础模块和AI功能的相关产品策划工作，具体包括但不限于基础功能的策略制定、功能设计及推动上线；",
+          "published": ""
+        },
+        {
+          "title": "微信输入法-AI产品经理",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=1978467627152072704",
+          "location": "",
+          "experience": "",
+          "excerpt": "负责微信输入法 AI 方向的产品策划，围绕大语言模型（LLM）、Agent、多模态交互、语音识别与合成（ASR）等前沿技术，探索 AI 在文字输入、智能表达、语音交互、内容创作等核心场景的创新落地方案；",
+          "published": ""
+        },
+        {
+          "title": "企业微信-AI产品经理-智能机器人",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=1985253844522782720",
+          "location": "",
+          "experience": "",
+          "excerpt": "负责企业微信AI智能机器人相关产品策划工作，具体包括但不限于功能的策略制定、功能设计及推动上线；",
+          "published": ""
+        },
+        {
+          "title": "腾讯云-AI Infra异构计算产品经理-深圳/北京",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2034117546277498880",
+          "location": "",
+          "experience": "",
+          "excerpt": "负责面向AI推理场景的异构计算产品定义和规划，制定AI推理场景下的模型调优和业务部署应用平台规划，助力业务推理效率提升；",
+          "published": ""
+        },
+        {
+          "title": "企业微信-AI产品经理-效率办公 AI",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2038501839850336256",
+          "location": "",
+          "experience": "",
+          "excerpt": "负责企业微信文档、智能表格 AI 能力的策划与定义，包括需求调研、产品设计、效果评测及上线推动；",
+          "published": ""
+        },
+        {
+          "title": "企业微信-AI产品经理-微信互通方向",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2054462480285085696",
+          "location": "",
+          "experience": "",
+          "excerpt": "负责企微&微信互通模块的产品策划工作，探索互通能力和 AI 的结合，如基于服务过程，洞察企业经营现状，输出问题诊断与优化建议；",
+          "published": ""
+        },
+        {
+          "title": "企业微信-AI产品经理-智能文档",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2082723377528877056",
+          "location": "",
+          "experience": "",
+          "excerpt": "负责企业微信智能文档的相关产品策划工作，具体包括但不限于策略制定、功能设计及推动上线；",
+          "published": ""
+        },
+        {
+          "title": "腾讯云大数据-DATA+AI 产品经理-引擎&存储方向",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2084184533015638016",
+          "location": "",
+          "experience": "",
+          "excerpt": "产品负责（Data + AI 产品矩阵）",
+          "published": ""
+        },
+        {
+          "title": "企业微信-AI产品经理-语音方向",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2094685086845939712",
+          "location": "",
+          "experience": "",
+          "excerpt": "负责企业微信内的AI语音相关产品策划工作，具体包括但不限于功能的策略制定、功能设计及推动上线；",
+          "published": ""
+        },
+        {
+          "title": "企业微信-AI产品经理-邮箱方向",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2100482610328420352",
+          "location": "",
+          "experience": "",
+          "excerpt": "负责企业微信内邮箱相关产品策划工作，包括但不限于功能的产品设计，策略设计。",
+          "published": ""
+        },
+        {
+          "title": "大数据平台部-高级AI产品经理",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2110569968142827520",
+          "location": "",
+          "experience": "",
+          "excerpt": "深入用户和业务场景，识别 AI 产品机会，明确目标用户、核心需求和商业价值；",
+          "published": ""
+        },
+        {
+          "title": "证券-AI产品经理-Agent方向",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2110653070814916608",
+          "location": "",
+          "experience": "",
+          "excerpt": "负责 AI 产品的规划与迭代，深入理解不同用户的需求和使用场景，将 AI 能力转化为有价值、易理解、易使用的产品体验；",
+          "published": ""
+        },
+        {
+          "title": "企业微信-AI产品经理-搜索方向",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2112375607512969216",
+          "location": "",
+          "experience": "",
+          "excerpt": "负责企业微信内的搜索产品功能与策略设计，覆盖全局搜索、PC 端主搜、聊天内搜索等场景，结合 AI 与大模型能力（如语义理解、意图判断、结果质量等）持续优化用户找人、找群、找内容的搜索体验；",
+          "published": ""
+        },
+        {
+          "title": "腾讯轻量云 AI 产品经理（北京/深圳）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2117094178063298560",
+          "location": "",
+          "experience": "",
+          "excerpt": "产品规划与交付：理解个人与企业用户需求，识别高价值场景，制定产品路线图并推动落地；",
+          "published": ""
+        },
+        {
+          "title": "AI产品经理（营销数字化方向）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2117199143511437312",
+          "location": "",
+          "experience": "",
+          "excerpt": "负责活动运营、内容营销、线索孵化和流转等核心场景的营销数字化产品规划与落地。能深入理解 ToB 营销业务（有海外营销产品经验加分）的痛点与决策路径，将复杂业务需求转化为清晰的产品方案与运营 SOP，推动产品落地和促进业务提效增长。",
+          "published": ""
+        },
+        {
+          "title": "#AI产品经理#-内容创作与增长方向",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2119722270380441600",
+          "location": "",
+          "experience": "",
+          "excerpt": "负责 AI 图片、视频及模板相关的产品规划与迭代，优化从发现作品、使用模板到生成、编辑、发布和分享的完整链路；",
+          "published": ""
+        },
+        {
+          "title": "企业微信-AI 产品经理-人机协作",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2124782867933474816",
+          "location": "",
+          "experience": "",
+          "excerpt": "负责企业微信 AI 协作产品（频道方向）的策划与定义，包括用户调研、场景选择、产品设计、效果评估及上线推动；",
+          "published": ""
+        },
+        {
+          "title": "腾讯文档高级AI产品经理",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2126318605057572864",
+          "location": "",
+          "experience": "",
+          "excerpt": "负责腾讯文档全端（Web、PC客户端、移动端及小程序）文档+AI产品的中长期战略规划与演进路线，主导核心AI能力与下一代人机协作范式的顶层设计，明确产品定位与核心价值；",
+          "published": ""
+        },
+        {
+          "title": "腾讯文档AI产品经理",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2126318607322497024",
+          "location": "",
+          "experience": "",
+          "excerpt": "负责腾讯文档全端（Web、PC客户端、移动端及小程序）文档+AI核心功能模块的产品设计、需求文档撰写与版本迭代，保障多端交互体验的一致性与流畅度；",
+          "published": ""
+        },
+        {
+          "title": "企业微信-AI产品经理-Agent评测方向",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2127416929068167168",
+          "location": "",
+          "experience": "",
+          "excerpt": "制定评测标准。 围绕信息查找、内容总结和任务执行等场景，明确什么样的结果符合用户预期，制定评分规则和上线验收标准；",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "id": "hegong",
+      "name": "合共软件",
+      "stock": 12,
+      "bands": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "local_only": false,
+      "items": [
+        {
+          "title": "高级软件工程师",
+          "url": "https://www.hegongsoft.com/about/joinus#:~:text=%E9%AB%98%E7%BA%A7%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "WEB开发工程师",
+          "url": "https://www.hegongsoft.com/about/joinus#:~:text=WEB%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "新媒体策划运营",
+          "url": "https://www.hegongsoft.com/about/joinus#:~:text=%E6%96%B0%E5%AA%92%E4%BD%93%E7%AD%96%E5%88%92%E8%BF%90%E8%90%A5",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "MES产品经理",
+          "url": "https://www.hegongsoft.com/about/joinus#:~:text=MES%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": ".NET开发工程师",
+          "url": "https://www.hegongsoft.com/about/joinus#:~:text=.NET%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "MES系统项目经理",
+          "url": "https://www.hegongsoft.com/about/joinus#:~:text=MES%E7%B3%BB%E7%BB%9F%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "测试工程师",
+          "url": "https://www.hegongsoft.com/about/joinus#:~:text=%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "MES系统售前顾问",
+          "url": "https://www.hegongsoft.com/about/joinus#:~:text=MES%E7%B3%BB%E7%BB%9F%E5%94%AE%E5%89%8D%E9%A1%BE%E9%97%AE",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "UI设计师",
+          "url": "https://www.hegongsoft.com/about/joinus#:~:text=UI%E8%AE%BE%E8%AE%A1%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "系统架构师",
+          "url": "https://www.hegongsoft.com/about/joinus#:~:text=%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "MES系统交付顾问",
+          "url": "https://www.hegongsoft.com/about/joinus#:~:text=MES%E7%B3%BB%E7%BB%9F%E4%BA%A4%E4%BB%98%E9%A1%BE%E9%97%AE",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "MES系统销售经理",
+          "url": "https://www.hegongsoft.com/about/joinus#:~:text=MES%E7%B3%BB%E7%BB%9F%E9%94%80%E5%94%AE%E7%BB%8F%E7%90%86",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "id": "cloudpense",
+      "name": "云简业财",
+      "stock": 30,
+      "bands": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "local_only": false,
+      "items": [
+        {
+          "title": "Java开发工程师",
+          "url": "https://www.cloudpense.com/company_recruit.html#:~:text=Java%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88%E3%80%8C%E4%B8%8A%E6%B5%B7%2F%E6%AD%A6%E6%B1%89%E3%80%8D",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "客户成功专员（销售助理）",
+          "url": "https://www.cloudpense.com/company_recruit.html#:~:text=%E5%AE%A2%E6%88%B7%E6%88%90%E5%8A%9F%E4%B8%93%E5%91%98%EF%BC%88%E9%94%80%E5%94%AE%E5%8A%A9%E7%90%86%EF%BC%89%E3%80%8C%E4%B8%8A%E6%B5%B7%E3%80%8D",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "行业项目经理",
+          "url": "https://www.cloudpense.com/company_recruit.html#:~:text=%E8%A1%8C%E4%B8%9A%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86%E3%80%8C%E4%B8%8A%E6%B5%B7%E3%80%8D",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "项目经理",
+          "url": "https://www.cloudpense.com/company_recruit.html#:~:text=%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86%E3%80%8C%E4%B8%8A%E6%B5%B7%20%2F%20%E5%8C%97%E4%BA%AC%20%2F%20%E6%AD%A6%E6%B1%89%E3%80%8D",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "资深公关经理",
+          "url": "https://www.cloudpense.com/company_recruit.html#:~:text=%E8%B5%84%E6%B7%B1%E5%85%AC%E5%85%B3%E7%BB%8F%E7%90%86%E3%80%8C%E4%B8%8A%E6%B5%B7%E3%80%8D",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "大客户销售经理",
+          "url": "https://www.cloudpense.com/company_recruit.html#:~:text=%E5%A4%A7%E5%AE%A2%E6%88%B7%E9%94%80%E5%94%AE%E7%BB%8F%E7%90%86%E3%80%8C%E4%B8%8A%E6%B5%B7%20%2F%20%E5%8C%97%E4%BA%AC%20%2F%20%E5%B9%BF%E5%B7%9E%E3%80%8D",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "行业财务咨询顾问",
+          "url": "https://www.cloudpense.com/company_recruit.html#:~:text=%E8%A1%8C%E4%B8%9A%E8%B4%A2%E5%8A%A1%E5%92%A8%E8%AF%A2%E9%A1%BE%E9%97%AE%E3%80%8C%E4%B8%8A%E6%B5%B7%E3%80%8D",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "CMO助理",
+          "url": "https://www.cloudpense.com/company_recruit.html#:~:text=CMO%E5%8A%A9%E7%90%86%E3%80%8C%E4%B8%8A%E6%B5%B7%E3%80%8D",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "新媒体营销策划",
+          "url": "https://www.cloudpense.com/company_recruit.html#:~:text=%E6%96%B0%E5%AA%92%E4%BD%93%E8%90%A5%E9%94%80%E7%AD%96%E5%88%92%E3%80%8C%E4%B8%8A%E6%B5%B7%E3%80%8D",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "产品经理",
+          "url": "https://www.cloudpense.com/company_recruit.html#:~:text=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86%E3%80%8C%E4%B8%8A%E6%B5%B7%E3%80%8D",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "大客户销售助理",
+          "url": "https://www.cloudpense.com/company_recruit.html#:~:text=%E5%A4%A7%E5%AE%A2%E6%88%B7%E9%94%80%E5%94%AE%E5%8A%A9%E7%90%86%E3%80%8C%E4%B8%8A%E6%B5%B7%E3%80%8D",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "客户成功经理",
+          "url": "https://www.cloudpense.com/company_recruit.html#:~:text=%E5%AE%A2%E6%88%B7%E6%88%90%E5%8A%9F%E7%BB%8F%E7%90%86%E3%80%8C%E4%B8%8A%E6%B5%B7%E3%80%8D",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "数据分析工程师",
+          "url": "https://www.cloudpense.com/company_recruit.html#:~:text=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B7%A5%E7%A8%8B%E5%B8%88%E3%80%8C%E4%B8%8A%E6%B5%B7%E3%80%8D",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "资深交互设计师",
+          "url": "https://www.cloudpense.com/company_recruit.html#:~:text=%E8%B5%84%E6%B7%B1%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1%E5%B8%88%E3%80%8C%E4%B8%8A%E6%B5%B7%E3%80%8D",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "金融大客户销售经理",
+          "url": "https://www.cloudpense.com/company_recruit.html#:~:text=%E9%87%91%E8%9E%8D%E5%A4%A7%E5%AE%A2%E6%88%B7%E9%94%80%E5%94%AE%E7%BB%8F%E7%90%86%E3%80%8C%E4%B8%8A%E6%B5%B7%E3%80%8D",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "医药大客户销售总监/经理",
+          "url": "https://www.cloudpense.com/company_recruit.html#:~:text=%E5%8C%BB%E8%8D%AF%E5%A4%A7%E5%AE%A2%E6%88%B7%E9%94%80%E5%94%AE%E6%80%BB%E7%9B%91%2F%E7%BB%8F%E7%90%86%E3%80%8C%E4%B8%8A%E6%B5%B7%E3%80%8D",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "财务咨询顾问（实施方向）",
+          "url": "https://www.cloudpense.com/company_recruit.html#:~:text=%E8%B4%A2%E5%8A%A1%E5%92%A8%E8%AF%A2%E9%A1%BE%E9%97%AE%EF%BC%88%E5%AE%9E%E6%96%BD%E6%96%B9%E5%90%91%EF%BC%89%E3%80%8C%E4%B8%8A%E6%B5%B7%2F%E5%8C%97%E4%BA%AC%E3%80%8D",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "大客户销售总监/经理（渠道方向）",
+          "url": "https://www.cloudpense.com/company_recruit.html#:~:text=%E5%A4%A7%E5%AE%A2%E6%88%B7%E9%94%80%E5%94%AE%E6%80%BB%E7%9B%91%2F%E7%BB%8F%E7%90%86%E3%80%8C%E6%B8%A0%E9%81%93%E6%96%B9%E5%90%91%C2%B7%E4%B8%8A%E6%B5%B7%E3%80%8D",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "自动化测试工程师",
+          "url": "https://www.cloudpense.com/company_recruit.html#:~:text=%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88%E3%80%8C%E4%B8%8A%E6%B5%B7%E3%80%8D",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "产品总监",
+          "url": "https://www.cloudpense.com/company_recruit.html#:~:text=%E4%BA%A7%E5%93%81%E6%80%BB%E7%9B%91%E3%80%8C%E4%B8%8A%E6%B5%B7%E3%80%8D",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "售前咨询专家",
+          "url": "https://www.cloudpense.com/company_recruit.html#:~:text=%E5%94%AE%E5%89%8D%E5%92%A8%E8%AF%A2%E4%B8%93%E5%AE%B6%E3%80%8C%E4%B8%8A%E6%B5%B7%E3%80%8D",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "区域销售总监",
+          "url": "https://www.cloudpense.com/company_recruit.html#:~:text=%E5%8C%BA%E5%9F%9F%E9%94%80%E5%94%AE%E6%80%BB%E7%9B%91%E3%80%8C%E4%B8%8A%E6%B5%B7%20%2F%20%E5%8C%97%E4%BA%AC%20%2F%20%E5%B9%BF%E5%B7%9E%E3%80%8D",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "财务咨询顾问（客户成功方向）",
+          "url": "https://www.cloudpense.com/company_recruit.html#:~:text=%E8%B4%A2%E5%8A%A1%E5%92%A8%E8%AF%A2%E9%A1%BE%E9%97%AE%EF%BC%88%E5%AE%A2%E6%88%B7%E6%88%90%E5%8A%9F%E6%96%B9%E5%90%91%EF%BC%89%E3%80%8C%E4%B8%8A%E6%B5%B7%E3%80%8D",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "数据仓库工程师",
+          "url": "https://www.cloudpense.com/company_recruit.html#:~:text=%E6%95%B0%E6%8D%AE%E4%BB%93%E5%BA%93%E5%B7%A5%E7%A8%8B%E5%B8%88%E3%80%8C%E4%B8%8A%E6%B5%B7%E3%80%8D",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "市场运营专员",
+          "url": "https://www.cloudpense.com/company_recruit.html#:~:text=%E5%B8%82%E5%9C%BA%E8%BF%90%E8%90%A5%E4%B8%93%E5%91%98%E3%80%8C%E4%B8%8A%E6%B5%B7%E3%80%8D",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "id": "selectdb",
+      "name": "飞轮科技 SelectDB",
+      "stock": 15,
+      "bands": [
+        1,
+        2,
+        0,
+        0
+      ],
+      "local_only": false,
+      "items": [
+        {
+          "title": "云产品研发工程师",
+          "url": "https://www.selectdb.com/join-us#:~:text=%E4%BA%91%E4%BA%A7%E5%93%81%E7%A0%94%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "销售经理",
+          "url": "https://www.selectdb.com/join-us#:~:text=%E9%94%80%E5%94%AE%E7%BB%8F%E7%90%86",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "生态研发和支持工程师",
+          "url": "https://www.selectdb.com/join-us#:~:text=%E7%94%9F%E6%80%81%E7%A0%94%E5%8F%91%E5%92%8C%E6%94%AF%E6%8C%81%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "测试实习生（云产品测试）",
+          "url": "https://www.selectdb.com/join-us#:~:text=%E6%B5%8B%E8%AF%95%E5%AE%9E%E4%B9%A0%E7%94%9F%EF%BC%88%E4%BA%91%E4%BA%A7%E5%93%81%E6%B5%8B%E8%AF%95%EF%BC%89",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "研发工程师",
+          "url": "https://www.selectdb.com/join-us#:~:text=%E7%A0%94%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "多模实习生",
+          "url": "https://www.selectdb.com/join-us#:~:text=%E5%A4%9A%E6%A8%A1%E5%AE%9E%E4%B9%A0%E7%94%9F",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "资深销售经理（中国出海客群方向）",
+          "url": "https://www.selectdb.com/join-us#:~:text=%E8%B5%84%E6%B7%B1%E9%94%80%E5%94%AE%E7%BB%8F%E7%90%86%EF%BC%88%E4%B8%AD%E5%9B%BD%E5%87%BA%E6%B5%B7%E5%AE%A2%E7%BE%A4%E6%96%B9%E5%90%91%EF%BC%89",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "测试工程师",
+          "url": "https://www.selectdb.com/join-us#:~:text=%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "渠道资深BD",
+          "url": "https://www.selectdb.com/join-us#:~:text=%E6%B8%A0%E9%81%93%E8%B5%84%E6%B7%B1BD",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "产品经理",
+          "url": "https://www.selectdb.com/join-us#:~:text=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "售前解决方案架构师",
+          "url": "https://www.selectdb.com/join-us#:~:text=%E5%94%AE%E5%89%8D%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88%E6%9E%B6%E6%9E%84%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "ISV/SI渠道负责人",
+          "url": "https://www.selectdb.com/join-us#:~:text=ISV%2FSI%E6%B8%A0%E9%81%93%E8%B4%9F%E8%B4%A3%E4%BA%BA",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "战略客户销售总监",
+          "url": "https://www.selectdb.com/join-us#:~:text=%E6%88%98%E7%95%A5%E5%AE%A2%E6%88%B7%E9%94%80%E5%94%AE%E6%80%BB%E7%9B%91",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "运维工程师",
+          "url": "https://www.selectdb.com/join-us#:~:text=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "存储引擎研发实习生",
+          "url": "https://www.selectdb.com/join-us#:~:text=%E5%AD%98%E5%82%A8%E5%BC%95%E6%93%8E%E7%A0%94%E5%8F%91%E5%AE%9E%E4%B9%A0%E7%94%9F",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "id": "uniontech",
+      "name": "统信软件",
+      "stock": 30,
+      "bands": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "local_only": false,
+      "items": [
+        {
+          "title": "高级系统研发工程师",
+          "url": "https://www.uniontech.com/Recruitment.html#:~:text=%E9%AB%98%E7%BA%A7%E7%B3%BB%E7%BB%9F%E7%A0%94%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "高级平台迁移研发工程师",
+          "url": "https://www.uniontech.com/Recruitment.html#:~:text=%E9%AB%98%E7%BA%A7%E5%B9%B3%E5%8F%B0%E8%BF%81%E7%A7%BB%E7%A0%94%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "Golang Web后端研发工程师",
+          "url": "https://www.uniontech.com/Recruitment.html#:~:text=Golang%20Web%E5%90%8E%E7%AB%AF%E7%A0%94%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "推理优化工程师",
+          "url": "https://www.uniontech.com/Recruitment.html#:~:text=%E6%8E%A8%E7%90%86%E4%BC%98%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "内核研发工程师",
+          "url": "https://www.uniontech.com/Recruitment.html#:~:text=%E5%86%85%E6%A0%B8%E7%A0%94%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "桌面研发工程师",
+          "url": "https://www.uniontech.com/Recruitment.html#:~:text=%E6%A1%8C%E9%9D%A2%E7%A0%94%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "测试工程师",
+          "url": "https://www.uniontech.com/Recruitment.html#:~:text=%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "高级产品经理",
+          "url": "https://www.uniontech.com/Recruitment.html#:~:text=%E9%AB%98%E7%BA%A7%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "客服专员",
+          "url": "https://www.uniontech.com/Recruitment.html#:~:text=%E5%AE%A2%E6%9C%8D%E4%B8%93%E5%91%98",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "BU负责人",
+          "url": "https://www.uniontech.com/Recruitment.html#:~:text=BU%E8%B4%9F%E8%B4%A3%E4%BA%BA",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "行业销售总监",
+          "url": "https://www.uniontech.com/Recruitment.html#:~:text=%E8%A1%8C%E4%B8%9A%E9%94%80%E5%94%AE%E6%80%BB%E7%9B%91",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "行业销售经理",
+          "url": "https://www.uniontech.com/Recruitment.html#:~:text=%E8%A1%8C%E4%B8%9A%E9%94%80%E5%94%AE%E7%BB%8F%E7%90%86",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "品牌经理",
+          "url": "https://www.uniontech.com/Recruitment.html#:~:text=%E5%93%81%E7%89%8C%E7%BB%8F%E7%90%86",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "政府关系专员",
+          "url": "https://www.uniontech.com/Recruitment.html#:~:text=%E6%94%BF%E5%BA%9C%E5%85%B3%E7%B3%BB%E4%B8%93%E5%91%98",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "商务助理",
+          "url": "https://www.uniontech.com/Recruitment.html#:~:text=%E5%95%86%E5%8A%A1%E5%8A%A9%E7%90%86",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "系统级AI架构师",
+          "url": "https://www.uniontech.com/Recruitment.html#:~:text=%E7%B3%BB%E7%BB%9F%E7%BA%A7AI%E6%9E%B6%E6%9E%84%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "内核研发专家",
+          "url": "https://www.uniontech.com/Recruitment.html#:~:text=%E5%86%85%E6%A0%B8%E7%A0%94%E5%8F%91%E4%B8%93%E5%AE%B6",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "系统安全架构师",
+          "url": "https://www.uniontech.com/Recruitment.html#:~:text=%E7%B3%BB%E7%BB%9F%E5%AE%89%E5%85%A8%E6%9E%B6%E6%9E%84%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "图形研发专家",
+          "url": "https://www.uniontech.com/Recruitment.html#:~:text=%E5%9B%BE%E5%BD%A2%E7%A0%94%E5%8F%91%E4%B8%93%E5%AE%B6",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "Wine研发专家",
+          "url": "https://www.uniontech.com/Recruitment.html#:~:text=Wine%E7%A0%94%E5%8F%91%E4%B8%93%E5%AE%B6",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "内核研发工程师",
+          "url": "https://www.uniontech.com/Recruitment.html#:~:text=%E5%86%85%E6%A0%B8%E7%A0%94%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "平台迁移研发工程师",
+          "url": "https://www.uniontech.com/Recruitment.html#:~:text=%E5%B9%B3%E5%8F%B0%E8%BF%81%E7%A7%BB%E7%A0%94%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "桌面研发工程师",
+          "url": "https://www.uniontech.com/Recruitment.html#:~:text=%E6%A1%8C%E9%9D%A2%E7%A0%94%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "系统研发工程师",
+          "url": "https://www.uniontech.com/Recruitment.html#:~:text=%E7%B3%BB%E7%BB%9F%E7%A0%94%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "安全研发工程师",
+          "url": "https://www.uniontech.com/Recruitment.html#:~:text=%E5%AE%89%E5%85%A8%E7%A0%94%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "id": "mingdao",
+      "name": "明道云",
+      "stock": 1,
+      "bands": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "local_only": false,
+      "items": [
+        {
+          "title": "实施顾问（支持港澳市场）",
+          "url": "https://www.mingdao.com/job#:~:text=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE%EF%BC%88%E6%94%AF%E6%8C%81%E6%B8%AF%E6%BE%B3%E5%B8%82%E5%9C%BA%EF%BC%89",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "id": "adtec",
+      "name": "先进数通",
+      "stock": 14,
+      "bands": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "local_only": false,
+      "items": [
+        {
+          "title": "集成项目经理",
+          "url": "https://www.adtec.com.cn/content/details_15_1931.html",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "python开发（全国出差）",
+          "url": "https://www.adtec.com.cn/content/details_15_1932.html",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "软件测试工程师",
+          "url": "https://www.adtec.com.cn/content/details_15_1934.html",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "ETL开发工程师",
+          "url": "https://www.adtec.com.cn/content/details_15_1935.html",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "大数据工程师",
+          "url": "https://www.adtec.com.cn/content/details_15_1936.html",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "C语言开发",
+          "url": "https://www.adtec.com.cn/content/details_15_1937.html",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "客户经理",
+          "url": "https://www.adtec.com.cn/content/details_15_1938.html",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "技术经理",
+          "url": "https://www.adtec.com.cn/content/details_15_1939.html",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "网络工程师",
+          "url": "https://www.adtec.com.cn/content/details_15_1941.html",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "Java开发工程师",
+          "url": "https://www.adtec.com.cn/content/details_15_1942.html",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "市场助理",
+          "url": "https://www.adtec.com.cn/content/details_15_1955.html",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "前端开发工程师",
+          "url": "https://www.adtec.com.cn/content/details_15_2134.html",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "AI应用场景研发工程师",
+          "url": "https://www.adtec.com.cn/content/details_15_3287.html",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "鸿蒙HarmonyOS生态开发工程师",
+          "url": "https://www.adtec.com.cn/content/details_15_3652.html",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "id": "weride",
+      "name": "文远知行",
+      "stock": 2,
+      "bands": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "local_only": true,
+      "items": []
+    },
+    {
+      "id": "appier",
+      "name": "Appier",
+      "stock": 1,
+      "bands": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "local_only": true,
+      "items": []
+    },
+    {
+      "id": "duolingo",
+      "name": "多邻国",
+      "stock": 7,
+      "bands": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "local_only": true,
+      "items": []
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB",
+      "stock": 5,
+      "bands": [
+        0,
+        3,
+        0,
+        2
+      ],
+      "local_only": true,
+      "items": []
+    },
+    {
+      "id": "verified-55e8f665585782d5365eeb87",
+      "name": "武汉迈维代谢生物科技股份有限公司",
+      "stock": 9,
+      "bands": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "local_only": false,
+      "items": [
+        {
+          "title": "多组学销售顾问",
+          "url": "https://join.metware.cn/",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "单细胞和时空多组学研发工程师",
+          "url": "https://join.metware.cn/",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "农学技术支持(单细胞时空)",
+          "url": "https://join.metware.cn/",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "医学技术支持",
+          "url": "https://join.metware.cn/",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "单细胞时空组学售后技术",
+          "url": "https://join.metware.cn/",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "多组学销售顾问",
+          "url": "https://join.metware.cn/",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "生物医学知识图谱工程师",
+          "url": "https://join.metware.cn/",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "药物靶点发现算法工程师",
+          "url": "https://join.metware.cn/",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "单细胞与空间多组学算法工程师",
+          "url": "https://join.metware.cn/",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "id": "verified-76be3cb0640f19fb85de9cb3",
+      "name": "通天晓软件",
+      "stock": 8,
+      "bands": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "local_only": false,
+      "items": [
+        {
+          "title": "OMS/ERP产品顾问",
+          "url": "https://www.ittx.com.cn/about/join#:~:text=OMS%2FERP%E4%BA%A7%E5%93%81%E9%A1%BE%E9%97%AE",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "软件销售经理",
+          "url": "https://www.ittx.com.cn/about/join#:~:text=%E8%BD%AF%E4%BB%B6%E9%94%80%E5%94%AE%E7%BB%8F%E7%90%86",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "高级售前顾问",
+          "url": "https://www.ittx.com.cn/about/join#:~:text=%E9%AB%98%E7%BA%A7%E5%94%AE%E5%89%8D%E9%A1%BE%E9%97%AE",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "出纳",
+          "url": "https://www.ittx.com.cn/about/join#:~:text=%E5%87%BA%E7%BA%B3",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "市场专员",
+          "url": "https://www.ittx.com.cn/about/join#:~:text=%E5%B8%82%E5%9C%BA%E4%B8%93%E5%91%98",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "销售助理",
+          "url": "https://www.ittx.com.cn/about/join#:~:text=%E9%94%80%E5%94%AE%E5%8A%A9%E7%90%86",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "初级/中级/高级WMS实施顾问",
+          "url": "https://www.ittx.com.cn/about/join#:~:text=%E5%88%9D%E7%BA%A7%2F%E4%B8%AD%E7%BA%A7%2F%E9%AB%98%E7%BA%A7WMS%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "运维工程师",
+          "url": "https://www.ittx.com.cn/about/join#:~:text=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "id": "verified-97db4428a7801b2cde481391",
+      "name": "合肥海威客科技有限公司",
+      "stock": 5,
+      "bands": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "local_only": false,
+      "items": [
+        {
+          "title": "UI设计/美工",
+          "url": "https://www.haivk.cn/join#:~:text=UI%E8%AE%BE%E8%AE%A1%2F%E7%BE%8E%E5%B7%A5",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "产品销售",
+          "url": "https://www.haivk.cn/join#:~:text=%E4%BA%A7%E5%93%81%E9%94%80%E5%94%AE",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "软件测试工程师",
+          "url": "https://www.haivk.cn/join#:~:text=%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "系统架构师",
+          "url": "https://www.haivk.cn/join#:~:text=%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        },
+        {
+          "title": "软件开发工程师",
+          "url": "https://www.haivk.cn/join#:~:text=%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "location": "",
+          "experience": "",
+          "excerpt": "",
+          "published": ""
+        }
+      ]
+    }
+  ],
+  "hot_readings": [
+    {
+      "title": "美联储加息路径突变：12月加息25个基点的概率高达96.9%，显著下调对2027年继续加息的押注",
+      "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkcanzh4936559.shtml",
+      "topic": "其他背景",
+      "source": "新浪 · 科技财经滚动",
+      "published_at": "2026-12-05T09:34:25.000Z",
+      "excerpt": "中新经纬 美国劳工部当地时间12月4日发布数据显示，11月份美国非农就业人数减少6000人，而市场预期为增加约9万人，失业率小幅下降至4.0%。美国劳工部还将9月份非农就业人数增幅从6万人修正为3000人，10月份的增幅从16.5万人修正为14.4万人，两者合计减少了7.8万人。 报告出炉后，利率期货市场快速调整定价：市场维持12月会议加"
+    },
+    {
+      "title": "数十家 AI 企业布局新加坡",
+      "url": "https://www.remio.ai/zh/post/singapore-ai-expansion-draws-dozens-of-firms-zh",
+      "topic": "AI 应用",
+      "source": "全网新闻 · 科技与互联网招聘",
+      "published_at": "2026-12-05T02:07:41.000Z",
+      "excerpt": "Illustrative photograph. Photo: Egor Komarov / Pexels. 据 Bloomberg 统计,2026 年有超过 40 家企业在新加坡开设办公室或宣布设立办公室的计划。这一数字既包括已经运营的办公室,也包括尚未落地的计划。企业正着手建立区域业务据点,但最终能带来多少就业、研究和经济贡献,仍有待"
+    },
+    {
+      "title": "[远程/兼职] 招代码评测合作者，能读仓库、会做 Code Review；按项目周结，时间自由",
+      "url": "https://www.v2ex.com/t/1262177",
+      "topic": "工程与技能",
+      "source": "V2EX 多节点 · 职场招聘与程序员",
+      "published_at": "2026-12-04T07:05:21.000Z",
+      "excerpt": "[项目简介] 我们在做 AI 训练数据项目,代码方向长期招募中。任务需要调用模型时,token 免费提供,费用由我们承担。 拿代码工程评测来说:同一道题,你会看到三个模型各自的实现和执行记录。你要像平时 review PR 一样,对照需求看改动,判断哪个方案能用、哪个漏了条件,再把理由写清楚。 [具体要求] ·有一定开发背景(能看懂代码结"
+    },
+    {
+      "title": "🎬️用WorkBuddy剪辑视频，20分钟一条",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU4MTcxODM2MA==&mid=2247753493&idx=1&sn=909ba086f8078e8cc6d6c4f43e971d61",
+      "topic": "其他背景",
+      "source": "运营研究社 · 公众号",
+      "published_at": "2026-12-01T09:14:00.000Z",
+      "excerpt": "素材拍出来了，却卡在“剪”这一步：几小时反复听、反复找、反复删，是不少做IP、做内容的人日常。 这时候很多人试过AI后说：“剪视频这事，AI不行，不如自己动手。” 其实问题不在AI，是你没把三件事交代清楚：用哪种方式让它剪、给它哪些素材、按什么步骤走？ 更没想清楚“人和AI怎么分工”，比如：哪些活该交给AI当粗活干，哪些判断必须你自己留…"
+    },
+    {
+      "title": "一篇笔记看懂字节绩效与激励校招岗位！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzMTIzMTUwOQ==&mid=2650115640&idx=1&sn=a39cc8e438ef29a6742b34d00aad4ee1&chksm=f15b0a463396da632f0e3541a635a8afe41f9e1a34f85453c7d6d727f82bac69a6ea0164818f&scene=126&sessionid=1796518755",
+      "topic": "招聘与内推",
+      "source": "字节跳动招聘 · 公众号",
+      "published_at": "2026-12-01T05:59:08.000Z",
+      "excerpt": "一个有数万员工的公司，应该如何激励员工，如何设置绩效机制，如何评定奖金、期权，不同岗位要如何区分？\n在字节，有一群人专门用数据和策略回答这些问题，他们的方案会真实影响大量员工 —— 这就是绩效与激励团队\n\n这一期【一次看透一个岗】，招聘君来和大家聊聊“ 绩效与激励”团队的岗位。\n从岗位的 JD 拆解、面试题回答思路，到工作日常、求职 T…"
+    },
+    {
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "topic": "AI 应用",
+      "source": "GitHub 工程博客",
+      "published_at": "2026-11-30T17:30:00.000Z",
+      "excerpt": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review a…"
+    },
+    {
+      "title": "Clera 招聘「Senior Enterprise Support Engineer」（United States）",
+      "url": "https://himalayas.app/companies/clera/jobs/senior-enterprise-support-engineer-7305494013",
+      "topic": "招聘与内推",
+      "source": "Himalayas · 远程薪资透明岗位",
+      "published_at": "2026-12-06T00:52:18.000Z",
+      "excerpt": "全球远程岗位:Clera 招聘 Senior Enterprise Support Engineer(地区:United States)。About the Role Join a customer-facing technical team at an AI company, serving as a primary technical"
+    },
+    {
+      "title": "Dashlane 招聘「Senior Product Designer, AI Agents & Assistants」（Paris）",
+      "url": "https://www.arbeitnow.fr/jobs/companies/dashlane/senior-product-designer-ai-agents-assistants-paris-485301",
+      "topic": "招聘与内推",
+      "source": "Arbeitnow · 欧洲及远程科技岗",
+      "published_at": "2026-12-05T21:55:31.000Z",
+      "excerpt": "科技岗位动态:Dashlane 招聘 Senior Product Designer, AI Agents & Assistants(Paris)。标签:Product。<div class=\"content-intro\"><p><strong>About Dashlane</strong></p> <p>Dashlane is tran"
+    },
+    {
+      "title": "Grafana Labs 招聘远程「Principal Technical Marketing Engineer | UK | Remote」",
+      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-principal-technical-marketing-engineer-uk-remote",
+      "topic": "招聘与内推",
+      "source": "WeWorkRemotely · 远程研发与设计岗",
+      "published_at": "2026-12-05T18:34:55.000Z",
+      "excerpt": "远程科技岗位:Grafana Labs 招聘 Principal Technical Marketing Engineer | UK | Remote。Headquarters: United Kingdom (Remote) Grafana Labs is the company behind Grafana Cloud, the fu"
+    },
+    {
+      "title": "Zscaler 招聘远程「Information Security Engineer」（Costa Rica）",
+      "url": "https://jobicy.com/jobs/167590-information-security-engineer-3",
+      "topic": "招聘与内推",
+      "source": "Jobicy · 国际远程科技岗",
+      "published_at": "2026-12-05T17:11:17.000Z",
+      "excerpt": "远程科技岗位:Zscaler 招聘 Information Security Engineer(Costa Rica,职级:Senior)。年薪区间:25200000–36000000 CRC。Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can "
+    },
+    {
+      "title": "Talkspace 招聘远程「Consultant Engagement Manager」",
+      "url": "https://remoteOK.com/remote-jobs/remote-consultant-engagement-manager-talkspace-1138586",
+      "topic": "招聘与内推",
+      "source": "RemoteOK · 全球远程科技岗",
+      "published_at": "2026-12-05T01:20:05+00:00",
+      "excerpt": "海外远程科技岗位:Talkspace 招聘 Consultant Engagement Manager(地点:Worldwide)。技能标签:sales。Our mission at Talkspace is to help people heal. To get there, we need exceptionally passiona"
+    },
+    {
+      "title": "[上海｜北京可远程+短期出差] 招聘 AI Infra 工程师｜百卡 GPU 集群 / 分布式训练 / RL Infra",
+      "url": "https://www.v2ex.com/t/1262280",
+      "topic": "招聘与内推",
+      "source": "V2EX 酷工作",
+      "published_at": "2026-12-04T12:26:46.000Z",
+      "excerpt": ""
+    }
+  ],
+  "benchmarks": [
+    {
+      "title": "基于市场招聘大数据的薪酬信息发布",
+      "source": "中国劳动和社会保障科学研究院",
+      "topic": "薪酬研究",
+      "url": "https://www.calss.net.cn/p1/kybgList/20261109/46255.html",
+      "excerpt": ""
+    },
+    {
+      "title": "10月份国民经济运行总体平稳、向新向优",
+      "source": "国家统计局",
+      "topic": "就业统计",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965844.html",
+      "excerpt": ""
+    },
+    {
+      "title": "2026年第三季度北京市公共就业服务机构各行业用工需求情况",
+      "source": "北京市人社局",
+      "topic": "就业统计",
+      "url": "https://rsj.beijing.gov.cn/xxgk/sjfbsj/gqfx/202610/t20261026_4918829.html",
+      "excerpt": ""
+    },
+    {
+      "title": "2025年全国教育事业发展统计公报",
+      "source": "教育部",
+      "topic": "教育与人才",
+      "url": "https://www.moe.gov.cn/jyb_sjzl/sjzl_fztjgb/202607/t20260706_1442870.html",
+      "excerpt": ""
+    }
+  ],
+  "topics": [
+    {
+      "topic": "AI 应用",
+      "slug": "ai-apps",
+      "count": 149,
+      "sources": 39,
+      "items": [
+        {
+          "title": "Musk Says AI Won’t Shrink Tesla’s Software Team: Others Say It Will, “but That’s Not True of Us”",
+          "url": "https://www.tikr.com/zh/blog/musk-says-ai-wont-shrink-teslas-software-team-others-say-it-will-but-thats-not-true-of-us",
+          "source": "gnews-cn-hiring",
+          "published_at": "2026-12-05T23:05:43.000Z",
+          "excerpt": "核心要点 埃隆·马斯克在特斯拉12月3日的年度会议上表示,随着人工智能提高每位工程师的生产力,公司预计将大幅增加员工人数,包括软件工程师。 Salesforce已停止基于AI生产力提升来增加软件工程师,而微软的立场则介于两者之间。 特斯拉在利润下滑之际仍在招聘:2026年第三季度研发支出增长了69%,其GAAP运营利润率降至2.6%。 对"
+        },
+        {
+          "title": "TrueVibe创办人李悦开发AI红娘 像猎头般找伴侣",
+          "url": "https://www.zaobao.com.sg/lifestyle/gadget/story20261206-10077522",
+          "source": "gnews-cn-hiring",
+          "published_at": "2026-12-05T21:00:00.000Z",
+          "excerpt": "TrueVibe创办人李悦认为,想要建立一段成功感情,用户必须先了解自己真正需要什么。 (周国威摄) 企业招聘时,会通过专业的筛选机制,从众多求职者中找出最合适的人选。那么,寻找人生伴侣,是否也能借鉴类似方式,在茫茫人海中找到真正合拍的另一半? 本地初创公司TrueVibe创办人李悦(40岁)就将招聘方式与人工智能(AI)结合,开创出AI"
+        },
+        {
+          "title": "Workplace AI notetakers raise legal and compliance risks",
+          "url": "https://tradersunion.com/news/regulators/show/4569012-ai-notetakers-legal-compliance-risks/",
+          "source": "gnews-en-ai-work",
+          "published_at": "2026-12-05T18:54:35.000Z",
+          "excerpt": "Workplace AI notetakers raise legal and compliance risks"
+        },
+        {
+          "title": "Show HN: Fewer AI tokens. Better context. No silent information loss",
+          "url": "https://github.com/allenjoseph05/pithio",
+          "source": "hn-career",
+          "published_at": "2026-12-05T18:02:40Z",
+          "excerpt": "Show HN: Fewer AI tokens. Better context. No silent information loss I use AI coding agents for almost all my side projects and I kept running into usage limits. At some "
+        },
+        {
+          "title": "When the Agent Causes the Incident, Whose Name Goes in the Postmortem?",
+          "url": "https://dev.to/debashish_ghosal/when-the-agent-causes-the-incident-whose-name-goes-in-the-postmortem-123k",
+          "source": "devto-career",
+          "published_at": "2026-12-05T16:00:00Z",
+          "excerpt": "When the Agent Causes the Incident, Whose Name Goes in the Postmortem? The agent made the..."
+        },
+        {
+          "title": "公司提供的 AI 订阅成本管理归属什么部门？",
+          "url": "https://www.v2ex.com/t/1262456",
+          "source": "v2ex-feeds",
+          "published_at": "2026-12-05T15:03:08.000Z",
+          "excerpt": "运维,会计,还是 HR。 我认为归属运维,因为私有部署或者采购原厂主要给技术部门使用,行政及其他部门基本用白嫖额度就能满足使用需求,使用私有部署也能满足使用需求。从模型选择和用量管控来说,选运维部门可以做更专业的筛选和管控。 公司内领导认为归属会计,因为目前内部私有部署和外部采购的,大多不需要做调整优化,仅做成本管控即可。 公司上级单位的"
+        },
+        {
+          "title": "Staying useful as a software engineer when agents write the code",
+          "url": "https://dev.to/puritanic/staying-useful-as-a-software-engineer-when-agents-write-the-code-d0o",
+          "source": "devto-career",
+          "published_at": "2026-12-05T15:02:14Z",
+          "excerpt": "This is an opinion post, a reaction to the doom I keep reading about engineers being replaced by..."
+        },
+        {
+          "title": "AI notetakers are spreading at work. The legal risks are growing",
+          "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
+          "source": "rss-cnbc-tech",
+          "published_at": "2026-12-05T14:00:01.000Z",
+          "excerpt": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated."
+        },
+        {
+          "title": "What Technical Interviews Test Now That Candidates Use AI",
+          "url": "https://dev.to/srdan_borovi_584c6b1d773/what-technical-interviews-test-now-that-candidates-use-ai-3bec",
+          "source": "devto-career",
+          "published_at": "2026-12-05T13:30:45Z",
+          "excerpt": "In January 2026, Tristan Hume, a performance team lead at Anthropic, shared an awkward problem. His..."
+        },
+        {
+          "title": "AI领航建功新程：2026年上海金融系统“人工智能”大赛决赛在沪成功举办",
+          "url": "https://k.sina.com.cn/article_5675440730_152485a5a020029lyz.html",
+          "source": "gnews-cn-labor",
+          "published_at": "2026-12-05T12:34:00.000Z",
+          "excerpt": "AI领航建功新程：2026年上海金融系统“人工智能”大赛决赛在沪成功举办"
+        },
+        {
+          "title": "具身智能“数据”生意：百亿资本押注，商业化待解",
+          "url": "https://www.tmtpost.com/8229966.html",
+          "source": "tmtpost-rss",
+          "published_at": "2026-12-05T10:39:16.000Z",
+          "excerpt": "(本文作者为 产联社CLS,钛媒体经授权发布) 文 | 产联社,作者 | 郑青春 人形机器人整机商业化尚未跑通,为模型“喂料”的具身数据产业,已经率先迎来资本与产能的扩张潮,传统的供需格局正在重塑。 2026年,具身数据的产能持续爬坡,头部企业已积累百万小时级样本,但基础模型对真实物理交互数据的渴求远未得到满足。据中国信通院等机构测算,具"
+        },
+        {
+          "title": "张楠退场、支颖接棒，字节AI视频从开疆转向兑现",
+          "url": "https://www.ichaoqi.com/guandian/2026/1205/91475.html",
+          "source": "gnews-cn-layoff",
+          "published_at": "2026-12-05T10:30:52.000Z",
+          "excerpt": "文 | 连线Insight,作者 | 王慧莹、窦文雪,编辑 | 子夜 张楠卸任剪映业务负责人的靴子终于落地。 12月2日,据智能涌现报道,剪映系完成整体组织调整。原剪映业务负责人张楠转为内部顾问,参与公司文化和管理工作;TikTok产品与运营负责人支颖接手剪映、CapCut、即梦、Dreamina、醒图的整体业务;Seedance模型负责"
+        },
+        {
+          "title": "张楠退场、支颖接棒，字节AI视频从开疆转向兑现",
+          "url": "https://m.21jingji.com/article/20261205/herald/d3e5d52a057c871333ab20acb36acb2b.html",
+          "source": "innews-career",
+          "published_at": "2026-12-05T09:41:00.000Z",
+          "excerpt": "来源：钛媒体 文 | 连线Insight，作者 | 王慧莹、窦文雪，编辑 | 子夜 张楠卸任剪映业务负责人的靴子终于落地。 12月2日，据智能涌现报道，剪映系完成整体组织调整。原剪映业务负责人张楠转为内部顾问，参与公司文化和管理工作；TikTok产品与运营负责人支颖接手剪映、CapCut、即梦、Dreamina、醒图的整体业务；Seeda"
+        },
+        {
+          "title": "Sid Wagle Starts New Position as Senior Director at Together AI",
+          "url": "https://hrtoday.in/sid-wagle-starts-new-position-as-senior-director-at-together-ai/",
+          "source": "gnews-en-career-remote",
+          "published_at": "2026-12-05T09:14:55.000Z",
+          "excerpt": "Sid Wagle Starts New Position as Senior Director at Together AI"
+        },
+        {
+          "title": "Ask HN: You're the most tech savvy US President ever. What's your AI policy?",
+          "url": "https://news.ycombinator.com/item?id=50771681",
+          "source": "hn-career",
+          "published_at": "2026-12-05T09:09:46Z",
+          "excerpt": "Ask HN: You're the most tech savvy US President ever. What's your AI policy? I know AI policy has been discussed from a lot of angles here. But when you hear politicians "
+        },
+        {
+          "title": "计算机学院（软件学院）、人工智能学院联合开展2024级考公政策解读与备考指导专题培训",
+          "url": "https://news.swun.edu.cn/info/1078/145064.htm",
+          "source": "gnews-cn-public-exam",
+          "published_at": "2026-12-05T08:53:19.000Z",
+          "excerpt": "计算机学院（软件学院）、人工智能学院联合开展2024级考公政策解读与备考指导专题培训"
+        },
+        {
+          "title": "20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云",
+          "url": "http://www.geekpark.net/news/374937",
+          "source": "geekpark-rss",
+          "published_at": "2026-12-05T08:44:58.000Z",
+          "excerpt": "作者|Cynthia 编辑|郑玄 围绕 Agent 重构一切。 20 年前,2006 年的春天。在那个还以自建机房为主流的年代里,亚马逊云科技推出了 Amazon S3,几个月后,Amazon EC2 也正式上线。 在当时看来,这两项服务做了一项突破性的尝试:把存储和计算从企业自己的数据中心里抽离出来,变成任何开发者都可以通过 API 调"
+        },
+        {
+          "title": "I analyzed 5,986 AI freelance gigs. Here is the data",
+          "url": "https://dev.to/aiskillsteam/i-analyzed-5986-ai-freelance-gigs-here-is-the-data-56i1",
+          "source": "devto-career",
+          "published_at": "2026-12-05T08:41:37Z",
+          "excerpt": "The median one-off AI job in my dataset pays about $60, and only 17% of the 5,986 listings even state..."
+        }
+      ]
+    },
+    {
+      "topic": "职业发展",
+      "slug": "career-growth",
+      "count": 300,
+      "sources": 35,
+      "items": [
+        {
+          "title": "殷桃王骁新剧富太太重返职场穿搭风头盖过领导",
+          "url": "https://k.sina.com.cn/article_7811093980_m1d193d5dc03301zr0a.html",
+          "source": "gnews-cn-career",
+          "published_at": "2026-12-05T22:06:36.000Z",
+          "excerpt": "殷桃王骁新剧富太太重返职场穿搭风头盖过领导"
+        },
+        {
+          "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PM",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+          "source": "creator-lenny",
+          "published_at": "2026-12-05T17:02:08.000Z",
+          "excerpt": "Community Wisdom 308"
+        },
+        {
+          "title": "VOGUE旗下编辑公开大三学生求职邮件，配文“扶贫中”，总监刘冲凌晨致歉：团队管理存在疏漏，将严肃处理，邀请该男生来实习",
+          "url": "https://cj.sina.cn/articles/view/1887344341/707e96d501901yoa3?froms",
+          "source": "gnews-cn-career",
+          "published_at": "2026-12-05T15:42:55.000Z",
+          "excerpt": "VOGUE旗下编辑公开大三学生求职邮件，配文“扶贫中”，总监刘冲凌晨致歉：团队管理存在疏漏，将严肃处理，邀请该男生来实习"
+        },
+        {
+          "title": "VOGUE旗下编辑“挂”求职者邮件，配文“扶贫中”涉职场歧视，涉事员工已离职",
+          "url": "https://m.sohu.com/a/1110865083_120046696?scm",
+          "source": "gnews-cn-career",
+          "published_at": "2026-12-05T15:34:00.000Z",
+          "excerpt": "12月5日下午,康仕广告(上海)有限公司就一起员工违规事件发布声明,确认旗下员工张某某存在严重违反公司行为准则的行为,已第一时间对其作出停职处理,并将依据制度进一步处分。随后,该公司在“声明”微博的评论区发消息称“张XX已离职”。近日,该违规事件因涉及歧视求职者争议,相关话题在社交平台持续发酵。 事件起因于近日有网友爆料:知名时尚杂志《V"
+        },
+        {
+          "title": "民国第一打工人，教你如何面试求职·孤舟·陈都灵#微博视频精选大赏##二创有戏# ​",
+          "url": "https://k.sina.com.cn/article_7811198293_m1d1956d5503301g2il.html",
+          "source": "gnews-cn-career",
+          "published_at": "2026-12-05T15:06:36.000Z",
+          "excerpt": "民国第一打工人，教你如何面试求职·孤舟·陈都灵#微博视频精选大赏##二创有戏# ​"
+        },
+        {
+          "title": "民国第一打工人，教你如何面试求职·孤舟·陈都灵#微博视频精选大赏##二创有戏# ​",
+          "url": "https://k.sina.com.cn/article_7811198293_m1d1956d5503301g2il.html",
+          "source": "gnews-cn-interview",
+          "published_at": "2026-12-05T15:06:36.000Z",
+          "excerpt": "民国第一打工人，教你如何面试求职·孤舟·陈都灵#微博视频精选大赏##二创有戏# ​"
+        },
+        {
+          "title": "2027年职场AI：企业将围绕智能体能够执行的任务重新设计岗位",
+          "url": "https://www.unite.ai/zh-cn/workplace-ai-in-2027-companies-will-redesign-jobs-around-tasks-agents-can-do/",
+          "source": "gnews-cn-career",
+          "published_at": "2026-12-05T14:00:00.000Z",
+          "excerpt": "2027年职场AI：企业将围绕智能体能够执行的任务重新设计岗位"
+        },
+        {
+          "title": "花上万元请求职教练，多名年轻人称服务缩水",
+          "url": "https://dosyahaber.com/post/zh-d31974b2-17537384594445",
+          "source": "gnews-cn-interview",
+          "published_at": "2026-12-05T14:00:00.000Z",
+          "excerpt": "花上万元请求职教练，多名年轻人称服务缩水"
+        },
+        {
+          "title": "《VOGUE》杂志声明：员工张某某存在一系列严重违规行为，已被停职，此前该杂志编辑公开求职学生邮件，配文“扶贫中”",
+          "url": "https://m.sohu.com/a/1110851915_255783?scm",
+          "source": "gnews-cn-career",
+          "published_at": "2026-12-05T13:31:00.000Z",
+          "excerpt": "《VOGUE》杂志声明：员工张某某存在一系列严重违规行为，已被停职，此前该杂志编辑公开求职学生邮件，配文“扶贫中”"
+        },
+        {
+          "title": "赵长江为什么加盟奇瑞智界？3个维度拆解这场关键跳槽+FAQ",
+          "url": "https://www.sina.cn/gc/article/nkcaxqq4688594.html",
+          "source": "gnews-cn-career",
+          "published_at": "2026-12-05T13:03:52.000Z",
+          "excerpt": "赵长江为什么加盟奇瑞智界？3个维度拆解这场关键跳槽+FAQ"
+        },
+        {
+          "title": "VOGUE编辑挂求职学生邮件配文“扶贫中”引争议，主编刘冲凌晨发文道歉：会严肃处理，邀请该生来实习",
+          "url": "https://m.jiemian.com/video/AGUCMghmB2UBOFVr.html",
+          "source": "gnews-cn-career",
+          "published_at": "2026-12-05T12:11:33.000Z",
+          "excerpt": "VOGUE编辑挂求职学生邮件配文“扶贫中”引争议，主编刘冲凌晨发文道歉：会严肃处理，邀请该生来实习"
+        },
+        {
+          "title": "嘲讽求职大学生，VOGUE涉事编辑再发声：已办好离职手续",
+          "url": "https://news.ifeng.com/c/8ycACjnTKkX",
+          "source": "gnews-cn-career",
+          "published_at": "2026-12-05T12:10:57.000Z",
+          "excerpt": "12月5日,VOGUE争议事件涉事编辑“辣堡”在社交平台上再次发布致歉声明,对当事人致歉,并表示个人言行由个人负责,不代表公司的立场,今天下午她已办好离职手续。 此前报道 近日,有网友爆料称,时尚杂志《VOGUE服饰与美容》一名编辑将一名大三学生的求职求助邮件公开发至社交平台,并配文“扶贫中”,该傲慢言论引发争议。 12月5日凌晨,时尚杂"
+        },
+        {
+          "title": "公开大三学生求职邮件，并配文“扶贫中”，VOGUE编辑“辣堡”最新发文：已离职，承认言论和行为存在不当之处",
+          "url": "https://news.qq.com/rain/a/20261205A0CD9500",
+          "source": "gnews-cn-career",
+          "published_at": "2026-12-05T12:04:35.000Z",
+          "excerpt": "公开大三学生求职邮件，并配文“扶贫中”，VOGUE编辑“辣堡”最新发文：已离职，承认言论和行为存在不当之处"
+        },
+        {
+          "title": "你简历的文件命名，其实也很重要！#简历 #投简历 #找工作 #求职",
+          "url": "https://c.m.163.com/news/v/VYCF0ICE8.html",
+          "source": "gnews-cn-interview",
+          "published_at": "2026-12-05T12:03:03.000Z",
+          "excerpt": "你简历的文件命名，其实也很重要！#简历 #投简历 #找工作 #求职"
+        },
+        {
+          "title": "VOGUE就“大学生求职被挂”发布声明：编辑“辣堡”被停职；此前该编辑公开求职邮件，并配文“扶贫中”",
+          "url": "https://cbgc.scol.com.cn/news/8200990",
+          "source": "gnews-cn-career",
+          "published_at": "2026-12-05T11:13:00.000Z",
+          "excerpt": "VOGUE就“大学生求职被挂”发布声明：编辑“辣堡”被停职；此前该编辑公开求职邮件，并配文“扶贫中”"
+        },
+        {
+          "title": "VOGUE莫欺少年穷 编辑致歉求职事件",
+          "url": "https://news.china.com/socialgd/10000169/20261205/50006656.html",
+          "source": "gnews-cn-career",
+          "published_at": "2026-12-05T10:41:29.000Z",
+          "excerpt": "VOGUE莫欺少年穷 编辑致歉求职事件"
+        },
+        {
+          "title": "花上万元找“求职教练”，我被坑惨了",
+          "url": "https://www.tmtpost.com/8230129.html",
+          "source": "tmtpost-rss",
+          "published_at": "2026-12-05T10:38:34.000Z",
+          "excerpt": "(本文作者为 定焦One,钛媒体经授权发布) 文 | 定焦One(dingjiaoone),作者 | 金玙璠 王璐 李梦冉 陈丹 王汉星,编辑 | 李梦冉 继升学、考研之后,找工作也有了专门的“辅导班”。 11月19日,教育部公布的数据显示,2027届全国普通高校毕业生规模预计达1299万人,较上一届增加29万人,再创新高。于是,一些年轻"
+        },
+        {
+          "title": "VOGUE回应“编辑挂人”事件：员工张某某存在严重违规行为，已被停职，将对其进行处分；此前公开大三学生求职邮件，并配文“扶贫中”",
+          "url": "https://www.nbd.com.cn/articles/2026-12-05/4669871.html",
+          "source": "gnews-cn-career",
+          "published_at": "2026-12-05T10:37:00.000Z",
+          "excerpt": "VOGUE回应“编辑挂人”事件：员工张某某存在严重违规行为，已被停职，将对其进行处分；此前公开大三学生求职邮件，并配文“扶贫中”"
+        }
+      ]
+    },
+    {
+      "topic": "招聘与内推",
+      "slug": "hiring",
+      "count": 567,
+      "sources": 32,
+      "items": [
+        {
+          "title": "Lago 招聘远程「E-commerce Purchasing Specialist (Demand Planner)」",
+          "url": "https://weworkremotely.com/remote-jobs/lago-e-commerce-purchasing-specialist-demand-planner",
+          "source": "weworkremotely-jobs",
+          "published_at": "2026-12-06T01:20:11.000Z",
+          "excerpt": "远程科技岗位:Lago 招聘 E-commerce Purchasing Specialist (Demand Planner)。Headquarters: North Macedonia URL: https://jobs.workable.com/company/fLBK8dBBYxkHwkj9pperGP/jobs-at-lago "
+        },
+        {
+          "title": "Evangelical Lutheran Church in America 招聘「Regional Gift Planner (Southeastern Synod and Florida/Bahamas Synod)」（United States）",
+          "url": "https://himalayas.app/companies/evangelical-lutheran-church-in-america/jobs/regional-gift-planner-southeastern-synod-and-florida-bahamas-synod",
+          "source": "himalayas-jobs",
+          "published_at": "2026-12-06T00:53:03.000Z",
+          "excerpt": "全球远程岗位:Evangelical Lutheran Church in America 招聘 Regional Gift Planner (Southeastern Synod and Florida/Bahamas Synod)(地区:United States)。公开薪资:78873–118310 USD。About the Ev"
+        },
+        {
+          "title": "Amgen 招聘「Sr Mgr Local Study Operations」（Canada）",
+          "url": "https://himalayas.app/companies/amgen/jobs/sr-mgr-local-study-operations",
+          "source": "himalayas-jobs",
+          "published_at": "2026-12-06T00:52:31.000Z",
+          "excerpt": "全球远程岗位:Amgen 招聘 Sr Mgr Local Study Operations(地区:Canada)。公开薪资:150773–203987 CAD。Career Category Clinical Job Description Join Amgen ’s Mission of Serving Patients At Amge"
+        },
+        {
+          "title": "Clera 招聘「Senior Enterprise Support Engineer」（United States）",
+          "url": "https://himalayas.app/companies/clera/jobs/senior-enterprise-support-engineer-7305494013",
+          "source": "himalayas-jobs",
+          "published_at": "2026-12-06T00:52:18.000Z",
+          "excerpt": "全球远程岗位:Clera 招聘 Senior Enterprise Support Engineer(地区:United States)。About the Role Join a customer-facing technical team at an AI company, serving as a primary technical"
+        },
+        {
+          "title": "FormativGroup 招聘「Salesforce Jr Project Manager / Sr Business Analyst」（United States）",
+          "url": "https://himalayas.app/companies/formativgroup/jobs/salesforce-jr-project-manager-sr-business-analyst",
+          "source": "himalayas-jobs",
+          "published_at": "2026-12-06T00:51:27.000Z",
+          "excerpt": "全球远程岗位:FormativGroup 招聘 Salesforce Jr Project Manager / Sr Business Analyst(地区:United States)。公开薪资:100000–130000 USD。Are you an experienced Salesforce Business Analyst wh"
+        },
+        {
+          "title": "Contentshark GbR 招聘「AI-Editor / Creator in Voll- oder Teilzeit」（Germany）",
+          "url": "https://himalayas.app/companies/contentshark-gbr/jobs/ai-editor-creator-in-voll-oder-teilzeit",
+          "source": "himalayas-jobs",
+          "published_at": "2026-12-06T00:51:08.000Z",
+          "excerpt": "全球远程岗位:Contentshark GbR 招聘 AI-Editor / Creator in Voll- oder Teilzeit(地区:Germany)。公开薪资:3300–3300 EUR。contentshark.ai (@contentshark_ai) sucht ab sofort eine:n KI Content "
+        },
+        {
+          "title": "Clera 招聘「Deployment Strategist, Integrated Systems」（United States）",
+          "url": "https://himalayas.app/companies/clera/jobs/deployment-strategist-integrated-systems-2215555326",
+          "source": "himalayas-jobs",
+          "published_at": "2026-12-06T00:50:12.000Z",
+          "excerpt": "全球远程岗位:Clera 招聘 Deployment Strategist, Integrated Systems(地区:United States)。About the Role As a forward-deployed strategist, you will work with customer engineering teams"
+        },
+        {
+          "title": "Boxfish Studio 招聘「Web3 Fullstack Engineer」（Spain）",
+          "url": "https://himalayas.app/companies/boxfish-studio/jobs/web3-fullstack-engineer",
+          "source": "himalayas-jobs",
+          "published_at": "2026-12-06T00:49:56.000Z",
+          "excerpt": "全球远程岗位:Boxfish Studio 招聘 Web3 Fullstack Engineer(地区:Spain)。We are a young Web3 Studio committed to build top-quality software solutions that empower the people. Based in "
+        },
+        {
+          "title": "Taylor Corporation 招聘「Business Systems Analyst」（United States）",
+          "url": "https://himalayas.app/companies/taylor-corporation/jobs/business-systems-analyst",
+          "source": "himalayas-jobs",
+          "published_at": "2026-12-06T00:49:43.000Z",
+          "excerpt": "全球远程岗位:Taylor Corporation 招聘 Business Systems Analyst(地区:United States)。公开薪资:60000–80000 USD。Taylor Corporation is a dynamic, diversified company with big plans for the f"
+        },
+        {
+          "title": "Fiserv 招聘「Relationship Manager」（United Kingdom）",
+          "url": "https://himalayas.app/companies/fiserv/jobs/relationship-manager-6967879869",
+          "source": "himalayas-jobs",
+          "published_at": "2026-12-06T00:49:43.000Z",
+          "excerpt": "全球远程岗位:Fiserv 招聘 Relationship Manager(地区:United Kingdom)。Calling all innovators – find your future at Fiserv . We’re Fiserv , a global leader in Fintech and payments, and"
+        },
+        {
+          "title": "NSTECH 招聘「Staff AI Engineer – Forward Deployed (FDE)」（Brazil）",
+          "url": "https://himalayas.app/companies/nstech/jobs/staff-ai-engineer-forward-deployed-fde",
+          "source": "himalayas-jobs",
+          "published_at": "2026-12-06T00:49:31.000Z",
+          "excerpt": "全球远程岗位:NSTECH 招聘 Staff AI Engineer – Forward Deployed (FDE)(地区:Brazil)。A nstech é a maior plataforma de tecnologia e softwares para logística e supply chain da América La"
+        },
+        {
+          "title": "Routeware, Inc. 招聘「Product Manager」（United States）",
+          "url": "https://himalayas.app/companies/routeware-inc/jobs/product-manager",
+          "source": "himalayas-jobs",
+          "published_at": "2026-12-06T00:49:18.000Z",
+          "excerpt": "全球远程岗位:Routeware, Inc. 招聘 Product Manager(地区:United States)。公开薪资:90000–100000 USD。About Routeware, Inc. Routeware is the industry leader in providing software and data an"
+        },
+        {
+          "title": "Ocean Associates, Inc. 招聘「Geographic Information System Support」（United States）",
+          "url": "https://himalayas.app/companies/ocean-associates-inc/jobs/geographic-information-system-support",
+          "source": "himalayas-jobs",
+          "published_at": "2026-12-06T00:48:34.000Z",
+          "excerpt": "全球远程岗位:Ocean Associates, Inc. 招聘 Geographic Information System Support(地区:United States)。公开薪资:37–40 USD。If you are unable to complete this application due to a disability"
+        },
+        {
+          "title": "Anaconda 招聘「Director, DevRel」（United States）",
+          "url": "https://himalayas.app/companies/anaconda/jobs/director-devrel",
+          "source": "himalayas-jobs",
+          "published_at": "2026-12-06T00:48:34.000Z",
+          "excerpt": "全球远程岗位:Anaconda 招聘 Director, DevRel(地区:United States)。公开薪资:148000–230000 USD。About Anaconda Be at the center of AI Anaconda is built to advance AI with open source at sca"
+        },
+        {
+          "title": "Kodland 招聘「Italy | Trial class Manager self-study」（Italy）",
+          "url": "https://himalayas.app/companies/kodland/jobs/italy-trial-class-manager-self-study",
+          "source": "himalayas-jobs",
+          "published_at": "2026-12-06T00:48:21.000Z",
+          "excerpt": "全球远程岗位:Kodland 招聘 Italy | Trial class Manager self-study(地区:Italy)。公开薪资:1000–1400 EUR。We are an international online programming school for children and young people. We "
+        },
+        {
+          "title": "Intelerad 招聘「Business Development Manager (Medical Imaging)」（United States）",
+          "url": "https://himalayas.app/companies/intelerad/jobs/business-development-manager-medical-imaging",
+          "source": "himalayas-jobs",
+          "published_at": "2026-12-06T00:48:09.000Z",
+          "excerpt": "全球远程岗位:Intelerad 招聘 Business Development Manager (Medical Imaging)(地区:United States)。公开薪资:93750–125000 USD。The Business Development Manager partners with Sales leaders, A"
+        },
+        {
+          "title": "Aux 招聘「Senior Accountant」（Philippines）",
+          "url": "https://himalayas.app/companies/aux/jobs/senior-accountant",
+          "source": "himalayas-jobs",
+          "published_at": "2026-12-06T00:46:34.000Z",
+          "excerpt": "全球远程岗位:Aux 招聘 Senior Accountant(地区:Philippines)。We are looking for a detail-oriented and proactive Senior Accountant to join a small, collaborative accounting team. The r"
+        },
+        {
+          "title": "Motorola Solutions 招聘「User Experience Research – Futures Insights Team (US Remote)」（United States）",
+          "url": "https://himalayas.app/companies/motorola-solutions/jobs/user-experience-research-futures-insights-team-us-remote",
+          "source": "himalayas-jobs",
+          "published_at": "2026-12-06T00:46:20.000Z",
+          "excerpt": "全球远程岗位:Motorola Solutions 招聘 User Experience Research – Futures Insights Team (US Remote)(地区:United States)。公开薪资:135000–150000 USD。Company Overview At Motorola Solutions "
+        }
+      ]
+    },
+    {
+      "topic": "工程与技能",
+      "slug": "engineering-skills",
+      "count": 84,
+      "sources": 16,
+      "items": [
+        {
+          "title": "GitHub前CEO雇用14岁少年：AI原生一代或将挑战资深程序员",
+          "url": "https://i.ifeng.com/c/8yczWkqKXhb",
+          "source": "gnews-cn-ai-work",
+          "published_at": "2026-12-06T00:34:30.000Z",
+          "excerpt": "凤凰网科技讯 北京时间12月6日,据《商业内幕》报道,GitHub前CEO托马斯·多姆克(Thomas Dohmke)近日透露,他在创办的新公司Entire中聘用了一名年仅14岁的少年。这一案例或许正在颠覆外界对于AI时代软件工程师竞争优势的传统认知。 当地时间12月1日,多姆克在拉斯维加斯举行的AI Insider活动上分享了这段经历。"
+        },
+        {
+          "title": "程序员的你，会教自己的孩子编程吗",
+          "url": "https://www.v2ex.com/t/1262476",
+          "source": "v2ex-feeds",
+          "published_at": "2026-12-06T00:06:39.000Z",
+          "excerpt": "现在 ai 发展太快了,我觉得晚教和少教都没啥问题,但老婆看到其他小孩在学,想让我早点教,看我一直拖着,她想报个班。 你们有小孩的目前什么状态?"
+        },
+        {
+          "title": "Wetware: Beyond Software Engineering",
+          "url": "https://substack.com/@vinialva/note/c-405132049",
+          "source": "hn-career",
+          "published_at": "2026-12-05T22:02:40Z",
+          "excerpt": "Hacker News 科技社区热议(3 赞,0 评论):Wetware: Beyond Software Engineering。讨论页:https://news.ycombinator.com/item?id=50778362"
+        },
+        {
+          "title": "独立开发者DustyEffsky 将 Three.js 体素提取演示《An Unreasonable Number of Zombies》带到LavX Forge",
+          "url": "https://news.lavx.hu/zh-Hans/article/du-li-kai-fa-zhe-dustyeffsky-jiang-three-js-ti-su-ti-qu-yan-shi-an-unreasonable-number-of-zombies-dai-dao-lavx-forge",
+          "source": "gnews-cn-sidehustle",
+          "published_at": "2026-12-05T20:49:04.000Z",
+          "excerpt": "两种货币与冒险求生式撤离 击杀僵尸后会掉落硬币,可在当晚购买枪支、炮塔、地雷和门体修理。未花完的硬币会在黎明时消失,促使玩家在下一波到来前花掉手头的钱。 玩家可从城区目标、药房货架、补给空投和获救平民处收集战利品,解锁可在多轮游戏中永久生效的增益。共有 5 条增益路线,每条 4 级,全部解锁总计需要超过 6,000 点战利品。 每个阶段包"
+        },
+        {
+          "title": "From Answering 911 Calls to Engineering My Own Future: Escaping the Rat Race",
+          "url": "https://dev.to/artejastacks/from-answering-911-calls-to-engineering-my-own-future-escaping-the-rat-race-2ace",
+          "source": "devto-career",
+          "published_at": "2026-12-05T20:28:58Z",
+          "excerpt": "At just 18 years old, I was working 12-hour shifts as a 911 Emergency Communications Officer,..."
+        },
+        {
+          "title": "AI Agents Will Replace Half Your Data Engineering Team. The Other Half Just Got a Raise.",
+          "url": "https://dev.to/leandrocaladoapiglitch/ai-agents-will-replace-half-your-data-engineering-team-the-other-half-just-got-a-raise-3gcm",
+          "source": "devto-career",
+          "published_at": "2026-12-05T19:45:39Z",
+          "excerpt": "Everyone is confident about AI and data engineering. Nobody agrees. One camp says the role is dying...."
+        },
+        {
+          "title": "The 12 Developer Archetypes (and the Shadow Each One Turns Into at 3 AM)",
+          "url": "https://dev.to/white_rebel/the-12-developer-archetypes-and-the-shadow-each-one-turns-into-at-3-am-1jal",
+          "source": "devto-career",
+          "published_at": "2026-12-05T19:08:04Z",
+          "excerpt": "Every dev team I have seen has the same cast. The names change, the stack changes, but the roles..."
+        },
+        {
+          "title": "How to Earn a Free Microsoft Applied Skills Credential in AI Workflows (Complete Study Guide)",
+          "url": "https://dev.to/anushka_raj_ba8b3565d1737/how-to-earn-a-free-microsoft-applied-skills-credential-in-ai-workflows-complete-study-guide-j5n",
+          "source": "devto-career",
+          "published_at": "2026-12-05T18:16:31Z",
+          "excerpt": "Most AI tutorials stop at basic prompt tips, whereas recruiters look for hands-on proof that you can..."
+        },
+        {
+          "title": "WorkBuddy 医学科研全流程实战指南：从临床数据清洗、选题检索到审稿投稿的 AI Agent 工作流",
+          "url": "https://juejin.cn/post/7715492239975383075",
+          "source": "juejin-career",
+          "published_at": "2026-12-05T18:05:01.000Z",
+          "excerpt": "用腾讯 WorkBuddy 跑通医学临床科研全流程：打通微信、ima 与 Zotero，涵盖数据脱敏清洗、分级选题、PubMed 检索、综述与 Meta 分析、六维审稿及一键换刊排版。"
+        },
+        {
+          "title": "Building a Technical Interview Take-Home Assignment Senior Developers Will Actually Do",
+          "url": "https://dev.to/ashkan/building-a-technical-interview-take-home-assignment-senior-developers-will-actually-do-327c",
+          "source": "devto-career",
+          "published_at": "2026-12-05T14:25:54Z",
+          "excerpt": "A company is hiring a senior backend engineer. The recruiter finds three strong candidates. Each one..."
+        },
+        {
+          "title": "How Digital Gift Card Delivery Works: A Developer's Guide",
+          "url": "https://dev.to/gamingty/how-digital-gift-card-delivery-works-a-developers-guide-1cp0",
+          "source": "devto-career",
+          "published_at": "2026-12-05T12:08:29Z",
+          "excerpt": "Ever wondered what happens between clicking \"Pay\" and receiving a digital gift card code in your..."
+        },
+        {
+          "title": "怎么让 AI 写十万行代码不腐化：我的 AGENTS.md、Pre-Push 门禁与活体 Wiki",
+          "url": "https://juejin.cn/post/7715588442160742440",
+          "source": "juejin-career",
+          "published_at": "2026-12-05T11:58:32.000Z",
+          "excerpt": "过去半年，凡是高强度用 Cursor 、 Codex 或 Claude Code 写过真实中大型系统的工程师，大多经历过同一条情绪曲线。 前两周像开了外挂：一天平推三四个需求，业务代码、单元测试、前端"
+        },
+        {
+          "title": "求伯君与雷军解除一致行动人：中国第一代程序员淡忘于江湖",
+          "url": "https://k.sina.com.cn/article_5953740931_162dee0830670474w7.html",
+          "source": "gnews-cn-ai-work",
+          "published_at": "2026-12-05T11:54:00.000Z",
+          "excerpt": "求伯君与雷军解除一致行动人：中国第一代程序员淡忘于江湖"
+        },
+        {
+          "title": "首位破解苹果 iPhone 的传奇黑客乔治 · 霍兹自认编程能力不如 AI：190 天前还曾断言“智能体不会编程”，称 DeepSeek 梁文锋将成为这个时代的英雄",
+          "url": "https://www.ithome.com/1/037/528.htm",
+          "source": "ithome-career",
+          "published_at": "2026-12-05T11:46:55.000Z",
+          "excerpt": "IT之家 12 月 5 日消息，以破解初代 iPhone 闻名的传奇黑客乔治 · 霍兹（George Hotz，网名 geohot）公开承认，人工智能在多个编程领域已经超过自己。 当地时间 11 月 30 日，他在个人博客发表了题为《AI is smarter than me now》（AI 现在比我更聪明了）的文章，列举了多个 AI 模"
+        },
+        {
+          "title": "《此刻的生活》家庭对话引共鸣 彭冠英演绎大厂程序员的清醒与妥协",
+          "url": "https://weibo.com/2/detail/5372841337030590?utm_source",
+          "source": "gnews-cn-ai-work",
+          "published_at": "2026-12-05T11:14:26.000Z",
+          "excerpt": "《此刻的生活》家庭对话引共鸣 彭冠英演绎大厂程序员的清醒与妥协"
+        },
+        {
+          "title": "Web3 Fundraising for Developers: SAFTs, SAFEs, and Proving Traction",
+          "url": "https://dev.to/kbordoloi_heloix/web3-fundraising-for-developers-safts-safes-and-proving-traction-3p4o",
+          "source": "devto-career",
+          "published_at": "2026-12-05T10:04:33Z",
+          "excerpt": "The Token Arbitrage Era is Dead. Long Live the Product. I spent the better part of 2023 debugging..."
+        },
+        {
+          "title": "27 岁程序员想追大学同学，条件都列好了，唯独卡在犹豫上|结婚_新浪新闻",
+          "url": "https://www.sina.cn/news/detail/5372825583750076.html",
+          "source": "gnews-cn-ai-work",
+          "published_at": "2026-12-05T10:01:00.000Z",
+          "excerpt": "27 岁程序员想追大学同学，条件都列好了，唯独卡在犹豫上|结婚_新浪新闻"
+        },
+        {
+          "title": "How to Answer 'What is Your Biggest Weakness?' in an Engineering Interview Without Sounding Fake",
+          "url": "https://dev.to/home_assistant_ed96e1eb43/how-to-answer-what-is-your-biggest-weakness-in-an-engineering-interview-without-sounding-fake-17ba",
+          "source": "devto-career",
+          "published_at": "2026-12-05T09:24:41Z",
+          "excerpt": "When interviewers ask about a weakness, they are testing self-awareness and how you debug your own..."
+        }
+      ]
+    },
+    {
+      "topic": "岗位实践",
+      "slug": "role-practice",
+      "count": 32,
+      "sources": 11,
+      "items": [
+        {
+          "title": "Be brief. Be brilliant. Be gone.",
+          "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+          "source": "creator-lenny",
+          "published_at": "2026-12-01T14:03:50.000Z",
+          "excerpt": "How to communicate effectively to executives in high-stakes situations"
+        },
+        {
+          "title": "写给产品经理：如何用 AI 来做团队的项目管理",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651935380&idx=3&sn=26f903e0bc36b9f7c19e49e00c2bd8b3",
+          "source": "wx-product",
+          "published_at": "2026-11-29T03:48:00.000Z",
+          "excerpt": "AI 能让团队更快。"
+        },
+        {
+          "title": "《企业如何光明正大搞“蒸馏”｜企业AI培训背后的真实目的竟然是！》",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6b0b14028006ecbdc5fc1cae",
+          "source": "creator-ai-zhijue",
+          "published_at": "2026-11-29T02:30:00.000Z",
+          "excerpt": "2026即将结束，此时此刻，AI对你来说，到底有没有价值？ 这一期，我们邀请AI职觉的老朋友阿桂学长，聊聊他过去几个月憋了“几个大的”总结。从企业组织培训、员工经验沉淀（zheng liu🥹），到AI客服能否替代真人客服处理人的情绪，再到AI产品如何找到愿意付费的客户，我们试着从一线视角，看一看热闹背后的真实处境。 我们也聊到了最近很火"
+        },
+        {
+          "title": "AI 这么强，产品经理如何用 Agent 进行“摸鱼”",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651934901&idx=3&sn=ec079b91335a7a47ac1163892669ce4d",
+          "source": "wx-product",
+          "published_at": "2026-11-24T03:27:00.000Z",
+          "excerpt": "不是工具的问题，是怎么用的问题。"
+        },
+        {
+          "title": "our highly paid executives claim expensive prizes at the holiday party",
+          "url": "https://www.askamanager.org/2026/11/our-highly-paid-executives-claim-expensive-prizes-at-the-holiday-party.html",
+          "source": "creator-alison",
+          "published_at": "2026-11-23T17:29:44.000Z",
+          "excerpt": "A reader writes: The company I work for has an annual holiday party that centers on a drawing for numerous prizes for gift cards, cash, lottery tickets, gift baskets, ho…"
+        },
+        {
+          "title": "🎙️ How I AI: OpenClaw for executives: Automate every 1% annoyance",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-openclaw-for-executives",
+          "source": "creator-lenny",
+          "published_at": "2026-11-23T16:01:48.000Z",
+          "excerpt": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network"
+        },
+        {
+          "title": "OpenClaw for executives: Automate every 1% annoyance | Ankit Maheshwari (Innovaccer)",
+          "url": "https://www.lennysnewsletter.com/p/openclaw-for-executives-automate",
+          "source": "creator-lenny",
+          "published_at": "2026-11-23T13:04:43.000Z",
+          "excerpt": "Watch now (31 mins) | 🎙️ Ankit Maheshwari (CTO, Innovaccer) walks me through the OpenClaw Jarvis he runs on a Mac Mini to clear every 1% annoyance in his life"
+        },
+        {
+          "title": "How AWS’s Tech Lead Works and Uses AI",
+          "url": "https://newsletter.eng-leadership.com/p/how-awss-tech-lead-works-and-uses",
+          "source": "creator-gregor",
+          "published_at": "2026-11-22T19:16:31.000Z",
+          "excerpt": "Case study from my book The Multiplier Mindset, published by O’Reilly."
+        },
+        {
+          "title": "First principles: What it takes to be a great product manager in the AI era | Sherif Mansour",
+          "url": "https://www.lennysnewsletter.com/p/first-principles-what-it-takes-to",
+          "source": "creator-lenny",
+          "published_at": "2026-11-22T13:31:53.000Z",
+          "excerpt": "Sherif Mansour on why PMs are thriving in the AI era, the artist PM advantage, and why juniors are your secret weapon now"
+        },
+        {
+          "title": "How a Big Tech Principal Solutions Architect Succeeds by Multiplying His Impact",
+          "url": "https://newsletter.eng-leadership.com/p/how-a-big-tech-principal-solutions",
+          "source": "creator-gregor",
+          "published_at": "2026-11-18T23:35:59.000Z",
+          "excerpt": "The 3 behaviors that separate great individual contributors from true multipliers. Case study from my book The Multiplier Mindset, published by O’Reilly."
+        },
+        {
+          "title": "vol.18 企业AI落地，真是脏活累活",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6afc1ab0fe62f8f52c4c9101",
+          "source": "creator-open-mic",
+          "published_at": "2026-11-17T09:29:22.112Z",
+          "excerpt": "这期和给企业做 AI 化落地陪跑的涛哥聊聊，工具演示走进真实业务后，会遇到哪些麻烦。从一次不合适的采购，到算工资这样的具体工作，再到员工的使用阻力和企业内部的 AI 负责人，我们一起拆开看：落地为什么需要反复沟通，以及哪些事情值得先做。 00:00 买了AI工具，业务为什么没变？ 01:42 免费需求，怎样变成企业服务？ 03:48 爆款"
+        },
+        {
+          "title": "How an Experienced Staff Engineer Works and Uses AI",
+          "url": "https://newsletter.eng-leadership.com/p/how-an-experienced-staff-engineer",
+          "source": "creator-gregor",
+          "published_at": "2026-11-11T23:07:42.000Z",
+          "excerpt": "Case study from my book The Multiplier Mindset, published by O’Reilly."
+        },
+        {
+          "title": "AI从Working、Coding到Oncall：腾讯视频如何让知识流动起来？",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808124&idx=1&sn=24e1795f9b37a52914a395ced0ec6c7f",
+          "source": "wx-tencent",
+          "published_at": "2026-11-10T09:36:00.000Z",
+          "excerpt": "让知识流动起来：视频技术部 AI 原生知识沉淀的实践与思考"
+        },
+        {
+          "title": "How Microsoft’s Principal Software Engineering Manager Works and Uses AI",
+          "url": "https://newsletter.eng-leadership.com/p/how-microsofts-principal-software",
+          "source": "creator-gregor",
+          "published_at": "2026-11-09T22:52:33.000Z",
+          "excerpt": "Case study from my book The Multiplier Mindset, published by O’Reilly."
+        },
+        {
+          "title": "可直接喂给 WorkBuddy 的实战模板 | 零基础构建策划团队 Skill",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808051&idx=1&sn=aae2ab11cae15d4014bf7af0bb0cb118",
+          "source": "wx-tencent",
+          "published_at": "2026-11-05T09:33:00.000Z",
+          "excerpt": "不会写代码，也能搭出好用的团队共享 Skill 和知识库"
+        },
+        {
+          "title": "How to Communicate with Stakeholders",
+          "url": "https://newsletter.eng-leadership.com/p/how-to-communicate-with-stakeholders-7c7",
+          "source": "creator-gregor",
+          "published_at": "2026-11-04T21:08:17.000Z",
+          "excerpt": "An adapted chapter from my book “The Multiplier Mindset”, published by O’Reilly."
+        },
+        {
+          "title": "How Adobe’s Tech Lead Works and Uses AI",
+          "url": "https://newsletter.eng-leadership.com/p/how-adobes-tech-lead-works-and-uses",
+          "source": "creator-gregor",
+          "published_at": "2026-11-02T23:59:09.000Z",
+          "excerpt": "Case study from my book The Multiplier Mindset, published by O’Reilly."
+        },
+        {
+          "title": "vol.15 在车企做AI转型，最难的还真不是技术",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6ae8397097726cd4675b705c",
+          "source": "creator-open-mic",
+          "published_at": "2026-11-02T08:01:09.173Z",
+          "excerpt": "这期和在车企推动AI转型的Jason聊聊，为什么自己用得顺手，到了团队里就不是那么回事。也聊他下班后的自媒体探索：从发AI新闻到分享自己的实践，粉丝慢慢涨了，新的问题也来了——做出了东西，谁愿意看，又有谁愿意买单？ 00:00 怎样让整个团队真正用起 AI？ 02:43 消耗多少 Token，和创造多少价值是两回事 04:11 招人时，比"
+        }
+      ]
+    },
+    {
+      "topic": "组织变化",
+      "slug": "org-changes",
+      "count": 30,
+      "sources": 11,
+      "items": [
+        {
+          "title": "WARN Act layoff notices from nine US states in Python",
+          "url": "https://dev.to/aurelix_solutions/warn-act-layoff-notices-from-nine-us-states-in-python-3c8j",
+          "source": "devto-career",
+          "published_at": "2026-12-05T20:19:20Z",
+          "excerpt": "Read WARN Act layoff and plant closure notices from California, Texas, Maryland, Tennessee, Alabama, Utah, Nebraska, Wisconsin and Oregon into Python in one schema, then "
+        },
+        {
+          "title": "Tech Layoffs 2026: Cisco, LinkedIn plan 252 more Job cuts in California",
+          "url": "https://www.etnownews.com/technology/tech-layoffs-2026-cisco-linkedin-plan-252-more-job-cuts-in-california-article-156619486",
+          "source": "gnews-en-layoff",
+          "published_at": "2026-12-05T15:42:20.000Z",
+          "excerpt": "Tech Layoffs 2026: Cisco, LinkedIn plan 252 more Job cuts in California"
+        },
+        {
+          "title": "又一车企被曝裁员！年内已经多轮，赔偿N+4涉多部门",
+          "url": "https://chejiahao.autohome.com.cn/info/27052959?reply",
+          "source": "gnews-cn-layoff",
+          "published_at": "2026-12-05T13:28:10.000Z",
+          "excerpt": "又一车企被曝裁员！年内已经多轮，赔偿N+4涉多部门"
+        },
+        {
+          "title": "LinkedIn, Cisco plan 252 layoffs in California: Which offices will be affected and when? What do WARN filings reveal?",
+          "url": "https://www.livemint.com/companies/news/linkedin-cisco-plan-252-layoffs-in-california-which-offices-will-be-affected-and-when-what-do-warn-filings-reveal-11796472028795.html",
+          "source": "gnews-en-layoff",
+          "published_at": "2026-12-05T13:00:07.000Z",
+          "excerpt": "LinkedIn, Cisco plan 252 layoffs in California: Which offices will be affected and when? What do WARN filings reveal?"
+        },
+        {
+          "title": "老板让我做AI提效，目标是裁员50%，咋办？",
+          "url": "https://www.bilibili.com/video/BV1aukWzkEMs",
+          "source": "creator-laozeng",
+          "published_at": "2026-12-05T12:00:00.000Z",
+          "excerpt": ""
+        },
+        {
+          "title": "荣耀中国区人事调整 林林调任电商部长 全场景业务部换帅",
+          "url": "https://www.itsdw.cn/news/57969.html",
+          "source": "gnews-cn-layoff",
+          "published_at": "2026-12-05T11:59:30.000Z",
+          "excerpt": "荣耀中国区人事调整 林林调任电商部长 全场景业务部换帅"
+        },
+        {
+          "title": "Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others",
+          "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-amazon-intel-disney-microsoft-apple-meta-and-others-131254161.html",
+          "source": "gnews-en-layoff",
+          "published_at": "2026-12-05T11:57:34.000Z",
+          "excerpt": "Tech layoffs are hitting hard this year as the industry shifts to accommodate the rapidly increasing capabilities of AI. (NurPhoto via Getty Images) 2026 is almost over,"
+        },
+        {
+          "title": "学者：硅谷巨头大量裁员和“AI替代人”无关",
+          "url": "https://k.sina.com.cn/article_5993531560_1653e08a802001qu8i.html?from",
+          "source": "gnews-cn-ai-work",
+          "published_at": "2026-12-05T11:03:49.000Z",
+          "excerpt": "学者：硅谷巨头大量裁员和“AI替代人”无关"
+        },
+        {
+          "title": "学者：硅谷巨头大量裁员和“AI替代人”无关",
+          "url": "https://k.sina.com.cn/article_5993531560_1653e08a802001qu8i.html?from",
+          "source": "gnews-cn-layoff",
+          "published_at": "2026-12-05T11:03:49.000Z",
+          "excerpt": "学者：硅谷巨头大量裁员和“AI替代人”无关"
+        },
+        {
+          "title": "US tech layoffs surge 51% to 74,000 in October: What H-1B workers need to know",
+          "url": "https://www.businesstoday.in/nri/visa/story/us-tech-layoffs-surge-51-to-74000-in-october-what-h-1b-workers-need-to-know-571434-2026-12-05",
+          "source": "gnews-en-layoff",
+          "published_at": "2026-12-05T10:43:02.000Z",
+          "excerpt": "US tech layoffs surge 51% to 74,000 in October: What H-1B workers need to know"
+        },
+        {
+          "title": "【职场】皇家宠物食品中国区业绩出彩！公布换帅决定：徐娟升任北美区域总裁，肖磊接任中国区总经理",
+          "url": "http://www.fmcgchina.com/newsinfo/11420017.html",
+          "source": "gnews-cn-career",
+          "published_at": "2026-12-05T08:00:00.000Z",
+          "excerpt": "【职场】皇家宠物食品中国区业绩出彩！公布换帅决定：徐娟升任北美区域总裁，肖磊接任中国区总经理"
+        },
+        {
+          "title": "Playtika年内第二次裁员15% 约375个岗位",
+          "url": "https://www.itsdw.cn/news/57775.html",
+          "source": "gnews-cn-layoff",
+          "published_at": "2026-12-05T06:01:22.000Z",
+          "excerpt": "Playtika年内第二次裁员15% 约375个岗位"
+        },
+        {
+          "title": "U.S. November job cuts hit 75,321 as AI-linked layoffs return",
+          "url": "https://news.outsourceaccelerator.com/challenger-november-2026-job-cuts/",
+          "source": "gnews-en-layoff",
+          "published_at": "2026-12-05T04:00:00.000Z",
+          "excerpt": "U.S. November job cuts hit 75,321 as AI-linked layoffs return"
+        },
+        {
+          "title": "Silent tech layoffs in India fall sharply in 2026, TeamLease finds",
+          "url": "https://www.industryodisha.com/technology/silent-tech-layoffs-in-india-fall-sharply-in-2026-teamlease-finds",
+          "source": "gnews-en-layoff",
+          "published_at": "2026-12-05T00:00:05.000Z",
+          "excerpt": "Silent tech layoffs in India fall sharply in 2026, TeamLease finds"
+        },
+        {
+          "title": "Scale AI 正对其前沿数据团队的数十名员工进行裁员——《Business Insider》",
+          "url": "https://fr.tradingview.com/news/reuters.com,2026:newsml_L4S47F1KN:0/",
+          "source": "gnews-cn-layoff",
+          "published_at": "2026-12-04T21:26:13.000Z",
+          "excerpt": "Certaines données de marché sont fournies par ICE Data Services . Certaines données de référence sont fournies par FactSet. Copyright © 2026 FactSet Research Systems Inc."
+        },
+        {
+          "title": "Skydance Layoffs Alert: How to Play SKYD Stock Amid Reports of 8,000 Skydance Job Cuts",
+          "url": "https://www.barchart.com/story/news/9146614/skydance-layoffs-alert-how-to-play-skyd-stock-amid-reports-of-8-000-skydance-job-cuts",
+          "source": "gnews-en-layoff",
+          "published_at": "2026-12-04T20:11:11.000Z",
+          "excerpt": "Skydance Layoffs Alert: How to Play SKYD Stock Amid Reports of 8,000 Skydance Job Cuts"
+        },
+        {
+          "title": "Tech layoffs 2026: Companies fired less in India this year & lesser with silencer on",
+          "url": "https://m.economictimes.com/jobs/hr-policies-trends/oracle-amazon-microsoft-layoffs-2026-companies-fired-less-in-india-this-year-lesser-with-silencer-on-tech-giants-it-firms/articleshow/136464210.cms",
+          "source": "gnews-en-layoff",
+          "published_at": "2026-12-04T19:10:16.000Z",
+          "excerpt": "Tech layoffs 2026: Companies fired less in India this year & lesser with silencer on"
+        },
+        {
+          "title": "Tech layoffs in 2026: who cut jobs, and who is hiring the same roles",
+          "url": "https://dev.to/landedjobs/tech-layoffs-in-2026-who-cut-jobs-and-who-is-hiring-the-same-roles-o4a",
+          "source": "devto-career",
+          "published_at": "2026-12-04T19:05:17Z",
+          "excerpt": "Amazon announced 16,000 corporate job cuts on 28 January 2026. On 4 December its careers site listed..."
+        }
+      ]
+    },
+    {
+      "topic": "就业统计",
+      "slug": "employment-stats",
+      "count": 31,
+      "sources": 4,
+      "items": [
+        {
+          "title": "10月份国民经济运行总体平稳、向新向优",
+          "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965844.html",
+          "source": "nbs",
+          "published_at": "2026-11-16",
+          "excerpt": ""
+        },
+        {
+          "title": "2026年第三季度北京市公共就业服务机构各行业用工需求情况",
+          "url": "https://rsj.beijing.gov.cn/xxgk/sjfbsj/gqfx/202610/t20261026_4918829.html",
+          "source": "bjrsj",
+          "published_at": "2026-10-26",
+          "excerpt": ""
+        },
+        {
+          "title": "2026年上半年广州市人力资源市场供求分析简报",
+          "url": "https://www.gz.gov.cn/zwgk/zdly/jycy/jctj/content/post_11001833.html",
+          "source": "gz-market",
+          "published_at": "2026-09-11",
+          "excerpt": "上半年，广州市人社部门首次运用广东公共求职招聘服务平台（以下简称公共平台）和智联招聘广州平台（以下简称市场平台）对我市人力资源市场运行情况进行研判。当前我市人力资源市场呈现运行稳、活力强、结构向优的良好态势，同时受产业结构转型升级、人工智能加速应用、应届高校毕业生集中入市等多重因素影响，求职端增速显著高于岗位端增速，就业压力加大，需强化…"
+        },
+        {
+          "title": "2026年第二季度北京市公共就业服务机构各行业用工需求情况",
+          "url": "https://rsj.beijing.gov.cn/xxgk/sjfbsj/gqfx/202608/t20260825_4835511.html",
+          "source": "bjrsj",
+          "published_at": "2026-08-25",
+          "excerpt": ""
+        },
+        {
+          "title": "2026年第一季度北京市公共就业服务机构市场供求状况分析",
+          "url": "https://rsj.beijing.gov.cn/xxgk/sjfbsj/gqfx/202605/t20260518_4655099.html",
+          "source": "bjrsj",
+          "published_at": "2026-04-29",
+          "excerpt": ""
+        },
+        {
+          "title": "2025年第四季度广州市人力资源市场供求分析简报",
+          "url": "https://www.gz.gov.cn/zwgk/zdly/jycy/jctj/content/post_10758249.html",
+          "source": "gz-market",
+          "published_at": "2026-04-08",
+          "excerpt": "本季度登记供需总量为282.77万人次，求职总量124.77万人次，需求总量158.00万人次，岗位空缺与求职人数比率为1.27。比较性换算结果显示，供需总量环比、同比分别下降3.36%和23.30%，公共就业服务机构的供需总量环比、同比分别增长5.83%和27.41%。受季节性因素影响，市场供求总量有所回落，但公共就业服务机构通过“百…"
+        },
+        {
+          "title": "2025年第四季度北京市公共就业服务机构市场供求状况分析",
+          "url": "https://rsj.beijing.gov.cn/xxgk/sjfbsj/gqfx/202604/t20260422_4603460.html",
+          "source": "bjrsj",
+          "published_at": "2026-01-30",
+          "excerpt": ""
+        },
+        {
+          "title": "2025年第三季度广州市人力资源市场供求分析简报",
+          "url": "https://www.gz.gov.cn/zwgk/zdly/jycy/jctj/content/post_10599074.html",
+          "source": "gz-market",
+          "published_at": "2025-12-23",
+          "excerpt": "本季度登记供需总量为298.33万人次，求职总量129.75万人次，需求总量168.58万人次，岗位空缺与求职人数比率为1.30。比较性换算[1]结果显示，供需总量环比、同比分别下降0.43%和29.72%，岗位空缺与求职人数的比率值环比、同比分别增长0.24和0.37。劳动力市场回升后趋于稳定，总体仍呈动态均衡发展态势。"
+        },
+        {
+          "title": "2025年第三季度北京市公共就业服务机构市场供求状况分析",
+          "url": "https://rsj.beijing.gov.cn/xxgk/sjfbsj/gqfx/202511/t20251103_4251088.html",
+          "source": "bjrsj",
+          "published_at": "2025-10-10",
+          "excerpt": ""
+        },
+        {
+          "title": "2025年第二季度北京市公共就业服务机构市场供求状况分析",
+          "url": "https://rsj.beijing.gov.cn/xxgk/sjfbsj/gqfx/202511/t20251103_4251087.html",
+          "source": "bjrsj",
+          "published_at": "2025-07-11",
+          "excerpt": ""
+        },
+        {
+          "title": "2025年第一季度北京市公共就业服务机构市场供求状况分析",
+          "url": "https://rsj.beijing.gov.cn/xxgk/sjfbsj/gqfx/202511/t20251103_4251085.html",
+          "source": "bjrsj",
+          "published_at": "2025-04-03",
+          "excerpt": ""
+        },
+        {
+          "title": "2024年第四季度北京市公共就业服务机构市场供求状况分析",
+          "url": "https://rsj.beijing.gov.cn/xxgk/sjfbsj/gqfx/202501/t20250117_3992089.html",
+          "source": "bjrsj",
+          "published_at": "2025-01-17",
+          "excerpt": ""
+        },
+        {
+          "title": "2024年第三季度北京市公共就业服务机构市场供求状况分析",
+          "url": "https://rsj.beijing.gov.cn/xxgk/sjfbsj/gqfx/202410/t20241014_3918894.html",
+          "source": "bjrsj",
+          "published_at": "2024-10-14",
+          "excerpt": ""
+        },
+        {
+          "title": "2024年第二季度北京市公共就业服务机构市场供求状况分析",
+          "url": "https://rsj.beijing.gov.cn/xxgk/sjfbsj/gqfx/202407/t20240702_3735561.html",
+          "source": "bjrsj",
+          "published_at": "2024-07-02",
+          "excerpt": ""
+        },
+        {
+          "title": "2024年第一季度北京市公共就业服务机构市场供求状况分析",
+          "url": "https://rsj.beijing.gov.cn/xxgk/sjfbsj/gqfx/202404/t20240430_3649911.html",
+          "source": "bjrsj",
+          "published_at": "2024-04-30",
+          "excerpt": ""
+        },
+        {
+          "title": "2023年第四季度北京市公共就业服务机构市场供求状况分析",
+          "url": "https://rsj.beijing.gov.cn/xxgk/sjfbsj/gqfx/202402/t20240204_3556308.html",
+          "source": "bjrsj",
+          "published_at": "2024-02-04",
+          "excerpt": ""
+        },
+        {
+          "title": "2023年第三季度北京市公共就业服务机构市场供求状况分析",
+          "url": "https://rsj.beijing.gov.cn/xxgk/sjfbsj/gqfx/202311/t20231115_3301722.html",
+          "source": "bjrsj",
+          "published_at": "2023-11-15",
+          "excerpt": ""
+        },
+        {
+          "title": "2023年第二季度北京市公共就业服务机构市场供求状况分析",
+          "url": "https://rsj.beijing.gov.cn/xxgk/sjfbsj/gqfx/202307/t20230713_3161622.html",
+          "source": "bjrsj",
+          "published_at": "2023-07-13",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "topic": "薪酬研究",
+      "slug": "compensation",
+      "count": 5,
+      "sources": 3,
+      "items": [
+        {
+          "title": "扒了300份大健康运营JD：从执行到主管涨薪70%，卡点就在这三块",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4MTcxODM2MA==&mid=2247753156&idx=2&sn=907e4b42c4a7f1a00e7e376c43ccc425",
+          "source": "wx-operations",
+          "published_at": "2026-11-23T06:12:00.000Z",
+          "excerpt": "300 份上海医疗大健康运营岗位 JD 的分析，执行层中位年薪15万左右，主管层25万上下。从执行到主管，这一跳，薪资涨70%。"
+        },
+        {
+          "title": "基于市场招聘大数据的薪酬信息发布",
+          "url": "https://www.calss.net.cn/p1/kybgList/20261109/46255.html",
+          "source": "calss",
+          "published_at": "2026-11-09",
+          "excerpt": ""
+        },
+        {
+          "title": "上海、江苏、浙江人力资源和社会保障部门联合发布2025年长三角一体化示范区制造业企业市场工资价位",
+          "url": "https://rsj.sh.gov.cn/tgzjw_17760/20251226/t0035_1437616.html",
+          "source": "sh-wages",
+          "published_at": "2025-12-26",
+          "excerpt": "为促进长三角一体化示范区高质量发展，引导企业与劳动者合理确定各类岗位人员的薪酬水平，促进人力资源要素有序流动和高效配置，上海、江苏、浙江人力资源和社会保障部门联合对一体化示范区（上海青浦、江苏吴江、浙江嘉善）内302户制造业企业、10.7万从业人员2024年工资性收入数据进行分析，形成《2025年长三角一体化示范区制造业企业市场工资价位…"
+        },
+        {
+          "title": "2023年本市企业技能人才年平均工资同比增长4%",
+          "url": "https://rsj.sh.gov.cn/tgzjw_17760/20241018/t0035_1428263.html",
+          "source": "sh-wages",
+          "published_at": "2024-09-23",
+          "excerpt": "近五年技能人才工资呈增长态势。2019—2023年，技能人才年平均工资分别为12.79、13.55、14.83、16.22和16.88万元。高级技师、技师、高级工、中级工、初级工年平均工资增长量分别为4.09、3.13、4.22、5.90和3.48万元，增幅分别为20.4%、17.8%、26.5%、46.5%和35.5%。"
+        },
+        {
+          "title": "2022年本市企业技能人才年平均工资16.22万元同比增长9.4%",
+          "url": "https://rsj.sh.gov.cn/tgzjw_17760/20231026/t0035_1419085.html",
+          "source": "sh-wages",
+          "published_at": "2023-06-21",
+          "excerpt": "2022年，本市企业技能人才年平均工资16.22万元，同比增长9.4%，增幅与上年持平，增长量与增幅均为近五年最高。其中，高级技师年平均工资23.84万元，同比增长10.8%，增幅为近五年最高。"
+        }
+      ]
+    },
+    {
+      "topic": "企业披露",
+      "slug": "company-filings",
+      "count": 21,
+      "sources": 2,
+      "items": [
+        {
+          "title": "阿里巴巴 · 发行人公告 6-K · 0001104659-26-134524",
+          "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926134524/0001104659-26-134524-index.htm",
+          "source": "alibaba",
+          "published_at": "2026-12-04",
+          "excerpt": ""
+        },
+        {
+          "title": "百度 · 发行人公告 6-K · 0001193125-26-487775",
+          "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526487775/0001193125-26-487775-index.htm",
+          "source": "baidu",
+          "published_at": "2026-12-04",
+          "excerpt": ""
+        },
+        {
+          "title": "阿里巴巴 · 发行人公告 6-K · 0001104659-26-133074",
+          "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926133074/0001104659-26-133074-index.htm",
+          "source": "alibaba",
+          "published_at": "2026-12-01",
+          "excerpt": ""
+        },
+        {
+          "title": "百度 · 发行人公告 6-K · 0001193125-26-480749",
+          "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526480749/0001193125-26-480749-index.htm",
+          "source": "baidu",
+          "published_at": "2026-11-30",
+          "excerpt": ""
+        },
+        {
+          "title": "百度 · 发行人公告 6-K · 0001193125-26-480737",
+          "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526480737/0001193125-26-480737-index.htm",
+          "source": "baidu",
+          "published_at": "2026-11-30",
+          "excerpt": ""
+        },
+        {
+          "title": "阿里巴巴 · 发行人公告 6-K · 0001104659-26-130757",
+          "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926130757/0001104659-26-130757-index.htm",
+          "source": "alibaba",
+          "published_at": "2026-11-23",
+          "excerpt": ""
+        },
+        {
+          "title": "百度 · 发行人公告 6-K · 0001193125-26-470870",
+          "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526470870/0001193125-26-470870-index.htm",
+          "source": "baidu",
+          "published_at": "2026-11-23",
+          "excerpt": ""
+        },
+        {
+          "title": "阿里巴巴 · 发行人公告 6-K · 0001104659-26-130115",
+          "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/0001104659-26-130115-index.htm",
+          "source": "alibaba",
+          "published_at": "2026-11-19",
+          "excerpt": ""
+        },
+        {
+          "title": "百度 · 发行人公告 6-K · 0001193125-26-462286",
+          "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526462286/0001193125-26-462286-index.htm",
+          "source": "baidu",
+          "published_at": "2026-11-16",
+          "excerpt": ""
+        },
+        {
+          "title": "阿里巴巴 · 发行人公告 6-K · 0001104659-26-124859",
+          "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926124859/0001104659-26-124859-index.htm",
+          "source": "alibaba",
+          "published_at": "2026-11-10",
+          "excerpt": ""
+        },
+        {
+          "title": "阿里巴巴 · 发行人公告 6-K · 0001104659-26-123545",
+          "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926123545/0001104659-26-123545-index.htm",
+          "source": "alibaba",
+          "published_at": "2026-11-06",
+          "excerpt": ""
+        },
+        {
+          "title": "阿里巴巴 · 发行人公告 6-K · 0001104659-26-122960",
+          "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926122960/0001104659-26-122960-index.htm",
+          "source": "alibaba",
+          "published_at": "2026-11-05",
+          "excerpt": ""
+        },
+        {
+          "title": "百度 · 发行人公告 6-K · 0001193125-26-446265",
+          "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526446265/0001193125-26-446265-index.htm",
+          "source": "baidu",
+          "published_at": "2026-11-04",
+          "excerpt": ""
+        },
+        {
+          "title": "百度 · 发行人公告 6-K · 0001193125-26-432580",
+          "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526432580/0001193125-26-432580-index.htm",
+          "source": "baidu",
+          "published_at": "2026-10-27",
+          "excerpt": ""
+        },
+        {
+          "title": "阿里巴巴 · 发行人公告 6-K · 0001104659-26-114191",
+          "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926114191/0001104659-26-114191-index.htm",
+          "source": "alibaba",
+          "published_at": "2026-10-07",
+          "excerpt": ""
+        },
+        {
+          "title": "百度 · 发行人公告 6-K · 0001193125-26-416952",
+          "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526416952/0001193125-26-416952-index.htm",
+          "source": "baidu",
+          "published_at": "2026-10-07",
+          "excerpt": ""
+        },
+        {
+          "title": "百度 · 发行人公告 6-K · 0001193125-26-409756",
+          "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526409756/0001193125-26-409756-index.htm",
+          "source": "baidu",
+          "published_at": "2026-10-01",
+          "excerpt": ""
+        },
+        {
+          "title": "百度 · 发行人公告 6-K · 0001193125-26-408259",
+          "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526408259/0001193125-26-408259-index.htm",
+          "source": "baidu",
+          "published_at": "2026-09-30",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "topic": "劳动经济研究",
+      "slug": "labor-economics",
+      "count": 15,
+      "sources": 1,
+      "items": [
+        {
+          "title": "Impacts of in-person school days on student outcomes and inequality: Evidence from Korean high schools during the pandemic",
+          "url": "https://doi.org/10.1016/j.labeco.2026.102961",
+          "source": "labeco",
+          "published_at": "2026-12-06T00:59:14.155Z",
+          "excerpt": ""
+        },
+        {
+          "title": "Evaluating the impact of a professional development program for principals on school management practices: Evidence from Brazil",
+          "url": "https://doi.org/10.1016/j.labeco.2026.102991",
+          "source": "labeco",
+          "published_at": "2026-12-06T00:59:14.155Z",
+          "excerpt": ""
+        },
+        {
+          "title": "The impact of fear of automation",
+          "url": "https://doi.org/10.1016/j.labeco.2026.102979",
+          "source": "labeco",
+          "published_at": "2026-12-06T00:59:14.155Z",
+          "excerpt": ""
+        },
+        {
+          "title": "Accounting for the gender wage gap in 29 European countries",
+          "url": "https://doi.org/10.1016/j.labeco.2026.102987",
+          "source": "labeco",
+          "published_at": "2026-12-06T00:59:14.155Z",
+          "excerpt": ""
+        },
+        {
+          "title": "Estimating the impact of a star scientist move on their own research productivity",
+          "url": "https://doi.org/10.1016/j.labeco.2026.102973",
+          "source": "labeco",
+          "published_at": "2026-12-06T00:59:14.155Z",
+          "excerpt": ""
+        },
+        {
+          "title": "Time varying effects of elite schools: Evidence from Mexico City",
+          "url": "https://doi.org/10.1016/j.labeco.2026.102993",
+          "source": "labeco",
+          "published_at": "2026-12-06T00:59:14.155Z",
+          "excerpt": ""
+        },
+        {
+          "title": "Off the clock? Working time misperceptions and labour market outcomes",
+          "url": "https://doi.org/10.1016/j.labeco.2026.102971",
+          "source": "labeco",
+          "published_at": "2026-12-06T00:59:14.155Z",
+          "excerpt": ""
+        },
+        {
+          "title": "Ethnic networks and disability insurance take-up over the business cycle",
+          "url": "https://doi.org/10.1016/j.labeco.2026.102960",
+          "source": "labeco",
+          "published_at": "2026-12-06T00:59:14.155Z",
+          "excerpt": ""
+        },
+        {
+          "title": "Online job posts contain very little wage information",
+          "url": "https://doi.org/10.1016/j.labeco.2026.102976",
+          "source": "labeco",
+          "published_at": "2026-12-06T00:59:14.155Z",
+          "excerpt": ""
+        },
+        {
+          "title": "How demand for new skills affects wage inequality: The case of software programmers",
+          "url": "https://doi.org/10.1016/j.labeco.2026.102981",
+          "source": "labeco",
+          "published_at": "2026-12-06T00:59:14.155Z",
+          "excerpt": ""
+        },
+        {
+          "title": "Job attribute dissatisfaction and turnover: New job or no job?",
+          "url": "https://doi.org/10.1016/j.labeco.2026.102956",
+          "source": "labeco",
+          "published_at": "2026-12-06T00:59:14.155Z",
+          "excerpt": ""
+        },
+        {
+          "title": "Income changes and measurement error in single-question measures of household income*",
+          "url": "https://doi.org/10.1016/j.labeco.2026.102977",
+          "source": "labeco",
+          "published_at": "2026-12-06T00:59:14.155Z",
+          "excerpt": ""
+        },
+        {
+          "title": "How do misperceptions about non-monetary and monetary aspects of government jobs influence bureaucratic selection?",
+          "url": "https://doi.org/10.1016/j.labeco.2026.102957",
+          "source": "labeco",
+          "published_at": "2026-12-01T00:05:45.666Z",
+          "excerpt": ""
+        },
+        {
+          "title": "Degrees of disruption: The impact of professional degree recognition on family formation and fertility of migrant women",
+          "url": "https://doi.org/10.1016/j.labeco.2026.102985",
+          "source": "labeco",
+          "published_at": "2026-12-01T00:05:45.666Z",
+          "excerpt": ""
+        },
+        {
+          "title": "An engine of (pay) growth? Productivity and wages in the UK auto industry",
+          "url": "https://doi.org/10.1016/j.labeco.2026.102970",
+          "source": "labeco",
+          "published_at": "2026-11-27T00:02:09.288Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "topic": "职场访谈",
+      "slug": "interviews",
+      "count": 5,
+      "sources": 1,
+      "items": [
+        {
+          "title": "一个绝望文科生的职场自救故事|如何0经验转行去任何行业",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6b0037d56f7bbb70cd5888d3",
+          "source": "dora",
+          "published_at": "2026-11-23T00:00:00.000Z",
+          "excerpt": ""
+        },
+        {
+          "title": "让别人觉得你工作能力很强的技巧｜初入职场如何社会化？【周日的夜晚】",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6a86c1ee1352af56ff393ae7",
+          "source": "dora",
+          "published_at": "2026-08-21T00:00:00.000Z",
+          "excerpt": ""
+        },
+        {
+          "title": "职场新人如何让别人感觉你工作能力很强？ 看完直接有3年工作经验",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6a464b509d2f57436841842c",
+          "source": "dora",
+          "published_at": "2026-07-03T00:00:00.000Z",
+          "excerpt": ""
+        },
+        {
+          "title": "AI时代你不得不适应的新变化丨专访马兆远：对AI的悲观是对人类的乐观【马兆远x姜Dora】",
+          "url": "https://www.xiaoyuzhoufm.com/episode/69ae7221275b0687042ff3b9",
+          "source": "dora",
+          "published_at": "2026-03-10T00:00:00.000Z",
+          "excerpt": ""
+        },
+        {
+          "title": "AI时代人类集体失业，学什么才能不被替代？【张笑宇x姜Dora】",
+          "url": "https://www.xiaoyuzhoufm.com/episode/696481d7e235ea65bc64f4f1",
+          "source": "dora",
+          "published_at": "2026-01-13T00:00:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    }
+  ]
+}

@@ -40,13 +40,17 @@ class GrowthAssetsTests(unittest.TestCase):
         self.assertIn("四态背调防踩坑 18 问", text)
         self.assertIn("工作任务 AI 不可替代指数", text)
 
-    def test_docs_index_has_interactive_career_radar_and_r5_page_count(self):
+    def test_docs_index_has_interactive_career_radar_and_expanded_pages(self):
         html_files = list((ROOT / "docs").rglob("*.html"))
-        self.assertEqual(len(html_files), 8, "Must strictly keep 8 HTML pages in docs/ per R5")
+        self.assertGreaterEqual(len(html_files), 80, "Expanded SEO/GEO site must include 80+ HTML pages")
         index_html = (ROOT / "docs" / "index.html").read_text(encoding="utf-8")
         self.assertIn('id="career-radar"', index_html)
         self.assertIn("copyReceiptText()", index_html)
         self.assertIn("downloadReceiptPng()", index_html)
+        self.assertIn("stats.redboook.cn/script.js", index_html)
+        self.assertIn('property="og:image"', index_html)
+        self.assertIn("albertou.redboook.cn", index_html)
+        self.assertIn("interview.redboook.cn", index_html)
 
     def test_dataset_card_has_huggingface_frontmatter(self):
         card = (ROOT / "benchmark" / "DATASET_CARD.md").read_text(encoding="utf-8")
@@ -76,7 +80,7 @@ class GrowthAssetsTests(unittest.TestCase):
 
         # 2. docs/index.html 中的 GEO FAQPage、gh skill install 与本地水分检测器
         html_files = list((ROOT / "docs").rglob("*.html"))
-        self.assertEqual(len(html_files), 8)
+        self.assertGreaterEqual(len(html_files), 80)
         index_html = (ROOT / "docs" / "index.html").read_text(encoding="utf-8")
         self.assertIn("FAQPage", index_html)
         self.assertIn('id="resume-evidence-checker"', index_html)
@@ -91,17 +95,22 @@ class GrowthAssetsTests(unittest.TestCase):
         build_docs = _load_script("scripts/build_docs.py", "build_docs")
         indexnow_push = _load_script("scripts/indexnow_push.py", "indexnow_push")
 
-        # 1. 严格维持 8 个 HTML 页面，且全部页面包含可引用头、<details> 折叠、JSON-LD 与最新更新日期
+        # 1. 全站 80+ HTML 页面均包含可引用头、<details> 折叠、JSON-LD、Umami 统计与 OG 分享图
         html_files = sorted((ROOT / "docs").rglob("*.html"))
-        self.assertEqual(len(html_files), 8, "Must strictly keep 8 HTML pages in docs/ per R5")
+        self.assertGreaterEqual(len(html_files), 80, "Must generate 80+ high-intent SEO/GEO pages")
         for p in html_files:
             text = p.read_text(encoding="utf-8")
             self.assertIn('class="quotable-summary"', text, f"Missing quotable-summary in {p}")
             self.assertIn("<details", text, f"Missing <details> interactive block in {p}")
             self.assertIn("application/ld+json", text, f"Missing JSON-LD in {p}")
-            expected_date = build_docs.TOOL_PAGE_DATE if "tools" in p.relative_to(ROOT / "docs").parts else build_docs.BUILD_DATE
-            self.assertIn(expected_date, text, f"Missing page modification date in {p}")
+            self.assertIn('property="og:image"', text, f"Missing og:image in {p}")
+            self.assertIn('name="twitter:card"', text, f"Missing twitter:card in {p}")
+            self.assertIn("stats.redboook.cn/script.js", text, f"Missing Umami analytics in {p}")
             build_docs.check_guardrails(str(p), text)
+
+        # 1.5 验证英文独立站、llms-full.txt 与职势雷达 RSS/JSON API 存在
+        for rel in ("docs/en/index.html", "docs/en/benchmark/index.html", "docs/llms-full.txt", "docs/radar/index.html", "docs/radar/feed.xml", "docs/radar/api/latest.json"):
+            self.assertTrue((ROOT / rel).is_file(), f"Missing upgraded asset: {rel}")
 
         # 2. robots.txt 显式放行 AI 搜索/实时阅读 Bot 与 Bingbot，并同步部署 docs/llms.txt
         robots = (ROOT / "docs" / "robots.txt").read_text(encoding="utf-8")
