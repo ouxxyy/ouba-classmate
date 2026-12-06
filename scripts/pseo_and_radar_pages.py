@@ -831,7 +831,7 @@ uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-r
         public_boards = [b for b in boards if not b.get("local_only")]
 
         radar_cta = f"""
-        <div class="card" style="background:#f0f9ff; border-color:#bae6fd;">
+        <div class="card card-gold">
           <strong>🎯 看到目标公司在招岗位，立刻完成 3 步求职闭环：</strong>
           <a href="{main_site}/tools/resume-jd-check.html?utm_source=radar&amp;utm_medium=public_site">① 免费测简历与 JD 匹配度</a> ｜
           <a href="{interview_site}/?utm_source=radar&amp;utm_medium=public_site">② 免费 AI 语音模拟面试（无需 API Key）</a> ｜
@@ -857,7 +857,7 @@ uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-r
             for bm in benchmarks
         )
         hot_preview = "".join(
-            f'<li><span class="badge">{_escape(h["topic"])}</span> <a href="{_escape(h["url"])}" rel="noopener noreferrer"><strong>{_escape(h["title"])}</strong></a><br><small style="color:#64748b;">{_escape(h["excerpt"])}</small></li>'
+            f'<li><span class="badge">{_escape(h["topic"])}</span> <a href="{_escape(h["url"])}" rel="noopener noreferrer"><strong>{_escape(h["title"])}</strong></a><br><small class="text-muted">{_escape(h["excerpt"])}</small></li>'
             for h in hot_readings[:6]
         )
         radar_faqs = [
@@ -944,7 +944,7 @@ uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-r
         weekly_topics_html = "".join(
             f'<div class="card"><h3><a href="{site_base}/radar/topics/{_escape(t["slug"])}/">{_escape(t["topic"])}</a>（收录 {t["count"]} 条 · {t["sources"]} 个独立信源）</h3><ul>'
             + "".join(
-                f'<li><a href="{_escape(it["url"])}" rel="noopener noreferrer">{_escape(it["title"])}</a> <small style="color:#64748b;">[{_escape(it["source"])} · {_escape((it["published_at"] or "")[:10])}]</small></li>'
+                f'<li><a href="{_escape(it["url"])}" rel="noopener noreferrer">{_escape(it["title"])}</a> <small class="text-muted">[{_escape(it["source"])} · {_escape((it["published_at"] or "")[:10])}]</small></li>'
                 for it in t["items"][:5]
             )
             + "</ul></div>"
@@ -984,7 +984,7 @@ uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-r
         )
 
         daily_items_html = "".join(
-            f'<li><span class="badge">{_escape(h["topic"])}</span> <a href="{_escape(h["url"])}" rel="noopener noreferrer"><strong>{_escape(h["title"])}</strong></a><br><small style="color:#64748b;">来源：{_escape(h["source"])} · {_escape((h["published_at"] or "")[:10])} — {_escape(h["excerpt"])}</small></li>'
+            f'<li><span class="badge">{_escape(h["topic"])}</span> <a href="{_escape(h["url"])}" rel="noopener noreferrer"><strong>{_escape(h["title"])}</strong></a><br><small class="text-muted">来源：{_escape(h["source"])} · {_escape((h["published_at"] or "")[:10])} — {_escape(h["excerpt"])}</small></li>'
             for h in hot_readings
         )
         daily_faqs = [
@@ -1154,8 +1154,8 @@ uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-r
             titems = t.get("items") or []
             li_html = "".join(
                 f'<li><a href="{_escape(it["url"])}" rel="noopener noreferrer"><strong>{_escape(it["title"])}</strong></a> '
-                f'<small style="color:#64748b;">[{_escape(it.get("source") or "")} · {_escape((it.get("published_at") or "")[:10])}]</small>'
-                + (f'<br><span style="color:#475569;font-size:0.9rem;">{_escape(it["excerpt"])}</span>' if it.get("excerpt") else "")
+                f'<small class="text-muted">[{_escape(it.get("source") or "")} · {_escape((it.get("published_at") or "")[:10])}]</small>'
+                + (f'<br><span class="excerpt-muted">{_escape(it["excerpt"])}</span>' if it.get("excerpt") else "")
                 + "</li>"
                 for it in titems
             )

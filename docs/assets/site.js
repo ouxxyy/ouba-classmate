@@ -72,8 +72,13 @@
     if (pre.parentElement && pre.parentElement.classList.contains("pre-wrap")) return;
     const wrap = document.createElement("div");
     wrap.className = "pre-wrap";
-    pre.parentNode.insertBefore(wrap, pre);
-    wrap.appendChild(pre);
+
+    const bar = document.createElement("div");
+    bar.className = "code-bar";
+    const dots = document.createElement("span");
+    dots.className = "code-bar-dots";
+    dots.setAttribute("aria-hidden", "true");
+    dots.innerHTML = "<i></i><i></i><i></i><span>TERMINAL</span>";
 
     const btn = document.createElement("button");
     btn.type = "button";
@@ -90,7 +95,12 @@
         }, 1800);
       });
     });
-    wrap.appendChild(btn);
+
+    bar.appendChild(dots);
+    bar.appendChild(btn);
+    pre.parentNode.insertBefore(wrap, pre);
+    wrap.appendChild(bar);
+    wrap.appendChild(pre);
   });
 
   /* 4. 首页右侧精雕安装终端宿主快捷切换 */
