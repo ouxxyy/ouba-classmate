@@ -6,93 +6,206 @@
     <atom:link href="https://oubacareer.com/radar/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日追踪真实雇主官网招聘板、人社局薪酬基准与核心职场动态。</description>
     <language>zh-CN</language>
+    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
-      <title>美联储加息路径突变：12月加息25个基点的概率高达96.9%，显著下调对2027年继续加息的押注</title>
-      <link>https://finance.sina.com.cn/roll/2026-12-05/doc-inkcanzh4936559.shtml</link>
-      <guid isPermaLink='false'>https://finance.sina.com.cn/roll/2026-12-05/doc-inkcanzh4936559.shtml</guid>
-      <category>其他背景</category>
-      <description>中新经纬 美国劳工部当地时间12月4日发布数据显示，11月份美国非农就业人数减少6000人，而市场预期为增加约9万人，失业率小幅下降至4.0%。美国劳工部还将9月份非农就业人数增幅从6万人修正为3000人，10月份的增幅从16.5万人修正为14.4万人，两者合计减少了7.8万人。 报告出炉后，利率期货市场快速调整定价：市场维持12月会议加</description>
+      <title>职势雷达职场日报（2026-12-06）：当日招聘板与核心职场动态</title>
+      <link>https://oubacareer.com/radar/daily/</link>
+      <guid isPermaLink="true">https://oubacareer.com/radar/daily/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>职场日报</category>
+      <description>截点 2026-12-06：追踪 14 个雇主招聘板（159 个在招岗），汇总最新求职、薪酬与行业异动。</description>
     </item>
     <item>
-      <title>数十家 AI 企业布局新加坡</title>
-      <link>https://www.remio.ai/zh/post/singapore-ai-expansion-draws-dozens-of-firms-zh</link>
-      <guid isPermaLink='false'>https://www.remio.ai/zh/post/singapore-ai-expansion-draws-dozens-of-firms-zh</guid>
+      <title>职势雷达职场周报（2026-12-06）：本周 1559 条动态深度归纳</title>
+      <link>https://oubacareer.com/radar/weekly/</link>
+      <guid isPermaLink="true">https://oubacareer.com/radar/weekly/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>职场周报</category>
+      <description>基于累计 57 批次自动观测与 1559 条周度动态，提炼本周招聘风向与跳槽策略。</description>
+    </item>
+    <item>
+      <title>职势雷达近 7 天求职热点榜（2026-12-06）</title>
+      <link>https://oubacareer.com/radar/hot/</link>
+      <guid isPermaLink="true">https://oubacareer.com/radar/hot/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>近7天热点</category>
+      <description>精选近 7 天高关注度职场热点、AI 行业招聘动向与官方数据解读，全部保留原始来源与摘要。</description>
+    </item>
+    <item>
+      <title>真实雇主官网招聘板汇总（14 家 · 159 在招岗）</title>
+      <link>https://oubacareer.com/radar/boards/</link>
+      <guid isPermaLink="true">https://oubacareer.com/radar/boards/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>雇主招聘板</category>
+      <description>直接追踪腾讯 AI 产品、SelectDB、云简业财、统信软件等真实雇主官网在招岗位与年限要求分布。</description>
+    </item>
+    <item>
+      <title>腾讯 招聘板最新在招观察（20 岗 · 2026-12-06）</title>
+      <link>https://oubacareer.com/radar/boards/tencent-ai-pm/</link>
+      <guid isPermaLink="true">https://oubacareer.com/radar/boards/tencent-ai-pm/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>雇主招聘板</category>
+      <description>腾讯 当前观测在招存量 20 个岗位，年限分布：7 / 12 / 0 / 0。查看真实官网岗位短摘、技能要求与原链。</description>
+    </item>
+    <item>
+      <title>合共软件 招聘板最新在招观察（12 岗 · 2026-12-06）</title>
+      <link>https://oubacareer.com/radar/boards/hegong/</link>
+      <guid isPermaLink="true">https://oubacareer.com/radar/boards/hegong/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>雇主招聘板</category>
+      <description>合共软件 当前观测在招存量 12 个岗位，年限分布：1 / 0 / 0 / 0。查看真实官网岗位短摘、技能要求与原链。</description>
+    </item>
+    <item>
+      <title>云简业财 招聘板最新在招观察（30 岗 · 2026-12-06）</title>
+      <link>https://oubacareer.com/radar/boards/cloudpense/</link>
+      <guid isPermaLink="true">https://oubacareer.com/radar/boards/cloudpense/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>雇主招聘板</category>
+      <description>云简业财 当前观测在招存量 30 个岗位，年限分布：0 / 0 / 0 / 0。查看真实官网岗位短摘、技能要求与原链。</description>
+    </item>
+    <item>
+      <title>飞轮科技 SelectDB 招聘板最新在招观察（15 岗 · 2026-12-06）</title>
+      <link>https://oubacareer.com/radar/boards/selectdb/</link>
+      <guid isPermaLink="true">https://oubacareer.com/radar/boards/selectdb/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>雇主招聘板</category>
+      <description>飞轮科技 SelectDB 当前观测在招存量 15 个岗位，年限分布：1 / 2 / 0 / 0。查看真实官网岗位短摘、技能要求与原链。</description>
+    </item>
+    <item>
+      <title>统信软件 招聘板最新在招观察（30 岗 · 2026-12-06）</title>
+      <link>https://oubacareer.com/radar/boards/uniontech/</link>
+      <guid isPermaLink="true">https://oubacareer.com/radar/boards/uniontech/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>雇主招聘板</category>
+      <description>统信软件 当前观测在招存量 30 个岗位，年限分布：0 / 1 / 2 / 2。查看真实官网岗位短摘、技能要求与原链。</description>
+    </item>
+    <item>
+      <title>明道云 招聘板最新在招观察（1 岗 · 2026-12-06）</title>
+      <link>https://oubacareer.com/radar/boards/mingdao/</link>
+      <guid isPermaLink="true">https://oubacareer.com/radar/boards/mingdao/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>雇主招聘板</category>
+      <description>明道云 当前观测在招存量 1 个岗位，年限分布：1 / 0 / 0 / 0。查看真实官网岗位短摘、技能要求与原链。</description>
+    </item>
+    <item>
+      <title>先进数通 招聘板最新在招观察（14 岗 · 2026-12-06）</title>
+      <link>https://oubacareer.com/radar/boards/adtec/</link>
+      <guid isPermaLink="true">https://oubacareer.com/radar/boards/adtec/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>雇主招聘板</category>
+      <description>先进数通 当前观测在招存量 14 个岗位，年限分布：0 / 0 / 0 / 0。查看真实官网岗位短摘、技能要求与原链。</description>
+    </item>
+    <item>
+      <title>武汉迈维代谢生物科技股份有限公司 招聘板最新在招观察（9 岗 · 2026-12-06）</title>
+      <link>https://oubacareer.com/radar/boards/verified-55e8f665585782d5365eeb87/</link>
+      <guid isPermaLink="true">https://oubacareer.com/radar/boards/verified-55e8f665585782d5365eeb87/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>雇主招聘板</category>
+      <description>武汉迈维代谢生物科技股份有限公司 当前观测在招存量 9 个岗位，年限分布：0 / 0 / 0 / 0。查看真实官网岗位短摘、技能要求与原链。</description>
+    </item>
+    <item>
+      <title>通天晓软件 招聘板最新在招观察（8 岗 · 2026-12-06）</title>
+      <link>https://oubacareer.com/radar/boards/verified-76be3cb0640f19fb85de9cb3/</link>
+      <guid isPermaLink="true">https://oubacareer.com/radar/boards/verified-76be3cb0640f19fb85de9cb3/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>雇主招聘板</category>
+      <description>通天晓软件 当前观测在招存量 8 个岗位，年限分布：0 / 0 / 0 / 0。查看真实官网岗位短摘、技能要求与原链。</description>
+    </item>
+    <item>
+      <title>合肥海威客科技有限公司 招聘板最新在招观察（5 岗 · 2026-12-06）</title>
+      <link>https://oubacareer.com/radar/boards/verified-97db4428a7801b2cde481391/</link>
+      <guid isPermaLink="true">https://oubacareer.com/radar/boards/verified-97db4428a7801b2cde481391/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>雇主招聘板</category>
+      <description>合肥海威客科技有限公司 当前观测在招存量 5 个岗位，年限分布：0 / 0 / 0 / 0。查看真实官网岗位短摘、技能要求与原链。</description>
+    </item>
+    <item>
+      <title>职势雷达频道｜AI 应用（收录 149 条动态 · 2026-12-06）</title>
+      <link>https://oubacareer.com/radar/topics/ai-apps/</link>
+      <guid isPermaLink="true">https://oubacareer.com/radar/topics/ai-apps/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI 应用</category>
-      <description>Illustrative photograph. Photo: Egor Komarov / Pexels. 据 Bloomberg 统计,2026 年有超过 40 家企业在新加坡开设办公室或宣布设立办公室的计划。这一数字既包括已经运营的办公室,也包括尚未落地的计划。企业正着手建立区域业务据点,但最终能带来多少就业、研究和经济贡献,仍有待</description>
+      <description>持续更新「AI 应用」方向最新招聘要求、行业动态与职场实战信号，共汇总 149 条观测记录。</description>
     </item>
     <item>
-      <title>[远程/兼职] 招代码评测合作者，能读仓库、会做 Code Review；按项目周结，时间自由</title>
-      <link>https://www.v2ex.com/t/1262177</link>
-      <guid isPermaLink='false'>https://www.v2ex.com/t/1262177</guid>
+      <title>职势雷达频道｜职业发展（收录 300 条动态 · 2026-12-06）</title>
+      <link>https://oubacareer.com/radar/topics/career-growth/</link>
+      <guid isPermaLink="true">https://oubacareer.com/radar/topics/career-growth/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>职业发展</category>
+      <description>持续更新「职业发展」方向最新招聘要求、行业动态与职场实战信号，共汇总 300 条观测记录。</description>
+    </item>
+    <item>
+      <title>职势雷达频道｜招聘与内推（收录 567 条动态 · 2026-12-06）</title>
+      <link>https://oubacareer.com/radar/topics/hiring/</link>
+      <guid isPermaLink="true">https://oubacareer.com/radar/topics/hiring/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>招聘与内推</category>
+      <description>持续更新「招聘与内推」方向最新招聘要求、行业动态与职场实战信号，共汇总 567 条观测记录。</description>
+    </item>
+    <item>
+      <title>职势雷达频道｜工程与技能（收录 84 条动态 · 2026-12-06）</title>
+      <link>https://oubacareer.com/radar/topics/engineering-skills/</link>
+      <guid isPermaLink="true">https://oubacareer.com/radar/topics/engineering-skills/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       <category>工程与技能</category>
-      <description>[项目简介] 我们在做 AI 训练数据项目,代码方向长期招募中。任务需要调用模型时,token 免费提供,费用由我们承担。 拿代码工程评测来说:同一道题,你会看到三个模型各自的实现和执行记录。你要像平时 review PR 一样,对照需求看改动,判断哪个方案能用、哪个漏了条件,再把理由写清楚。 [具体要求] ·有一定开发背景(能看懂代码结</description>
+      <description>持续更新「工程与技能」方向最新招聘要求、行业动态与职场实战信号，共汇总 84 条观测记录。</description>
     </item>
     <item>
-      <title>🎬️用WorkBuddy剪辑视频，20分钟一条</title>
-      <link>https://mp.weixin.qq.com/s?__biz=MzU4MTcxODM2MA==&amp;mid=2247753493&amp;idx=1&amp;sn=909ba086f8078e8cc6d6c4f43e971d61</link>
-      <guid isPermaLink='false'>https://mp.weixin.qq.com/s?__biz=MzU4MTcxODM2MA==&amp;mid=2247753493&amp;idx=1&amp;sn=909ba086f8078e8cc6d6c4f43e971d61</guid>
-      <category>其他背景</category>
-      <description>素材拍出来了，却卡在“剪”这一步：几小时反复听、反复找、反复删，是不少做IP、做内容的人日常。 这时候很多人试过AI后说：“剪视频这事，AI不行，不如自己动手。” 其实问题不在AI，是你没把三件事交代清楚：用哪种方式让它剪、给它哪些素材、按什么步骤走？ 更没想清楚“人和AI怎么分工”，比如：哪些活该交给AI当粗活干，哪些判断必须你自己留…</description>
+      <title>职势雷达频道｜岗位实践（收录 32 条动态 · 2026-12-06）</title>
+      <link>https://oubacareer.com/radar/topics/role-practice/</link>
+      <guid isPermaLink="true">https://oubacareer.com/radar/topics/role-practice/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>岗位实践</category>
+      <description>持续更新「岗位实践」方向最新招聘要求、行业动态与职场实战信号，共汇总 32 条观测记录。</description>
     </item>
     <item>
-      <title>一篇笔记看懂字节绩效与激励校招岗位！</title>
-      <link>https://mp.weixin.qq.com/s?__biz=MzIzMTIzMTUwOQ==&amp;mid=2650115640&amp;idx=1&amp;sn=a39cc8e438ef29a6742b34d00aad4ee1&amp;chksm=f15b0a463396da632f0e3541a635a8afe41f9e1a34f85453c7d6d727f82bac69a6ea0164818f&amp;scene=126&amp;sessionid=1796518755</link>
-      <guid isPermaLink='false'>https://mp.weixin.qq.com/s?__biz=MzIzMTIzMTUwOQ==&amp;mid=2650115640&amp;idx=1&amp;sn=a39cc8e438ef29a6742b34d00aad4ee1&amp;chksm=f15b0a463396da632f0e3541a635a8afe41f9e1a34f85453c7d6d727f82bac69a6ea0164818f&amp;scene=126&amp;sessionid=1796518755</guid>
-      <category>招聘与内推</category>
-      <description>一个有数万员工的公司，应该如何激励员工，如何设置绩效机制，如何评定奖金、期权，不同岗位要如何区分？
-在字节，有一群人专门用数据和策略回答这些问题，他们的方案会真实影响大量员工 —— 这就是绩效与激励团队
-
-这一期【一次看透一个岗】，招聘君来和大家聊聊“ 绩效与激励”团队的岗位。
-从岗位的 JD 拆解、面试题回答思路，到工作日常、求职 T…</description>
+      <title>职势雷达频道｜组织变化（收录 30 条动态 · 2026-12-06）</title>
+      <link>https://oubacareer.com/radar/topics/org-changes/</link>
+      <guid isPermaLink="true">https://oubacareer.com/radar/topics/org-changes/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>组织变化</category>
+      <description>持续更新「组织变化」方向最新招聘要求、行业动态与职场实战信号，共汇总 30 条观测记录。</description>
     </item>
     <item>
-      <title>More agents, fewer blind spots: Inside GitHub Copilot code review</title>
-      <link>https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</link>
-      <guid isPermaLink='false'>https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</guid>
-      <category>AI 应用</category>
-      <description>How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review a…</description>
+      <title>职势雷达频道｜就业统计（收录 31 条动态 · 2026-12-06）</title>
+      <link>https://oubacareer.com/radar/topics/employment-stats/</link>
+      <guid isPermaLink="true">https://oubacareer.com/radar/topics/employment-stats/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>就业统计</category>
+      <description>持续更新「就业统计」方向最新招聘要求、行业动态与职场实战信号，共汇总 31 条观测记录。</description>
     </item>
     <item>
-      <title>Clera 招聘「Senior Enterprise Support Engineer」（United States）</title>
-      <link>https://himalayas.app/companies/clera/jobs/senior-enterprise-support-engineer-7305494013</link>
-      <guid isPermaLink='false'>https://himalayas.app/companies/clera/jobs/senior-enterprise-support-engineer-7305494013</guid>
-      <category>招聘与内推</category>
-      <description>全球远程岗位:Clera 招聘 Senior Enterprise Support Engineer(地区:United States)。About the Role Join a customer-facing technical team at an AI company, serving as a primary technical</description>
+      <title>职势雷达频道｜薪酬研究（收录 5 条动态 · 2026-12-06）</title>
+      <link>https://oubacareer.com/radar/topics/compensation/</link>
+      <guid isPermaLink="true">https://oubacareer.com/radar/topics/compensation/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>薪酬研究</category>
+      <description>持续更新「薪酬研究」方向最新招聘要求、行业动态与职场实战信号，共汇总 5 条观测记录。</description>
     </item>
     <item>
-      <title>Dashlane 招聘「Senior Product Designer, AI Agents &amp; Assistants」（Paris）</title>
-      <link>https://www.arbeitnow.fr/jobs/companies/dashlane/senior-product-designer-ai-agents-assistants-paris-485301</link>
-      <guid isPermaLink='false'>https://www.arbeitnow.fr/jobs/companies/dashlane/senior-product-designer-ai-agents-assistants-paris-485301</guid>
-      <category>招聘与内推</category>
-      <description>科技岗位动态:Dashlane 招聘 Senior Product Designer, AI Agents &amp; Assistants(Paris)。标签:Product。&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Dashlane&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Dashlane is tran</description>
+      <title>职势雷达频道｜企业披露（收录 21 条动态 · 2026-12-06）</title>
+      <link>https://oubacareer.com/radar/topics/company-filings/</link>
+      <guid isPermaLink="true">https://oubacareer.com/radar/topics/company-filings/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>企业披露</category>
+      <description>持续更新「企业披露」方向最新招聘要求、行业动态与职场实战信号，共汇总 21 条观测记录。</description>
     </item>
     <item>
-      <title>Grafana Labs 招聘远程「Principal Technical Marketing Engineer | UK | Remote」</title>
-      <link>https://weworkremotely.com/remote-jobs/grafana-labs-principal-technical-marketing-engineer-uk-remote</link>
-      <guid isPermaLink='false'>https://weworkremotely.com/remote-jobs/grafana-labs-principal-technical-marketing-engineer-uk-remote</guid>
-      <category>招聘与内推</category>
-      <description>远程科技岗位:Grafana Labs 招聘 Principal Technical Marketing Engineer | UK | Remote。Headquarters: United Kingdom (Remote) Grafana Labs is the company behind Grafana Cloud, the fu</description>
+      <title>职势雷达频道｜劳动经济研究（收录 15 条动态 · 2026-12-06）</title>
+      <link>https://oubacareer.com/radar/topics/labor-economics/</link>
+      <guid isPermaLink="true">https://oubacareer.com/radar/topics/labor-economics/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>劳动经济研究</category>
+      <description>持续更新「劳动经济研究」方向最新招聘要求、行业动态与职场实战信号，共汇总 15 条观测记录。</description>
     </item>
     <item>
-      <title>Zscaler 招聘远程「Information Security Engineer」（Costa Rica）</title>
-      <link>https://jobicy.com/jobs/167590-information-security-engineer-3</link>
-      <guid isPermaLink='false'>https://jobicy.com/jobs/167590-information-security-engineer-3</guid>
-      <category>招聘与内推</category>
-      <description>远程科技岗位:Zscaler 招聘 Information Security Engineer(Costa Rica,职级:Senior)。年薪区间:25200000–36000000 CRC。Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can </description>
-    </item>
-    <item>
-      <title>Talkspace 招聘远程「Consultant Engagement Manager」</title>
-      <link>https://remoteOK.com/remote-jobs/remote-consultant-engagement-manager-talkspace-1138586</link>
-      <guid isPermaLink='false'>https://remoteOK.com/remote-jobs/remote-consultant-engagement-manager-talkspace-1138586</guid>
-      <category>招聘与内推</category>
-      <description>海外远程科技岗位:Talkspace 招聘 Consultant Engagement Manager(地点:Worldwide)。技能标签:sales。Our mission at Talkspace is to help people heal. To get there, we need exceptionally passiona</description>
-    </item>
-    <item>
-      <title>[上海｜北京可远程+短期出差] 招聘 AI Infra 工程师｜百卡 GPU 集群 / 分布式训练 / RL Infra</title>
-      <link>https://www.v2ex.com/t/1262280</link>
-      <guid isPermaLink='false'>https://www.v2ex.com/t/1262280</guid>
-      <category>招聘与内推</category>
-      <description>[上海｜北京可远程+短期出差] 招聘 AI Infra 工程师｜百卡 GPU 集群 / 分布式训练 / RL Infra</description>
+      <title>职势雷达频道｜职场访谈（收录 5 条动态 · 2026-12-06）</title>
+      <link>https://oubacareer.com/radar/topics/interviews/</link>
+      <guid isPermaLink="true">https://oubacareer.com/radar/topics/interviews/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>职场访谈</category>
+      <description>持续更新「职场访谈」方向最新招聘要求、行业动态与职场实战信号，共汇总 5 条观测记录。</description>
     </item>
   </channel>
 </rss>

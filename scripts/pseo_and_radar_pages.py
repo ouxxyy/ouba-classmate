@@ -12,6 +12,7 @@
 from __future__ import annotations
 
 import datetime as dt
+from email.utils import format_datetime
 import html
 import json
 import pathlib
@@ -1193,18 +1194,76 @@ uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-r
                 og_img="og-radar.png",
             )
 
-        # B5. 写出公网 RSS /radar/feed.xml 与 静态只读 JSON API /radar/api/latest.json
-        rss_items = []
-        for h in hot_readings[:20]:
-            rss_items.append(
+        # B5. 写出公网 RSS /radar/feed.xml（全部使用本站自有 URL 以满足 GSC RSS Sitemap 归属规范）与静态只读 JSON API
+        try:
+            _pub_dt = dt.datetime.strptime(r_date[:10], "%Y-%m-%d").replace(tzinfo=dt.timezone.utc)
+        except Exception:
+            _pub_dt = dt.datetime.now(dt.timezone.utc)
+        pub_rfc822 = format_datetime(_pub_dt)
+
+        rss_entries: list[tuple[str, str, str, str]] = [
+            (
+                f"职势雷达职场日报（{r_date}）：当日招聘板与核心职场动态",
+                f"{site_base}/radar/daily/",
+                "职场日报",
+                f"截点 {r_date}：追踪 {st.get('board_count', 14)} 个雇主招聘板（{st.get('total_observed_jobs', 159)} 个在招岗），汇总最新求职、薪酬与行业异动。",
+            ),
+            (
+                f"职势雷达职场周报（{r_date}）：本周 {st.get('weekly_news_count', 1559)} 条动态深度归纳",
+                f"{site_base}/radar/weekly/",
+                "职场周报",
+                f"基于累计 {st.get('total_runs', 57)} 批次自动观测与 {st.get('weekly_news_count', 1559)} 条周度动态，提炼本周招聘风向与跳槽策略。",
+            ),
+            (
+                f"职势雷达近 7 天求职热点榜（{r_date}）",
+                f"{site_base}/radar/hot/",
+                "近7天热点",
+                "精选近 7 天高关注度职场热点、AI 行业招聘动向与官方数据解读，全部保留原始来源与摘要。",
+            ),
+            (
+                f"真实雇主官网招聘板汇总（{st.get('board_count', 14)} 家 · {st.get('total_observed_jobs', 159)} 在招岗）",
+                f"{site_base}/radar/boards/",
+                "雇主招聘板",
+                "直接追踪腾讯 AI 产品、SelectDB、云简业财、统信软件等真实雇主官网在招岗位与年限要求分布。",
+            ),
+        ]
+        for b in boards:
+            if b.get("local_only"):
+                continue
+            b_url = f"{site_base}/radar/boards/{b['id']}/"
+            b_bands = " / ".join(str(x) for x in (b.get("bands") or [])) or "详见专页"
+            rss_entries.append(
+                (
+                    f"{b['name']} 招聘板最新在招观察（{b.get('stock', 0)} 岗 · {r_date}）",
+                    b_url,
+                    "雇主招聘板",
+                    f"{b['name']} 当前观测在招存量 {b.get('stock', 0)} 个岗位，年限分布：{b_bands}。查看真实官网岗位短摘、技能要求与原链。",
+                )
+            )
+        for t in topics:
+            t_url = f"{site_base}/radar/topics/{t['slug']}/"
+            rss_entries.append(
+                (
+                    f"职势雷达频道｜{t['topic']}（收录 {t['count']} 条动态 · {r_date}）",
+                    t_url,
+                    t["topic"],
+                    f"持续更新「{t['topic']}」方向最新招聘要求、行业动态与职场实战信号，共汇总 {t['count']} 条观测记录。",
+                )
+            )
+
+        rss_items = [
+            (
                 f"    <item>\n"
-                f"      <title>{_escape(h['title'])}</title>\n"
-                f"      <link>{_escape(h['url'] or (site_base + '/radar/hot/'))}</link>\n"
-                f"      <guid isPermaLink='false'>{_escape(h['url'] or h['title'])}</guid>\n"
-                f"      <category>{_escape(h['topic'])}</category>\n"
-                f"      <description>{_escape(h['excerpt'] or h['title'])}</description>\n"
+                f"      <title>{_escape(title)}</title>\n"
+                f"      <link>{_escape(link)}</link>\n"
+                f'      <guid isPermaLink="true">{_escape(link)}</guid>\n'
+                f"      <pubDate>{pub_rfc822}</pubDate>\n"
+                f"      <category>{_escape(cat)}</category>\n"
+                f"      <description>{_escape(desc)}</description>\n"
                 f"    </item>"
             )
+            for title, link, cat, desc in rss_entries
+        ]
         rss_xml = (
             '<?xml version="1.0" encoding="UTF-8"?>\n'
             '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
@@ -1214,6 +1273,7 @@ uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-r
             f'    <atom:link href="{site_base}/radar/feed.xml" rel="self" type="application/rss+xml"/>\n'
             "    <description>每日追踪真实雇主官网招聘板、人社局薪酬基准与核心职场动态。</description>\n"
             "    <language>zh-CN</language>\n"
+            f"    <lastBuildDate>{pub_rfc822}</lastBuildDate>\n"
             + "\n".join(rss_items)
             + "\n  </channel>\n</rss>\n"
         )
