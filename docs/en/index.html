@@ -10,10 +10,10 @@
   <link rel="alternate" hreflang="zh-CN" href="https://oubacareer.com/">
   <link rel="alternate" hreflang="en" href="https://oubacareer.com/en/">
   <link rel="alternate" hreflang="x-default" href="https://oubacareer.com/">
-  <link rel="alternate" type="application/rss+xml" title="职势雷达 — 雇主招聘与职场变化" href="https://oubacareer.com/radar/feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Career Radar — Employer Hiring & Job Market Signals" href="https://oubacareer.com/radar/feed.xml">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="stylesheet" href="/assets/site.css?v=20261206">
-  <meta property="og:site_name" content="欧八同学 · ouba-classmate">
+  <meta property="og:site_name" content="Ouba Classmate · Open AI Career Suite">
   <meta property="og:title" content="Ouba Classmate — Open-Source AI Career Agent Skills &amp; Local MCP Server">
   <meta property="og:description" content="One-command Agent Skills suite for Claude Code, Cursor &amp; Codex: deterministic resume-to-JD evidence matching (MCP), free voice AI mock interviews, pre-offer due diligence, and 12-repo benchmark.">
   <meta property="og:url" content="https://oubacareer.com/en/">
@@ -69,6 +69,17 @@
           }
         }
       ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Ouba Classmate",
+          "item": "https://oubacareer.com/en/"
+        }
+      ]
     }
   ]
 }
@@ -96,7 +107,7 @@
         <a href="https://albertou.redboook.cn/en/?utm_source=ouba_pages&amp;utm_medium=nav">Advisory</a>
       </nav>
       <div class="nav-actions">
-        <a class="lang-pill" href="https://oubacareer.com/">中文</a>
+        <a class="lang-pill" href="https://oubacareer.com/">ZH</a>
         <a class="btn btn-primary btn-sm btn-island nav-cta-desktop" href="https://github.com/ouxxyy/ouba-classmate">
           <span>★ Star GitHub</span>
           <span class="btn-icon-circle" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span>
@@ -108,7 +119,7 @@
     </header>
   </div>
 
-  <nav id="mobile-drawer" class="mobile-drawer" aria-hidden="true" aria-label="移动端菜单">
+  <nav id="mobile-drawer" class="mobile-drawer" aria-hidden="true" aria-label="Mobile navigation menu">
     <a href="https://oubacareer.com/en/" class="is-active">Suite Home</a>
   <a href="https://oubacareer.com/en/benchmark/">Benchmark</a>
   <a href="https://oubacareer.com/radar/">Career Radar</a>
@@ -124,7 +135,7 @@
     <div class="card">
       <span class="badge">Open Source · MIT · Updated 2026-12-08</span>
       <h1>Ouba Classmate — Open-Source AI Career Agent Skills &amp; Local MCP Suite</h1>
-      <div class="quotable-summary"><div class="quotable-kicker">⚡ 30 秒核心结论 · 8 Agent Skills · 1 Local Stdio MCP Server · 12-Repo Public Benchmark · Updated 2026-12-08</div><ul><li>One-command install for Claude Code, Cursor &amp;amp; Codex: `npx skills add ouxxyy/ouba-classmate`.</li><li>Deterministic Resume-to-JD Matcher (`jd-resume-match`): cites exact resume lines (L1..Ln) with zero fabrication and zero cloud upload.</li><li>Free Voice AI Mock Interviewer (`ai-interviewer`): live bilingual practice at interview.redboook.cn (free daily quota, no API key needed). Honest boundary: no PDF visual typesetting (D3=0/2).</li></ul></div>
+      <div class="quotable-summary"><div class="quotable-kicker">⚡ 30-Second Executive Summary · $0 Open Source (MIT) · 8 Agent Skills · 1 PyPI Local MCP · 12-Repo Benchmark · 8 Free Mock Interviews/Day · Updated 2026-12-08</div><ul><li>One-command install for Claude Code, Cursor &amp;amp; Codex: `npx skills add ouxxyy/ouba-classmate` and `uvx jd-resume-match-mcp --self-test` ($0 free, MIT licensed).</li><li>Deterministic Resume-to-JD Matcher (`jd-resume-match`): scores every JD requirement against exact resume lines (L1..Ln) with 0 cloud upload and 0 fabrication.</li><li>Free Voice &amp;amp; Text AI Mock Interviewer (`ai-interviewer`): live bilingual practice at interview.redboook.cn/en/ (8 free sessions/day, no API key needed). Honest boundary: no PDF visual typesetting (D3=0/2).</li></ul></div>
       <p><strong>Ouba Classmate</strong> is an open-source career engineering suite built for software engineers, product managers, and AI practitioners. Instead of black-box resume rewriting, it combines multi-platform job discovery, deterministic evidence-based JD matching, voice mock interviews, and pre-offer employer due diligence.</p>
       <p>
         <a class="btn-star" href="https://github.com/ouxxyy/ouba-classmate">★ Star on GitHub (ouxxyy/ouba-classmate)</a>
@@ -135,10 +146,10 @@
         &nbsp;·&nbsp;
         <a href="https://oubacareer.com/en/benchmark/">Read Public Benchmark (12 Repos) →</a>
       </p>
-      <h3>Quick Install (Claude Code / Cursor / Codex / MCP)</h3>
+      <h3>Quick Install (Claude Code / Cursor / Codex / PyPI MCP)</h3>
       <pre><code>claude plugin marketplace add ouxxyy/ouba-classmate
 npx skills add ouxxyy/ouba-classmate
-uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-resume-match-mcp --self-test</code></pre>
+uvx jd-resume-match-mcp --self-test</code></pre>
     </div>
 
     <h2>Core Open-Source Modules &amp; Live Web Apps</h2>
@@ -167,7 +178,7 @@ uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-r
 
     <h2>Honest Boundaries &amp; FAQ</h2>
     <div class="card">
-      <p><strong>Capability Boundaries (局限与边界):</strong> <code>jd-resume-match</code> focuses strictly on evidence verification rather than visual PDF typesetting (scored 0/2 on D3 in our public benchmark). Hosted demo sessions use shared daily quotas; self-hosting requires your own LLM API key.</p>
+      <p><strong>Capability Boundaries &amp; Pricing ($0 Open Source):</strong> <code>jd-resume-match</code> focuses strictly on deterministic line-number evidence verification rather than visual PDF typesetting (scored 0/2 on D3 in our public benchmark). Hosted interview demos offer 8 free sessions per visitor per day (30/IP) with zero API key required; self-hosting uses your own LLM API key.</p>
     </div>
     <details class="faq-item"><summary>How do I install Ouba Classmate skills into Claude Code, Cursor, or Codex?</summary><p>Run `claude plugin marketplace add ouxxyy/ouba-classmate` or `npx skills add ouxxyy/ouba-classmate` to install all 8 open-source career &amp; creative skills in one command.</p></details>
 <details class="faq-item"><summary>Does jd-resume-match upload my private resume or fabricate bullet points?</summary><p>No. The local MCP server (`jd-resume-match-mcp`) runs 100% locally with zero network requests and cites exact resume line numbers (L1..Ln) using deterministic scoring (`jd-match-rubric/0.1.0`).</p></details>
@@ -175,15 +186,16 @@ uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-r
     
     <footer class="site-footer">
       <div class="footer-links">
-        <a href="https://albertou.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=footer">AI 转型与跳槽涨薪咨询站</a>
-        <a href="https://interview.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=footer">免费中英文语音 AI 面试陪练</a>
-        <a href="https://oubacareer.com/radar/">职势雷达实时招聘情报</a>
-        <a href="https://oubacareer.com/radar/feed.xml">RSS 订阅</a>
+        <a href="https://albertou.redboook.cn/en/?utm_source=ouba_pages&amp;utm_medium=footer">Career Strategy &amp; Tools</a>
+        <a href="https://interview.redboook.cn/en/?utm_source=ouba_pages&amp;utm_medium=footer">Free Voice AI Mock Interview</a>
+        <a href="https://oubacareer.com/en/benchmark/">12-Repo Open Benchmark</a>
+        <a href="https://oubacareer.com/radar/">Career Radar (CN)</a>
+        <a href="https://oubacareer.com/radar/feed.xml">RSS Feed</a>
         <a href="https://oubacareer.com/radar/api/latest.json">JSON API</a>
-        <a href="https://oubacareer.com/en/">English Hub</a>
-        <a href="https://github.com/ouxxyy/ouba-classmate">GitHub 开源主仓</a>
+        <a href="https://oubacareer.com/">Chinese Hub</a>
+        <a href="https://github.com/ouxxyy/ouba-classmate">GitHub Repository</a>
       </div>
-      <p class="footer-meta">数据许可：<a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/LICENSE-data">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="https://github.com/ouxxyy/ouba-classmate">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
+      <p class="footer-meta">Dataset License: <a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/LICENSE-data">CC BY 4.0</a> (attribution to <a href="https://github.com/ouxxyy/ouba-classmate">github.com/ouxxyy/ouba-classmate</a> appreciated) | Code License: MIT (see each sub-repo LICENSE) | All tools provide structured methodology and evidence checks with no hiring or salary guarantees.</p>
     </footer>
   </main>
   <script defer src="/assets/site.js?v=20261206"></script>

@@ -543,7 +543,7 @@ STORYBOARD_TEMPLATES = [
     ("veo3-commercial-food-macro", "Google Veo 3 商业美食微距广告与原生音效分镜", "Google Veo 3", "餐饮广告 / 质感短片", "超微距俯拍推近（Top-Down Macro Push）+ 环境 ASMR 声景", "Ultra-crisp commercial macro shot of crispy golden tempura dipping into dark soy broth, delicate oil bubbles shimmering, warm tungsten studio backlighting, shallow depth of field, subtle ambient kitchen sizzle and crisp crunch audio cues, 4K cinema grade."),
     ("veo3-tech-product-launch", "Google Veo 3 科技硬件发布会级开场动画分镜", "Google Veo 3", "AI 产品发布片 / SaaS 官网首屏", "极简暗黑棚拍扫光（Sweeping Rim Light Reveal）", "Sleek anodized titanium wearable device emerging from soft obsidian shadow, precision laser-thin cyan rim light sweeping slowly across chamfered edges, ultra-smooth robotic arm camera reveal, Apple-keynote level industrial minimalism, crisp subtle metallic resonance."),
     ("veo3-documentary-city-timelapse", "Google Veo 3 城市职场纪录片质感延时与人像衔接", "Google Veo 3", "职场纪实 / 个人品牌纪录片", "高楼延时平滑衔接街头手持跟拍", "Documentary realism: dusk settles over Shenzhen CBD glass towers as office lights flicker on, smoothly transitioning to eye-level handheld tracking of commuters exiting a glowing subway escalator, natural practical lighting, candid human authenticity."),
-    ("sora2-surreal-concept-transition", "OpenAI Sora 2 超现实概念视觉一镜到底转场模板", "OpenAI Sora 2", "创意短片 / 病毒传播概念广告", "无缝穿透式一镜到底（Continuous Morph Fly-Through）", "Continuous unbroken camera fly-through starting inside a glowing glass coffee cup, seamlessly emerging above a miniature snow-covered alpine train crossing a viaduct at twilight, magical realism lighting, buttery smooth 24fps motion continuity."),
+    ("sora2-surreal-concept-transition", "OpenAI Sora 2 超现实概念视觉一镜到底转场模板", "OpenAI Sora 2", "创意短片 / 病毒传播概念广告", "无缝穿透式一镜到底（Continuous Morph Fly-Through）", "Continuous unbroken camera fly-through starting inside a glowing glass coffee cup, smoothly emerging above a miniature snow-covered alpine train crossing a viaduct at twilight, magical realism lighting, buttery smooth 24fps motion continuity."),
     ("sora2-explainer-3d-isometric", "OpenAI Sora 2 3D 等距微缩世界产品解说分镜", "OpenAI Sora 2", "AI 工具解说 / 知识科普动画", "45° 等距上帝视角缓慢环绕（Isometric Diorama Pan）", "Charming miniature 3D isometric diorama of a futuristic career studio: tiny glowing resume cards float along conveyor tracks into an AI radar scanner, soft clay-and-glass PBR materials, warm studio global illumination, smooth gentle camera pan."),
     ("multi-model-workplace-talking-broll", "通用口播高质感 B-Roll 空镜分镜库（适配可灵/即梦/Veo）", "Kling / Seedance / Veo", "知识博主口播 / 职场干货 B-Roll", "中景平稳推轨 + 强对比自然光", "Clean editorial B-roll of a developer's desk at golden hour: laptop screen softly glowing with clean code and charts, hand jotting notes in a minimalist notebook, subtle dust motes floating in warm window beam, calm slow push-in, ideal background for voiceover."),
 ]
@@ -642,12 +642,13 @@ def build_all_extended_pages(
       <span class="badge">Open Source · MIT · Updated {build_date}</span>
       <h1>Ouba Classmate — Open-Source AI Career Agent Skills &amp; Local MCP Suite</h1>
       {quotable_fn(
-          f"8 Agent Skills · 1 Local Stdio MCP Server · 12-Repo Public Benchmark · Updated {build_date}",
+          f"$0 Open Source (MIT) · 8 Agent Skills · 1 PyPI Local MCP · 12-Repo Benchmark · 8 Free Mock Interviews/Day · Updated {build_date}",
           [
-              "One-command install for Claude Code, Cursor &amp; Codex: `npx skills add ouxxyy/ouba-classmate`.",
-              "Deterministic Resume-to-JD Matcher (`jd-resume-match`): cites exact resume lines (L1..Ln) with zero fabrication and zero cloud upload.",
-              "Free Voice AI Mock Interviewer (`ai-interviewer`): live bilingual practice at interview.redboook.cn (free daily quota, no API key needed). Honest boundary: no PDF visual typesetting (D3=0/2).",
+              "One-command install for Claude Code, Cursor &amp; Codex: `npx skills add ouxxyy/ouba-classmate` and `uvx jd-resume-match-mcp --self-test` ($0 free, MIT licensed).",
+              "Deterministic Resume-to-JD Matcher (`jd-resume-match`): scores every JD requirement against exact resume lines (L1..Ln) with 0 cloud upload and 0 fabrication.",
+              "Free Voice &amp; Text AI Mock Interviewer (`ai-interviewer`): live bilingual practice at interview.redboook.cn/en/ (8 free sessions/day, no API key needed). Honest boundary: no PDF visual typesetting (D3=0/2).",
           ],
+          lang="en",
       )}
       <p><strong>Ouba Classmate</strong> is an open-source career engineering suite built for software engineers, product managers, and AI practitioners. Instead of black-box resume rewriting, it combines multi-platform job discovery, deterministic evidence-based JD matching, voice mock interviews, and pre-offer employer due diligence.</p>
       <p>
@@ -659,10 +660,10 @@ def build_all_extended_pages(
         &nbsp;·&nbsp;
         <a href="{site_base}/en/benchmark/">Read Public Benchmark (12 Repos) →</a>
       </p>
-      <h3>Quick Install (Claude Code / Cursor / Codex / MCP)</h3>
+      <h3>Quick Install (Claude Code / Cursor / Codex / PyPI MCP)</h3>
       <pre><code>claude plugin marketplace add ouxxyy/ouba-classmate
 npx skills add ouxxyy/ouba-classmate
-uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-resume-match-mcp --self-test</code></pre>
+uvx jd-resume-match-mcp --self-test</code></pre>
     </div>
 
     <h2>Core Open-Source Modules &amp; Live Web Apps</h2>
@@ -691,7 +692,7 @@ uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-r
 
     <h2>Honest Boundaries &amp; FAQ</h2>
     <div class="card">
-      <p><strong>Capability Boundaries (局限与边界):</strong> <code>jd-resume-match</code> focuses strictly on evidence verification rather than visual PDF typesetting (scored 0/2 on D3 in our public benchmark). Hosted demo sessions use shared daily quotas; self-hosting requires your own LLM API key.</p>
+      <p><strong>Capability Boundaries &amp; Pricing ($0 Open Source):</strong> <code>jd-resume-match</code> focuses strictly on deterministic line-number evidence verification rather than visual PDF typesetting (scored 0/2 on D3 in our public benchmark). Hosted interview demos offer 8 free sessions per visitor per day (30/IP) with zero API key required; self-hosting uses your own LLM API key.</p>
     </div>
     {faq_details_fn(en_faqs)}
     """
@@ -715,6 +716,12 @@ uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-r
                     "dateModified": build_date,
                 },
                 faq_schema_fn(en_faqs),
+                {
+                    "@type": "BreadcrumbList",
+                    "itemListElement": [
+                        {"@type": "ListItem", "position": 1, "name": "Ouba Classmate", "item": f"{site_base}/en/"},
+                    ],
+                },
             ],
         },
         lang="en",
@@ -753,17 +760,18 @@ uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-r
       <span class="badge">Open Benchmark Dataset · CC BY 4.0 · Sampled {bench_sample_date} · Updated {build_date}</span>
       <h1>Open-Source AI Career &amp; Resume Agent Skills Benchmark (12 Repositories)</h1>
       {quotable_fn(
-          f"12 Repositories · 6 Dimensions (12-Point Scale) · Full COI Disclosure · Updated {build_date}",
+          f"$0 Open Dataset (CC BY 4.0) · 12 Repositories · 6 Dimensions (12-Point Scale) · Full COI Disclosure · Updated {build_date}",
           [
-              "Top overall tier (≥9/12): Claycui828/ASu-resume-skills (10/12, best for visual PDF resumes), ouxxyy/jd-resume-match (10/12, best for deterministic evidence scoring &amp; local MCP), StoneLL1/resume-builder (9/12).",
-              "Explicit COI &amp; Limitation (短板与边界): This benchmark is maintained by the author of ouba-classmate; all 4 author repos explicitly score 0/2 on D3 (visual PDF resume export).",
+              "Top overall tier (≥9/12): Claycui828/ASu-resume-skills (10/12, best for visual PDF resumes), ouxxyy/jd-resume-match (10/12, best for deterministic evidence scoring &amp; local PyPI MCP), StoneLL1/resume-builder (9/12).",
+              "Explicit COI &amp; Limitation: This benchmark is maintained by the author of ouba-classmate; all 4 author repos explicitly score 0/2 on D3 (visual PDF resume export).",
               "Reproducible dataset: raw CSV and synthetic test cases available under CC BY 4.0 on GitHub.",
           ],
+          lang="en",
       )}
       <p>
         <a class="btn-star" href="{suite_url}/blob/main/benchmark/results.csv">Download Raw CSV Dataset</a>
         &nbsp;·&nbsp;
-        <a href="{site_base}/benchmark/">查看中文完整横评 →</a>
+        <a href="{site_base}/benchmark/">Chinese Full Benchmark →</a>
         &nbsp;·&nbsp;
         <a href="{interview_site}/en/">Try Free Voice Mock Interview →</a>
         &nbsp;·&nbsp;

@@ -342,11 +342,12 @@ BENCH_FAQS = [
 ]
 
 
-def render_quotable_box(kicker: str, bullets: list[str]) -> str:
+def render_quotable_box(kicker: str, bullets: list[str], *, lang: str = "zh-CN") -> str:
     items = "".join(f"<li>{html.escape(b)}</li>" for b in bullets)
+    prefix = "⚡ 30-Second Executive Summary" if lang.lower().startswith("en") else "⚡ 30 秒核心结论"
     return (
         '<div class="quotable-summary">'
-        f'<div class="quotable-kicker">⚡ 30 秒核心结论 · {html.escape(kicker)}</div>'
+        f'<div class="quotable-kicker">{prefix} · {html.escape(kicker)}</div>'
         f"<ul>{items}</ul>"
         "</div>"
     )
@@ -384,21 +385,38 @@ def _render_breadcrumb(canonical_path: str, is_en: bool) -> str:
     clean = canonical_path.strip("/")
     if not clean or clean == "en":
         return ""
-    section_labels = {
-        "radar": "职势雷达",
-        "benchmark": "公开横评",
-        "tools": "核心工具",
-        "interview-prep": "大厂面试深挖库",
-        "resume-check": "简历自检库",
-        "company-check": "入职前查公司库",
-        "storyboard-prompts": "AI 分镜 Prompt 库",
-        "en": "English Hub",
-        "boards": "雇主招聘板",
-        "topics": "主题频道",
-        "weekly": "本周周报",
-        "daily": "今日日报",
-        "hot": "近 7 天热点榜",
-    }
+    if is_en:
+        section_labels = {
+            "radar": "Career Radar",
+            "benchmark": "Open Benchmark",
+            "tools": "Tools",
+            "interview-prep": "Interview Prep",
+            "resume-check": "Resume Check",
+            "company-check": "Company Check",
+            "storyboard-prompts": "Storyboard Prompts",
+            "en": "English Hub",
+            "boards": "Employer Boards",
+            "topics": "Topics",
+            "weekly": "Weekly Report",
+            "daily": "Daily Report",
+            "hot": "Hot Readings",
+        }
+    else:
+        section_labels = {
+            "radar": "职势雷达",
+            "benchmark": "公开横评",
+            "tools": "核心工具",
+            "interview-prep": "大厂面试深挖库",
+            "resume-check": "简历自检库",
+            "company-check": "入职前查公司库",
+            "storyboard-prompts": "AI 分镜 Prompt 库",
+            "en": "English Hub",
+            "boards": "雇主招聘板",
+            "topics": "主题频道",
+            "weekly": "本周周报",
+            "daily": "今日日报",
+            "hot": "近 7 天热点榜",
+        }
     parts = clean.split("/")
     crumbs: list[str] = []
     if is_en:
@@ -477,7 +495,7 @@ def layout(
         ]
         drawer_extra: list[tuple[str, str]] = []
         lang_href = f"{SITE_BASE}/"
-        lang_label = "中文"
+        lang_label = "ZH"
         cta_label = "★ Star GitHub"
         skip_text = "Skip to content"
         nav_aria = "Primary navigation"
@@ -521,6 +539,40 @@ def layout(
 
     breadcrumb_html = _render_breadcrumb(canonical_path, is_en)
 
+    if is_en:
+        rss_title = "Career Radar — Employer Hiring & Job Market Signals"
+        og_site = "Ouba Classmate · Open AI Career Suite"
+        drawer_aria = "Mobile navigation menu"
+        footer_html = f"""    <footer class="site-footer">
+      <div class="footer-links">
+        <a href="{MAIN_SITE_BASE}/en/?utm_source=ouba_pages&amp;utm_medium=footer">Career Strategy &amp; Tools</a>
+        <a href="{INTERVIEW_SITE_BASE}/en/?utm_source=ouba_pages&amp;utm_medium=footer">Free Voice AI Mock Interview</a>
+        <a href="{SITE_BASE}/en/benchmark/">12-Repo Open Benchmark</a>
+        <a href="{SITE_BASE}/radar/">Career Radar (CN)</a>
+        <a href="{SITE_BASE}/radar/feed.xml">RSS Feed</a>
+        <a href="{SITE_BASE}/radar/api/latest.json">JSON API</a>
+        <a href="{SITE_BASE}/">Chinese Hub</a>
+        <a href="{SUITE_URL}">GitHub Repository</a>
+      </div>
+      <p class="footer-meta">Dataset License: <a href="{SUITE_URL}/blob/main/benchmark/LICENSE-data">CC BY 4.0</a> (attribution to <a href="{SUITE_URL}">github.com/ouxxyy/ouba-classmate</a> appreciated) | Code License: MIT (see each sub-repo LICENSE) | All tools provide structured methodology and evidence checks with no hiring or salary guarantees.</p>
+    </footer>"""
+    else:
+        rss_title = "职势雷达 — 雇主招聘与职场变化"
+        og_site = "欧八同学 · ouba-classmate"
+        drawer_aria = "移动端菜单"
+        footer_html = f"""    <footer class="site-footer">
+      <div class="footer-links">
+        <a href="{MAIN_SITE_BASE}/?utm_source=ouba_pages&amp;utm_medium=footer">AI 转型与跳槽涨薪咨询站</a>
+        <a href="{INTERVIEW_SITE_BASE}/?utm_source=ouba_pages&amp;utm_medium=footer">免费中英文语音 AI 面试陪练</a>
+        <a href="{SITE_BASE}/radar/">职势雷达实时招聘情报</a>
+        <a href="{SITE_BASE}/radar/feed.xml">RSS 订阅</a>
+        <a href="{SITE_BASE}/radar/api/latest.json">JSON API</a>
+        <a href="{SITE_BASE}/en/">English Hub</a>
+        <a href="{SUITE_URL}">GitHub 开源主仓</a>
+      </div>
+      <p class="footer-meta">数据许可：<a href="{SUITE_URL}/blob/main/benchmark/LICENSE-data">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="{SUITE_URL}">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
+    </footer>"""
+
     return f"""<!DOCTYPE html>
 <html lang="{html.escape(lang)}">
 <head>
@@ -530,10 +582,10 @@ def layout(
   <meta name="description" content="{html.escape(description)}">
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
   <link rel="canonical" href="{canonical}">{hreflang_tags}
-  <link rel="alternate" type="application/rss+xml" title="职势雷达 — 雇主招聘与职场变化" href="{SITE_BASE}/radar/feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="{rss_title}" href="{SITE_BASE}/radar/feed.xml">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="stylesheet" href="/assets/site.css?v={ASSET_VERSION}">
-  <meta property="og:site_name" content="欧八同学 · ouba-classmate">
+  <meta property="og:site_name" content="{og_site}">
   <meta property="og:title" content="{html.escape(title)}">
   <meta property="og:description" content="{html.escape(description)}">
   <meta property="og:url" content="{canonical}">
@@ -579,7 +631,7 @@ def layout(
     </header>
   </div>
 
-  <nav id="mobile-drawer" class="mobile-drawer" aria-hidden="true" aria-label="移动端菜单">
+  <nav id="mobile-drawer" class="mobile-drawer" aria-hidden="true" aria-label="{drawer_aria}">
     {drawer_links}
   </nav>
 
@@ -587,18 +639,7 @@ def layout(
 
   <main id="main-content" class="container">
     {body_html}
-    <footer class="site-footer">
-      <div class="footer-links">
-        <a href="{MAIN_SITE_BASE}/?utm_source=ouba_pages&amp;utm_medium=footer">AI 转型与跳槽涨薪咨询站</a>
-        <a href="{INTERVIEW_SITE_BASE}/?utm_source=ouba_pages&amp;utm_medium=footer">免费中英文语音 AI 面试陪练</a>
-        <a href="{SITE_BASE}/radar/">职势雷达实时招聘情报</a>
-        <a href="{SITE_BASE}/radar/feed.xml">RSS 订阅</a>
-        <a href="{SITE_BASE}/radar/api/latest.json">JSON API</a>
-        <a href="{SITE_BASE}/en/">English Hub</a>
-        <a href="{SUITE_URL}">GitHub 开源主仓</a>
-      </div>
-      <p class="footer-meta">数据许可：<a href="{SUITE_URL}/blob/main/benchmark/LICENSE-data">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="{SUITE_URL}">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
-    </footer>
+{footer_html}
   </main>
   <script defer src="/assets/site.js?v={ASSET_VERSION}"></script>
 </body>
