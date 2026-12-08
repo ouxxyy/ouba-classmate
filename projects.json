@@ -1,7 +1,155 @@
 {
-  "generated_at": "2026-12-07T03:43:51+00:00",
+  "generated_at": "2026-12-08T02:06:08+00:00",
   "owner": "ouxxyy",
   "projects": [
+    {
+      "name": "travel-art-album-skill",
+      "url": "https://github.com/ouxxyy/travel-art-album-skill",
+      "description": "旅行照片艺术画册 Skill：确认风格小样后制作单文件离线 HTML 翻页相册",
+      "category": "skill",
+      "language": "JavaScript",
+      "stars": 3,
+      "updated_at": "2026-12-08T01:59:18Z",
+      "description_en": "Travel photo art album and offline HTML flipbook",
+      "keywords": [
+        "旅行照片画册",
+        "离线翻页相册",
+        "照片艺术化",
+        "travel photo album",
+        "offline flipbook",
+        "旅行照片艺术画册",
+        "离线 HTML 翻页相册",
+        "照片转水彩画册",
+        "旅行画册 PDF",
+        "offline HTML flipbook"
+      ],
+      "use_cases": [
+        "把旅行照片制作成艺术画册",
+        "离线翻阅相册并用浏览器打印 PDF",
+        "怎样把旅行照片做成能离线翻页、打印 PDF 的艺术画册？"
+      ]
+    },
+    {
+      "name": "sherlock-company",
+      "url": "https://github.com/ouxxyy/sherlock-company",
+      "description": "公司调查大师：入职前公司证据调查，区分已证实、线索、冲突与未知，输出核实清单与离线 HTML 档案",
+      "category": "career",
+      "language": "HTML",
+      "stars": 1,
+      "updated_at": "2026-12-08T01:59:16Z",
+      "description_en": "Pre-offer employer research and company due diligence",
+      "keywords": [
+        "公司调查大师",
+        "入职前查公司",
+        "Offer 公司调查",
+        "公司证据调查",
+        "employer research",
+        "company research",
+        "Offer 背景调查",
+        "公司员工评价核实",
+        "求职公司调查",
+        "pre-offer due diligence"
+      ],
+      "use_cases": [
+        "接受 Offer 前核查公司信息",
+        "整理冲突证据与待核验问题",
+        "接 Offer 前，怎么查公司并分清事实和员工评价？"
+      ],
+      "order": 3
+    },
+    {
+      "name": "job-search",
+      "url": "https://github.com/ouxxyy/job-search",
+      "description": "AI岗位搜索大师：按确认条件整理带来源的 HTML、Excel 与 JSON 岗位清单",
+      "category": "career",
+      "language": "Python",
+      "stars": 4,
+      "updated_at": "2026-12-08T01:59:15Z",
+      "description_en": "Chinese job search agent and source-backed job hunting shortlist",
+      "keywords": [
+        "AI岗位搜索大师",
+        "求职岗位筛选",
+        "招聘信息整理",
+        "岗位清单",
+        "job search agent",
+        "job shortlist",
+        "中文求职工具",
+        "AI 找工作",
+        "招聘信息筛选",
+        "BOSS 直聘岗位筛选",
+        "job hunting"
+      ],
+      "use_cases": [
+        "按岗位城市薪资筛选招聘信息",
+        "保存带来源证据的岗位清单",
+        "怎样按城市、薪资和发布日期筛选招聘岗位？"
+      ],
+      "order": 0
+    },
+    {
+      "name": "storyboard-scavenger",
+      "url": "https://github.com/ouxxyy/storyboard-scavenger",
+      "description": "AI 视频分镜与提示词生成 Skill：提供可灵 Kling／即梦 Seedance 工作流与七要素分镜",
+      "category": "skill",
+      "language": "HTML",
+      "stars": 7,
+      "updated_at": "2026-12-08T01:59:14Z",
+      "description_en": "AI video storyboard and prompts for Kling, Seedance, Veo and Sora",
+      "keywords": [
+        "AI 视频分镜",
+        "可灵提示词",
+        "即梦分镜",
+        "AI video storyboard",
+        "Kling",
+        "Seedance",
+        "可灵 Kling 提示词",
+        "即梦 Seedance 分镜",
+        "Veo 视频提示词",
+        "Sora 分镜",
+        "AI storyboard prompts"
+      ],
+      "use_cases": [
+        "把创意拆成逐镜头提示词",
+        "规划多个镜头的环境与运镜",
+        "怎样把一个视频创意拆成可灵、即梦或 Veo 可用的分镜提示词？"
+      ]
+    },
+    {
+      "name": "codex-gif-video",
+      "url": "https://github.com/ouxxyy/codex-gif-video",
+      "description": "调用 GPT Image 2.6 原生 GIF 能力，按 69 种内置风格生成长 GIF 或静音 MP4（适合 X 短视频、口播动画、绘本及搭配 Hypit 等剪辑 Skill）",
+      "category": "skill",
+      "language": "Python",
+      "stars": 0,
+      "updated_at": "2026-12-08T01:59:13Z",
+      "description_en": "Animated GIF generator and silent MP4 video assets for agents",
+      "keywords": [
+        "GPT Image 2.6",
+        "原生 GIF",
+        "GIF 视频素材",
+        "长 GIF",
+        "静音 MP4",
+        "口播动画素材",
+        "儿童绘本",
+        "X 短视频",
+        "69 种风格",
+        "Hypit 素材",
+        "人物一致性",
+        "animated GIF",
+        "Codex Skill",
+        "AI 动图生成",
+        "长 GIF 生成",
+        "静音 MP4 素材",
+        "口播 B-roll 动画",
+        "animated GIF generator",
+        "silent video assets"
+      ],
+      "use_cases": [
+        "调用 GPT Image 2.6 生成 X 爆款长 GIF 短视频、口播 B-roll 与儿童绘本动图",
+        "为 Hypit、Remotion、Lemo-Opuscar 等热门 AI 剪辑 Skill 提供无字幕原生动画素材",
+        "如何为口播、绘本或 X 内容生成长 GIF 和无声动画素材？"
+      ]
+    },
     {
       "name": "ai-interviewer",
       "url": "https://github.com/ouxxyy/ai-interviewer",
@@ -33,63 +181,6 @@
       "order": 2
     },
     {
-      "name": "job-search",
-      "url": "https://github.com/ouxxyy/job-search",
-      "description": "AI岗位搜索大师：按确认条件整理带来源的 HTML、Excel 与 JSON 岗位清单",
-      "category": "career",
-      "language": "Python",
-      "stars": 4,
-      "updated_at": "2026-12-06T12:07:50Z",
-      "description_en": "Chinese job search agent and source-backed job hunting shortlist",
-      "keywords": [
-        "AI岗位搜索大师",
-        "求职岗位筛选",
-        "招聘信息整理",
-        "岗位清单",
-        "job search agent",
-        "job shortlist",
-        "中文求职工具",
-        "AI 找工作",
-        "招聘信息筛选",
-        "BOSS 直聘岗位筛选",
-        "job hunting"
-      ],
-      "use_cases": [
-        "按岗位城市薪资筛选招聘信息",
-        "保存带来源证据的岗位清单",
-        "怎样按城市、薪资和发布日期筛选招聘岗位？"
-      ],
-      "order": 0
-    },
-    {
-      "name": "storyboard-scavenger",
-      "url": "https://github.com/ouxxyy/storyboard-scavenger",
-      "description": "AI 视频分镜与提示词生成 Skill：提供可灵 Kling／即梦 Seedance 工作流与七要素分镜",
-      "category": "skill",
-      "language": "HTML",
-      "stars": 7,
-      "updated_at": "2026-12-06T10:22:39Z",
-      "description_en": "AI video storyboard and prompts for Kling, Seedance, Veo and Sora",
-      "keywords": [
-        "AI 视频分镜",
-        "可灵提示词",
-        "即梦分镜",
-        "AI video storyboard",
-        "Kling",
-        "Seedance",
-        "可灵 Kling 提示词",
-        "即梦 Seedance 分镜",
-        "Veo 视频提示词",
-        "Sora 分镜",
-        "AI storyboard prompts"
-      ],
-      "use_cases": [
-        "把创意拆成逐镜头提示词",
-        "规划多个镜头的环境与运镜",
-        "怎样把一个视频创意拆成可灵、即梦或 Veo 可用的分镜提示词？"
-      ]
-    },
-    {
       "name": "mbai",
       "url": "https://github.com/ouxxyy/mbai",
       "description": "AI转型大师：工作任务 AI 不可替代指数，任务分析、贡献证据与替代风险自评，非裁员预测",
@@ -116,34 +207,6 @@
         "怎么判断自己的哪些工作适合用 AI，哪些贡献仍要自己负责？"
       ],
       "order": 4
-    },
-    {
-      "name": "sherlock-company",
-      "url": "https://github.com/ouxxyy/sherlock-company",
-      "description": "公司调查大师：入职前公司证据调查，区分已证实、线索、冲突与未知，输出核实清单与离线 HTML 档案",
-      "category": "career",
-      "language": "HTML",
-      "stars": 1,
-      "updated_at": "2026-12-02T16:30:01Z",
-      "description_en": "Pre-offer employer research and company due diligence",
-      "keywords": [
-        "公司调查大师",
-        "入职前查公司",
-        "Offer 公司调查",
-        "公司证据调查",
-        "employer research",
-        "company research",
-        "Offer 背景调查",
-        "公司员工评价核实",
-        "求职公司调查",
-        "pre-offer due diligence"
-      ],
-      "use_cases": [
-        "接受 Offer 前核查公司信息",
-        "整理冲突证据与待核验问题",
-        "接 Offer 前，怎么查公司并分清事实和员工评价？"
-      ],
-      "order": 3
     },
     {
       "name": "jd-resume-match",
@@ -173,69 +236,6 @@
         "怎么用 Claude 或 Codex 对照 JD 优化简历，又不编造经历？"
       ],
       "order": 1
-    },
-    {
-      "name": "travel-art-album-skill",
-      "url": "https://github.com/ouxxyy/travel-art-album-skill",
-      "description": "旅行照片艺术画册 Skill：确认风格小样后制作单文件离线 HTML 翻页相册",
-      "category": "skill",
-      "language": "JavaScript",
-      "stars": 3,
-      "updated_at": "2026-11-21T11:39:07Z",
-      "description_en": "Travel photo art album and offline HTML flipbook",
-      "keywords": [
-        "旅行照片画册",
-        "离线翻页相册",
-        "照片艺术化",
-        "travel photo album",
-        "offline flipbook",
-        "旅行照片艺术画册",
-        "离线 HTML 翻页相册",
-        "照片转水彩画册",
-        "旅行画册 PDF",
-        "offline HTML flipbook"
-      ],
-      "use_cases": [
-        "把旅行照片制作成艺术画册",
-        "离线翻阅相册并用浏览器打印 PDF",
-        "怎样把旅行照片做成能离线翻页、打印 PDF 的艺术画册？"
-      ]
-    },
-    {
-      "name": "codex-gif-video",
-      "url": "https://github.com/ouxxyy/codex-gif-video",
-      "description": "调用 GPT Image 2.6 原生 GIF 能力，按 69 种内置风格生成长 GIF 或静音 MP4（适合 X 短视频、口播动画、绘本及搭配 Hypit 等剪辑 Skill）",
-      "category": "skill",
-      "language": "Python",
-      "stars": 0,
-      "updated_at": "2026-11-17T03:27:50Z",
-      "description_en": "Animated GIF generator and silent MP4 video assets for agents",
-      "keywords": [
-        "GPT Image 2.6",
-        "原生 GIF",
-        "GIF 视频素材",
-        "长 GIF",
-        "静音 MP4",
-        "口播动画素材",
-        "儿童绘本",
-        "X 短视频",
-        "69 种风格",
-        "Hypit 素材",
-        "人物一致性",
-        "animated GIF",
-        "Codex Skill",
-        "AI 动图生成",
-        "长 GIF 生成",
-        "静音 MP4 素材",
-        "口播 B-roll 动画",
-        "animated GIF generator",
-        "silent video assets"
-      ],
-      "use_cases": [
-        "调用 GPT Image 2.6 生成 X 爆款长 GIF 短视频、口播 B-roll 与儿童绘本动图",
-        "为 Hypit、Remotion、Lemo-Opuscar 等热门 AI 剪辑 Skill 提供无字幕原生动画素材",
-        "如何为口播、绘本或 X 内容生成长 GIF 和无声动画素材？"
-      ]
     },
     {
       "name": "mystery-skill",
