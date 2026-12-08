@@ -1,11 +1,11 @@
 {
-  "exported_at_utc": "2026-12-08T15:07:55Z",
-  "source_fingerprint": "46d28ab4f7dc4185a753",
+  "exported_at_utc": "2026-12-08T15:38:10Z",
+  "source_fingerprint": "474197c32a7b0379d91e",
   "latest_run": {
-    "run_id": "daily-2026-12-08-2300",
+    "run_id": "daily-2026-12-08-2300-retry",
     "trigger_kind": "scheduled",
-    "finished_at": "2026-12-08T15:04:59.439Z",
-    "status": "partial"
+    "finished_at": "2026-12-08T15:37:52.546Z",
+    "status": "failed"
   },
   "date": "2026-12-08",
   "weekly_range": "2026-12-07 ~ 2026-12-08",
@@ -19,49 +19,77 @@
     "public_board_count": 14,
     "topic_count": 14,
     "total_observed_jobs": 1032,
-    "market_total_jobs": 1101,
-    "distinct_employers": 511,
-    "jobs_with_salary": 811,
-    "covered_cities": 77,
-    "overall_median_monthly_cny": 7500,
+    "market_total_jobs": 1032,
+    "distinct_employers": 492,
+    "jobs_with_salary": 818,
+    "covered_cities": 81,
+    "overall_median_monthly_cny": 8000,
     "national_policies_count": 20,
     "receipts_count": 115
   },
   "market_summary": {
     "as_of_day": "2026-12-08",
-    "total_jobs": 1101,
-    "jobs_with_salary": 811,
-    "distinct_employers": 511,
-    "covered_cities": 77,
-    "overall_median_monthly_cny": 7500,
+    "total_jobs": 1032,
+    "jobs_with_salary": 818,
+    "distinct_employers": 492,
+    "covered_cities": 81,
+    "overall_median_monthly_cny": 8000,
     "salary_bands": [
       {
         "label": "8k 以下/月",
-        "count": 416
+        "count": 393
       },
       {
         "label": "8k–15k/月",
-        "count": 272
+        "count": 295
       },
       {
         "label": "15k–25k/月",
-        "count": 73
+        "count": 79
       },
       {
         "label": "25k–40k/月",
-        "count": 23
+        "count": 29
       },
       {
         "label": "40k 以上/月",
-        "count": 18
+        "count": 17
       }
     ],
     "city_stats": [
       {
+        "city": "广东",
+        "jobs": 78,
+        "with_salary": 78,
+        "median_monthly_cny": 9000,
+        "p25_monthly_cny": 5500,
+        "p75_monthly_cny": 12500,
+        "sample_roles": [
+          "经纪管培生（广州总部）、AI产品经理（广州总部）、AI算法工程师（广州总部）",
+          "医生",
+          "美术专科",
+          "游戏客户端开发工程师"
+        ]
+      },
+      {
+        "city": "上海",
+        "jobs": 122,
+        "with_salary": 71,
+        "median_monthly_cny": 12500,
+        "p25_monthly_cny": 7750,
+        "p75_monthly_cny": 16500,
+        "sample_roles": [
+          "腾讯云大数据-DATA+AI 产品经理-引擎&存储方向",
+          "薪资：15-20k/产品经理（toc文娱类）",
+          "后端开发工程师",
+          "运输经理/主管"
+        ]
+      },
+      {
         "city": "北京",
-        "jobs": 173,
-        "with_salary": 76,
-        "median_monthly_cny": 10000,
+        "jobs": 152,
+        "with_salary": 55,
+        "median_monthly_cny": 12500,
         "p25_monthly_cny": 8000,
         "p75_monthly_cny": 17500,
         "sample_roles": [
@@ -69,48 +97,6 @@
           "测试工程师",
           "运维工程师",
           "产品经理"
-        ]
-      },
-      {
-        "city": "广东",
-        "jobs": 76,
-        "with_salary": 76,
-        "median_monthly_cny": 9000,
-        "p25_monthly_cny": 5500,
-        "p75_monthly_cny": 12500,
-        "sample_roles": [
-          "具身操作算法工程师",
-          "机械工程师",
-          "无人机维修",
-          "电子/电器工程师"
-        ]
-      },
-      {
-        "city": "上海",
-        "jobs": 162,
-        "with_salary": 60,
-        "median_monthly_cny": 14000,
-        "p25_monthly_cny": 9000,
-        "p75_monthly_cny": 20500,
-        "sample_roles": [
-          "3D Character Artist - Unpublished R&D Product",
-          "Brand Manager - VALORANT Mobile",
-          "Cloud Infrastructure and Security Engineer (Contract)",
-          "Content Producer (Contract)"
-        ]
-      },
-      {
-        "city": "江苏",
-        "jobs": 43,
-        "with_salary": 42,
-        "median_monthly_cny": 6250,
-        "p25_monthly_cny": 5500,
-        "p75_monthly_cny": 7000,
-        "sample_roles": [
-          "生产数字化工程师（仪征）",
-          "BIM机电工程师",
-          "压力容器设计工程师",
-          "管培生/工业工程师"
         ]
       },
       {
@@ -128,10 +114,24 @@
         ]
       },
       {
+        "city": "江苏",
+        "jobs": 42,
+        "with_salary": 42,
+        "median_monthly_cny": 6000,
+        "p25_monthly_cny": 5000,
+        "p75_monthly_cny": 7000,
+        "sample_roles": [
+          "景区NPC演职人员",
+          "BIM机电工程师",
+          "压力容器设计工程师",
+          "管培生/工业工程师"
+        ]
+      },
+      {
         "city": "四川",
-        "jobs": 39,
-        "with_salary": 39,
-        "median_monthly_cny": 10500,
+        "jobs": 37,
+        "with_salary": 37,
+        "median_monthly_cny": 10000,
         "p25_monthly_cny": 6500,
         "p75_monthly_cny": 12500,
         "sample_roles": [
@@ -170,9 +170,23 @@
         ]
       },
       {
-        "city": "重庆",
+        "city": "福建",
         "jobs": 33,
         "with_salary": 33,
+        "median_monthly_cny": 7000,
+        "p25_monthly_cny": 5000,
+        "p75_monthly_cny": 9000,
+        "sample_roles": [
+          "光器件研发工程师",
+          "运行/维修/技术/职能岗",
+          "日语老师",
+          "生产部经理"
+        ]
+      },
+      {
+        "city": "重庆",
+        "jobs": 32,
+        "with_salary": 32,
         "median_monthly_cny": 8000,
         "p25_monthly_cny": 6500,
         "p75_monthly_cny": 9500,
@@ -184,23 +198,9 @@
         ]
       },
       {
-        "city": "福建",
+        "city": "安徽",
         "jobs": 32,
         "with_salary": 32,
-        "median_monthly_cny": 6500,
-        "p25_monthly_cny": 5000,
-        "p75_monthly_cny": 8500,
-        "sample_roles": [
-          "运行/维修/技术/职能岗",
-          "日语老师",
-          "生产部经理",
-          "国际跟单"
-        ]
-      },
-      {
-        "city": "安徽",
-        "jobs": 31,
-        "with_salary": 31,
         "median_monthly_cny": 8350,
         "p25_monthly_cny": 6500,
         "p75_monthly_cny": 11000,
@@ -212,122 +212,122 @@
         ]
       },
       {
-        "city": "湖南",
-        "jobs": 30,
-        "with_salary": 30,
-        "median_monthly_cny": 9000,
-        "p25_monthly_cny": 6500,
-        "p75_monthly_cny": 12500,
+        "city": "河南",
+        "jobs": 32,
+        "with_salary": 32,
+        "median_monthly_cny": 5500,
+        "p25_monthly_cny": 5250,
+        "p75_monthly_cny": 5500,
         "sample_roles": [
-          "国防科技大学电子科学学院电子科学系2026年人才引进公告",
-          "机械设计工程师",
-          "质检技术员",
-          "设备技术员"
+          "护士",
+          "导医",
+          "放射科技师",
+          "临床护士"
         ]
       }
     ],
     "sector_stats": [
       {
         "sector": "其他综合岗位",
-        "jobs": 375,
-        "with_salary": 294,
+        "jobs": 307,
+        "with_salary": 280,
         "median_monthly_cny": 6500
       },
       {
         "sector": "软件与硬科技研发",
         "jobs": 189,
-        "with_salary": 110,
-        "median_monthly_cny": 8000
+        "with_salary": 118,
+        "median_monthly_cny": 9000
       },
       {
-        "sector": "产品、运营与商业增长",
-        "jobs": 131,
-        "with_salary": 84,
-        "median_monthly_cny": 7500
+        "sector": "AI 与算法",
+        "jobs": 124,
+        "with_salary": 53,
+        "median_monthly_cny": 14500
       },
       {
         "sector": "先进制造、能源与工程",
         "jobs": 124,
-        "with_salary": 116,
-        "median_monthly_cny": 8000
+        "with_salary": 122,
+        "median_monthly_cny": 9000
       },
       {
-        "sector": "AI 与算法",
-        "jobs": 119,
-        "with_salary": 50,
-        "median_monthly_cny": 12500
+        "sector": "产品、运营与商业增长",
+        "jobs": 121,
+        "with_salary": 83,
+        "median_monthly_cny": 8500
       },
       {
         "sector": "科教医疗与生物医药",
-        "jobs": 83,
-        "with_salary": 81,
-        "median_monthly_cny": 12000
+        "jobs": 86,
+        "with_salary": 85,
+        "median_monthly_cny": 9500
       },
       {
         "sector": "金融、财法与企业管理",
-        "jobs": 80,
-        "with_salary": 76,
+        "jobs": 81,
+        "with_salary": 77,
         "median_monthly_cny": 9000
       }
     ]
   },
   "overall_trend": {
-    "headline": "就业优先下，岗位机会向场景落地与专业能力分化",
-    "executive_summary": "当期快照覆盖77个城市及地区的1101条岗位，其中811条披露薪资，月薪中位数为7500元；岗位数量代表招聘信息条数，不等于实际招聘人数。中央政治局会议强调就业优先，基础教育高质量发展意见和虚拟电厂交易指引分别指向教育与能源领域，但政策落地到招聘仍需时间。企业端，腾讯同时招聘智能体全栈、代码质量治理等人才，显示AI机会正从模型能力延伸到交付、评测和治理；办公智能体销售报道则提示，技术热度未必立即转化为付费需求。样本中AI与算法岗位月薪中位数12500元，高于先进制造、能源与工程的8000元，但前者仅50条披露薪资，不能据此推断普遍溢价。海外软件企业裁员汇总包含未确认和考虑中的方案，国内亦有停产降薪、工资未履行报道。求职应优先核验真实业务、薪酬结构与保障，把AI工具能力叠加到可验证的行业交付能力上。",
-    "regional_pay_insight": "样本中上海162条岗位、60条披露薪资，中位数14000元；北京173条、76条披露，中位数10000元。省级口径的广东为9000元，江苏、浙江分别为6250元和6500元，不能直接代表广州、深圳、南京或杭州等新一线城市。中西部样本中四川10500元、湖南9000元、重庆8000元、湖北7000元；四川岗位仅39条，岗位构成可能影响比较。薪资分档中8k以下416条，超过8k–15k的272条；各档合计802条，比披露薪资总数少9条。性价比需结合岗位、税后收入与居住成本核算，不能仅凭中位数认定。",
+    "headline": "就业机会向场景落地与技能验证集中",
+    "executive_summary": "本期1032个在招岗位中，818个标注薪资，整体月薪中位数为8000元；已分档的813个岗位里，8k以下有393个，显示多数机会仍集中在中低薪区间。国家发改委推动虚拟电厂参与电力市场交易，人社部等16部门部署服务业促就业，能源工程、软件信息与养老托育值得持续跟踪。事件端，字节整合产品研发算法团队，海信试跑AI研发流程并强化需求澄清，说明组织和工作流程正在变化；AI与算法岗位月薪中位数14500元，但仅53个岗位披露薪资，高薪不能代表普遍水平。求职者宜把专业能力与具体业务场景、质量验证结合，择岗时同时核实固定薪资、社保及岗位稳定性；政策导向与单日招聘快照均不能直接证明未来招聘增量。",
+    "regional_pay_insight": "本期北京152岗、上海122岗，标薪样本分别为55和71个，月薪中位数均为12500元；广东78岗、中位数9000元。省级样本浙江42岗、中位数6500元，江苏42岗、6000元，不能直接代表杭州、南京等新一线城市。中西部样本中，湖南30岗、中位数10500元，四川37岗、10000元；宜宾25岗、12000元，但样本集中且不代表全市。可优先比较当地同岗位固定收入与住房、通勤成本，现有数据不足以直接判定实际性价比。",
     "risk_signals": [
-      "海外软件企业约1.5万人调整为报道粗略汇总，混合已宣布、未确认及仍在考虑的方案；应关注自身业务收入和岗位变化，避免把估算当作已落地裁员。",
-      "娃哈哈停产降薪为媒体报道提要，广州雅拉源存在工资及经济补偿金生效义务未履行案例；入职前核验经营状况，留存工资、考勤和劳动合同记录。",
-      "西部建设拟下调的是独立董事津贴，尚待股东会审议，不能外推为普通员工普遍降薪；谈薪仍须区分固定工资、绩效和一次性奖金。",
-      "圣莫尼卡市返岗要求引发员工离职及补招，提示远程或混合办公条件可能变化；签约前确认工作地点、到岗频率及变更机制。"
+      "组织调整可能改变汇报关系和职责边界：字节整合相关团队，部分业务负责人转岗，岗位名称未必能反映实际权责。",
+      "海外软件企业约1.5万人调整是报道粗略汇总，包含未确认及仍在考虑的方案；奥迪的裁员、缩工时与减薪要求也尚在谈判，不能视为均已落地。",
+      "薪资分布偏低且存在披露缺口：818个标薪岗位中仅813个进入所列薪资分档，393个低于8k；比较报价时须核实固定薪资与绩效条件。",
+      "AI工具权限可能变化，生成结果仍须人工验证；AI面试评分规则不透明也可能增加应届生求职成本。"
     ],
     "audience_actions": [
       {
         "group": "求职与跳槽者",
-        "advice": "将目标岗位按固定月薪、绩效、社保公积金、工作地点和业务收入来源列成对照表；对高薪远程或项目制岗位核验合同期限、付款节点及岗位真实地点。"
+        "advice": "按目标岗位筛选至少两个地区，比较固定月薪、绩效、社保和通勤成本；面试时确认团队汇报关系及岗位是否仍在招聘。"
       },
       {
         "group": "在职稳盘与谈薪者",
-        "advice": "保存近12个月工资流水、绩效和交付记录，把可量化的成本节省、收入或质量改善整理为谈薪证据；涉及降薪或调岗时要求书面说明并核实适用规则。"
+        "advice": "整理近两个季度的业务成果、质量指标和跨团队贡献，谈薪前核对固定与浮动收入；组织调整后书面确认职责、汇报对象及考核口径。"
       },
       {
         "group": "应届生与转岗者",
-        "advice": "用国家24365和国聘样本建立岗位清单，逐项核对学历、专业与招聘人数；选择一个行业场景，完成可展示的项目，并提前确认公告有效期。"
+        "advice": "通过国家24365就业平台和国聘网筛选匹配学历的岗位，制作一份可展示的项目案例；针对AI面试准备结构化回答，并向招聘方询问后续反馈渠道。"
       },
       {
         "group": "职场内容创作者",
-        "advice": "围绕“AI岗位溢价是否可靠”制作样本拆解，标注119条AI岗位仅50条披露薪资，并并列展示企业招聘要求、商业转化报道和数据局限。"
+        "advice": "以“AI高薪中位数与薪资披露缺口”为切口，交叉引用岗位快照、海信流程试跑和腾讯代码质量岗位，标明样本及事实与推断的边界。"
       }
     ],
-    "generated_at": "2026-12-08T02:55:07.214Z"
+    "generated_at": "2026-12-08T15:34:54.963Z"
   },
   "national_policies": [
-    {
-      "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-      "issuer": "中国政府网 · 国务院",
-      "date": "2026-12-02",
-      "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
-      "policy_core": "意见提出深入推进基础教育高质量发展；输入摘录未提供具体招聘、编制或资金安排。",
-      "employment_transmission": "基础教育质量导向可能影响地方教育资源配置和学校用人要求，进而形成教师及相关支持岗位需求；具体数量和薪资取决于地方方案与学校预算。四川、重庆样本含教师岗位，不能据此断定由该意见直接催生。",
-      "strategic_advice": "关注目标地区教育部门和学校招聘公告，核对教师资格、专业、学段及编制要求；准备试讲和教学成果，勿将政策方向视为录用承诺。"
-    },
     {
       "title": "关于印发《虚拟电厂参与电力市场交易工作指引》的通知(发改办能源〔2026〕814号)",
       "issuer": "国家发改委",
       "date": "2026-12-01",
       "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261201_1409184.html",
-      "policy_core": "通知印发虚拟电厂参与电力市场交易工作指引；输入摘录未列出具体交易规则。",
-      "employment_transmission": "交易指引为相关业务提供政策方向；若地方市场规则和企业项目随之落地，可能带动电力交易、负荷管理、数据与系统工程需求。先进制造、能源与工程样本124条，116条披露薪资，中位数8000元，但未单列虚拟电厂岗位或薪资。",
-      "strategic_advice": "电力、自动化及软件从业者可补充电力市场交易和负荷调度知识，追踪所在省份实施细则与企业实际项目，再判断岗位需求。"
+      "policy_core": "印发虚拟电厂参与电力市场交易工作指引；输入摘录未提供具体交易规则。",
+      "employment_transmission": "政策为虚拟电厂参与交易提供指引，可能带动企业关注电力交易、调度和系统建设能力，进而影响相关招聘；本期先进制造、能源与工程有124岗、122个标薪，中位数9000元，但无法据此确认虚拟电厂岗位数量或薪资溢价。",
+      "strategic_advice": "能源从业者可补充电力市场交易和调度基础，结合既有电气或软件经验制作案例；投递前核对具体岗位职责与项目进度。"
     },
     {
-      "title": "跨境赌博防治条例",
+      "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
       "issuer": "中国政府网 · 国务院",
-      "date": "2026-11-30",
-      "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-      "policy_core": "条例旨在防范治理跨境赌博，保护财产安全，维护国家经济安全和社会稳定，自2027年1月1日起施行。",
-      "employment_transmission": "防治要求可能促使相关机构审视风险识别和合规流程，进而影响合规、风控或技术支持岗位需求；输入未提供具体企业义务，亦无对应岗位薪资，不能推定招聘规模或薪资倾斜。",
-      "strategic_advice": "合规和风控从业者可研读条例全文与适用业务规则，梳理风险识别及处置经验；应以具体机构岗位要求验证机会。"
+      "date": "2026-12-02",
+      "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+      "policy_core": "提出深入推进基础教育高质量发展；所给摘录未列出具体招聘或投入措施。",
+      "employment_transmission": "政策方向可能影响地方教育建设与人才配置，具体岗位须看地方落实和学校编制。本期重庆、安徽样本含教师岗位，科教医疗与生物医药板块86岗、85个标薪，中位数9500元，但该综合板块不能代表教师薪资。",
+      "strategic_advice": "有意进入基础教育者应核对目标地区教师资格、招聘公告和岗位性质，准备教学案例，避免将综合板块中位数当作个人报价。"
+    },
+    {
+      "title": "关于发布对外投资管理办法配套格式文本(2026年版)的通知(发改外资〔2026〕1670号)",
+      "issuer": "国家发改委",
+      "date": "2026-11-26",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202611/t20261126_1409083.html",
+      "policy_core": "发布对外投资管理办法配套格式文本；输入摘录未展示具体填报要求。",
+      "employment_transmission": "配套文本可能影响企业对外投资材料准备和合规工作，形成对项目、财务及法务协作能力的需求；国聘样本包含中铁资源集团金港矿业管理有限公司驻刚果金法语翻译岗，月薪28k–29k，但不能证明该岗位由此政策催生。",
+      "strategic_advice": "关注出海工作的人员可结合外语、项目管理或合规经验，核实目的地、合同主体、轮休及保障条件后再评估报价。"
     }
   ],
   "boards": [
