@@ -1,5 +1,5 @@
 {
-  "exported_at_utc": "2026-12-08T07:30:34Z",
+  "exported_at_utc": "2026-12-08T08:00:33Z",
   "source_fingerprint": "efa18073ee9bc3c975ad",
   "latest_run": {
     "run_id": "63b8eea8-504e-4032-a6c3-68cb4fa5927d",
@@ -14,7 +14,7 @@
     "total_feed_items": 3535,
     "daily_news_count": 1278,
     "weekly_news_count": 1877,
-    "hot_candidates": 2671,
+    "hot_candidates": 2668,
     "board_count": 18,
     "public_board_count": 14,
     "topic_count": 14,
