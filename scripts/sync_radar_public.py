@@ -452,7 +452,17 @@ def _has_unpushed_commits() -> bool:
 
 def _sync_remote_before_build() -> None:
     """在构建前先拉齐远端 origin/main（例如 GitHub Actions bot 推的 projects.json），防止 push 冲突。"""
-    _git("fetch", "origin", "main")
+    last_err = ""
+    for attempt in range(1, 3):
+        res_fetch = _git("fetch", "origin", "main", check=False)
+        if res_fetch.returncode == 0:
+            break
+        last_err = (res_fetch.stderr or res_fetch.stdout or "").strip()
+        _log(f"git fetch 第 {attempt} 次失败（稍后重试）：{last_err}")
+        time.sleep(3)
+    else:
+        raise RuntimeError(f"git fetch 失败：{last_err}")
+
     behind = _git("rev-list", "--count", "HEAD..origin/main", check=False)
     if behind.returncode == 0 and int(behind.stdout.strip() or "0") > 0:
         _log(f"检测到远端领先 {behind.stdout.strip()} 个提交，先执行 git pull --rebase --autostash origin main ...")
