@@ -613,24 +613,31 @@ def _sync_cn_mirror(current_fp: str) -> None:
     for line in (inow.stdout or "").splitlines():
         _log(f"[CN-IndexNow] {line}")
 
-    # 如已配置百度普通收录 API，推送核心变更 URL
+    # 如已配置百度普通收录 API，按每日配额（默认单次最多 8 条）优先推送核心雷达更新页，避免触发 over quota
     baidu_ep = str(cfg.get("baidu_push_endpoint") or "").strip()
     if baidu_ep:
-        sitemap = out_dir / "sitemap.xml"
-        if sitemap.is_file():
-            urls = re.findall(r"<loc>(.*?)</loc>", sitemap.read_text(encoding="utf-8"))
-            if urls:
-                req = urllib.request.Request(
-                    baidu_ep,
-                    data=("\n".join(urls[:100]) + "\n").encode("utf-8"),
-                    headers={"Content-Type": "text/plain"},
-                    method="POST",
-                )
-                try:
-                    with urllib.request.urlopen(req, timeout=15) as resp:
-                        _log(f"[Baidu-Push] HTTP {resp.status} {resp.read().decode('utf-8', 'ignore').strip()}")
-                except Exception as exc:
-                    _log(f"[Baidu-Push] 推送失败（不影响主同步）：{exc}")
+        max_baidu = int(cfg.get("baidu_push_limit") or 6)
+        priority_urls = [
+            f"{site_base}/radar/",
+            f"{site_base}/radar/daily/",
+            f"{site_base}/radar/weekly/",
+            f"{site_base}/radar/hot/",
+            f"{site_base}/radar/boards/",
+            f"{site_base}/",
+        ][:max_baidu]
+        req = urllib.request.Request(
+            baidu_ep,
+            data=("\n".join(priority_urls) + "\n").encode("utf-8"),
+            headers={"Content-Type": "text/plain"},
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                _log(f"[Baidu-Push] HTTP {resp.status} {resp.read().decode('utf-8', 'ignore').strip()}")
+        except urllib.error.HTTPError as exc:
+            _log(f"[Baidu-Push] HTTP {exc.code} {exc.read().decode('utf-8', 'ignore').strip()}")
+        except Exception as exc:
+            _log(f"[Baidu-Push] 推送失败（不影响主同步）：{exc}")
 
 
 def _run_sync(args: argparse.Namespace) -> int:
