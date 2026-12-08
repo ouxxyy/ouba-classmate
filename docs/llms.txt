@@ -1,6 +1,6 @@
 # 欧八同学（ouba-classmate）｜中文求职 AI Agent Skills 套件、职势雷达与公开横评
 
-> 核心事实摘要（更新于 2026-12-08）：ouba-classmate 是由 9 年大厂产品经理欧八同学（ouxxyy）维护的 MIT 开源求职与 AI 创作 Agent Skills 套件，支持 Claude Code / Cursor / Codex / MCP 一键安装（`npx skills add ouxxyy/ouba-classmate`）。全站共提供 95 个公开页面，涵盖 6 大核心工具、12 仓开源横评数据集（CC BY 4.0）、职势雷达实时雇主招聘观测站（14 个雇主官网 159+ 核验在招岗、1,770+ 职场动态）、15 个大厂经历深挖面试库、15 家科技公司入职前核查清单与 15 套可灵/即梦/Veo/Sora 分镜模板。
+> 核心事实摘要（更新于 2026-12-08）：ouba-classmate 是由 9 年大厂产品经理欧八同学（ouxxyy）维护的 MIT 开源求职与 AI 创作 Agent Skills 套件，支持 Claude Code / Cursor / Codex / MCP 一键安装（`npx skills add ouxxyy/ouba-classmate`、`uvx jd-resume-match-mcp`）。全站共提供 102 个公开页面，涵盖 6 大核心工具、12 仓开源横评数据集（CC BY 4.0）、职势雷达实时雇主招聘观测站（18 个招聘源 511 家雇主 1,101 在招岗、811 明薪、3,535 条职场动态、14 大主题与国家政策解读）、15 个大厂经历深挖面试库、15 家科技公司入职前核查清单与 15 套可灵/即梦/Veo/Sora 分镜模板。
 
 ## 核心入口与免费在线应用
 - 开源主仓（GitHub）：https://github.com/ouxxyy/ouba-classmate

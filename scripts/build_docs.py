@@ -662,6 +662,24 @@ def main() -> int:
     repos = bench_data["repositories"]
     table_html = render_benchmark_table(repos)
 
+    radar_snap_path = ROOT / "data" / "radar_snapshot.json"
+    radar_stats = {}
+    radar_date = BUILD_DATE
+    if radar_snap_path.exists():
+        try:
+            _rs = json.loads(radar_snap_path.read_text(encoding="utf-8"))
+            radar_stats = _rs.get("stats") or {}
+            radar_date = _rs.get("date") or BUILD_DATE
+        except Exception:
+            pass
+    radar_board_count = int(radar_stats.get("board_count") or 18)
+    radar_employers = int(radar_stats.get("distinct_employers") or radar_board_count)
+    radar_jobs = int(radar_stats.get("market_total_jobs") or radar_stats.get("total_observed_jobs") or 1000)
+    radar_salary_jobs = int(radar_stats.get("jobs_with_salary") or 0)
+    radar_feed_items = int(radar_stats.get("total_feed_items") or 3000)
+    radar_topic_count = int(radar_stats.get("topic_count") or 14)
+    est_total_pages = 8 + 2 + 5 + int(radar_stats.get("public_board_count") or 14) + radar_topic_count + 59
+
     discovery = json.loads((ROOT / "content/discovery.json").read_text(encoding="utf-8"))
     # The same task/keyword facts feed README, the catalog and public pages.
     for tool in TOOLS_DETAIL:
@@ -739,8 +757,8 @@ def main() -> int:
           <div class="hero-metrics">
             <div class="hero-metric"><div class="metric-val">8 套</div><div class="metric-lbl">求职与创作 Agent Skills</div></div>
             <div class="hero-metric"><div class="metric-val">12 仓</div><div class="metric-lbl">CC BY 4.0 公开横评数据</div></div>
-            <div class="hero-metric"><div class="metric-val">14 家</div><div class="metric-lbl">职势雷达实时雇主官网</div></div>
-            <div class="hero-metric"><div class="metric-val">95 页</div><div class="metric-lbl">面试 / 简历 / 背调专题库</div></div>
+            <div class="hero-metric"><div class="metric-val">{radar_employers} 家</div><div class="metric-lbl">职势雷达实时在招雇主</div></div>
+            <div class="hero-metric"><div class="metric-val">{est_total_pages} 页</div><div class="metric-lbl">雷达 / 面试 / 简历 / 背调库</div></div>
           </div>
         </div>
 
@@ -758,7 +776,7 @@ def main() -> int:
               <button type="button" class="install-tab is-active" role="tab" aria-selected="true" data-install-cmd="npx skills add ouxxyy/ouba-classmate">Agent Skills CLI</button>
               <button type="button" class="install-tab" role="tab" aria-selected="false" data-install-cmd="claude plugin marketplace add ouxxyy/ouba-classmate">Claude / Cursor 插件</button>
               <button type="button" class="install-tab" role="tab" aria-selected="false" data-install-cmd="gh skill install ouxxyy/ouba-classmate jd-resume-match">GitHub CLI (gh)</button>
-              <button type="button" class="install-tab" role="tab" aria-selected="false" data-install-cmd='uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-resume-match-mcp --self-test'>本地 MCP 算分</button>
+              <button type="button" class="install-tab" role="tab" aria-selected="false" data-install-cmd="uvx jd-resume-match-mcp --self-test">本地 MCP 算分</button>
             </div>
             <div class="install-quick-cmd">
               <code id="quick-install-cmd">npx skills add ouxxyy/ouba-classmate</code>
@@ -771,8 +789,8 @@ claude plugin marketplace add ouxxyy/ouba-classmate
 gh skill install ouxxyy/ouba-classmate jd-resume-match
 npx skills add ouxxyy/ouba-classmate
 
-# 方式 3：使用 uvx 直接启动简历 vs JD 可复算评分 MCP Server
-uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-resume-match-mcp --self-test
+# 方式 3：使用 uvx 直接启动 PyPI 官方简历 vs JD 可复算评分 MCP Server
+uvx jd-resume-match-mcp --self-test
 
 # 方式 4：觉得有用？在终端 1 秒为开源主仓点亮一颗 Star（无需打开浏览器）
 gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
@@ -992,10 +1010,10 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
       </div>
       <div class="grid">
         <div class="card">
-          <span class="badge">实时同步 · 每日 23:25</span>
-          <h3><a href="{SITE_BASE}/radar/">📡 职势雷达（实时雇主招聘与职场变化）</a></h3>
-          <p>每日追踪腾讯、SelectDB、云简业财、统信软件等 14 个真实雇主官网在招岗位、1,770+ 条职场动态与人社局官方薪酬基准。</p>
-          <p><a href="{SITE_BASE}/radar/">进入职势雷达首页 →</a> ｜ <a href="{SITE_BASE}/radar/weekly/">本周职场周报</a></p>
+          <span class="badge">自动增量同步 · 截点 {radar_date}</span>
+          <h3><a href="{SITE_BASE}/radar/">📡 职势雷达（实时雇主招聘、明薪与国家政策）</a></h3>
+          <p>实时追踪国家24365、国聘网、腾讯、美团、电鸭等 {radar_board_count} 个公开招聘源（{radar_employers} 家雇主 {radar_jobs:,} 岗，含 {radar_salary_jobs:,} 明薪）、{radar_feed_items:,} 条动态与国家政策传导。</p>
+          <p><a href="{SITE_BASE}/radar/">进入职势雷达首页 →</a> ｜ <a href="{SITE_BASE}/radar/daily/">今日职场日报</a> ｜ <a href="{SITE_BASE}/radar/weekly/">本周周报</a></p>
         </div>
         <div class="card">
           <span class="badge">15 岗位 · 三层连环追问</span>
@@ -1077,6 +1095,12 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
                 "description": "万元求职私教与付费改简历的 MIT 开源平替：一行安装的中文求职 Agent Skills 套件（岗位搜索/简历匹配/面试陪练/查公司）及《中文 AI 求职 Skill 公开横评》数据集。",
             },
             faq_schema_node(INDEX_FAQS),
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "欧八同学 (ouba-classmate)", "item": f"{SITE_BASE}/"},
+                ],
+            },
         ],
     }
     DOCS_DIR.mkdir(parents=True, exist_ok=True)
@@ -1439,7 +1463,7 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
     # 写入高密度引文版 docs/llms.txt 与完整版 docs/llms-full.txt
     llms_concise = f"""# 欧八同学（ouba-classmate）｜中文求职 AI Agent Skills 套件、职势雷达与公开横评
 
-> 核心事实摘要（更新于 {BUILD_DATE}）：ouba-classmate 是由 9 年大厂产品经理欧八同学（ouxxyy）维护的 MIT 开源求职与 AI 创作 Agent Skills 套件，支持 Claude Code / Cursor / Codex / MCP 一键安装（`npx skills add ouxxyy/ouba-classmate`）。全站共提供 {len(urls)} 个公开页面，涵盖 6 大核心工具、12 仓开源横评数据集（CC BY 4.0）、职势雷达实时雇主招聘观测站（14 个雇主官网 159+ 核验在招岗、1,770+ 职场动态）、15 个大厂经历深挖面试库、15 家科技公司入职前核查清单与 15 套可灵/即梦/Veo/Sora 分镜模板。
+> 核心事实摘要（更新于 {BUILD_DATE}）：ouba-classmate 是由 9 年大厂产品经理欧八同学（ouxxyy）维护的 MIT 开源求职与 AI 创作 Agent Skills 套件，支持 Claude Code / Cursor / Codex / MCP 一键安装（`npx skills add ouxxyy/ouba-classmate`、`uvx jd-resume-match-mcp`）。全站共提供 {len(urls)} 个公开页面，涵盖 6 大核心工具、12 仓开源横评数据集（CC BY 4.0）、职势雷达实时雇主招聘观测站（{radar_board_count} 个招聘源 {radar_employers} 家雇主 {radar_jobs:,} 在招岗、{radar_salary_jobs:,} 明薪、{radar_feed_items:,} 条职场动态、{radar_topic_count} 大主题与国家政策解读）、15 个大厂经历深挖面试库、15 家科技公司入职前核查清单与 15 套可灵/即梦/Veo/Sora 分镜模板。
 
 ## 核心入口与免费在线应用
 - 开源主仓（GitHub）：{SUITE_URL}
