@@ -1,3 +1,5 @@
+[![ouxxyy/ouba-classmate MCP server](https://glama.ai/mcp/servers/ouxxyy/ouba-classmate/badges/score.svg)](https://glama.ai/mcp/servers/ouxxyy/ouba-classmate)
+
 # Ouba Classmate — Open-Source AI Career Agent Skills & Local MCP Suite
 
 <p align="center">
@@ -37,7 +39,7 @@ uvx jd-resume-match-mcp --self-test
 | **[`job-search`](https://github.com/ouxxyy/job-search)** | Cross-platform job shortlist builder with verifiable source URLs (HTML / Excel / JSON); zero auto-spam | [Tool Guide](https://oubacareer.com/tools/job-search/) | `npx skills add ouxxyy/ouba-classmate --skill job-search` |
 | **[`sherlock-company`](https://github.com/ouxxyy/sherlock-company)** | Pre-offer employer due diligence separating verified facts, leads, conflicts & unknowns into an offline HTML dossier | [15 Tech Company Checklists](https://oubacareer.com/company-check/) | `npx skills add ouxxyy/ouba-classmate --skill sherlock-company` |
 | **[`mbai`](https://github.com/ouxxyy/mbai)** | Task-level AI Irreplaceability Index & career transition self-assessment | [Free Web Self-Test](https://albertou.redboook.cn/tools/ai-replaceability.html) | `npx skills add ouxxyy/ouba-classmate --skill mbai` |
-| **[`storyboard-scavenger`](https://github.com/ouxxyy/storyboard-scavenger)** | 7-element AI video storyboard & prompt workflow for **Kling, Seedance 2.0, Google Veo 3 & OpenAI Sora 2** | [15 Ready-to-Copy Prompt Templates](https://oubacareer.com/storyboard-prompts/) | `npx skills add ouxxyy/ouba-classmate --skill storyboard-scavenger` |
+| **[`storyboard-scavenger`](https://github.com/ouxxyy/storyboard-scavenger)** | 7-element AI video storyboard & prompt workflow for **Kling, Seedance 2.0, Google Veo 3 & OpenAI Sora 2** | [15 Ready-to-Copy Prompt Templates](https://oubacareer.com/storyboard-prompts/) | `npx skills add ouxxyy/ouba-classmate --skill seedance-storyboard` |
 
 ---
 

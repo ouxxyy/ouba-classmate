@@ -27,7 +27,7 @@ INTERVIEW_SITE_BASE = os.environ.get("INTERVIEW_SITE_BASE", "https://interview.r
 SUITE_URL = "https://github.com/ouxxyy/ouba-classmate"
 UMAMI_WEBSITE_ID = os.environ.get("UMAMI_WEBSITE_ID", "0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708")
 INDEXNOW_KEY = "ouba20261106indexnowkey8f9a2b4c"
-BUILD_DATE = "2026-12-06"
+BUILD_DATE = "2026-12-08"
 TOOL_PAGE_DATE = "2026-12-06"
 BENCH_SAMPLE_DATE = "2026-11-06"
 FORBIDDEN_OVERCLAIMS = (
@@ -172,7 +172,7 @@ TOOLS_DETAIL = [
         "faqs": [
             {
                 "q": "在线网页版（interview.redboook.cn）和本地 Skill 版本有什么区别，需要付费吗？",
-                "a": "在线版默认免 Key，每位访客每天可免费新建 3 场，受共享额度限制。默认 OpenAI 调用由站方付费；可选自备百炼，由本人账号付费。纯文字 Skill 使用 Claude Code 或 Codex 等宿主的模型和额度。",
+                "a": "在线版默认免 Key，每位访客每天可免费新建 8 场（每 IP 30 场），受共享额度限制。默认 OpenAI 调用由站方付费；可选自备百炼，由本人账号付费。纯文字 Skill 使用 Claude Code 或 Codex 等宿主的模型和额度。",
             },
             {
                 "q": "AI 面试陪练会不会只给“很好、继续加油”这类敷衍评价？",

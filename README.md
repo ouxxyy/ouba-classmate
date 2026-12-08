@@ -33,6 +33,7 @@ Chinese & English career agent skills for finding verified open roles, determini
   <a href="#install"><img src="assets/badges/suite-install.svg" alt="Agent Skills Suite Install"></a>
   <a href="benchmark/README.md"><img src="assets/badges/benchmark-top-tier.svg" alt="Chinese AI Career Benchmark"></a>
   <a href="https://oubacareer.com/#career-radar"><img src="assets/badges/benchmark-verified.svg" alt="30秒在线职业战力与简历体检机"></a>
+  <a href="https://glama.ai/mcp/servers/ouxxyy/ouba-classmate"><img src="https://glama.ai/mcp/servers/ouxxyy/ouba-classmate/badges/score.svg" alt="ouxxyy/ouba-classmate MCP server"></a>
 </p>
 
 我是欧八同学，一个人在做 AI 产品。这里收集了我的 AI Skills、跳槽涨薪工具和本地应用：按求职条件找岗位、对照 JD 改简历、练习面试、查公司，也有视频分镜、原生 GIF 动画、旅行画册与专注力工具。先按下方需求表直接选项目，或运行 `npx skills add ouxxyy/ouba-classmate` 一键安装整套 Skills（[查看 Claude Code / Cursor / MCP 全部安装方式 ↓](#install)）。
@@ -101,7 +102,7 @@ Chinese & English career agent skills for finding verified open roles, determini
   <a href="https://github.com/ouxxyy/ai-interviewer"><img src="assets/card-interviewer.svg" width="100%" alt="ai-interviewer — 原话深度追问与五维复盘对比"></a>
 </p>
 
-**贴上简历与 JD，AI 面试官全程基于你的原话深挖项目细节，支持中文语音作答、五维原话点评与初答重答对比。免费模式下，点“说完了”后系统会转写这段回答（在线版默认免费、无需 API Key，每访客每天 3 场；可选自备百炼）。**<br>
+**贴上简历与 JD，AI 面试官全程基于你的原话深挖项目细节，支持中文语音作答、五维原话点评与初答重答对比。免费模式下，点“说完了”后系统会转写这段回答（在线版默认免费、无需 API Key，每访客每天 8 场；可选自备百炼）。**<br>
 <sub>Mock interviewer with Chinese voice practice (free hosted access, no API key required; answers are transcribed after you finish speaking and tap “说完了”), contextual follow-ups anchored to your resume claims, and multi-page structured debrief reports.</sub>
 
 <p>
