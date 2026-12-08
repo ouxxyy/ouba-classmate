@@ -45,10 +45,10 @@ def extract_main_hash(html_text: str) -> str:
     return hashlib.sha256(normalized.encode("utf-8")).hexdigest()
 
 
-def _url_to_local_html(docs_dir: pathlib.Path, url: str) -> pathlib.Path | None:
-    if not url.startswith(SITE_BASE):
+def _url_to_local_html(docs_dir: pathlib.Path, url: str, site_base: str = SITE_BASE) -> pathlib.Path | None:
+    if not url.startswith(site_base):
         return None
-    rel = url[len(SITE_BASE) :].lstrip("/")
+    rel = url[len(site_base) :].lstrip("/")
     if not rel:
         return docs_dir / "index.html"
     if rel.endswith("/"):
@@ -71,7 +71,7 @@ def _read_sitemap_urls(sitemap_path: pathlib.Path) -> list[str]:
 
 
 def collect_changed_urls(
-    docs_dir: pathlib.Path, state_file: pathlib.Path
+    docs_dir: pathlib.Path, state_file: pathlib.Path, site_base: str = SITE_BASE
 ) -> tuple[list[str], dict[str, str]]:
     """对比 sitemap.xml 中各页面正文哈希与历史基线，返回发生变更的 URL 与最新哈希映射。"""
     urls = _read_sitemap_urls(docs_dir / "sitemap.xml")
@@ -87,7 +87,7 @@ def collect_changed_urls(
     current: dict[str, str] = {}
     changed: list[str] = []
     for url in urls:
-        html_path = _url_to_local_html(docs_dir, url)
+        html_path = _url_to_local_html(docs_dir, url, site_base=site_base)
         if not html_path or not html_path.exists():
             continue
         digest = extract_main_hash(html_path.read_text(encoding="utf-8"))
@@ -97,12 +97,18 @@ def collect_changed_urls(
     return changed, current
 
 
-def submit_indexnow(urls: list[str], timeout: float = 10.0) -> tuple[int, str]:
+def submit_indexnow(
+    urls: list[str],
+    timeout: float = 10.0,
+    host: str = HOST,
+    key: str = INDEXNOW_KEY,
+    key_location: str = KEY_LOCATION,
+) -> tuple[int, str]:
     """向 api.indexnow.org 发送批量 URL 变更通知。"""
     payload = {
-        "host": HOST,
-        "key": INDEXNOW_KEY,
-        "keyLocation": KEY_LOCATION,
+        "host": host,
+        "key": key,
+        "keyLocation": key_location,
         "urlList": urls[:MAX_URLS_PER_DAY],
     }
     req = urllib.request.Request(
@@ -125,13 +131,20 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="基于正文哈希变更的 IndexNow 增量推送")
     parser.add_argument("--docs-dir", type=pathlib.Path, default=DOCS_DIR)
     parser.add_argument("--state-file", type=pathlib.Path, default=DEFAULT_STATE_FILE)
+    parser.add_argument("--site-base", default=SITE_BASE)
+    parser.add_argument("--host", default="")
+    parser.add_argument("--key", default=INDEXNOW_KEY)
     parser.add_argument("--dry-run", action="store_true", help="仅检查变更 URL，不发送网络请求")
     parser.add_argument("--save-state", action="store_true", help="在 --dry-run 时同步保存哈希基线")
     parser.add_argument("--submit", action="store_true", help="将变更 URL 提交到 api.indexnow.org")
     args = parser.parse_args(argv)
 
-    changed, current = collect_changed_urls(args.docs_dir, args.state_file)
-    print(f"IndexNow 正文哈希检查：共扫描 {len(current)} 个 URL，正文变更 {len(changed)} 个")
+    site_base = args.site_base.rstrip("/")
+    host = args.host or re.sub(r"^https?://", "", site_base).split("/")[0]
+    key_location = f"{site_base}/{args.key}.txt"
+
+    changed, current = collect_changed_urls(args.docs_dir, args.state_file, site_base=site_base)
+    print(f"IndexNow 正文哈希检查 ({host})：共扫描 {len(current)} 个 URL，正文变更 {len(changed)} 个")
     for url in changed:
         print(f"  - {url}")
 
@@ -139,7 +152,7 @@ def main(argv: list[str] | None = None) -> int:
         if not changed:
             print("无正文变更 URL，跳过 IndexNow 提交。")
             return 0
-        status, body = submit_indexnow(changed)
+        status, body = submit_indexnow(changed, host=host, key=args.key, key_location=key_location)
         print(f"IndexNow POST 响应：HTTP {status} {body}".strip())
         if status not in (200, 202):
             return 1

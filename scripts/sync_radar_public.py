@@ -18,7 +18,9 @@ import datetime as dt
 import fcntl
 import hashlib
 import json
+import os
 import pathlib
+import re
 import subprocess
 import sys
 import time
@@ -32,6 +34,8 @@ DEFAULT_API_BASE = "http://127.0.0.1:8790"
 WORKSPACE_LOG_DIR = ROOT.parent / "logs"
 LOCK_FILE = WORKSPACE_LOG_DIR / "radar-sync.lock"
 INDEXNOW_STATE_FILE = WORKSPACE_LOG_DIR / "indexnow-hashes.json"
+CN_MIRROR_CONFIG = ROOT.parent / "radar-cn-sync.json"
+CN_LAST_FP_FILE = WORKSPACE_LOG_DIR / "radar-cn-last-fp.txt"
 
 # 严格遵循职势雷达本地手册：仅限本机研究的 4 个海外 ATS 源不公开具体条目，只保留统计计数
 LOCAL_ONLY_BOARDS = {"weride", "duolingo", "mongodb", "appier"}
@@ -491,6 +495,144 @@ def _push_with_retry(max_attempts: int = 2) -> None:
             raise RuntimeError(f"git push 最终失败：{err_msg}")
 
 
+def _load_cn_mirror_config() -> dict | None:
+    if not CN_MIRROR_CONFIG.is_file():
+        return None
+    try:
+        cfg = json.loads(CN_MIRROR_CONFIG.read_text(encoding="utf-8"))
+        return cfg if isinstance(cfg, dict) and cfg.get("enabled") else None
+    except Exception:
+        return None
+
+
+def _cn_needs_sync(current_fp: str) -> bool:
+    cfg = _load_cn_mirror_config()
+    if not cfg:
+        return False
+    last_fp = CN_LAST_FP_FILE.read_text(encoding="utf-8").strip() if CN_LAST_FP_FILE.is_file() else ""
+    return bool(current_fp) and last_fp != current_fp
+
+
+def _sync_cn_mirror(current_fp: str) -> None:
+    """将全站独立构建并安全同步至阿里云宝塔国内直连站（radar.redboook.cn），并推送 IndexNow 与百度 API。"""
+    cfg = _load_cn_mirror_config()
+    if not cfg:
+        return
+    site_base = str(cfg["site_base"]).rstrip("/")
+    out_dir = pathlib.Path(cfg["out_dir"]).resolve()
+    ssh_host = str(cfg["ssh_host"])
+    ssh_key = str(cfg["ssh_key"])
+    remote_dir = str(cfg["remote_dir"]).rstrip("/")
+    indexnow_state = pathlib.Path(cfg.get("indexnow_state_file") or (WORKSPACE_LOG_DIR / "indexnow-radar-cn.json"))
+    indexnow_key = str(cfg.get("indexnow_key") or "ouba20261106indexnowkey8f9a2b4c")
+
+    env = dict(os.environ)
+    env["SITE_BASE"] = site_base
+    env["UMAMI_WEBSITE_ID"] = str(cfg.get("umami_website_id") or "")
+    env["DOCS_OUT_DIR"] = str(out_dir)
+    env["INDEXNOW_KEY"] = indexnow_key
+    env["BAIDU_VERIFY_META"] = str(cfg.get("baidu_verify_meta") or "")
+    env["BAIDU_VERIFY_FILE"] = str(cfg.get("baidu_verify_file") or "")
+    env["BAIDU_VERIFY_CONTENT"] = str(cfg.get("baidu_verify_content") or "")
+
+    _log(f"开始构建国内宝塔直连站 ({site_base}) -> {out_dir} ...")
+    subprocess.run([sys.executable, str(ROOT / "scripts" / "build_docs.py")], cwd=ROOT, env=env, check=True)
+
+    remote_cmd = (
+        "set -euo pipefail; "
+        'STAGE="/tmp/radar-cn-stage-$$"; '
+        f'TARGET="{remote_dir}"; '
+        'mkdir -p "$STAGE"; '
+        'tar xzf - -C "$STAGE"; '
+        'for d in assets benchmark company-check en interview-prep radar resume-check storyboard-prompts tools; do '
+        '  rm -rf "${TARGET:?}/${d}"; '
+        'done; '
+        'cp -a "$STAGE"/. "$TARGET"/; '
+        'chown -R www:www "$TARGET" 2>/dev/null || true; '
+        'rm -rf "$STAGE"'
+    )
+    tar_env = dict(os.environ, COPYFILE_DISABLE="1")
+    tar_proc = subprocess.Popen(
+        ["tar", "czf", "-", "--no-xattrs", "-C", str(out_dir), "."],
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        env=tar_env,
+    )
+    ssh_proc = subprocess.Popen(
+        [
+            "ssh",
+            "-i",
+            ssh_key,
+            "-o",
+            "BatchMode=yes",
+            "-o",
+            "ConnectTimeout=12",
+            "-o",
+            "IdentitiesOnly=yes",
+            ssh_host,
+            remote_cmd,
+        ],
+        stdin=tar_proc.stdout,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+    )
+    assert tar_proc.stdout is not None
+    tar_proc.stdout.close()
+    ssh_out, ssh_err = ssh_proc.communicate(timeout=90)
+    tar_err = tar_proc.stderr.read() if tar_proc.stderr else b""
+    tar_rc = tar_proc.wait(timeout=30)
+    if tar_rc != 0 or ssh_proc.returncode != 0:
+        raise RuntimeError(
+            f"宝塔国内站同步失败 (tar={tar_rc}, ssh={ssh_proc.returncode}): "
+            f"{(ssh_err or tar_err).decode('utf-8', 'ignore').strip()}"
+        )
+    if current_fp:
+        CN_LAST_FP_FILE.write_text(current_fp + "\n", encoding="utf-8")
+    _log(f"✔ 已安全同步国内宝塔直连站至 {ssh_host}:{remote_dir}/ ({site_base})")
+
+    # 推送国内站 IndexNow（Bing / Yandex / AI 引擎）
+    inow = subprocess.run(
+        [
+            sys.executable,
+            str(ROOT / "scripts" / "indexnow_push.py"),
+            "--submit",
+            "--docs-dir",
+            str(out_dir),
+            "--site-base",
+            site_base,
+            "--key",
+            indexnow_key,
+            "--state-file",
+            str(indexnow_state),
+        ],
+        cwd=ROOT,
+        text=True,
+        capture_output=True,
+        check=False,
+    )
+    for line in (inow.stdout or "").splitlines():
+        _log(f"[CN-IndexNow] {line}")
+
+    # 如已配置百度普通收录 API，推送核心变更 URL
+    baidu_ep = str(cfg.get("baidu_push_endpoint") or "").strip()
+    if baidu_ep:
+        sitemap = out_dir / "sitemap.xml"
+        if sitemap.is_file():
+            urls = re.findall(r"<loc>(.*?)</loc>", sitemap.read_text(encoding="utf-8"))
+            if urls:
+                req = urllib.request.Request(
+                    baidu_ep,
+                    data=("\n".join(urls[:100]) + "\n").encode("utf-8"),
+                    headers={"Content-Type": "text/plain"},
+                    method="POST",
+                )
+                try:
+                    with urllib.request.urlopen(req, timeout=15) as resp:
+                        _log(f"[Baidu-Push] HTTP {resp.status} {resp.read().decode('utf-8', 'ignore').strip()}")
+                except Exception as exc:
+                    _log(f"[Baidu-Push] 推送失败（不影响主同步）：{exc}")
+
+
 def _run_sync(args: argparse.Namespace) -> int:
     # 1. 若启用 --if-changed 且未强刷，先轻量比对指纹，避免无新批次时重复重建
     if args.if_changed and not args.force:
@@ -501,12 +643,13 @@ def _run_sync(args: argparse.Namespace) -> int:
             return 0
         existing_fp = load_existing_fingerprint()
         unpushed = _has_unpushed_commits() if args.push else False
-        if current_fp == existing_fp and not unpushed:
+        cn_pending = _cn_needs_sync(current_fp) if args.push else False
+        if current_fp == existing_fp and not unpushed and not cn_pending:
             _log(f"本地雷达无新批次变更（fingerprint={current_fp}, run={meta.get('latest_run_id')}），跳过同步。")
             return 0
         _log(
             f"检测到雷达更新（old={existing_fp or 'none'} -> new={current_fp}, "
-            f"run={meta.get('latest_run_id')}, unpushed={unpushed}），开始同步线上..."
+            f"run={meta.get('latest_run_id')}, unpushed={unpushed}, cn_pending={cn_pending}），开始同步线上..."
         )
 
     # 2. 推送前先拉齐远端 origin/main，彻底避免与 GitHub Actions 冲突
@@ -568,6 +711,13 @@ def _run_sync(args: argparse.Namespace) -> int:
                 _log(f"[IndexNow] {line}")
             if res.returncode != 0 and res.stderr:
                 _log(f"[IndexNow stderr] {res.stderr.strip()}")
+
+        # 6. 同步国内阿里云宝塔直连站（radar.redboook.cn）
+        try:
+            if pushed or args.force or _cn_needs_sync(snap.get("source_fingerprint") or ""):
+                _sync_cn_mirror(snap.get("source_fingerprint") or "")
+        except Exception as exc:
+            _log(f"⚠ 国内宝塔站同步异常（不影响海外 GitHub Pages 主流程）：{exc}")
     return 0
 
 

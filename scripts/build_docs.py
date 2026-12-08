@@ -16,7 +16,7 @@ import shutil
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-DOCS_DIR = ROOT / "docs"
+DOCS_DIR = pathlib.Path(os.environ.get("DOCS_OUT_DIR", str(ROOT / "docs"))).resolve()
 SITE_ASSETS_SRC = ROOT / "assets" / "site"
 BENCH_JSON = ROOT / "benchmark" / "repos.json"
 ASSET_VERSION = "20261206"
@@ -26,7 +26,10 @@ MAIN_SITE_BASE = os.environ.get("MAIN_SITE_BASE", "https://albertou.redboook.cn"
 INTERVIEW_SITE_BASE = os.environ.get("INTERVIEW_SITE_BASE", "https://interview.redboook.cn").rstrip("/")
 SUITE_URL = "https://github.com/ouxxyy/ouba-classmate"
 UMAMI_WEBSITE_ID = os.environ.get("UMAMI_WEBSITE_ID", "0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708")
-INDEXNOW_KEY = "ouba20261106indexnowkey8f9a2b4c"
+INDEXNOW_KEY = os.environ.get("INDEXNOW_KEY", "ouba20261106indexnowkey8f9a2b4c")
+BAIDU_VERIFY_META = os.environ.get("BAIDU_VERIFY_META", "codeva-NkSHQYMFtp")
+BAIDU_VERIFY_FILE = os.environ.get("BAIDU_VERIFY_FILE", "baidu_verify_codeva-NkSHQYMFtp.html")
+BAIDU_VERIFY_CONTENT = os.environ.get("BAIDU_VERIFY_CONTENT", "72f4b69898e978feff141e8efb9fdc1f")
 BUILD_DATE = "2026-12-08"
 TOOL_PAGE_DATE = "2026-12-06"
 BENCH_SAMPLE_DATE = "2026-11-06"
@@ -40,7 +43,7 @@ FORBIDDEN_OVERCLAIMS = (
 )
 
 def sync_site_assets() -> None:
-    """将统一黑曜石暗金设计系统资源同步到 docs/assets/（保留已有 OG 卡片）。"""
+    """将统一黑曜石暗金设计系统资源及 OG 卡片同步到目标输出目录的 assets/。"""
     dst_dir = DOCS_DIR / "assets"
     dst_dir.mkdir(parents=True, exist_ok=True)
     for name in ("site.css", "site.js", "favicon.svg", "avatar.webp"):
@@ -48,6 +51,13 @@ def sync_site_assets() -> None:
         if not src.is_file():
             raise FileNotFoundError(f"缺少站点设计资源文件：{src}")
         shutil.copy2(src, dst_dir / name)
+    # 若输出到非默认 docs/ 目录（如国内宝塔镜像站），顺手补齐 4 张 OG 卡片
+    default_assets = ROOT / "docs" / "assets"
+    if dst_dir.resolve() != default_assets.resolve():
+        for og in ("og-main.png", "og-radar.png", "og-benchmark.png", "og-en.png"):
+            src_og = default_assets / og
+            if src_og.is_file():
+                shutil.copy2(src_og, dst_dir / og)
 
 
 def check_guardrails(page_slug: str, html_text: str) -> None:
@@ -597,7 +607,7 @@ def layout(
   <meta name="twitter:title" content="{html.escape(title)}">
   <meta name="twitter:description" content="{html.escape(description)}">
   <meta name="twitter:image" content="{og_img}">
-  <meta name="baidu-site-verification" content="codeva-NkSHQYMFtp">
+  <meta name="baidu-site-verification" content="{html.escape(BAIDU_VERIFY_META)}">
   <script defer src="https://stats.redboook.cn/script.js" data-website-id="{UMAMI_WEBSITE_ID}"></script>
   {ld_script}
 </head>
@@ -1538,10 +1548,8 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
         '<?xml version="1.0"?>\n<users>\n\t<user>C316681443454EF2B581C101745AAB10</user>\n</users>\n',
         encoding="utf-8",
     )
-    (DOCS_DIR / "baidu_verify_codeva-NkSHQYMFtp.html").write_text(
-        "72f4b69898e978feff141e8efb9fdc1f",
-        encoding="utf-8",
-    )
+    if BAIDU_VERIFY_FILE and BAIDU_VERIFY_CONTENT:
+        (DOCS_DIR / BAIDU_VERIFY_FILE).write_text(BAIDU_VERIFY_CONTENT, encoding="utf-8")
     (DOCS_DIR / ".nojekyll").write_text("", encoding="utf-8")
 
     print(f"✔ 已生成 GitHub Pages 站点（共 {len(urls)} 个 HTML 页面 + 诚实护栏校验 + Umami + OG 图 + 职势雷达 RSS/JSON + llms-full.txt + sitemap.xml + AI Bot robots.txt）")
