@@ -14,6 +14,7 @@ import pathlib
 import re
 import shutil
 import sys
+from urllib.parse import urlsplit
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS_DIR = pathlib.Path(os.environ.get("DOCS_OUT_DIR", str(ROOT / "docs"))).resolve()
@@ -757,7 +758,13 @@ def main() -> int:
             continue
         directory += ('<div class="card"><h3><a href="https://github.com/ouxxyy/' + name + '">' + html.escape(item["zh"]) + '</a></h3><p lang="en">' + html.escape(item["en"]) + '</p><details><summary>' + html.escape(item["question"]) + '</summary><p>' + html.escape(item["answer"]) + '</p><p>使用边界：' + html.escape(item["boundary"]) + '</p></details></div>')
     directory += '</div></section>'
-    english_benchmark = (ROOT / "content/benchmark-english.html").read_text(encoding="utf-8")
+    # Attribute hosted benchmark CTAs to the publishing domain; GitHub README links stay separate.
+    benchmark_source = html.escape(urlsplit(SITE_BASE).hostname or "", quote=True)
+    if not benchmark_source:
+        raise ValueError("SITE_BASE must contain a hostname for benchmark referral attribution")
+    english_benchmark = (ROOT / "content/benchmark-english.html").read_text(encoding="utf-8").replace(
+        "{{benchmark_source}}", benchmark_source,
+    )
 
     # 1. docs/index.html
     tool_cards = []
@@ -1245,25 +1252,25 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
               <td><strong>产品经理 / AI PM</strong></td>
               <td>简历易写空话；压力面常被问方案 B 与 ROI 护栏</td>
               <td><code>jd-resume-match</code> + <code>ai-interviewer</code> + <code>mystery-skill</code></td>
-              <td><a href="https://albertou.redboook.cn/tools/resume-jd-check.html?utm_source=github&amp;utm_medium=benchmark&amp;utm_content=pages_zh">对照简历和 JD 的关键词</a> · <a href="https://interview.redboook.cn/?practice=ai-pm-cost&amp;lang=zh&amp;utm_source=github&amp;utm_medium=benchmark&amp;utm_content=pages_zh">练 AI 产品成本与 ROI 追问</a><br><code>npx skills add ouxxyy/ouba-classmate</code></td>
+              <td><a href="https://albertou.redboook.cn/tools/resume-jd-check.html?utm_source={benchmark_source}&amp;utm_medium=benchmark&amp;utm_content=pages_zh">对照简历和 JD 的关键词</a> · <a href="https://interview.redboook.cn/?practice=ai-pm-cost&amp;lang=zh&amp;utm_source={benchmark_source}&amp;utm_medium=benchmark&amp;utm_content=pages_zh">练 AI 产品成本与 ROI 追问</a><br><code>npx skills add ouxxyy/ouba-classmate</code></td>
             </tr>
             <tr>
               <td><strong>后端 / 架构 / 全栈研发</strong></td>
               <td>只列技术栈缺个人定位；怕外包合同主体与隐形加班坑</td>
               <td><code>jd-resume-match</code>（本地 MCP）+ <code>sherlock-company</code></td>
-              <td><a href="https://albertou.redboook.cn/tools/company-check.html?utm_source=github&amp;utm_medium=benchmark&amp;utm_content=pages_zh">勾选 Offer 疑点，整理给 HR 的追问</a><br><code>uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-resume-match-mcp</code></td>
+              <td><a href="https://albertou.redboook.cn/tools/company-check.html?utm_source={benchmark_source}&amp;utm_medium=benchmark&amp;utm_content=pages_zh">勾选 Offer 疑点，整理给 HR 的追问</a><br><code>uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-resume-match-mcp</code></td>
             </tr>
             <tr>
               <td><strong>数据分析 / 算法工程</strong></td>
               <td>容易被追问基线分母与因果归因；需评估岗位 AI 替代风险</td>
               <td><code>jd-resume-match</code> + <code>mbai</code></td>
-              <td><a href="https://albertou.redboook.cn/tools/ai-replaceability.html?utm_source=github&amp;utm_medium=benchmark&amp;utm_content=pages_zh">用四道题自评工作任务的 AI 不可替代性</a><br><a href="{SITE_BASE}/#career-radar">30秒职业战力与证据检测 →</a></td>
+              <td><a href="https://albertou.redboook.cn/tools/ai-replaceability.html?utm_source={benchmark_source}&amp;utm_medium=benchmark&amp;utm_content=pages_zh">用四道题自评工作任务的 AI 不可替代性</a><br><a href="{SITE_BASE}/#career-radar">30秒职业战力与证据检测 →</a></td>
             </tr>
             <tr>
               <td><strong>应届生春招 / 跨行转岗</strong></td>
               <td>不懂 JD 黑话；海投缺规划；需要真题模拟与高颜值 PDF</td>
               <td><code>job-search</code> + <code>ai-interviewer</code>（<code>seasonal/</code>）+ <code>ASu-resume-skills</code></td>
-              <td><a href="https://interview.redboook.cn/?utm_source=github&amp;utm_medium=benchmark&amp;utm_content=pages_zh">用自己的经历练一场面试</a><br><a href="{SUITE_URL}/blob/main/radar/README.md">查看 2026 求职防身情报库 →</a></td>
+              <td><a href="https://interview.redboook.cn/?utm_source={benchmark_source}&amp;utm_medium=benchmark&amp;utm_content=pages_zh">用自己的经历练一场面试</a><br><a href="{SUITE_URL}/blob/main/radar/README.md">查看 2026 求职防身情报库 →</a></td>
             </tr>
           </tbody>
         </table>

@@ -802,6 +802,8 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                 {
                     "@type": "Dataset",
                     "name": "Open-Source AI Career & Resume Agent Skills Benchmark v0.1",
+                    "description": "Maintainer-scored comparison of 12 open-source job-search and resume tools across six dimensions, based on repository evidence. Three synthetic cases exercise only the maintainer’s resume scorer, not all 12 tools.",
+                    "creator": {"@type": "Person", "name": "欧八同学 (ouxxyy)", "url": suite_url},
                     "url": f"{site_base}/en/benchmark/",
                     "license": "https://creativecommons.org/licenses/by/4.0/",
                     "dateModified": build_date,
@@ -1051,6 +1053,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                     {
                         "@type": "Dataset",
                         "name": f"职势雷达招聘与职场变化观测数据集 ({r_date})",
+                        "description": "按快照汇总公开招聘来源的岗位存量、明薪样本和职场动态，附来源链接与观测日期；仅代表收录来源，不代表全市场招聘量。",
                         "url": f"{site_base}/radar/",
                         "dateModified": r_date,
                         "creator": {"@type": "Person", "name": "欧八同学 (ouxxyy)", "url": main_site},
@@ -1250,7 +1253,14 @@ uvx jd-resume-match-mcp --self-test</code></pre>
             {
                 "@context": "https://schema.org",
                 "@graph": [
-                    {"@type": "Dataset", "name": f"职势雷达雇主官网在招岗位追踪表 ({r_date})", "dateModified": r_date},
+                    {
+                        "@type": "Dataset",
+                        "name": f"职势雷达雇主官网在招岗位追踪表 ({r_date})",
+                        "description": "按雇主与招聘板整理观测日的在招岗位存量、年限分布和可公开的来源链接。部分来源仅展示聚合计数，实际在招状态以招聘方为准。",
+                        "url": f"{site_base}/radar/boards/",
+                        "creator": {"@type": "Person", "name": "欧八同学 (ouxxyy)", "url": main_site},
+                        "dateModified": r_date,
+                    },
                     faq_schema_fn(boards_faqs),
                     {"@type": "BreadcrumbList", "itemListElement": [
                         {"@type": "ListItem", "position": 1, "name": "职势雷达", "item": f"{site_base}/radar/"},
