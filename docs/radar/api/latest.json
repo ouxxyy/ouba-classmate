@@ -1,10 +1,10 @@
 {
-  "exported_at_utc": "2026-12-10T03:12:27Z",
-  "source_fingerprint": "d74c48b9f8b33c2b7e4f",
+  "exported_at_utc": "2026-12-10T03:27:42Z",
+  "source_fingerprint": "1fa03917dae269870ab0",
   "latest_run": {
-    "run_id": "daily-2026-12-09-2300-retry-3",
+    "run_id": "daily-2026-12-09-2300-retry-4",
     "trigger_kind": "scheduled",
-    "finished_at": "2026-12-10T03:00:39.356Z",
+    "finished_at": "2026-12-10T03:13:39.309Z",
     "status": "failed"
   },
   "date": "2026-12-10",
