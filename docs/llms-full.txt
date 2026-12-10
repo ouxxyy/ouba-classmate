@@ -1,6 +1,6 @@
 # 欧八同学（ouba-classmate）｜中文求职 AI Agent Skills 套件、职势雷达与公开横评
 
-> 核心事实摘要（更新于 2026-12-08）：ouba-classmate 是由 9 年大厂产品经理欧八同学（ouxxyy）维护的 MIT 开源求职与 AI 创作 Agent Skills 套件，支持 Claude Code / Cursor / Codex / MCP 一键安装（`npx skills add ouxxyy/ouba-classmate`、`uvx jd-resume-match-mcp`）。全站共提供 102 个公开页面，涵盖 6 大核心工具、12 仓开源横评数据集（CC BY 4.0）、职势雷达实时雇主招聘观测站（18 个招聘源 490 家雇主 1,083 在招岗、868 明薪、5,981 条职场动态、14 大主题与国家政策解读）、15 个大厂经历深挖面试库、15 家科技公司入职前核查清单与 15 套可灵/即梦/Veo/Sora 分镜模板。
+> 核心事实摘要（更新于 2026-12-08）：ouba-classmate 是由 9 年大厂产品经理欧八同学（ouxxyy）维护的 MIT 开源求职与 AI 创作 Agent Skills 套件，支持 Claude Code / Cursor / Codex / MCP 一键安装（`npx skills add ouxxyy/ouba-classmate`、`uvx jd-resume-match-mcp`）。全站共提供 102 个公开页面，涵盖 6 大核心工具、12 仓开源横评数据集（CC BY 4.0）、职势雷达实时雇主招聘观测站（18 个招聘源 502 家雇主 1,066 在招岗、852 明薪、5,990 条职场动态、14 大主题与国家政策解读）、15 个大厂经历深挖面试库、15 家科技公司入职前核查清单与 15 套可灵/即梦/Veo/Sora 分镜模板。
 
 ## 核心入口与免费在线应用
 - 开源主仓（GitHub）：https://github.com/ouxxyy/ouba-classmate
@@ -27,11 +27,11 @@
 
 - [Ouba Classmate — Open-Source AI Career Agent Skills & Local MCP Server](https://oubacareer.com/en/): One-command Agent Skills suite for Claude Code, Cursor & Codex: deterministic resume-to-JD evidence matching (MCP), free voice AI mock interviews, pre-offer due diligence, and 12-repo benchmark.
 - [Open-Source AI Career & Resume Skills Benchmark (12 Repos) | Ouba Classmate](https://oubacareer.com/en/benchmark/): Reproducible 6-dimension comparison of 12 open-source AI resume, job-search, and mock-interview skills for Claude Code & Codex with raw CSV dataset and full COI disclosure.
-- [职势雷达 — 雇主招聘要求、明薪基准与国家政策职场变化情报（2026-12-10）｜欧八同学](https://oubacareer.com/radar/): 基于 60 批次自动观测，追踪 18 个招聘源 490 家雇主共 1,083 个在招岗位（868 明薪）、5,981 条职场动态、国家重点政策与人社局薪酬基准。
-- [职场周报（2026-12-07 ~ 2026-12-10）｜招聘要求变化、大厂在招与热点汇总 - 职势雷达](https://oubacareer.com/radar/weekly/): 职势雷达 2026-12-07 ~ 2026-12-10 职场周报：汇总 4,354 条职场动态、18 个招聘源 490 家雇主共 1,083 岗与官方薪酬基准，附原始链接。
-- [职场日报（2026-12-10）｜今日招聘动向、国家政策、AI 应用与组织变化 - 职势雷达](https://oubacareer.com/radar/daily/): 2026-12-10 职势雷达职场日报：今日共观测 2,165 条公开动态、118 个采集回执与 18 个雇主与区域招聘板（1,083 岗）。
-- [近 7 天职场热点榜（2026-12-10）｜就业、组织变化与 AI 招聘焦点 - 职势雷达](https://oubacareer.com/radar/hot/): 从近 7 天 5,013 条候选中筛选 12 条高信号职场热点事件，覆盖就业市场、企业组织调整与 AI 落地实践。
-- [18 个真实雇主与全国招聘板在招岗位追踪榜（2026-12-10）｜国家24365/国聘/腾讯/美团等 - 职势雷达](https://oubacareer.com/radar/boards/): 追踪 国家24365就业平台 · 全国17城（562 岗）、国聘网 · 全国国央企与名企（259 岗）、美团 · 全国多城社招（60 岗）、云简业财（30 岗） 等 18 个真实招聘源（收录 490 家雇主 1,083 岗，含 868 条明薪），附年限分布、明薪统计与官网原链。
+- [职势雷达 — 雇主招聘要求、明薪基准与国家政策职场变化情报（2026-12-10）｜欧八同学](https://oubacareer.com/radar/): 基于 60 批次自动观测，追踪 18 个招聘源 502 家雇主共 1,066 个在招岗位（852 明薪）、5,990 条职场动态、国家重点政策与人社局薪酬基准。
+- [职场周报（2026-12-07 ~ 2026-12-10）｜招聘要求变化、大厂在招与热点汇总 - 职势雷达](https://oubacareer.com/radar/weekly/): 职势雷达 2026-12-07 ~ 2026-12-10 职场周报：汇总 4,363 条职场动态、18 个招聘源 502 家雇主共 1,066 岗与官方薪酬基准，附原始链接。
+- [职场日报（2026-12-10）｜今日招聘动向、国家政策、AI 应用与组织变化 - 职势雷达](https://oubacareer.com/radar/daily/): 2026-12-10 职势雷达职场日报：今日共观测 2,174 条公开动态、118 个采集回执与 18 个雇主与区域招聘板（1,066 岗）。
+- [近 7 天职场热点榜（2026-12-10）｜就业、组织变化与 AI 招聘焦点 - 职势雷达](https://oubacareer.com/radar/hot/): 从近 7 天 5,022 条候选中筛选 12 条高信号职场热点事件，覆盖就业市场、企业组织调整与 AI 落地实践。
+- [18 个真实雇主与全国招聘板在招岗位追踪榜（2026-12-10）｜国家24365/国聘/腾讯/美团等 - 职势雷达](https://oubacareer.com/radar/boards/): 追踪 国家24365就业平台 · 全国17城（562 岗）、国聘网 · 全国国央企与名企（259 岗）、美团 · 全国多城社招（60 岗）、云简业财（30 岗） 等 18 个真实招聘源（收录 502 家雇主 1,066 岗，含 852 条明薪），附年限分布、明薪统计与官网原链。
 - [腾讯 2026 最新官网在招岗位与招聘要求观测（22 岗）｜职势雷达](https://oubacareer.com/radar/boards/tencent-ai-pm/): 截至 2026-12-10，职势雷达观测到 腾讯 公开在招 22 个岗位。附职位列表、工作地点、明薪区间、职责短摘、官网直达原链及简历匹配工具。
 - [合共软件 2026 最新官网在招岗位与招聘要求观测（12 岗）｜职势雷达](https://oubacareer.com/radar/boards/hegong/): 截至 2026-12-10，职势雷达观测到 合共软件 公开在招 12 个岗位。附职位列表、工作地点、明薪区间、职责短摘、官网直达原链及简历匹配工具。
 - [云简业财 2026 最新官网在招岗位与招聘要求观测（30 岗）｜职势雷达](https://oubacareer.com/radar/boards/cloudpense/): 截至 2026-12-10，职势雷达观测到 云简业财 公开在招 30 个岗位。附职位列表、工作地点、明薪区间、职责短摘、官网直达原链及简历匹配工具。
@@ -46,11 +46,11 @@
 - [武汉迈维代谢生物科技股份有限公司 2026 最新官网在招岗位与招聘要求观测（9 岗）｜职势雷达](https://oubacareer.com/radar/boards/verified-55e8f665585782d5365eeb87/): 截至 2026-12-10，职势雷达观测到 武汉迈维代谢生物科技股份有限公司 公开在招 9 个岗位。附职位列表、工作地点、明薪区间、职责短摘、官网直达原链及简历匹配工具。
 - [通天晓软件 2026 最新官网在招岗位与招聘要求观测（8 岗）｜职势雷达](https://oubacareer.com/radar/boards/verified-76be3cb0640f19fb85de9cb3/): 截至 2026-12-10，职势雷达观测到 通天晓软件 公开在招 8 个岗位。附职位列表、工作地点、明薪区间、职责短摘、官网直达原链及简历匹配工具。
 - [合肥海威客科技有限公司 2026 最新官网在招岗位与招聘要求观测（5 岗）｜职势雷达](https://oubacareer.com/radar/boards/verified-97db4428a7801b2cde481391/): 截至 2026-12-10，职势雷达观测到 合肥海威客科技有限公司 公开在招 5 个岗位。附职位列表、工作地点、明薪区间、职责短摘、官网直达原链及简历匹配工具。
-- [AI 应用最新职场动态与行业情报（363 条）｜职势雷达](https://oubacareer.com/radar/topics/ai-apps/): 职势雷达「AI 应用」专题频道：聚合 42 个独立信源共 363 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
+- [AI 应用最新职场动态与行业情报（366 条）｜职势雷达](https://oubacareer.com/radar/topics/ai-apps/): 职势雷达「AI 应用」专题频道：聚合 42 个独立信源共 366 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
 - [职业发展最新职场动态与行业情报（308 条）｜职势雷达](https://oubacareer.com/radar/topics/career-growth/): 职势雷达「职业发展」专题频道：聚合 37 个独立信源共 308 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
 - [招聘与内推最新职场动态与行业情报（2699 条）｜职势雷达](https://oubacareer.com/radar/topics/hiring/): 职势雷达「招聘与内推」专题频道：聚合 30 个独立信源共 2699 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
 - [就业与工作最新职场动态与行业情报（386 条）｜职势雷达](https://oubacareer.com/radar/topics/employment-work/): 职势雷达「就业与工作」专题频道：聚合 27 个独立信源共 386 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
-- [工程与技能最新职场动态与行业情报（208 条）｜职势雷达](https://oubacareer.com/radar/topics/engineering-skills/): 职势雷达「工程与技能」专题频道：聚合 25 个独立信源共 208 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
+- [工程与技能最新职场动态与行业情报（209 条）｜职势雷达](https://oubacareer.com/radar/topics/engineering-skills/): 职势雷达「工程与技能」专题频道：聚合 25 个独立信源共 209 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
 - [组织变化最新职场动态与行业情报（308 条）｜职势雷达](https://oubacareer.com/radar/topics/org-changes/): 职势雷达「组织变化」专题频道：聚合 18 个独立信源共 308 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
 - [教育与人才最新职场动态与行业情报（45 条）｜职势雷达](https://oubacareer.com/radar/topics/education-talent/): 职势雷达「教育与人才」专题频道：聚合 12 个独立信源共 45 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
 - [国家政策最新职场动态与行业情报（185 条）｜职势雷达](https://oubacareer.com/radar/topics/national-policy/): 职势雷达「国家政策」专题频道：聚合 11 个独立信源共 185 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。

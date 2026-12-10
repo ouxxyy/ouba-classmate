@@ -1,55 +1,55 @@
 {
-  "exported_at_utc": "2026-12-10T15:13:15Z",
-  "source_fingerprint": "0698cc5a839cf2105ec9",
+  "exported_at_utc": "2026-12-10T15:43:32Z",
+  "source_fingerprint": "9e36422d71655dd3a57b",
   "latest_run": {
-    "run_id": "daily-2026-12-10-2300",
+    "run_id": "daily-2026-12-10-2300-retry",
     "trigger_kind": "scheduled",
-    "finished_at": "2026-12-10T15:04:09.805Z",
+    "finished_at": "2026-12-10T15:38:26.509Z",
     "status": "partial"
   },
   "date": "2026-12-10",
   "weekly_range": "2026-12-07 ~ 2026-12-10",
   "stats": {
     "total_runs": 60,
-    "total_feed_items": 5981,
-    "daily_news_count": 2165,
-    "weekly_news_count": 4354,
-    "hot_candidates": 5013,
+    "total_feed_items": 5990,
+    "daily_news_count": 2174,
+    "weekly_news_count": 4363,
+    "hot_candidates": 5022,
     "board_count": 18,
     "public_board_count": 14,
     "topic_count": 14,
     "total_observed_jobs": 1066,
-    "market_total_jobs": 1083,
-    "distinct_employers": 490,
-    "jobs_with_salary": 868,
-    "covered_cities": 90,
-    "overall_median_monthly_cny": 9000,
+    "market_total_jobs": 1066,
+    "distinct_employers": 502,
+    "jobs_with_salary": 852,
+    "covered_cities": 84,
+    "overall_median_monthly_cny": 8350,
     "national_policies_count": 20,
     "receipts_count": 118
   },
   "market_summary": {
     "as_of_day": "2026-12-10",
-    "total_jobs": 1083,
-    "jobs_with_salary": 868,
-    "distinct_employers": 490,
-    "covered_cities": 90,
-    "overall_median_monthly_cny": 9000,
+    "total_jobs": 1066,
+    "jobs_with_salary": 852,
+    "distinct_employers": 502,
+    "covered_cities": 84,
+    "overall_median_monthly_cny": 8350,
     "salary_bands": [
       {
         "label": "8k 以下/月",
-        "count": 378
+        "count": 387
       },
       {
         "label": "8k–15k/月",
-        "count": 332
+        "count": 319
       },
       {
         "label": "15k–25k/月",
-        "count": 108
+        "count": 95
       },
       {
         "label": "25k–40k/月",
-        "count": 24
+        "count": 26
       },
       {
         "label": "40k 以上/月",
@@ -59,44 +59,44 @@
     "city_stats": [
       {
         "city": "上海",
-        "jobs": 134,
-        "with_salary": 86,
-        "median_monthly_cny": 17000,
-        "p25_monthly_cny": 10000,
-        "p75_monthly_cny": 23000,
+        "jobs": 133,
+        "with_salary": 83,
+        "median_monthly_cny": 12500,
+        "p25_monthly_cny": 9000,
+        "p75_monthly_cny": 20000,
         "sample_roles": [
-          "Enterprise Account Executive, Growth",
-          "软件销售经理",
-          "高级售前顾问",
-          "初级/中级/高级WMS实施顾问"
+          "腾讯云大数据-DATA+AI 产品经理-引擎&存储方向",
+          "MES系统销售经理",
+          "MES系统售前顾问",
+          "新媒体策划运营"
         ]
       },
       {
         "city": "广东",
-        "jobs": 71,
-        "with_salary": 71,
+        "jobs": 72,
+        "with_salary": 72,
         "median_monthly_cny": 9500,
         "p25_monthly_cny": 5500,
         "p75_monthly_cny": 12500,
         "sample_roles": [
-          "项目调试岗(J10672)",
-          "经纪管培生（广州总部）、AI产品经理（广州总部）、AI算法工程师（广州总部）",
-          "医生",
-          "美术专科"
+          "高中英语老师",
+          "安检员",
+          "中药药师",
+          "剪辑师"
         ]
       },
       {
         "city": "北京",
-        "jobs": 155,
-        "with_salary": 63,
+        "jobs": 146,
+        "with_salary": 52,
         "median_monthly_cny": 12500,
-        "p25_monthly_cny": 7500,
+        "p25_monthly_cny": 8000,
         "p75_monthly_cny": 17500,
         "sample_roles": [
-          "Account Operations Intern, Beijing",
-          "Sales Manager, Advertising Solutions 广告解决方案销售经理",
-          "Enterprise Account Executive, Growth",
-          "Enterprise Account Manager - OEM"
+          "斐意特咨询(Fitt Consulting Group) 2026校园招聘",
+          "金融高管猎头顾问助理（Executive Search Researcher）",
+          "中国人寿保险股份有限公司北京市分公司2027年度校园招聘启事",
+          "腾讯轻量云 AI 产品经理（北京/深圳）"
         ]
       },
       {
@@ -107,10 +107,10 @@
         "p25_monthly_cny": 5000,
         "p75_monthly_cny": 7000,
         "sample_roles": [
-          "27届风电运维实习生",
           "电气工程师",
           "景区NPC演职人员",
-          "BIM机电工程师"
+          "BIM机电工程师",
+          "压力容器设计工程师"
         ]
       },
       {
@@ -121,24 +121,10 @@
         "p25_monthly_cny": 5500,
         "p75_monthly_cny": 7000,
         "sample_roles": [
+          "杭州地铁运营有限公司2027届校园招聘公告",
           "杭州地铁科技有限公司2027届校园 招聘公告",
           "机械设计工程师",
-          "汽车工艺/制程工程师",
-          "电池/电源开发工程师"
-        ]
-      },
-      {
-        "city": "贵阳",
-        "jobs": 39,
-        "with_salary": 39,
-        "median_monthly_cny": 13500,
-        "p25_monthly_cny": 13500,
-        "p75_monthly_cny": 13500,
-        "sample_roles": [
-          "技术员（储备人才）",
-          "技术员（机械）",
-          "检验工（机加）",
-          "新能源工程师"
+          "汽车工艺/制程工程师"
         ]
       },
       {
@@ -156,20 +142,6 @@
         ]
       },
       {
-        "city": "山东",
-        "jobs": 37,
-        "with_salary": 37,
-        "median_monthly_cny": 10500,
-        "p25_monthly_cny": 7500,
-        "p75_monthly_cny": 12000,
-        "sample_roles": [
-          "建筑设计岗（北方分院）(J10681)",
-          "结构设计岗（北方分院）(J10291)",
-          "工程管理岗（北方分院）(J10553)",
-          "电仪设计岗（北方分院）(J10554)"
-        ]
-      },
-      {
         "city": "湖北",
         "jobs": 36,
         "with_salary": 36,
@@ -181,20 +153,6 @@
           "武汉大学2027年学生辅导员和专职管理人员招聘",
           "设备设计工程师",
           "IC Designer(Digital)数字IC设计工程师"
-        ]
-      },
-      {
-        "city": "重庆",
-        "jobs": 34,
-        "with_salary": 34,
-        "median_monthly_cny": 8000,
-        "p25_monthly_cny": 6500,
-        "p75_monthly_cny": 9500,
-        "sample_roles": [
-          "零售储备营销管培生（重庆）-猛士汽车",
-          "会计(J15431)",
-          "英语教师",
-          "重庆OPPO营销管培生（24-27届均可投递）"
         ]
       },
       {
@@ -212,6 +170,34 @@
         ]
       },
       {
+        "city": "重庆",
+        "jobs": 34,
+        "with_salary": 34,
+        "median_monthly_cny": 8000,
+        "p25_monthly_cny": 6500,
+        "p75_monthly_cny": 9500,
+        "sample_roles": [
+          "英语教师",
+          "重庆OPPO营销管培生（24-27届均可投递）",
+          "重庆应用技术职业学院2026年春季学期教师招聘计划",
+          "数据员"
+        ]
+      },
+      {
+        "city": "山东",
+        "jobs": 33,
+        "with_salary": 33,
+        "median_monthly_cny": 10500,
+        "p25_monthly_cny": 7000,
+        "p75_monthly_cny": 11500,
+        "sample_roles": [
+          "运行岗/维修岗",
+          "教师",
+          "店长/卖场管理",
+          "机工"
+        ]
+      },
+      {
         "city": "福建",
         "jobs": 32,
         "with_salary": 32,
@@ -224,82 +210,96 @@
           "日语老师",
           "生产部经理"
         ]
+      },
+      {
+        "city": "天津",
+        "jobs": 30,
+        "with_salary": 30,
+        "median_monthly_cny": 6500,
+        "p25_monthly_cny": 4750,
+        "p75_monthly_cny": 8000,
+        "sample_roles": [
+          "培训生（营销岗不限专业）| 中信证券天津分公司2027年校园招聘",
+          "地铁安检员",
+          "管道工程师",
+          "社区体质监测专员"
+        ]
       }
     ],
     "sector_stats": [
       {
         "sector": "其他综合岗位",
-        "jobs": 321,
-        "with_salary": 289,
+        "jobs": 318,
+        "with_salary": 290,
         "median_monthly_cny": 6500
       },
       {
         "sector": "软件与硬科技研发",
-        "jobs": 185,
-        "with_salary": 114,
-        "median_monthly_cny": 9000
+        "jobs": 171,
+        "with_salary": 100,
+        "median_monthly_cny": 8000
       },
       {
         "sector": "产品、运营与商业增长",
-        "jobs": 174,
-        "with_salary": 135,
-        "median_monthly_cny": 12500
+        "jobs": 153,
+        "with_salary": 115,
+        "median_monthly_cny": 10500
       },
       {
         "sector": "AI 与算法",
-        "jobs": 127,
-        "with_salary": 64,
-        "median_monthly_cny": 14500
+        "jobs": 135,
+        "with_salary": 66,
+        "median_monthly_cny": 13500
       },
       {
         "sector": "先进制造、能源与工程",
-        "jobs": 116,
-        "with_salary": 110,
-        "median_monthly_cny": 8500
-      },
-      {
-        "sector": "科教医疗与生物医药",
-        "jobs": 84,
-        "with_salary": 82,
+        "jobs": 124,
+        "with_salary": 122,
         "median_monthly_cny": 9000
       },
       {
+        "sector": "科教医疗与生物医药",
+        "jobs": 85,
+        "with_salary": 84,
+        "median_monthly_cny": 9500
+      },
+      {
         "sector": "金融、财法与企业管理",
-        "jobs": 76,
-        "with_salary": 74,
-        "median_monthly_cny": 8500
+        "jobs": 80,
+        "with_salary": 75,
+        "median_monthly_cny": 9000
       }
     ]
   },
   "overall_trend": {
-    "headline": "AI组织集中与实体岗位分化，求职回归场景能力",
-    "executive_summary": "本期1083条岗位中，868条披露薪资，月薪中位数9000元；AI与算法为14500元，先进制造、能源与工程为8500元，技术方向内部差异明显。国家层面推进基础教育高质量发展，并发布虚拟电厂参与电力市场交易工作指引，教育与能源服务值得持续追踪，但政策向招聘扩张的传导仍需观察。字节归并产研算法团队、阿里整合企业AI业务，显示企业正在重组资源；腾讯云岗位则要求用AI工具制作可试用Demo并推进企业试点。与此同时，海外科技与汽车企业裁员提醒从业者，热门方向也有组织风险。建议围绕具体业务积累可展示成果，比较岗位固定薪酬、职责与地域成本，避免用少数高薪样本代表市场。",
-    "regional_pay_insight": "快照覆盖90个城市，所列统计混合城市与省份，不能直接视为同口径城市排名。上海134岗、86岗有薪，中位数17000元；北京155岗、63岗有薪，中位数12500元。新一线参考中，重庆34岗、中位数8000元；省级口径的广东71岗为9500元，江苏43岗、浙江42岗均为6500元。中西部的贵阳39岗为13500元、四川38岗为12500元，值得逐岗比较，但贵阳四分位数均为13500元，需核查薪资集中或数据处理原因。未提供生活成本，无法断言实际性价比，应结合税后收入、住房及岗位稳定性判断。",
+    "headline": "AI重组岗位分工，城市薪资差异与技能门槛同步放大",
+    "executive_summary": "本期就业机会正沿“政策支持的公共服务与能源转型”和“企业AI应用重组”两条线分化。基础教育高质量发展意见、虚拟电厂交易指引释放长期需求方向；字节、阿里整合产研及AI团队，腾讯智能体招聘则显示，评测、工程落地与跨职能协作正在成为具体能力要求，组织整合本身并不等于岗位净增长。1066个岗位覆盖84个城市或地区，其中852个披露薪资，整体月薪中位数8350元；已列薪资分档合计843个，8k以下387个，15k以上仅137个，不能用少数高薪样本代表普遍行情。AI与算法岗位中位数13500元、先进制造能源工程为9000元，均受样本构成影响。建议求职者把AI能力嵌入已有专业，并比较固定薪酬、职责与城市生活成本；在职者同步保存绩效证据，关注组织调整后的汇报关系与劳动条件。",
+    "regional_pay_insight": "北京146岗、上海133岗，披薪中位数均为12500元，但分别仅52岗、83岗披薪；上海四分位区间9000至20000元，北京为8000至17500元。样本以省和直辖市混列，不能直接比较完整的一线与新一线城市：浙江、江苏各为6500元，四川为12500元，重庆8000元，湖北7000元，陕西5750元。四川38岗中位数与京沪相同，值得核查具体岗位，但不足以断言当地普遍高薪或性价比更高；应结合居住成本、行业和岗位层级比较。",
     "risk_signals": [
-      "组织整合可能改变职责与汇报关系：字节归并产研算法团队、阿里整合企业AI业务，相关员工应确认岗位边界和考核口径；现有报道不能推断两家公司因此裁员。",
-      "海外缩编波及不同职能：报道中的大众计划在德国短期裁减约7500个非直接生产岗位，波音工会成员中工程与技术人员也收到通知，不能把生产支持岗位视为天然安全。",
-      "远程条件可能收紧：Spotify计划将招聘集中在枢纽城市，发言人称并非强制返岗；签约前仍应核实办公地点、出差与变更条款。",
-      "平台用工和培训承诺需核验：江苏工会指引关注超长工时、报酬和以外包等方式规避劳动关系；AI副业培训报道出现宣传与实际不符的纠纷。"
+      "字节、阿里整合产品、研发和AI团队，岗位边界及汇报关系可能变化；现有报道不足以证明相关团队裁员。",
+      "大众短期拟削减约7500岗，主要涉及德国间接职能；波音工会称制造、工程及技术人员收到裁员通知，海外案例不能直接推断中国裁员规模。",
+      "英国培训公司返岗引发退出安排和补偿支出；远程求职者应确认办公地点、出差要求及变更条款。",
+      "江苏工会指引关注超长工时、报酬和以外包等方式规避劳动关系；灵活就业者应留存协议、排班及结算记录。"
     ],
     "audience_actions": [
       {
         "group": "求职与跳槽者",
-        "advice": "按目标职责筛选至少两个地区的同类岗位，逐项核对固定月薪、发薪月数、试用期、办公地点及社保主体，再用税后收入减住房与通勤成本比较。"
+        "advice": "按目标岗位比较城市披薪中位数和四分位区间，列出固定薪酬、奖金、社保、办公地点及住房通勤成本，再核实职位是否仍在招。"
       },
       {
         "group": "在职稳盘与谈薪者",
-        "advice": "整理近两个季度可量化成果、跨团队交付和关键流程责任；组织调整后书面确认汇报线与绩效口径，再以同城同职级岗位作为谈薪参照。"
+        "advice": "整理近两个季度的业务指标、交付成果和跨团队协作记录；组织调整后书面确认职责与汇报线，谈薪时区分固定收入和浮动部分。"
       },
       {
         "group": "应届生与转岗者",
-        "advice": "在国家24365就业平台和国聘网按学历、地点与岗位要求筛选，准备一个能展示业务问题、方案和结果的项目；国网考试信息以官方渠道为准。"
+        "advice": "同时检索国家24365就业平台和国聘网，按学历、地点和招聘状态筛选；围绕目标岗制作一份可展示的工程、评测或教学项目。"
       },
       {
         "group": "职场内容创作者",
-        "advice": "围绕“AI岗位溢价与组织整合并存”制作选题，分别引用行业中位数、具体岗位和企业事件，标注样本口径、发布时间及推断边界。"
+        "advice": "以“AI高薪与普通岗位分布的落差”为选题，标注披薪样本量、分档缺口及岗位学历要求，附原始链接并避免将组织调整直接写成裁员。"
       }
     ],
-    "generated_at": "2026-12-10T02:48:51.583Z"
+    "generated_at": "2026-12-10T15:32:34.067Z"
   },
   "national_policies": [
     {
@@ -307,27 +307,36 @@
       "issuer": "中国政府网 · 国务院",
       "date": "2026-12-02",
       "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
-      "policy_core": "意见提出深入推进基础教育高质量发展；输入摘录未提供具体实施措施。",
-      "employment_transmission": "政策导向可能影响地方教育资源配置和学校人才需求，但具体招聘规模、薪资变化须看地方实施与预算。快照中湖北出现武汉大学附属中小学教师招聘，科教医疗与生物医药板块84岗中82岗有薪，中位数9000元，不能据此认定岗位由该意见直接产生。",
-      "strategic_advice": "关注目标地区教育部门和学校的正式招聘公告，核对教师资格、学科与编制要求，准备对应教学成果；勿将板块中位数等同于教师薪资。"
+      "policy_core": "意见提出深入推进基础教育高质量发展；给定摘录未提供具体师资配置或资金安排。",
+      "employment_transmission": "教育质量提升可能带来对教学及学校管理能力的持续需求，具体招聘取决于地方编制和学校预算。湖北样本包含武汉大学附属中小学事业编教师及学生辅导员招聘，但不能认定由该意见直接产生，也没有对应岗位薪资。",
+      "strategic_advice": "关注目标地区教育部门及学校正式招聘公告，核对教师资格、学科、编制和报名时间，提前准备试讲与教学案例。"
     },
     {
       "title": "关于印发《虚拟电厂参与电力市场交易工作指引》的通知(发改办能源〔2026〕814号)",
       "issuer": "国家发改委",
       "date": "2026-12-01",
       "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261201_1409184.html",
-      "policy_core": "发布虚拟电厂参与电力市场交易工作指引；输入摘录未展示具体交易规则。",
-      "employment_transmission": "交易指引为相关市场参与提供政策方向，若地方规则落地、企业投入增加，电力交易、调度、数据分析及系统实施能力可能受到关注。快照中先进制造、能源与工程116岗、110岗有薪，中位数8500元；江苏有电气工程师样本，但不能证明其属于虚拟电厂岗位或存在薪资倾斜。",
-      "strategic_advice": "电气、能源和软件从业者可跟踪所在省份的交易规则及企业项目，补充电力市场基础和数据分析能力，并以实际岗位职责验证转岗方向。"
+      "policy_core": "围绕虚拟电厂参与电力市场交易提出工作指引；输入摘录未包含具体交易规则。",
+      "employment_transmission": "交易指引可能推动企业评估电力交易、资源调度和系统建设需求，具体投资与招聘仍取决于地方实施及项目落地。先进制造、能源与工程样本124岗，披薪中位数9000元；其中并无已确认的虚拟电厂专岗，不能据此推断该岗位薪资。",
+      "strategic_advice": "有电气、自动化或软件背景者可补齐电力市场交易和调度基础，跟踪地方交易规则及实际招聘中的技能要求。"
+    },
+    {
+      "title": "中医药传统知识保护条例",
+      "issuer": "中国政府网 · 国务院",
+      "date": "2026-11-09",
+      "url": "https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
+      "policy_core": "条例涉及中医药传统知识保护；输入仅有标题和发布日期，无法据此概括具体保护制度。",
+      "employment_transmission": "知识保护可能增加相关机构对资料管理和合规能力的关注，但具体职责、投入和招聘影响需核对原文及实施情况。广东样本有中药药师，科教医疗与生物医药类85岗、披薪中位数9500元；二者均不足以证明条例带来招聘或薪资增长。",
+      "strategic_advice": "中医药从业者可先核对条例原文和目标机构岗位要求，结合自身专业补充知识整理或合规能力，避免把政策出台直接视为招聘承诺。"
     },
     {
       "title": "关于发布对外投资管理办法配套格式文本(2026年版)的通知(发改外资〔2026〕1670号)",
       "issuer": "国家发改委",
       "date": "2026-11-26",
       "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202611/t20261126_1409083.html",
-      "policy_core": "发布对外投资管理办法配套格式文本；输入摘录未列明具体填报要求。",
-      "employment_transmission": "企业办理对外投资相关事项时可能需要更新材料和内部流程，进而需要投资、法务或合规人员协同；是否新增岗位及提高薪资取决于企业项目。快照中赞比亚人力资源岗标注33.3k–37.5k/月，但该岗位不能证明政策导致海外招聘增长。",
-      "strategic_advice": "有海外项目经验者可梳理投资材料、跨部门协同和外语能力，跟踪目标企业岗位；投递海外岗位前核实派驻条件、税费及保障。"
+      "policy_core": "通知发布对外投资管理办法的配套格式文本；给定摘录未展示具体填报要求。",
+      "employment_transmission": "配套文本可能改变企业准备对外投资材料的工作流程，相关项目或需财务、法务及项目人员协作；是否增加岗位和薪资取决于企业项目规模。国聘样本有赞比亚人力资源岗，但不能认定该职位由此政策催生。",
+      "strategic_advice": "关注海外项目的财务、法务或人力岗位时，先阅读正式格式文本，准备相关项目材料经验，并核实工作地点、派驻条件与薪酬币种。"
     }
   ],
   "boards": [
@@ -3612,7 +3621,7 @@
     {
       "topic": "AI 应用",
       "slug": "ai-apps",
-      "count": 363,
+      "count": 366,
       "sources": 42,
       "items": [
         {
@@ -3686,6 +3695,13 @@
           "excerpt": "陈宇森站上权力王座，阿里AI没有双子星-36氪"
         },
         {
+          "title": "70 亿美元估值，一年半翻 10 倍，这家公司要做给 Agent 做「谷歌」",
+          "url": "http://www.geekpark.net/news/375233",
+          "source": "geekpark-rss",
+          "published_at": "2026-12-10T12:18:31.000Z",
+          "excerpt": "作者|Wildcard 编辑|靖宇 为验证一家刚拿到天价融资的初创公司到底有什么壁垒,我在终端里花五分钱跑了一次接口请求。 输入一长串自然语言,让它去找「独立工程师分析传统关键词搜索,为何对 AI Agent 和 RAG 失效的博客」。1.83 秒后,屏幕跳出 5 条 JSON 格式的结果。 里面没有一条 SEO 营销聚合页 ,直接捞出了"
+        },
+        {
           "title": "给AI「喂料」的公司，被百度腾讯抄了后路",
           "url": "https://www.tmtpost.com/8234398.html",
           "source": "tmtpost-rss",
@@ -3721,6 +3737,13 @@
           "excerpt": "来源：东方财富网 12月10日，北京商报记者了解到，在北京交管部门与 美团 联合举办的“文明交通，共启新程”全国交通安全日主题活动上，介绍了骑手跑单AI小帮手“团宝”，骑手出发前可查询风险路段，配送途中可获得主动语音提醒，配合智能头盔，还可以通过语音查询信息，减少骑行中操作手机的风险。此前，北京交管部门支持美团在部分道路开展“红灯停表”试"
         },
         {
+          "title": "蚂蚁数科发布Agentar零售版OS，打造零售业首个“AI智能决策大脑”",
+          "url": "https://www.leiphone.com/category/industrynews/oNUXbL5synUkJ7RC.html",
+          "source": "leiphone-rss",
+          "published_at": "2026-12-10T08:49:00.000Z",
+          "excerpt": "12月10日,在第二届蚂蚁数科生态伙伴大会期间,蚂蚁数科正式发布 Agentar零售版OS。该产品面向零售、餐饮及连锁行业,连接企业内部分散的数据系统、智能终端和AI智能体,让营销、供应链、运营、门店等环节围绕统一经营目标进行智能决策与协同执行。目前,该系统已在茶饮、商超、鞋服等多个业态落地。 据蚂蚁数科介绍,这是业内首个面向上述行业的“"
+        },
+        {
           "title": "Show HN: Design interview. Turn Claude into a senior product designer",
           "url": "https://github.com/Zazai840/design-interview",
           "source": "hn-career",
@@ -3740,20 +3763,6 @@
           "source": "sina-career-roll",
           "published_at": "2026-12-10T08:23:57.000Z",
           "excerpt": "21世纪经济报道记者 黄子潇 当人工智能开始替人解答越来越多的难题，感到焦虑的不再只是普通职场人，还有手握财富的高净值家庭。 东亚银行与胡润百富近日联合发布的《东亚银行·胡润2026中国高净值人群未来价值创造白皮书》（下称“白皮书”）显示，高净值家庭每年愿意为子女能力培养平均投入32万元，子女每周平均花3.8小时学习AI相关知识与工具。A"
-        },
-        {
-          "title": "职能化、平台化、扁平化：字节、阿里、腾讯的三种AI变革路径",
-          "url": "https://www.huxiu.com/article/4912450.html?f=rss",
-          "source": "innews-career",
-          "published_at": "2026-12-10T07:37:04.000Z",
-          "excerpt": "12月8日，字节跳动CEO梁汝波发布全员信宣布公司将以职能化（而不是BU制）为原则进行组织架构变革。设置“产品战略”部门，统筹信息平台的产品工作，并由CEO梁汝波亲自兼任Seed Model部门。 12月9日，阿里巴巴CEO吴泳铭发布全员信宣布在吴泳铭直接负责的ATH事业群新设企业AI事业部，整合千问办公、钉钉、Qoder、瓴羊团队以及对"
-        },
-        {
-          "title": "AI 让我慢慢变痴呆了",
-          "url": "https://www.v2ex.com/t/1263651",
-          "source": "v2ex-feeds",
-          "published_at": "2026-12-10T07:32:51.000Z",
-          "excerpt": "V2EX 社区用户(brazz)发布话题:AI 让我慢慢变痴呆了。感觉现在的码农就像患上阿尔兹海默症的人一样,慢慢的慢慢的代码从熟悉变成陌生"
         }
       ]
     },
@@ -4204,7 +4213,7 @@
     {
       "topic": "工程与技能",
       "slug": "engineering-skills",
-      "count": 208,
+      "count": 209,
       "sources": 25,
       "items": [
         {
@@ -4292,6 +4301,13 @@
           "excerpt": "Open CC BY 4.0 dataset and pandas EDA analyzing US annual base bands vs. UK/DACH, CEE, and LATAM monthly B2B contractor rates across 104 technical roles."
         },
         {
+          "title": "让 AI Agent 接管机器人研发，是具身的 Scaling Law?",
+          "url": "https://www.leiphone.com/category/academic/BIyyJn9HfWmdvhV9.html",
+          "source": "leiphone-rss",
+          "published_at": "2026-12-10T07:37:00.000Z",
+          "excerpt": "具身智能可以更加直接地受益于通用大语言模型的进步 。 作者丨 张岂萍 编辑丨 张 驰 第九届 GAIR 大会即将召开,AIR 十年之约,雷峰网集结 AI 与机器人顶尖学者、产业领军者,共探世界模型、具身智能、空间智能前沿方向。添加微信 zhangxian2021 一键链接会场嘉宾。 点击文末 “阅读原文” ,即可报名参会。 AI Agen"
+        },
+        {
           "title": "为什么之前程序员鄙视只会 control-c 和 control-v 的人，现在却认为全用 AI 写代码的人很牛",
           "url": "https://www.v2ex.com/t/1263592",
           "source": "v2ex-feeds",
@@ -4339,13 +4355,6 @@
           "source": "devto-career",
           "published_at": "2026-12-09T19:47:46Z",
           "excerpt": "The best AI courses for beginners teach you to use artificial intelligence confidently at work..."
-        },
-        {
-          "title": "The Developer's Website Redesign Checklist: Ship the New Site Without Losing SEO",
-          "url": "https://dev.to/alphenex/the-developers-website-redesign-checklist-ship-the-new-site-without-losing-seo-3pai",
-          "source": "devto-career",
-          "published_at": "2026-12-09T19:25:42Z",
-          "excerpt": "Most redesigns that lose traffic don't fail because of the new design. They fail because pages that..."
         }
       ]
     },
