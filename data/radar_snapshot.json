@@ -1,11 +1,11 @@
 {
-  "exported_at_utc": "2026-12-09T15:04:20Z",
-  "source_fingerprint": "8fad2ea8ba3aa43d41d6",
+  "exported_at_utc": "2026-12-10T02:11:25Z",
+  "source_fingerprint": "b14fa6bf412977ef1a2e",
   "latest_run": {
-    "run_id": "daily-2026-12-09-2300",
+    "run_id": "daily-2026-12-09-2300-retry",
     "trigger_kind": "scheduled",
-    "finished_at": "2026-12-09T15:00:41.137Z",
-    "status": "partial"
+    "finished_at": "",
+    "status": "running"
   },
   "date": "2026-12-09",
   "weekly_range": "2026-12-07 ~ 2026-12-09",
@@ -14,7 +14,7 @@
     "total_feed_items": 4316,
     "daily_news_count": 9,
     "weekly_news_count": 2660,
-    "hot_candidates": 3398,
+    "hot_candidates": 3386,
     "board_count": 18,
     "public_board_count": 14,
     "topic_count": 14,
