@@ -1,14 +1,14 @@
 AI职场雷达 · 2026-12-10
 
-1. 字节跳动整合信息平台产品研发算法团队
-https://www.sohu.com/a/1112836743_237556
-2. 中央经济工作会议提出监测人工智能就业影响
+1. 中央经济工作会议提出监测人工智能就业影响
 http://www.eeo.com.cn/2026/1210/1120928.shtml
-3. 阿里整合钉钉等团队成立企业人工智能事业部
-https://www.nbd.com.cn/articles/2026-12-10/4674371.html
-4. 字节跳动调整组织架构，支颖统筹产品战略
-https://tech.ifeng.com/c/8yjolCLqw7P
-5. 报道称字节与阿里先后调整人工智能业务组织
-https://www.tmtpost.com/8234674.html
+2. 阿里整合钉钉等团队成立企业人工智能事业部
+https://www.nbd.com.cn/articles/2026-12-10/4674708.html
+3. 字节调整组织，归并多款产品的产研算法团队
+http://www.geekpark.net/news/375150
+4. 报道披露智能体占OpenRouter平台八成词元用量
+https://www.ifanr.com/1699870?utm_source=rss&utm_medium=rss&utm_campaign
+5. 深度求索招聘具身智能人才并投资机器人企业
+https://www.yicai.com/news/103473799.html
 
 完整日报 https://oubacareer.com/radar/daily/2026-12-10/

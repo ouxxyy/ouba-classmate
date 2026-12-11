@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
   "kind": "weekly",
-  "through": "2026-12-11T00:10:05.495Z",
+  "through": "2026-12-11T15:07:00.463Z",
   "partial": true,
   "revision": 1,
   "boards": [
@@ -35,11 +35,11 @@
     },
     {
       "name": "国家24365就业平台 · 全国17城",
-      "count": 562
+      "count": 570
     },
     {
       "name": "国聘网 · 全国国央企与名企",
-      "count": 259
+      "count": 126
     },
     {
       "name": "电鸭社区 · 互联网与远程带薪岗",
@@ -64,6 +64,11 @@
   ],
   "links": [
     {
+      "title": "腾讯取消晋升答辩，覆盖所有职级",
+      "url": "https://tech.ifeng.com/c/8ylTwZf2uXC",
+      "source": "凤凰网科技 · 互联网"
+    },
+    {
       "title": "程序员副业新方向：大模型评测的实操指南与避坑经验",
       "url": "https://www.csdn.net/detail/weixin_29094539/221396",
       "source": "CSDN"
@@ -79,29 +84,24 @@
       "source": "21世纪经济报道"
     },
     {
-      "title": "Massive Rocket 招聘远程「Lead Data Engineer」",
-      "url": "https://weworkremotely.com/remote-jobs/massive-rocket-lead-data-engineer",
-      "source": "Massive Rocket"
+      "title": "Koniag Government Services 招聘「Senior Cloud Engineer」（United States）",
+      "url": "https://himalayas.app/companies/koniag-government-services/jobs/senior-cloud-engineer",
+      "source": "Koniag Government Services"
     },
     {
-      "title": "Options Group 招聘「Senior Manager Risiko- und Portfoliomanagement (m/w/d) – Private Equity」（Wiesbaden）",
-      "url": "https://www.arbeitnow.com/jobs/companies/options-group/senior-manager-risiko-und-portfoliomanagement-private-equity-wiesbaden-157122",
-      "source": "Options Group"
+      "title": "Axon 招聘「Senior Mechanical Engineer I」（Kassel, Hesse）",
+      "url": "https://www.arbeitnow.com/jobs/companies/axon/senior-mechanical-engineer-i-kassel-hesse-416737",
+      "source": "Axon"
     },
     {
-      "title": "Cytel 招聘「Proposals & Contracts Manager (Remote: Canada only)」（Canada）",
-      "url": "https://himalayas.app/companies/cytel/jobs/proposals-contracts-manager-remote-canada-only",
-      "source": "Cytel"
+      "title": "织密“快进慢游”路网 黑龙江打造全域全季旅游交通支撑",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747202.shtml",
+      "source": "中国新闻网"
     },
     {
-      "title": "远程办公（年前岗位不多了） Web 开发工程师（前端/全栈通用）/SpringBoot 后端开发工程师（AI 应用方向）/高级算法工程师/资深大数据开发工程师",
-      "url": "https://www.v2ex.com/t/1263748",
-      "source": "V2EX 多节点 · 职场招聘与程序员"
-    },
-    {
-      "title": "贾跃亭降薪至美国加州最低工资 年薪降至约3.52万美元",
-      "url": "https://news.china.com/socialgd/10000169/20261210/50028044.html",
-      "source": "中华网"
+      "title": "多部门推动工业和信息化领域非常规水利用",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747200.shtml",
+      "source": "中国新闻网"
     }
   ]
 }
