@@ -6,8 +6,8 @@
     "attribution": "AI职场雷达 · 欧八同学",
     "source": "https://oubacareer.com/radar/"
   },
-  "weekly_through": "2026-12-11T15:55:49.330Z",
-  "changes_through": "2026-12-11T15:55:49.330Z",
+  "weekly_through": "2026-12-11T16:10:19.256Z",
+  "changes_through": "2026-12-11T16:10:19.256Z",
   "issue_revision": 4,
   "issue_cutoff": "2026-12-11T15:04:15.882Z",
   "creator_topics": [
@@ -1292,12 +1292,12 @@
       "detail": "两次观测的正文记录不同。具体招聘条件仍需核对。"
     }
   ],
-  "exported_at_utc": "2026-12-11T16:08:04Z",
-  "source_fingerprint": "84399cddee5ee3ef8b1c",
+  "exported_at_utc": "2026-12-11T16:23:17Z",
+  "source_fingerprint": "44ffbe6f5eefa0cff41b",
   "latest_run": {
-    "run_id": "daily-2026-12-11-2300-retry-2",
+    "run_id": "daily-2026-12-11-2300-retry-3",
     "trigger_kind": "scheduled",
-    "finished_at": "2026-12-11T15:55:49.330Z",
+    "finished_at": "2026-12-11T16:10:19.256Z",
     "status": "failed"
   },
   "date": "2026-12-11",
