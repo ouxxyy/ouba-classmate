@@ -1136,5 +1136,1237 @@
       ]
     }
   ],
-  "issue_revision": 10
+  "issue_revision": 10,
+  "public_salary": {
+    "through": "2026-12-11T00:10:05.495Z",
+    "boards": [
+      "adtec",
+      "cloudpense",
+      "eleduck-jobs",
+      "hegong",
+      "iguopin-national-jobs",
+      "meituan-jobs",
+      "mingdao",
+      "ncss-regional-jobs",
+      "selectdb",
+      "tencent-ai-pm",
+      "uniontech",
+      "verified-55e8f665585782d5365eeb87",
+      "verified-76be3cb0640f19fb85de9cb3",
+      "verified-97db4428a7801b2cde481391"
+    ],
+    "groups": {
+      "shanghai": {
+        "n": 75,
+        "median": 12500
+      },
+      "beijing": {
+        "n": 39,
+        "median": 10000
+      },
+      "chongqing": {
+        "n": 34,
+        "median": 8500
+      },
+      "tianjin": {
+        "n": 29,
+        "median": 6500
+      },
+      "wuhan": {
+        "n": 6,
+        "median": 8000
+      },
+      "guangzhou": {
+        "n": 4,
+        "median": 10500
+      },
+      "shenzhen": {
+        "n": 3,
+        "median": 8500
+      },
+      "shijiazhuang": {
+        "n": 12,
+        "median": 8000
+      },
+      "sanya": {
+        "n": 10,
+        "median": 9000
+      },
+      "chengdu": {
+        "n": 10,
+        "median": 13500
+      },
+      "zhuhai": {
+        "n": 9,
+        "median": 15000
+      },
+      "hangzhou": {
+        "n": 6,
+        "median": 9750
+      },
+      "nanjing": {
+        "n": 6,
+        "median": 8250
+      },
+      "tangshan": {
+        "n": 6,
+        "median": 9500
+      },
+      "xian": {
+        "n": 5,
+        "median": 12500
+      },
+      "taiyuan": {
+        "n": 5,
+        "median": 15000
+      },
+      "guiyang": {
+        "n": 5,
+        "median": 5950
+      },
+      "shenyang": {
+        "n": 4,
+        "median": 16750
+      },
+      "wenzhou": {
+        "n": 4,
+        "median": 6050
+      },
+      "chenzhou": {
+        "n": 4,
+        "median": 10500
+      },
+      "danzhou": {
+        "n": 3,
+        "median": 8500
+      },
+      "guilin": {
+        "n": 3,
+        "median": 19000
+      },
+      "haikou": {
+        "n": 3,
+        "median": 11500
+      },
+      "other": {
+        "n": 405,
+        "median": 7000
+      },
+      "software": {
+        "n": 195,
+        "median": 10000
+      },
+      "product": {
+        "n": 90,
+        "median": 12000
+      },
+      "business": {
+        "n": 68,
+        "median": 8750
+      },
+      "education-health": {
+        "n": 36,
+        "median": 9250
+      },
+      "ai-algorithm": {
+        "n": 16,
+        "median": 13750
+      },
+      "industry": {
+        "n": 26,
+        "median": 8500
+      }
+    }
+  },
+  "job_changes": [
+    {
+      "title": "企业微信-AI产品经理-搜索方向",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2112375607512969216",
+      "source": "",
+      "state": "连续缺席",
+      "board": "腾讯",
+      "employer": "",
+      "observed": "2026-12-10T15:01:15.239Z"
+    },
+    {
+      "title": "大连新东方2026【教师培训生】",
+      "url": "https://www.ncss.cn/student/jobs/EHg7cLA8pkGTUrn48mDYAV/detail.html",
+      "source": "",
+      "state": "首次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "大连新东方培训学校有限公司",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "杭州地铁运营有限公司2027届校园招聘公告",
+      "url": "https://www.ncss.cn/student/jobs/XtZpzso6YJjr4cRLeY6DRG/detail.html",
+      "source": "",
+      "state": "首次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "杭州地铁运营有限公司",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "担架员",
+      "url": "https://www.ncss.cn/student/jobs/YGSuswpbPwqbSmb1WbyCHM/detail.html",
+      "source": "",
+      "state": "首次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "大连市急救中心",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "采掘技术员",
+      "url": "https://www.ncss.cn/student/jobs/CJqghLQrNRh8CreXdLjCk/detail.html",
+      "source": "",
+      "state": "首次缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "设备操机员",
+      "url": "https://www.ncss.cn/student/jobs/N6bHJjij5QLeib6jdXWDaT/detail.html",
+      "source": "",
+      "state": "首次缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "项目管理岗（住宅类）",
+      "url": "https://www.ncss.cn/student/jobs/UiBEeccDp6j8VnoTz1tCPT/detail.html",
+      "source": "",
+      "state": "首次缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "培训助理（开源教育生态项目助理）",
+      "url": "https://www.ncss.cn/student/jobs/2BZLtwN4YmdKU4pMvA8Yte/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "CAE/CFD研发工程师",
+      "url": "https://www.ncss.cn/student/jobs/2RUhLvkVLgFezdHUwxtDcy/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "采购工程师",
+      "url": "https://www.ncss.cn/student/jobs/2UwzKP51MGpwjBgodePHbq/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "保管员",
+      "url": "https://www.ncss.cn/student/jobs/2qpu6dWhmaAcGZPvQT9235/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "专业技术岗",
+      "url": "https://www.ncss.cn/student/jobs/2urppKT9K6yjEvrRBMzddD/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "区块链测试运维工程师",
+      "url": "https://www.ncss.cn/student/jobs/38DbowZ9bcFq5HdiQ9erDd/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "JAVA开发实习生",
+      "url": "https://www.ncss.cn/student/jobs/39EZVWCx6d6e2sqrB3x5tL/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "平台软件工程师",
+      "url": "https://www.ncss.cn/student/jobs/3FfS5WbMEzWTegJqF81Hpp/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "肯德基餐厅楼面经理",
+      "url": "https://www.ncss.cn/student/jobs/3Ybungk95XCcW4VZ1KiFUJ/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "算法工程师",
+      "url": "https://www.ncss.cn/student/jobs/3t22WycW7U2WjNYqLL7im9/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "区域营销经理",
+      "url": "https://www.ncss.cn/student/jobs/4AqUyhiqTnNxxuwQNR5Soi/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "技术型销售工程师（新能源2027届）",
+      "url": "https://www.ncss.cn/student/jobs/54M8KuM86wNYyNomQc9BFW/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "硬件工程师",
+      "url": "https://www.ncss.cn/student/jobs/5gAsVgfXf2cT965bniofZq/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "电气工程师-博士（变压器设计、研发、工艺、试验）",
+      "url": "https://www.ncss.cn/student/jobs/6zufusFYHBXTYJvJVfp4dt/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "兴业银行深圳分行2027届校园招聘",
+      "url": "https://www.ncss.cn/student/jobs/7Ci4od78n6Rq8zfR1jEvRV/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "2027届校招岗位（临床、技、护、药）",
+      "url": "https://www.ncss.cn/student/jobs/7NXnQPcNExQTZFroKj9sPU/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "施工员",
+      "url": "https://www.ncss.cn/student/jobs/7udtYd7tYFty6yA7WT2dDT/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "PCB设计及调试调试工程师",
+      "url": "https://www.ncss.cn/student/jobs/88wdTayFpKXPLB3V7FpTps/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "课程顾问",
+      "url": "https://www.ncss.cn/student/jobs/8RJP3NSEubaoXEG7WiFYd5/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "学习辅导/班主任",
+      "url": "https://www.ncss.cn/student/jobs/8VFj49QUiacaQjXJZhAyuV/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "质量管控",
+      "url": "https://www.ncss.cn/student/jobs/9MdmnuPq9gN46m2H8nix5i/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "生产、工程技术岗",
+      "url": "https://www.ncss.cn/student/jobs/9WcpE8ucDbaP3LokNUZ71T/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "警务辅助人员",
+      "url": "https://www.ncss.cn/student/jobs/9Y7rWP9QbZ9qd9puU49oF9/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "给排水环工类",
+      "url": "https://www.ncss.cn/student/jobs/9egC8FYmSnXSRyZg8mYoDP/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "电气工程师",
+      "url": "https://www.ncss.cn/student/jobs/A7AZkvqjmZ86aSmnZY8mDj/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "网络安全工程师",
+      "url": "https://www.ncss.cn/student/jobs/AePZ2HmwuMP6Nwat24bmaJ/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "仓库保管员",
+      "url": "https://www.ncss.cn/student/jobs/Azi3Rv6SurzLpJ6jtx4NpC/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "机械/自控类",
+      "url": "https://www.ncss.cn/student/jobs/Bc4jrLts9dH3C3gkKzYzdV/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "渠道管理负责人",
+      "url": "https://www.ncss.cn/student/jobs/CZRpuBVyTWKQYq9GssRxCk/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "警务辅助人员",
+      "url": "https://www.ncss.cn/student/jobs/CmUT3PJSAP1eN7S1pZSMrW/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "电气设备安装工",
+      "url": "https://www.ncss.cn/student/jobs/Cr4UHu4me5yPyU3L8tEKJf/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "阿斯麦(ASML)2027秋季校园招聘",
+      "url": "https://www.ncss.cn/student/jobs/D8bHr7HEHzy1GcruBwyjyj/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "初中数学教师",
+      "url": "https://www.ncss.cn/student/jobs/DBsoxrKFu468bL6EYBzdzg/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "开发工程师",
+      "url": "https://www.ncss.cn/student/jobs/EAKdtKHdkqjQFaqksieDoY/detail.html",
+      "source": "",
+      "state": "连续缺席",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-10T15:01:19.465Z"
+    },
+    {
+      "title": "测试分析岗",
+      "url": "https://www.iguopin.com/job/detail?id=217624210980210126",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "西安鑫垚陶瓷复合材料股份有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "材料制备工艺岗",
+      "url": "https://www.iguopin.com/job/detail?id=217624503339976142",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "西安鑫垚陶瓷复合材料股份有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "机械加工工艺岗",
+      "url": "https://www.iguopin.com/job/detail?id=217624705035666894",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "西安鑫垚陶瓷复合材料股份有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "建造管理岗-施工方向(J10259)",
+      "url": "https://www.iguopin.com/job/detail?id=218167289327912486",
+      "source": "",
+      "state": "内容修订",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "上海核工程研究设计院股份有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "HSE监督岗(J10252)",
+      "url": "https://www.iguopin.com/job/detail?id=218168929418216997",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "上海核工程研究设计院股份有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "销售管理岗",
+      "url": "https://www.iguopin.com/job/detail?id=218790184794194196",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "东方国际集装箱（锦州）有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "风电运维工程师",
+      "url": "https://www.iguopin.com/job/detail?id=225303058706334329",
+      "source": "",
+      "state": "再次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "贵州森屿绿能新能源有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "AI应用工程师（智能传感）",
+      "url": "https://www.iguopin.com/job/detail?id=226457425119545320",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "运达能源科技集团股份有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "人力资源主管",
+      "url": "https://www.iguopin.com/job/detail?id=226723919166441631",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "中建材海外经济合作有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "驾驶员专员",
+      "url": "https://www.iguopin.com/job/detail?id=227451234162837667",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "澄迈城市开发控股集团有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "技术管理岗",
+      "url": "https://www.iguopin.com/job/detail?id=227742020242771109",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "京博（海南）新材料有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "营销中心管培生",
+      "url": "https://www.iguopin.com/job/detail?id=227886349061983373",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "四川即联科技服务有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "水电工程师",
+      "url": "https://www.iguopin.com/job/detail?id=228033741518277774",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "广州海泽欣海洋生物科技有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "镀层研发工程师",
+      "url": "https://www.iguopin.com/job/detail?id=228631109309566674",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "北京航天新立科技有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "激光成形操作实习生（长沙）",
+      "url": "https://www.iguopin.com/job/detail?id=229485677476057080",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "北京煜鼎增材制造研究院股份有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "客服助理",
+      "url": "https://www.iguopin.com/job/detail?id=230527583173739452",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "广东朗固实业有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "智慧水务-市场主管（下属单位岗位）",
+      "url": "https://www.iguopin.com/job/detail?id=230632704125698998",
+      "source": "",
+      "state": "内容修订",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "中国水环境集团有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "区域总监/理财经理",
+      "url": "https://www.iguopin.com/job/detail?id=230644600463688628",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "东莞证券股份有限公司肇庆星湖大道证券营业部",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "售后工程师",
+      "url": "https://www.iguopin.com/job/detail?id=230782566657950905",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "航天银山电气有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "碳粉研发工程师（博士/硕士）",
+      "url": "https://www.iguopin.com/job/detail?id=230782625797637344",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "北京中恒复印设备集团有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "碳粉研发技术员（硕士/本科）",
+      "url": "https://www.iguopin.com/job/detail?id=230782626082850016",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "北京中恒复印设备集团有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "碳粉品质工程师（硕士/本科）",
+      "url": "https://www.iguopin.com/job/detail?id=230782626401617120",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "北京中恒复印设备集团有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "碳粉检测技术员（硕士/本科）",
+      "url": "https://www.iguopin.com/job/detail?id=230782626686829792",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "北京中恒复印设备集团有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "碳粉工艺工程师（硕士/本科）",
+      "url": "https://www.iguopin.com/job/detail?id=230782626972042464",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "北京中恒复印设备集团有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "研发岗",
+      "url": "https://www.iguopin.com/job/detail?id=230782627592799456",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "河北西伯力特种橡胶有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "技术岗",
+      "url": "https://www.iguopin.com/job/detail?id=230782627878012128",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "河北西伯力特种橡胶有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "高级合成研究员",
+      "url": "https://www.iguopin.com/job/detail?id=230782628263888096",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "石家庄龙泽制药股份有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "合成研究员",
+      "url": "https://www.iguopin.com/job/detail?id=230782628532323552",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "石家庄龙泽制药股份有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "分析研究员",
+      "url": "https://www.iguopin.com/job/detail?id=230782628817536224",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "石家庄龙泽制药股份有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "制剂研究员",
+      "url": "https://www.iguopin.com/job/detail?id=230782629102748896",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "石家庄龙泽制药股份有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "外贸业务员",
+      "url": "https://www.iguopin.com/job/detail?id=230782629387961568",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "石家庄龙泽制药股份有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "车间工艺员",
+      "url": "https://www.iguopin.com/job/detail?id=230782629673174240",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "石家庄龙泽制药股份有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "设备/仪表工程师",
+      "url": "https://www.iguopin.com/job/detail?id=230782629958386912",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "石家庄龙泽制药股份有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "采购专员",
+      "url": "https://www.iguopin.com/job/detail?id=230782630243599584",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "石家庄龙泽制药股份有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "QC化验员/QA专员",
+      "url": "https://www.iguopin.com/job/detail?id=230782630512035040",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "石家庄龙泽制药股份有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "财务专员",
+      "url": "https://www.iguopin.com/job/detail?id=230782630830802144",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "石家庄龙泽制药股份有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "人力资源专员",
+      "url": "https://www.iguopin.com/job/detail?id=230782631116014816",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "石家庄龙泽制药股份有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "研发岗",
+      "url": "https://www.iguopin.com/job/detail?id=230782631418004704",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "中溶科技股份有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "工艺助理工程师",
+      "url": "https://www.iguopin.com/job/detail?id=230782965251048582",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "上海宝钢磁业有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "27届校园招聘-人力资源（薪酬岗）",
+      "url": "https://www.iguopin.com/job/detail?id=230784517797843984",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "中建八局华中建设有限公司",
+      "observed": "2026-12-10T15:01:21.552Z"
+    },
+    {
+      "title": "家电行业大客户销售运营经理",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4186465916",
+      "source": "",
+      "state": "首次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "业务分析目标管理专家",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4267516677",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "AI组织转型",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4288521829",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "HRBP（外派巴西）",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4451174575",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "外卖-KA品类经理",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4520591971",
+      "source": "",
+      "state": "首次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "美团成人情趣直营营销设计",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4605131699",
+      "source": "",
+      "state": "首次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "无人车业务部-区域运维前线主管",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4605195784",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "酒店流量策略和供需匹配机制负责人",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4643165130",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "履约运营",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4686627348",
+      "source": "",
+      "state": "首次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "酒店流量策略和供需匹配机制负责人",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4688538477",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "美团联盟行业运营（到店方向）",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4701989120",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "高级投放运营专家",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4705906085",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "招聘Leader",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4713448383",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "骑行硬件-电气部件测试工程师",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4720236768",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "美团会员-权益运营",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4737441487",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "销运分析专家",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4739222752",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "Logistics Operations Analysis & Enablement Expert 履约经营分析与赋能专家",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4751700815",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "电子电控采购专家",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4797785625",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "自动驾驶云控平台 服务端技术专家",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4797791967",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "高级策略运营专家-增长策略负责人",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4798490565",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "销售运营",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4802436115",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "拼好饭-区域品牌采购策略",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4817278574",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "外卖柜渠道经理",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4826626023",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "搜推/流量策略产品经理",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4827146420",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "流量运营专家",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4827692244",
+      "source": "",
+      "state": "首次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "美团会员-商家生态权益运营",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4829485577",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "品类营销运营",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4837484596",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "半熟调研发采购",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4844317584",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "小象超市-分区经理（广州）",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4863293080",
+      "source": "",
+      "state": "首次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "行业经营咨询专家（餐饮连锁方向）",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4864835890",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "职能招聘经理",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4864949349",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "HRBP for CLC HR",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4869167216",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "部门助理/业务助理",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4880299760",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "售后项目经理",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4881744553",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "人群运营专家",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4882605463",
+      "source": "",
+      "state": "首次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "合作商管理专家",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4885647446",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "Grocery Key Account Manager",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4892573814",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "硬件采购岗",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4893015716",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "Key Accounts Business Partner",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4912651987",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    },
+    {
+      "title": "商家产品运营专家 | Business Product Operations",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4915826080",
+      "source": "",
+      "state": "首次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-10T15:01:23.645Z"
+    }
+  ]
 }

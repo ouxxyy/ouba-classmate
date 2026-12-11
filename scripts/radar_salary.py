@@ -46,3 +46,10 @@ def group_stats(jobs, key, labels):
                     "p25_monthly_cny":round(quartiles[0]) if pays else None,"p75_monthly_cny":round(quartiles[2]) if pays else None,
                     "sample_roles":list(dict.fromkeys(j["title"] for j in rows))[:4]})
     return sorted(out,key=lambda r:(-r["jobs"],r[key]))
+
+def salary_observation(through, board_ids, market):
+    rows = {}
+    for g in market["city_stats"] + market["sector_stats_public"]:
+        if g["monthly_samples"] >= 3:
+            rows[g["slug"]] = {"n":g["monthly_samples"],"median":g["median_monthly_cny"]}
+    return {"through":through,"boards":sorted(board_ids),"groups":rows}

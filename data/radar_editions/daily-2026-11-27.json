@@ -87,5 +87,22 @@
       "url": "https://www.v2ex.com/t/1260004",
       "source": "V2EX 酷工作"
     }
-  ]
+  ],
+  "public_salary": {
+    "through": "2026-11-27T02:32:20.436Z",
+    "boards": [
+      "adtec",
+      "cloudpense",
+      "mingdao",
+      "riot",
+      "selectdb",
+      "ttd",
+      "uniontech",
+      "verified-55e8f665585782d5365eeb87",
+      "verified-76be3cb0640f19fb85de9cb3",
+      "verified-97db4428a7801b2cde481391"
+    ],
+    "groups": {}
+  },
+  "job_changes": []
 }

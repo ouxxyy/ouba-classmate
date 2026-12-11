@@ -87,5 +87,32 @@
       "url": "https://www.v2ex.com/t/1262168",
       "source": "V2EX 酷工作"
     }
+  ],
+  "public_salary": {
+    "through": "2026-12-04T15:14:44.706Z",
+    "boards": [
+      "adtec",
+      "cloudpense",
+      "hegong",
+      "mingdao",
+      "selectdb",
+      "tencent-ai-pm",
+      "uniontech",
+      "verified-55e8f665585782d5365eeb87",
+      "verified-76be3cb0640f19fb85de9cb3",
+      "verified-97db4428a7801b2cde481391"
+    ],
+    "groups": {}
+  },
+  "job_changes": [
+    {
+      "title": "AI产品经理-AI平台（Agent）方向",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2088450750270324736",
+      "source": "",
+      "state": "连续缺席",
+      "board": "腾讯",
+      "employer": "",
+      "observed": "2026-12-04T15:05:51.412Z"
+    }
   ]
 }

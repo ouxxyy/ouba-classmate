@@ -94,6 +94,8 @@ def render(add,root,out,s,site,interview,main):
         return li(escape(c["state"])+" · "+a(c["url"],c["title"],"radar-job-source")+" · "+escape(c.get("board","")) for c in rows)
     page("jobs-diff","招聘板岗位异动",f"本轮比对记录 {len(changes)} 条变化。首次见到、首次缺席、连续缺席均相对于本雷达采样。",changes_list(changes),date=cd)
     market=s["market_summary"]
+    observation_boards=sorted(b["id"] for b in s["boards"] if not b["local_only"])
+    earlier=[(i["date"],i["public_salary"]) for i in reversed(archive) if i["kind"]=="daily" and i["date"]<day and i.get("public_salary") and i["public_salary"]["boards"]==observation_boards and i["public_salary"]["through"]<s["weekly_through"]]
     salary_nav=[]
     for key,stats_key in [("city","city_stats"),("sector","sector_stats_public")]:
         for g in market[stats_key]:
@@ -101,7 +103,13 @@ def render(add,root,out,s,site,interview,main):
             name=g[key];path="salary/"+g["slug"]
             summary=f'公开招聘板中有 {g["jobs"]} 个{name}样本，{g["monthly_samples"]} 个可换算人民币月薪，中位数 {g["median_monthly_cny"]:,} 元，P25–P75 为 {g["p25_monthly_cny"]:,}–{g["p75_monthly_cny"]:,} 元。'
             subset=[j for j in jobs if j.get(key)==name and j.get("monthly_cny") is not None]
-            page(path,name+"岗位明薪行情",summary,job_list(subset)+a(main+"/tools/resume-jd-check.html","核对岗位与简历","radar-resume-match"),"按岗位薪资上下限中点统计，只纳入周期明确的人民币月薪或年薪。城市页排除多地岗和仅披露省份的岗位。")
+            comparison = ""
+            for old_day, observation in earlier:
+                previous = observation["groups"].get(g["slug"])
+                if previous:
+                    comparison = f'<p>同组招聘板在 <a href="/radar/daily/{old_day}/">{old_day}</a> 记录 {previous["n"]} 个可比样本，中位数 {previous["median"]:,} 元。本期差额 {g["median_monthly_cny"]-previous["median"]:+,} 元。两次岗位构成可能不同。</p>'
+                    break
+            page(path,name+"岗位明薪行情",summary,comparison+job_list(subset)+a(main+"/tools/resume-jd-check.html","核对岗位与简历","radar-resume-match"),"按岗位薪资上下限中点统计，只纳入周期明确的人民币月薪或年薪。城市页排除多地岗和仅披露省份的岗位。")
             salary_nav.append(a("/radar/"+path+"/",name+f' · {g["monthly_samples"]} 个可比样本'))
     sector=next((v for v in market["sector_stats"] if v["sector"]=="AI 与算法"),{})
     page("salary","岗位明薪行情",f'全行业观测样本 {market["total_jobs"]} 岗，{market["jobs_with_salary"]} 个披薪，其中 {market["monthly_samples"]} 个进入人民币月薪分档。',f'<p>全样本月薪中位数 {market["overall_median_monthly_cny"] or "待核"} 元。AI 与算法样本中位数 {sector.get("median_monthly_cny") or "待核"} 元。两项均含只公布汇总的招聘源。</p><h2>公开岗位的城市与赛道样本</h2>'+li(salary_nav)+"<h2>只披露省份的样本</h2>"+li(f'{escape(i["region"])} · {i["jobs"]} 岗' for i in market["region_stats"]))
@@ -112,8 +120,14 @@ def render(add,root,out,s,site,interview,main):
         if len(rows)<3 or not name or re.search(r"平台|发布者|志愿者发布|电鸭雇主|招聘板|未披露",name):continue
         path="employers/"+slug(name)
         targets={j["url"] for j in rows}
-        relevant=[c for c in changes if c["url"] in targets or c["employer"]==name]
-        page(path,name+"招聘观察",f'本轮记录 {len(rows)} 个公开岗位，其中 {sum(bool(j["salary"]) for j in rows)} 个披露薪资。',job_list(rows)+("<h2>岗位异动</h2>"+changes_list(relevant) if relevant else "")+"<p>"+a("/company-check/","入职前核查清单")+" ｜ "+a(interview+"/","模拟岗位面试","radar-interview")+"</p>")
+        timeline=[]
+        for i in reversed(archive):
+            if i["kind"]!="daily" or i["date"]>day: continue
+            relevant=[c for c in i.get("job_changes",[]) if c["url"] in targets or c.get("employer")==name or c.get("board")==name]
+            if relevant:
+                timeline.append("<h3>"+a(issue_path(i),i["date"])+"</h3>"+changes_list(relevant))
+            if len(timeline)>=5:break
+        page(path,name+"招聘观察",f'本轮记录 {len(rows)} 个公开岗位，其中 {sum(bool(j["salary"]) for j in rows)} 个披露薪资。',job_list(rows)+("<h2>近期岗位异动</h2>"+"".join(timeline) if timeline else "")+"<p>"+a("/company-check/","入职前核查清单")+" ｜ "+a(interview+"/","模拟岗位面试","radar-interview")+"</p>")
         company_nav.append(a("/radar/"+path+"/",name+f' · {len(rows)} 岗'))
     page("employers","重点雇主招聘观察",f"本期 {len(company_nav)} 家雇主达到至少 3 条公开岗位记录。",li(company_nav))
     page("creator-topics","本期职场创作者选题",f'本期有 {len(s["creator_topics"])} 个可以追溯到公开证据的切入点。',"".join(f'<h2>{escape(t["title"])}</h2><p>{escape(t["thesis"])}</p>{source_links(t["evidence"])}' for t in s["creator_topics"]))
@@ -140,7 +154,7 @@ def render(add,root,out,s,site,interview,main):
             props[k]=({"type":"array","items":{"type":"object","additionalProperties":True}} if isinstance(v,list) else {"type":"object","additionalProperties":True} if isinstance(v,dict) else {"type":"string"})
         paths["/radar/api/v1/"+endpoint+".json"]={"get":{"operationId":"get_"+endpoint.replace("-","_"),"summary":{"daily":"读取最新完整日报","jobs-diff":"查公开招聘样本与变化","salary":"查分组薪资口径"}[endpoint],"responses":{"200":{"description":"公开期次数据","content":{"application/json":{"schema":{"type":"object","properties":props}}}}}}}
     (out/"radar/openapi.json").write_text(json.dumps({"openapi":"3.1.0","info":{"title":"AI职场雷达","version":"1.0"},"servers":[{"url":PRIMARY}],"paths":paths},ensure_ascii=False,indent=2)+"\n")
-    page("agent","订阅与 Agent 接入","可用 RSS、JSON 或 OpenAPI 获取同一期公开数据。",li([a("/radar/feed.xml","全部期刊 RSS"),a("/radar/daily-feed.xml","日报 RSS"),a("/radar/openapi.json","OpenAPI 3.1"),*(a(p,p.rsplit("/",1)[-1]) for p in paths),a("/radar/brief.txt","可复制的飞书群早报"),a("https://pypi.org/project/jd-resume-match-mcp/0.2.0/","PyPI · MCP 0.2.0")])+"<pre><code>npx skills add ouxxyy/ouba-classmate --skill ai-career-radar\nuvx jd-resume-match-mcp</code></pre>"+a("/radar/terms/","引用许可"))
+    page("agent","订阅与 Agent 接入","可用 RSS、JSON 或 OpenAPI 获取同一期公开数据。",li([a("/radar/feed.xml","全部期刊 RSS"),a("/radar/daily-feed.xml","日报 RSS"),a("/radar/openapi.json","OpenAPI 3.1"),*(a(p,p.rsplit("/",1)[-1]) for p in paths),a("/radar/brief.txt","可复制的飞书群早报"),a("https://pypi.org/project/jd-resume-match-mcp/0.2.0/","PyPI · MCP 0.2.0"),a("https://registry.modelcontextprotocol.io/v0.1/servers/io.github.ouxxyy%2Fjd-resume-match/versions/0.2.0","Official MCP Registry · 0.2.0")])+"<pre><code>npx skills add ouxxyy/ouba-classmate --skill ai-career-radar\nuvx jd-resume-match-mcp</code></pre>"+a("/radar/terms/","引用许可"))
     (out/"radar/brief.txt").write_text("AI职场雷达 · "+day+"\n\n"+"\n".join(f'{n}. {c["title"]}\n{c["url"]}' for n,c in enumerate(s["hot_readings"][:5],1))+f"\n\n完整日报 {PRIMARY}/radar/daily/{day}/\n")
     for filename,kinds in [("feed.xml",{"daily","weekly"}),("daily-feed.xml",{"daily"})]:
         root_xml=ET.Element("rss",version="2.0");channel=ET.SubElement(root_xml,"channel")

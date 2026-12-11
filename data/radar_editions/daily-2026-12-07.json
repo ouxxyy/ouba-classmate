@@ -778,5 +778,19 @@
       ]
     }
   ],
-  "issue_revision": 4
+  "issue_revision": 4,
+  "public_salary": {
+    "through": "2026-12-07T15:33:36.058Z",
+    "boards": [
+      "adtec",
+      "cloudpense",
+      "hegong",
+      "mingdao",
+      "selectdb",
+      "tencent-ai-pm",
+      "uniontech"
+    ],
+    "groups": {}
+  },
+  "job_changes": []
 }

@@ -55,5 +55,14 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247948850&idx=5&sn=0944b50fe8fe75fae1a0f86487fa0642",
       "source": "量子位 · 公众号"
     }
-  ]
+  ],
+  "public_salary": {
+    "through": "2026-11-25T15:11:21.037Z",
+    "boards": [
+      "riot",
+      "ttd"
+    ],
+    "groups": {}
+  },
+  "job_changes": []
 }

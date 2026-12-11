@@ -921,5 +921,115 @@
       ]
     }
   ],
-  "issue_revision": 6
+  "issue_revision": 6,
+  "public_salary": {
+    "through": "2026-12-09T15:00:41.137Z",
+    "boards": [
+      "adtec",
+      "cloudpense",
+      "eleduck-jobs",
+      "hegong",
+      "iguopin-national-jobs",
+      "meituan-jobs",
+      "mingdao",
+      "ncss-regional-jobs",
+      "selectdb",
+      "tencent-ai-pm",
+      "uniontech",
+      "verified-55e8f665585782d5365eeb87",
+      "verified-76be3cb0640f19fb85de9cb3",
+      "verified-97db4428a7801b2cde481391"
+    ],
+    "groups": {
+      "shanghai": {
+        "n": 71,
+        "median": 12500
+      },
+      "beijing": {
+        "n": 45,
+        "median": 10000
+      },
+      "chongqing": {
+        "n": 32,
+        "median": 8500
+      },
+      "tianjin": {
+        "n": 21,
+        "median": 4750
+      },
+      "guangzhou": {
+        "n": 8,
+        "median": 11375
+      },
+      "haikou": {
+        "n": 11,
+        "median": 8000
+      },
+      "tangshan": {
+        "n": 10,
+        "median": 10500
+      },
+      "chengdu": {
+        "n": 9,
+        "median": 12500
+      },
+      "nanchang": {
+        "n": 6,
+        "median": 11500
+      },
+      "zhuhai": {
+        "n": 6,
+        "median": 15000
+      },
+      "qingdao": {
+        "n": 5,
+        "median": 7500
+      },
+      "nanjing": {
+        "n": 4,
+        "median": 10500
+      },
+      "hangzhou": {
+        "n": 4,
+        "median": 17500
+      },
+      "sanya": {
+        "n": 3,
+        "median": 24000
+      },
+      "baoding": {
+        "n": 3,
+        "median": 5500
+      },
+      "other": {
+        "n": 394,
+        "median": 7000
+      },
+      "software": {
+        "n": 181,
+        "median": 9000
+      },
+      "product": {
+        "n": 71,
+        "median": 9000
+      },
+      "business": {
+        "n": 77,
+        "median": 9000
+      },
+      "education-health": {
+        "n": 41,
+        "median": 10000
+      },
+      "industry": {
+        "n": 25,
+        "median": 8000
+      },
+      "ai-algorithm": {
+        "n": 17,
+        "median": 16000
+      }
+    }
+  },
+  "job_changes": []
 }

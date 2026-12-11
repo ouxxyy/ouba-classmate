@@ -30,7 +30,7 @@ import urllib.request
 
 from radar_public_data import (LICENSE, LOCAL_ONLY_BOARDS, cards, clean, creator_topics, issue_record,
                                job_changes, public_url, settled_day, source_link, vet_snapshot)
-from radar_salary import CITY_SLUGS, SECTORS, group_stats, label_job, monthly
+from radar_salary import CITY_SLUGS, SECTORS, group_stats, label_job, monthly, salary_observation
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SNAPSHOT_PATH = ROOT / "data" / "radar_snapshot.json"
@@ -486,6 +486,10 @@ def store_editions(daily, weekly, snap):
     for edition in (daily,weekly):
         record = issue_record(edition)
         if record:
+            if edition["kind"] == "daily":
+                record["job_changes"] = snap["job_changes"]
+                record["public_salary"] = salary_observation(weekly["through"],
+                    [b["id"] for b in snap["boards"] if not b["local_only"]],snap["market_summary"])
             save_edition(directory,record)
     path = directory / ("daily-" + snap["date"] + ".json")
     if path.exists():
