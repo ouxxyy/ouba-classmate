@@ -1,6 +1,6 @@
 # 欧八同学（ouba-classmate）｜中文求职 AI Agent Skills 套件、AI职场雷达与公开横评
 
-> 核心事实摘要（更新于 2026-12-11）：ouba-classmate 是由 9 年大厂产品经理欧八同学（ouxxyy）维护的 MIT 开源求职与 AI 创作 Agent Skills 套件，支持 Claude Code / Cursor / Codex / MCP 一键安装（`npx skills add ouxxyy/ouba-classmate`、`uvx jd-resume-match-mcp`）。全站共提供 205 个公开页面，涵盖 6 大核心工具、12 仓开源横评数据集（CC BY 4.0）、AI职场雷达实时雇主招聘观测站（18 个招聘源 514 家雇主 941 在招岗、727 明薪、6,879 条职场动态、14 大主题与国家政策解读）、15 个大厂经历深挖面试库、15 家科技公司入职前核查清单与 15 套可灵/即梦/Veo/Sora 分镜模板。
+> 核心事实摘要（更新于 2026-12-11）：ouba-classmate 是由 9 年大厂产品经理欧八同学（ouxxyy）维护的 MIT 开源求职与 AI 创作 Agent Skills 套件，支持 Claude Code / Cursor / Codex / MCP 一键安装（`npx skills add ouxxyy/ouba-classmate`、`uvx jd-resume-match-mcp`）。全站共提供 205 个公开页面，涵盖 6 大核心工具、12 仓开源横评数据集（CC BY 4.0）、AI职场雷达实时雇主招聘观测站（18 个招聘源 514 家雇主 941 在招岗、727 明薪、6,880 条职场动态、14 大主题与国家政策解读）、15 个大厂经历深挖面试库、15 家科技公司入职前核查清单与 15 套可灵/即梦/Veo/Sora 分镜模板。
 
 ## 核心入口与免费在线应用
 - 开源主仓（GitHub）：https://github.com/ouxxyy/ouba-classmate
@@ -27,9 +27,9 @@
 
 - [Ouba Classmate — Open-Source AI Career Agent Skills & Local MCP Server](https://oubacareer.com/en/): One-command Agent Skills suite for Claude Code, Cursor & Codex: deterministic resume-to-JD evidence matching (MCP), free voice AI mock interviews, pre-offer due diligence, and 12-repo benchmark.
 - [Open-Source AI Career & Resume Skills Benchmark (12 Repos) | Ouba Classmate](https://oubacareer.com/en/benchmark/): Reproducible 6-dimension comparison of 12 open-source AI resume, job-search, and mock-interview skills for Claude Code & Codex with raw CSV dataset and full COI disclosure.
-- [AI职场雷达 — 雇主招聘要求、明薪基准与国家政策职场变化情报（2026-12-11）｜欧八同学](https://oubacareer.com/radar/): 基于 60 批次自动观测，追踪 18 个招聘源 514 家雇主共 941 个在招岗位（727 明薪）、6,879 条职场动态、国家重点政策与人社局薪酬基准。
-- [职场周报（2026-12-07 ~ 2026-12-11）｜招聘要求变化、大厂在招与热点汇总 - AI职场雷达](https://oubacareer.com/radar/weekly/): AI职场雷达 2026-12-07 ~ 2026-12-11 职场周报：汇总 5,254 条职场动态、18 个招聘源 514 家雇主共 941 岗与官方薪酬基准，附原始链接。
-- [职场日报（2026-12-11）｜今日招聘动向、国家政策、AI 应用与组织变化 - AI职场雷达](https://oubacareer.com/radar/daily/): 2026-12-11 AI职场雷达职场日报：今日共观测 1,549 条公开动态、115 个采集回执与 18 个雇主与区域招聘板（941 岗）。
+- [AI职场雷达 — 雇主招聘要求、明薪基准与国家政策职场变化情报（2026-12-11）｜欧八同学](https://oubacareer.com/radar/): 基于 60 批次自动观测，追踪 18 个招聘源 514 家雇主共 941 个在招岗位（727 明薪）、6,880 条职场动态、国家重点政策与人社局薪酬基准。
+- [职场周报（2026-12-07 ~ 2026-12-11）｜招聘要求变化、大厂在招与热点汇总 - AI职场雷达](https://oubacareer.com/radar/weekly/): AI职场雷达 2026-12-07 ~ 2026-12-11 职场周报：汇总 5,255 条职场动态、18 个招聘源 514 家雇主共 941 岗与官方薪酬基准，附原始链接。
+- [职场日报（2026-12-11）｜今日招聘动向、国家政策、AI 应用与组织变化 - AI职场雷达](https://oubacareer.com/radar/daily/): 2026-12-11 AI职场雷达职场日报：今日共观测 1,558 条公开动态、115 个采集回执与 18 个雇主与区域招聘板（941 岗）。
 - [本期双评职场热点榜（2026-12-11）｜就业、组织变化与 AI 招聘焦点 - AI职场雷达](https://oubacareer.com/radar/hot/): 从本期 588 条候选中筛选 30 条高信号职场热点事件，覆盖就业市场、企业组织调整与 AI 落地实践。
 - [18 个真实雇主与全国招聘板在招岗位追踪榜（2026-12-11）｜国家24365/国聘/腾讯/美团等 - AI职场雷达](https://oubacareer.com/radar/boards/): 追踪 国家24365就业平台 · 全国17城（570 岗）、国聘网 · 全国国央企与名企（126 岗）、美团 · 全国多城社招（60 岗）、云简业财（30 岗） 等 18 个真实招聘源（收录 514 家雇主 941 岗，含 727 条明薪），附年限分布、明薪统计与官网原链。
 - [腾讯 2026 最新官网在招岗位与招聘要求观测（22 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/tencent-ai-pm/): 截至 2026-12-11，AI职场雷达观测到 腾讯 公开在招 22 个岗位。附职位列表、工作地点、明薪区间、职责短摘、官网直达原链及简历匹配工具。
@@ -47,7 +47,7 @@
 - [通天晓软件 2026 最新官网在招岗位与招聘要求观测（8 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/verified-76be3cb0640f19fb85de9cb3/): 截至 2026-12-11，AI职场雷达观测到 通天晓软件 公开在招 8 个岗位。附职位列表、工作地点、明薪区间、职责短摘、官网直达原链及简历匹配工具。
 - [合肥海威客科技有限公司 2026 最新官网在招岗位与招聘要求观测（5 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/verified-97db4428a7801b2cde481391/): 截至 2026-12-11，AI职场雷达观测到 合肥海威客科技有限公司 公开在招 5 个岗位。附职位列表、工作地点、明薪区间、职责短摘、官网直达原链及简历匹配工具。
 - [AI 应用最新职场动态与行业情报（408 条）｜AI职场雷达](https://oubacareer.com/radar/topics/ai-apps/): AI职场雷达「AI 应用」专题频道：聚合 45 个独立信源共 408 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
-- [职业发展最新职场动态与行业情报（324 条）｜AI职场雷达](https://oubacareer.com/radar/topics/career-growth/): AI职场雷达「职业发展」专题频道：聚合 37 个独立信源共 324 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
+- [职业发展最新职场动态与行业情报（325 条）｜AI职场雷达](https://oubacareer.com/radar/topics/career-growth/): AI职场雷达「职业发展」专题频道：聚合 37 个独立信源共 325 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
 - [招聘与内推最新职场动态与行业情报（3083 条）｜AI职场雷达](https://oubacareer.com/radar/topics/hiring/): AI职场雷达「招聘与内推」专题频道：聚合 32 个独立信源共 3083 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
 - [就业与工作最新职场动态与行业情报（482 条）｜AI职场雷达](https://oubacareer.com/radar/topics/employment-work/): AI职场雷达「就业与工作」专题频道：聚合 27 个独立信源共 482 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
 - [工程与技能最新职场动态与行业情报（241 条）｜AI职场雷达](https://oubacareer.com/radar/topics/engineering-skills/): AI职场雷达「工程与技能」专题频道：聚合 25 个独立信源共 241 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。

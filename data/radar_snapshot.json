@@ -6,8 +6,8 @@
     "attribution": "AI职场雷达 · 欧八同学",
     "source": "https://oubacareer.com/radar/"
   },
-  "weekly_through": "2026-12-11T15:07:00.463Z",
-  "changes_through": "2026-12-11T15:07:00.463Z",
+  "weekly_through": "2026-12-11T15:39:55.825Z",
+  "changes_through": "2026-12-11T15:39:55.825Z",
   "issue_revision": 4,
   "issue_cutoff": "2026-12-11T15:04:15.882Z",
   "creator_topics": [
@@ -1292,21 +1292,21 @@
       "detail": "两次观测的正文记录不同。具体招聘条件仍需核对。"
     }
   ],
-  "exported_at_utc": "2026-12-11T15:37:34Z",
-  "source_fingerprint": "0f608f86806eaa69471d",
+  "exported_at_utc": "2026-12-11T15:52:50Z",
+  "source_fingerprint": "a555cf85a5820928a95c",
   "latest_run": {
-    "run_id": "daily-2026-12-11-2300",
+    "run_id": "daily-2026-12-11-2300-retry",
     "trigger_kind": "scheduled",
-    "finished_at": "2026-12-11T15:07:00.463Z",
+    "finished_at": "2026-12-11T15:39:55.825Z",
     "status": "partial"
   },
   "date": "2026-12-11",
   "weekly_range": "2026-12-07 ~ 2026-12-11",
   "stats": {
     "total_runs": 60,
-    "total_feed_items": 6879,
-    "daily_news_count": 1549,
-    "weekly_news_count": 5254,
+    "total_feed_items": 6880,
+    "daily_news_count": 1558,
+    "weekly_news_count": 5255,
     "hot_candidates": 588,
     "board_count": 18,
     "public_board_count": 14,
@@ -16528,7 +16528,7 @@
     {
       "topic": "职业发展",
       "slug": "career-growth",
-      "count": 324,
+      "count": 325,
       "sources": 37,
       "items": [
         {
@@ -16537,6 +16537,13 @@
           "source": "creator-alison",
           "published_at": "2026-12-11T14:59:56.000Z",
           "excerpt": "It’s the final round of the Worst Boss of 2026 voting. We’ve narrowed the pool from twelve initial nominees to two (see results from the first round and second round). T…"
+        },
+        {
+          "title": "职场教练、具身智能头部公司CTO Victor教练给研发同学有哪些建议呢？",
+          "url": "https://www.bilibili.com/video/BV1Z9C4zAEa2",
+          "source": "creator-laozeng",
+          "published_at": "2026-12-11T11:51:56.000Z",
+          "excerpt": ""
         },
         {
           "title": "史诗级利好弟媳！鹅厂职级晋升，不用答辩了",
@@ -16649,13 +16656,6 @@
           "source": "v2ex-feeds",
           "published_at": "2026-12-10T06:52:32.000Z",
           "excerpt": "在 IT 工作这 10 年,并不是完全自主选择这个行业的,而是懵懵懂懂,随波逐流跟热点进的这个行业。目前看来横向对比好像是比当初选择其他行业过的好些。 但是,终归不是自己选的,没有那种宿命感,没有强烈的热爱。但是不管怎么说,已经人到中年。所以好奇一下,有没有中年换行业,去追求自己真正热爱的事业的?结果如何呢?"
-        },
-        {
-          "title": "we make interns buy us food, coworker drew genitalia on a going-away card, and more",
-          "url": "https://www.askamanager.org/2026/12/we-make-interns-buy-us-food-coworker-drew-genitalia-on-a-going-away-card-and-more.html",
-          "source": "creator-alison",
-          "published_at": "2026-12-10T05:03:11.000Z",
-          "excerpt": "I’m on vacation. Here are some past letters that I’m making new again, rather than leaving them to wilt in the archives. 1. Our office tradition is to make interns buy f…"
         }
       ]
     },
