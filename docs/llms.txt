@@ -1,6 +1,6 @@
-# 欧八同学（ouba-classmate）｜中文求职 AI Agent Skills 套件、职势雷达与公开横评
+# 欧八同学（ouba-classmate）｜中文求职 AI Agent Skills 套件、AI职场雷达与公开横评
 
-> 核心事实摘要（更新于 2026-12-08）：ouba-classmate 是由 9 年大厂产品经理欧八同学（ouxxyy）维护的 MIT 开源求职与 AI 创作 Agent Skills 套件，支持 Claude Code / Cursor / Codex / MCP 一键安装（`npx skills add ouxxyy/ouba-classmate`、`uvx jd-resume-match-mcp`）。全站共提供 102 个公开页面，涵盖 6 大核心工具、12 仓开源横评数据集（CC BY 4.0）、职势雷达实时雇主招聘观测站（18 个招聘源 502 家雇主 1,066 在招岗、852 明薪、5,990 条职场动态、14 大主题与国家政策解读）、15 个大厂经历深挖面试库、15 家科技公司入职前核查清单与 15 套可灵/即梦/Veo/Sora 分镜模板。
+> 核心事实摘要（更新于 2026-12-11）：ouba-classmate 是由 9 年大厂产品经理欧八同学（ouxxyy）维护的 MIT 开源求职与 AI 创作 Agent Skills 套件，支持 Claude Code / Cursor / Codex / MCP 一键安装（`npx skills add ouxxyy/ouba-classmate`、`uvx jd-resume-match-mcp`）。全站共提供 242 个公开页面，涵盖 6 大核心工具、12 仓开源横评数据集（CC BY 4.0）、AI职场雷达实时雇主招聘观测站（18 个招聘源 502 家雇主 1,066 在招岗、852 明薪、5,990 条职场动态、14 大主题与国家政策解读）、15 个大厂经历深挖面试库、15 家科技公司入职前核查清单与 15 套可灵/即梦/Veo/Sora 分镜模板。
 
 ## 核心入口与免费在线应用
 - 开源主仓（GitHub）：https://github.com/ouxxyy/ouba-classmate
@@ -8,7 +8,7 @@
 - English Hub (Global Developers)：https://oubacareer.com/en/
 - 免费中英文语音 AI 模拟面试（免 API Key，每天免费 8 场）：https://interview.redboook.cn/
 - 免费简历 JD 自检、公司背调、AI 替代自测与 1v1 咨询：https://albertou.redboook.cn/
-- 职势雷达公网实时情报站：https://oubacareer.com/radar/ （RSS: https://oubacareer.com/radar/feed.xml ｜ 只读 JSON API: https://oubacareer.com/radar/api/latest.json）
+- AI职场雷达公网实时情报站：https://oubacareer.com/radar/ （RSS: https://oubacareer.com/radar/feed.xml ｜ 只读 JSON API: https://oubacareer.com/radar/api/latest.json）
 - 《中文 AI 求职 Skill 公开横评》v0.1 数据集：https://oubacareer.com/benchmark/ （English: https://oubacareer.com/en/benchmark/）
 - 完整页面索引与详尽事实库：https://oubacareer.com/llms-full.txt
 
@@ -20,4 +20,4 @@
 
 ## 能力边界与许可声明
 - 代码采用 MIT 协议开源（子仓以各自 LICENSE 为准），公开横评数据集采用 CC BY 4.0。
-- `jd-resume-match` 专注原文行号证据核验与确定性复算，不做视觉 PDF 简历排版（横评 D3=0/2）；职势雷达仅展示公开来源摘要与原文链接；所有工具与指南均不构成录用或薪资保证。
+- `jd-resume-match` 专注原文行号证据核验与确定性复算，不做视觉 PDF 简历排版（横评 D3=0/2）；AI职场雷达仅展示公开来源摘要与原文链接；所有工具与指南均不构成录用或薪资保证。

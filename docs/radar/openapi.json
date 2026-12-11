@@ -1,0 +1,136 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "AI职场雷达",
+    "version": "1.0"
+  },
+  "servers": [
+    {
+      "url": "https://oubacareer.com"
+    }
+  ],
+  "paths": {
+    "/radar/api/v1/daily.json": {
+      "get": {
+        "operationId": "get_daily",
+        "summary": "读取最新完整日报",
+        "responses": {
+          "200": {
+            "description": "公开期次数据",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "date": {
+                      "type": "string"
+                    },
+                    "_license": {
+                      "type": "object",
+                      "additionalProperties": true
+                    },
+                    "events": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": true
+                      }
+                    },
+                    "topics": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": true
+                      }
+                    },
+                    "permalink": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/radar/api/v1/jobs-diff.json": {
+      "get": {
+        "operationId": "get_jobs_diff",
+        "summary": "查公开招聘样本与变化",
+        "responses": {
+          "200": {
+            "description": "公开期次数据",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "date": {
+                      "type": "string"
+                    },
+                    "_license": {
+                      "type": "object",
+                      "additionalProperties": true
+                    },
+                    "through": {
+                      "type": "string"
+                    },
+                    "changes": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": true
+                      }
+                    },
+                    "jobs": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": true
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/radar/api/v1/salary.json": {
+      "get": {
+        "operationId": "get_salary",
+        "summary": "查分组薪资口径",
+        "responses": {
+          "200": {
+            "description": "公开期次数据",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "date": {
+                      "type": "string"
+                    },
+                    "_license": {
+                      "type": "object",
+                      "additionalProperties": true
+                    },
+                    "through": {
+                      "type": "string"
+                    },
+                    "market": {
+                      "type": "object",
+                      "additionalProperties": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

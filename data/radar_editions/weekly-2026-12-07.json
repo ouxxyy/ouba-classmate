@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-07",
+  "kind": "weekly",
+  "through": "2026-12-11T00:10:05.495Z",
+  "partial": true,
+  "revision": 1,
+  "boards": [
+    {
+      "name": "腾讯",
+      "count": 22
+    },
+    {
+      "name": "合共软件",
+      "count": 12
+    },
+    {
+      "name": "云简业财",
+      "count": 30
+    },
+    {
+      "name": "飞轮科技 SelectDB",
+      "count": 15
+    },
+    {
+      "name": "统信软件",
+      "count": 30
+    },
+    {
+      "name": "明道云",
+      "count": 1
+    },
+    {
+      "name": "先进数通",
+      "count": 14
+    },
+    {
+      "name": "国家24365就业平台 · 全国17城",
+      "count": 562
+    },
+    {
+      "name": "国聘网 · 全国国央企与名企",
+      "count": 259
+    },
+    {
+      "name": "电鸭社区 · 互联网与远程带薪岗",
+      "count": 24
+    },
+    {
+      "name": "美团 · 全国多城社招",
+      "count": 60
+    },
+    {
+      "name": "武汉迈维代谢生物科技股份有限公司",
+      "count": 9
+    },
+    {
+      "name": "通天晓软件",
+      "count": 8
+    },
+    {
+      "name": "合肥海威客科技有限公司",
+      "count": 5
+    }
+  ],
+  "links": [
+    {
+      "title": "程序员副业新方向：大模型评测的实操指南与避坑经验",
+      "url": "https://www.csdn.net/detail/weixin_29094539/221396",
+      "source": "CSDN"
+    },
+    {
+      "title": "腾讯招聘「混元多模态大模型评测（北京/上海/深圳）」（深圳）",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=1997884330793394176",
+      "source": "腾讯"
+    },
+    {
+      "title": "重磅非农数据“假摔”，美联储还要加息几次？",
+      "url": "https://finance.sina.com.cn/stock/roll/2026-12-07/doc-inkcimuf3405923.shtml",
+      "source": "21世纪经济报道"
+    },
+    {
+      "title": "Massive Rocket 招聘远程「Lead Data Engineer」",
+      "url": "https://weworkremotely.com/remote-jobs/massive-rocket-lead-data-engineer",
+      "source": "Massive Rocket"
+    },
+    {
+      "title": "Options Group 招聘「Senior Manager Risiko- und Portfoliomanagement (m/w/d) – Private Equity」（Wiesbaden）",
+      "url": "https://www.arbeitnow.com/jobs/companies/options-group/senior-manager-risiko-und-portfoliomanagement-private-equity-wiesbaden-157122",
+      "source": "Options Group"
+    },
+    {
+      "title": "Cytel 招聘「Proposals & Contracts Manager (Remote: Canada only)」（Canada）",
+      "url": "https://himalayas.app/companies/cytel/jobs/proposals-contracts-manager-remote-canada-only",
+      "source": "Cytel"
+    },
+    {
+      "title": "远程办公（年前岗位不多了） Web 开发工程师（前端/全栈通用）/SpringBoot 后端开发工程师（AI 应用方向）/高级算法工程师/资深大数据开发工程师",
+      "url": "https://www.v2ex.com/t/1263748",
+      "source": "V2EX 多节点 · 职场招聘与程序员"
+    },
+    {
+      "title": "贾跃亭降薪至美国加州最低工资 年薪降至约3.52万美元",
+      "url": "https://news.china.com/socialgd/10000169/20261210/50028044.html",
+      "source": "中华网"
+    }
+  ]
+}

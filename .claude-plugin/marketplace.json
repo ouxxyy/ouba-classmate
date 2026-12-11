@@ -79,6 +79,15 @@
         "source": "github",
         "repo": "ouxxyy/mystery-skill"
       }
+    },
+    {
+      "name": "ai-career-radar",
+      "description": "查询日刊、岗位变化和城市明薪，附公开出处",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/ai-career-radar"
+      ]
     }
   ]
 }

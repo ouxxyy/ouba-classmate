@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="README_EN.md">🌐 English README</a> ·
-  <a href="https://oubacareer.com/radar/">📡 职势雷达（实时雇主在招）</a> ·
+  <a href="https://oubacareer.com/radar/">📡 AI职场雷达（实时雇主在招）</a> ·
   <a href="https://interview.redboook.cn/?utm_source=github&utm_medium=readme_top">🎙️ 免费语音 AI 面试（免 API Key）</a> ·
   <a href="https://oubacareer.com/interview-prep/">📘 15 岗位大厂深挖面试库</a> ·
   <a href="https://oubacareer.com/storyboard-prompts/">🎬 可灵/即梦分镜库</a> ·
@@ -10,15 +10,15 @@
 </p>
 
 <!-- discovery:start -->
-## 中文求职 Agent Skills：岗位搜索、简历优化、AI 模拟面试与职势雷达
+## 中文求职 Agent Skills：岗位搜索、简历优化、AI 模拟面试与AI职场雷达
 
-**想用 Claude Code、Cursor 或 Codex 找岗位、改简历、练中文面试、查公司背调？** 一行命令安装 `ouxxyy/ouba-classmate`，即刻获得 8 大开源 Agent Skills、本地零上传 MCP Server、12 仓公开横评数据集与实时更新的[职势雷达公网情报站](https://oubacareer.com/radar/)。
+**想用 Claude Code、Cursor 或 Codex 找岗位、改简历、练中文面试、查公司背调？** 一行命令安装 `ouxxyy/ouba-classmate`，即刻获得 8 大开源 Agent Skills、本地零上传 MCP Server、12 仓公开横评数据集与实时更新的[AI职场雷达公网情报站](https://oubacareer.com/radar/)。
 
 Chinese & English career agent skills for finding verified open roles, deterministic resume-to-JD matching (MCP), free voice mock interviews, and pre-offer employer due diligence.
 
 **10 秒立刻上手：**
 - **直接开口练面试（免安装、免 API Key、每天免费 8 场）**：[打开欧八中英文语音 AI 面试陪练](https://interview.redboook.cn/?utm_source=github&utm_medium=readme)
-- **查看最新真实雇主在招岗位与职场周报**：[打开职势雷达公网情报站](https://oubacareer.com/radar/)（附 15 岗位大厂深挖题库、15 家科技公司核查清单与 15 套可灵/即梦分镜 Prompt）
+- **查看最新真实雇主在招岗位与职场周报**：[打开AI职场雷达公网情报站](https://oubacareer.com/radar/)（附 15 岗位大厂深挖题库、15 家科技公司核查清单与 15 套可灵/即梦分镜 Prompt）
 - **装进 Claude Code / Cursor / Codex**：跳至下方[一行安装命令](#install)或[按需求选项目](#按需求找)
 
 <sub>边界说明：各子项目按各自 MIT / 开源协议使用；云模型或宿主可能产生调用费用；横评数据为公开材料对比，不构成录用或薪资保证。</sub>
@@ -288,3 +288,9 @@ Installable Chinese Career & Creative Agent Skills Suite by 欧八同学 (ouxxyy
 <p align="center">
   <a href="https://github.com/ouxxyy"><img src="assets/footer.svg" width="100%" alt="欧八同学 · ouxxyy — Positioning × AI Leverage × Salary Growth"></a>
 </p>
+
+## AI职场雷达
+
+[公开期刊与数据](https://oubacareer.com/radar/agent/) · [历史归档](https://oubacareer.com/radar/archive/)
+
+`npx skills add ouxxyy/ouba-classmate --skill ai-career-radar`

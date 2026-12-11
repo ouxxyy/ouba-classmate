@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Programmatic SEO 高意图专题页、中英双语页与职势雷达公网页面生成模块。
+"""Programmatic SEO 高意图专题页、中英双语页与AI职场雷达公网页面生成模块。
 
 被 scripts/build_docs.py 调用，全部页面均包含：
 - 首屏高密度可引用块（.quotable-summary）
@@ -596,7 +596,7 @@ def build_all_extended_pages(
     faq_details_fn: Callable,
     faq_schema_fn: Callable,
 ) -> tuple[list[str], list[dict]]:
-    """构建英文站、职势雷达公网版与 59 个 pSEO 高意图页面。
+    """构建英文站、AI职场雷达公网版与 59 个 pSEO 高意图页面。
 
     返回：(新增 URL 列表, 供 llms-full.txt 汇总的页面元信息列表)
     """
@@ -626,11 +626,11 @@ def build_all_extended_pages(
     en_faqs = [
         {
             "q": "How do I install Ouba Classmate skills into Claude Code, Cursor, or Codex?",
-            "a": "Run `claude plugin marketplace add ouxxyy/ouba-classmate` or `npx skills add ouxxyy/ouba-classmate` to install all 8 open-source career & creative skills in one command.",
+            "a": "Run `claude plugin marketplace add ouxxyy/ouba-classmate` or `npx skills add ouxxyy/ouba-classmate` to install all 9 open-source career & creative skills in one command.",
         },
         {
             "q": "Does jd-resume-match upload my private resume or fabricate bullet points?",
-            "a": "No. The local MCP server (`jd-resume-match-mcp`) runs 100% locally with zero network requests and cites exact resume line numbers (L1..Ln) using deterministic scoring (`jd-match-rubric/0.1.0`).",
+            "a": "No. The resume-scoring tool runs locally with zero network requests and cites exact resume line numbers (L1..Ln) using deterministic scoring (`jd-match-rubric/0.1.0`).",
         },
         {
             "q": "What are the honest boundaries and limitations of this suite?",
@@ -642,7 +642,7 @@ def build_all_extended_pages(
       <span class="badge">Open Source · MIT · Updated {build_date}</span>
       <h1>Ouba Classmate — Open-Source AI Career Agent Skills &amp; Local MCP Suite</h1>
       {quotable_fn(
-          f"$0 Open Source (MIT) · 8 Agent Skills · 1 PyPI Local MCP · 12-Repo Benchmark · 8 Free Mock Interviews/Day · Updated {build_date}",
+          f"$0 Open Source (MIT) · 9 Agent Skills · 1 PyPI Local MCP · 12-Repo Benchmark · 8 Free Mock Interviews/Day · Updated {build_date}",
           [
               "One-command install for Claude Code, Cursor &amp; Codex: `npx skills add ouxxyy/ouba-classmate` and `uvx jd-resume-match-mcp --self-test` ($0 free, MIT licensed).",
               "Deterministic Resume-to-JD Matcher (`jd-resume-match`): scores every JD requirement against exact resume lines (L1..Ln) with 0 cloud upload and 0 fabrication.",
@@ -828,7 +828,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
     )
 
     # ------------------------------------------------------------------
-    # 模块 B：职势雷达公网实时数据站（/radar/ + 日报/周报/热点/全部雇主板/全部主题频道 + RSS + JSON API）
+    # 模块 B：AI职场雷达公网实时数据站（/radar/ + 日报/周报/热点/全部雇主板/全部主题频道 + RSS + JSON API）
     # ------------------------------------------------------------------
     snap = _load_radar_snapshot(root)
     if snap:
@@ -874,7 +874,10 @@ uvx jd-resume-match-mcp --self-test</code></pre>
         </div>
         """
 
-        # B1. /radar/ 职势雷达总览首页
+        from radar_issue_pages import NAV, a, evidence_list
+        radar_cta += '<nav class="radar-shortcuts">' + " ".join(a(url,label) for url,label in NAV) + "</nav>"
+
+        # B1. /radar/ AI职场雷达总览首页
         board_rows = "".join(
             f"<tr><td>{'<a href=\"' + site_base + '/radar/boards/' + _escape(b['id']) + '/\"><strong>' + _escape(b['name']) + '</strong></a>' if not b.get('local_only') else _escape(b['name']) + '（仅展示统计计数）'}</td>"
             f"<td><strong>{b.get('stock', 0)}</strong> 个在招</td>"
@@ -932,6 +935,8 @@ uvx jd-resume-match-mcp --self-test</code></pre>
             </div>
             """
 
+        trend_section_html = "\n".join(line for line in trend_section_html.splitlines() if line.strip())
+
         # 全国多城与行业明薪市场概览模块
         salary_section_html = ""
         city_stats = market.get("city_stats") or []
@@ -986,18 +991,18 @@ uvx jd-resume-match-mcp --self-test</code></pre>
 
         radar_faqs = [
             {
-                "q": "职势雷达的数据来源可靠吗？会编造薪资或招聘需求吗？",
-                "a": f"不会。职势雷达累计完成 {total_runs} 批次自动观测，覆盖 {board_count} 个招聘源与雇主官网板（收录 {distinct_employers} 家雇主 {market_total_jobs:,} 岗，含 {jobs_with_salary:,} 条明薪样本）、中国政府网与国家发改委政策、人社局官方公告及公开媒体 RSS，每条动态均附原始链接与观测时间戳，绝不编造未披露字段。",
+                "q": "AI职场雷达的数据来源可靠吗？会编造薪资或招聘需求吗？",
+                "a": f"不会。AI职场雷达累计完成 {total_runs} 批次自动观测，覆盖 {board_count} 个招聘源与雇主官网板（收录 {distinct_employers} 家雇主 {market_total_jobs:,} 岗，含 {jobs_with_salary:,} 条明薪样本）、中国政府网与国家发改委政策、人社局官方公告及公开媒体 RSS，每条动态均附原始链接与观测时间戳，绝不编造未披露字段。",
             },
             {
-                "q": "AI Agent 或开发者如何免费接入职势雷达数据？",
+                "q": "AI Agent 或开发者如何免费接入AI职场雷达数据？",
                 "a": f"可直接订阅公网 RSS（{site_base}/radar/feed.xml）或读取静态只读 JSON API（{site_base}/radar/api/latest.json），无需 API Key 即可获取最新雇主招聘统计、分城明薪分布与职场周报摘要。",
             },
         ]
         radar_home_body = f"""
         <div class="card">
-          <span class="badge">职势雷达 · 公网实时情报站 · 数据截点 {r_date}</span>
-          <h1>职势雷达 — 雇主官网招聘要求、薪资基准与职场变化实时追踪</h1>
+          <span class="badge">AI职场雷达 · 公网实时情报站 · 数据截点 {r_date}</span>
+          <h1>AI职场雷达 — 雇主官网招聘要求、薪资基准与职场变化实时追踪</h1>
           {quotable_fn(
               f"累计 {total_runs} 批观测 · {total_feed_items:,} 条职场动态 · {board_count} 个招聘源 / {distinct_employers} 家雇主（{market_total_jobs:,} 在招岗 · {jobs_with_salary:,} 明薪）· 更新于 {r_date}",
               [
@@ -1011,7 +1016,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
             &nbsp;·&nbsp;
             <a href="{site_base}/radar/daily/">📰 今日职场日报</a>
             &nbsp;·&nbsp;
-            <a href="{site_base}/radar/hot/">🔥 近 7 天热点榜</a>
+            <a href="{site_base}/radar/hot/">🔥 本期双评热点</a>
             &nbsp;·&nbsp;
             <a href="{site_base}/radar/boards/">🏢 全部 {board_count} 个招聘板</a>
             &nbsp;·&nbsp;
@@ -1044,7 +1049,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
         _add(
             "radar",
             "radar-home",
-            f"职势雷达 — 雇主招聘要求、明薪基准与国家政策职场变化情报（{r_date}）｜欧八同学",
+            f"AI职场雷达 — 雇主招聘要求、明薪基准与国家政策职场变化情报（{r_date}）｜欧八同学",
             f"基于 {total_runs} 批次自动观测，追踪 {board_count} 个招聘源 {distinct_employers} 家雇主共 {market_total_jobs:,} 个在招岗位（{jobs_with_salary:,} 明薪）、{total_feed_items:,} 条职场动态、国家重点政策与人社局薪酬基准。",
             radar_home_body,
             {
@@ -1052,7 +1057,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                 "@graph": [
                     {
                         "@type": "Dataset",
-                        "name": f"职势雷达招聘与职场变化观测数据集 ({r_date})",
+                        "name": f"AI职场雷达招聘与职场变化观测数据集 ({r_date})",
                         "description": "按快照汇总公开招聘来源的岗位存量、明薪样本和职场动态，附来源链接与观测日期；仅代表收录来源，不代表全市场招聘量。",
                         "url": f"{site_base}/radar/",
                         "dateModified": r_date,
@@ -1066,7 +1071,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                         "@type": "BreadcrumbList",
                         "itemListElement": [
                             {"@type": "ListItem", "position": 1, "name": "欧八同学首页", "item": f"{site_base}/"},
-                            {"@type": "ListItem", "position": 2, "name": "职势雷达", "item": f"{site_base}/radar/"},
+                            {"@type": "ListItem", "position": 2, "name": "AI职场雷达", "item": f"{site_base}/radar/"},
                         ],
                     },
                 ],
@@ -1085,18 +1090,18 @@ uvx jd-resume-match-mcp --self-test</code></pre>
             for t in topics[:10]
         )
         weekly_faqs = [
-            {"q": "职势雷达职场周报的统计周期与更新频率是什么？", "a": f"本期周报覆盖 {snap.get('weekly_range', r_date)}，汇总 {weekly_news_count:,} 条公开职场动态与 {board_count} 个雇主与区域招聘板存量（{market_total_jobs:,} 岗），每次本地信息源刷新后自动增量同步公网。"},
+            {"q": "AI职场雷达职场周报的统计周期与更新频率是什么？", "a": f"本期周报覆盖 {snap.get('weekly_range', r_date)}，汇总 {weekly_news_count:,} 条公开职场动态与 {board_count} 个雇主与区域招聘板存量（{market_total_jobs:,} 岗），每次本地信息源刷新后自动增量同步公网。"},
             {"q": "如何基于本周招聘趋势针对性准备面试？", "a": f"可从周报中直接锁定目标雇主的最新职责关键词，先在 {main_site}/tools/resume-jd-check.html 做简历匹配自检，再去 {interview_site}/ 进行免费语音模拟面试。"},
         ]
         _add(
             "radar/weekly",
             "radar-weekly",
-            f"职场周报（{snap.get('weekly_range', r_date)}）｜招聘要求变化、大厂在招与热点汇总 - 职势雷达",
-            f"职势雷达 {snap.get('weekly_range', r_date)} 职场周报：汇总 {weekly_news_count:,} 条职场动态、{board_count} 个招聘源 {distinct_employers} 家雇主共 {market_total_jobs:,} 岗与官方薪酬基准，附原始链接。",
+            f"职场周报（{snap.get('weekly_range', r_date)}）｜招聘要求变化、大厂在招与热点汇总 - AI职场雷达",
+            f"AI职场雷达 {snap.get('weekly_range', r_date)} 职场周报：汇总 {weekly_news_count:,} 条职场动态、{board_count} 个招聘源 {distinct_employers} 家雇主共 {market_total_jobs:,} 岗与官方薪酬基准，附原始链接。",
             f"""
             <div class="card">
               <span class="badge">职场周报 · 周期 {snap.get('weekly_range', r_date)}</span>
-              <h1>职势雷达职场周报（{snap.get('weekly_range', r_date)}）</h1>
+              <h1>AI职场雷达职场周报（{snap.get('weekly_range', r_date)}）</h1>
               {quotable_fn(
                   f"周期 {snap.get('weekly_range', r_date)} · {weekly_news_count:,} 条周度动态 · {market_total_jobs:,} 个核验在招岗（{jobs_with_salary:,} 明薪）",
                   [
@@ -1105,7 +1110,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                       "数据边界：所有动态仅摘录公开标题、摘要与原链，不构成对单家企业的录用或薪资保证。",
                   ],
               )}
-              <p><a href="{site_base}/radar/">← 返回职势雷达首页</a> ｜ <a href="{site_base}/radar/daily/">查看今日日报</a> ｜ <a href="{site_base}/radar/hot/">近 7 天热点榜</a> ｜ <a href="{site_base}/radar/boards/">按雇主查在招岗位</a></p>
+              <p><a href="{site_base}/radar/">← 返回AI职场雷达首页</a> ｜ <a href="{site_base}/radar/daily/">查看今日日报</a> ｜ <a href="{site_base}/radar/hot/">本期双评热点</a> ｜ <a href="{site_base}/radar/boards/">按雇主查在招岗位</a></p>
             </div>
             {radar_cta}
             <h2>分主题核心信号精选</h2>
@@ -1116,10 +1121,10 @@ uvx jd-resume-match-mcp --self-test</code></pre>
             {
                 "@context": "https://schema.org",
                 "@graph": [
-                    {"@type": "Article", "headline": f"职势雷达职场周报 ({snap.get('weekly_range', r_date)})", "datePublished": r_date, "dateModified": r_date},
+                    {"@type": "Article", "headline": f"AI职场雷达职场周报 ({snap.get('weekly_range', r_date)})", "datePublished": r_date, "dateModified": r_date},
                     faq_schema_fn(weekly_faqs),
                     {"@type": "BreadcrumbList", "itemListElement": [
-                        {"@type": "ListItem", "position": 1, "name": "职势雷达", "item": f"{site_base}/radar/"},
+                        {"@type": "ListItem", "position": 1, "name": "AI职场雷达", "item": f"{site_base}/radar/"},
                         {"@type": "ListItem", "position": 2, "name": "职场周报", "item": f"{site_base}/radar/weekly/"},
                     ]},
                 ],
@@ -1129,21 +1134,22 @@ uvx jd-resume-match-mcp --self-test</code></pre>
 
         daily_items_html = "".join(
             f'<li><span class="badge">{_escape(h["topic"])}</span> <a href="{_escape(h["url"])}" rel="noopener noreferrer"><strong>{_escape(h["title"])}</strong></a><br><small class="text-muted">来源：{_escape(h["source"])} · {_escape((h["published_at"] or "")[:10])} — {_escape(h["excerpt"])}</small></li>'
++ evidence_list(h)
             for h in hot_readings
         )
         daily_faqs = [
-            {"q": "职势雷达职场日报每天什么时候更新？", "a": f"本地采集引擎每晚北京时间 23:00 自动运行全部免费与直采信源，并在本地定时或手动刷新完成后自动触发增量同步推至公网，本期截点为 {r_date}。"},
-            {"q": "日报里的招聘和资讯链接打不开怎么办？", "a": "所有链接均指向观测当刻的原始发布页；部分公众号或雇主岗位下架后可能失效，可结合职势雷达的观测日期与职责短摘进行核对。"},
+            {"q": "AI职场雷达职场日报每天什么时候更新？", "a": f"本地采集引擎每晚北京时间 23:00 自动运行全部免费与直采信源，并在本地定时或手动刷新完成后自动触发增量同步推至公网，本期截点为 {r_date}。"},
+            {"q": "日报里的招聘和资讯链接打不开怎么办？", "a": "所有链接均指向观测当刻的原始发布页；部分公众号或雇主岗位下架后可能失效，可结合AI职场雷达的观测日期与职责短摘进行核对。"},
         ]
         _add(
             "radar/daily",
             "radar-daily",
-            f"职场日报（{r_date}）｜今日招聘动向、国家政策、AI 应用与组织变化 - 职势雷达",
-            f"{r_date} 职势雷达职场日报：今日共观测 {daily_news_count:,} 条公开动态、{receipts_count} 个采集回执与 {board_count} 个雇主与区域招聘板（{market_total_jobs:,} 岗）。",
+            f"职场日报（{r_date}）｜今日招聘动向、国家政策、AI 应用与组织变化 - AI职场雷达",
+            f"{r_date} AI职场雷达职场日报：今日共观测 {daily_news_count:,} 条公开动态、{receipts_count} 个采集回执与 {board_count} 个雇主与区域招聘板（{market_total_jobs:,} 岗）。",
             f"""
             <div class="card">
               <span class="badge">职场日报 · 观测日期 {r_date}</span>
-              <h1>职势雷达职场日报（{r_date}）</h1>
+              <h1>AI职场雷达职场日报（{r_date}）</h1>
               {quotable_fn(
                   f"观测日 {r_date} · 今日动态 {daily_news_count:,} 条 · {receipts_count} 个信源回执 · {market_total_jobs:,} 在招岗",
                   [
@@ -1152,7 +1158,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                       "数据边界：本日报仅做客观聚合与摘要引流，原文版权归各发布机构所有。",
                   ],
               )}
-              <p><a href="{site_base}/radar/">← 返回职势雷达首页</a> ｜ <a href="{site_base}/radar/weekly/">阅读本周周报</a> ｜ <a href="{site_base}/radar/hot/">查看热点榜</a> ｜ <a href="{site_base}/radar/boards/">查看 {board_count} 个招聘板</a></p>
+              <p><a href="{site_base}/radar/">← 返回AI职场雷达首页</a> ｜ <a href="{site_base}/radar/weekly/">阅读本周周报</a> ｜ <a href="{site_base}/radar/hot/">查看热点榜</a> ｜ <a href="{site_base}/radar/boards/">查看 {board_count} 个招聘板</a></p>
             </div>
             {radar_cta}
             {trend_section_html}
@@ -1164,10 +1170,10 @@ uvx jd-resume-match-mcp --self-test</code></pre>
             {
                 "@context": "https://schema.org",
                 "@graph": [
-                    {"@type": "NewsArticle", "headline": f"职势雷达职场日报 ({r_date})", "datePublished": r_date, "dateModified": r_date},
+                    {"@type": "NewsArticle", "headline": f"AI职场雷达职场日报 ({r_date})", "datePublished": r_date, "dateModified": r_date},
                     faq_schema_fn(daily_faqs),
                     {"@type": "BreadcrumbList", "itemListElement": [
-                        {"@type": "ListItem", "position": 1, "name": "职势雷达", "item": f"{site_base}/radar/"},
+                        {"@type": "ListItem", "position": 1, "name": "AI职场雷达", "item": f"{site_base}/radar/"},
                         {"@type": "ListItem", "position": 2, "name": "职场日报", "item": f"{site_base}/radar/daily/"},
                     ]},
                 ],
@@ -1176,27 +1182,27 @@ uvx jd-resume-match-mcp --self-test</code></pre>
         )
 
         hot_faqs = [
-            {"q": "职场热点榜的排序规则是什么？", "a": f"从近 7 天带有明确原发日期的 {hot_candidates:,} 条候选动态中，优先筛选就业与组织变化、真实雇主招聘、AI 岗位工程实践，并对同一主来源做席位上限控制。"},
+            {"q": "职场热点榜的排序规则是什么？", "a": f"从本期带有明确原发日期的 {hot_candidates:,} 条候选动态中，优先筛选就业与组织变化、真实雇主招聘、AI 岗位工程实践，通过双次评分与来源门槛后按事件归组。"},
             {"q": "为什么不做纯情绪化的裁员或高薪标题党？", "a": "热点榜严格要求核对原发日期与雇主原文，拒绝无出处截图与营销软文，帮助求职者做清醒的职业判断。"},
         ]
         _add(
             "radar/hot",
             "radar-hot",
-            f"近 7 天职场热点榜（{r_date}）｜就业、组织变化与 AI 招聘焦点 - 职势雷达",
-            f"从近 7 天 {hot_candidates:,} 条候选中筛选 {len(hot_readings)} 条高信号职场热点事件，覆盖就业市场、企业组织调整与 AI 落地实践。",
+            f"本期双评职场热点榜（{r_date}）｜就业、组织变化与 AI 招聘焦点 - AI职场雷达",
+            f"从本期 {hot_candidates:,} 条候选中筛选 {len(hot_readings)} 条高信号职场热点事件，覆盖就业市场、企业组织调整与 AI 落地实践。",
             f"""
             <div class="card">
-              <span class="badge">近 7 天热点榜 · 候选池 {hot_candidates:,} 条 · 更新 {r_date}</span>
-              <h1>职势雷达近 7 天职场热点榜（{r_date}）</h1>
+              <span class="badge">本期双评热点 · 候选池 {hot_candidates:,} 条 · 更新 {r_date}</span>
+              <h1>AI职场雷达本期双评职场热点榜（{r_date}）</h1>
               {quotable_fn(
-                  f"近 7 天候选 {hot_candidates:,} 条 → 精选 {len(hot_readings)} 条核心事件 · 更新于 {r_date}",
+                  f"本期候选 {hot_candidates:,} 条 → 精选 {len(hot_readings)} 条核心事件 · 更新于 {r_date}",
                   [
                       "筛选优先级：就业统计与组织变动 > 真实雇主招聘要求 > 可直接用于工作的 AI 工具与工程实践。",
-                      "信源去噪：合并重复转发，单个主来源限制最多 2 席，确保视角多元不偏听偏信。",
+                      "信源去噪：合并重复转发，公开卡片保留可核查的报道与评分依据。",
                       "诚实边界：热点事件不等于全行业普适结论，涉及具体薪资或裁员信息须回查原文与官方公告。",
                   ],
               )}
-              <p><a href="{site_base}/radar/">← 返回职势雷达首页</a> ｜ <a href="{site_base}/radar/daily/">今日职场日报</a> ｜ <a href="{site_base}/radar/weekly/">本周职场周报</a> ｜ <a href="{site_base}/radar/boards/">雇主招聘板</a></p>
+              <p><a href="{site_base}/radar/">← 返回AI职场雷达首页</a> ｜ <a href="{site_base}/radar/daily/">今日职场日报</a> ｜ <a href="{site_base}/radar/weekly/">本周职场周报</a> ｜ <a href="{site_base}/radar/boards/">雇主招聘板</a></p>
             </div>
             {radar_cta}
             <h2>本期 {len(hot_readings)} 条核心热点选读</h2>
@@ -1207,11 +1213,11 @@ uvx jd-resume-match-mcp --self-test</code></pre>
             {
                 "@context": "https://schema.org",
                 "@graph": [
-                    {"@type": "CollectionPage", "name": f"职势雷达近 7 天职场热点榜 ({r_date})", "dateModified": r_date},
+                    {"@type": "CollectionPage", "name": f"AI职场雷达本期双评职场热点榜 ({r_date})", "dateModified": r_date},
                     faq_schema_fn(hot_faqs),
                     {"@type": "BreadcrumbList", "itemListElement": [
-                        {"@type": "ListItem", "position": 1, "name": "职势雷达", "item": f"{site_base}/radar/"},
-                        {"@type": "ListItem", "position": 2, "name": "近 7 天热点榜", "item": f"{site_base}/radar/hot/"},
+                        {"@type": "ListItem", "position": 1, "name": "AI职场雷达", "item": f"{site_base}/radar/"},
+                        {"@type": "ListItem", "position": 2, "name": "本期双评热点", "item": f"{site_base}/radar/hot/"},
                     ]},
                 ],
             },
@@ -1219,13 +1225,13 @@ uvx jd-resume-match-mcp --self-test</code></pre>
         )
 
         boards_faqs = [
-            {"q": "为什么有些雇主招聘板能看岗位清单，有些只显示在招数量？", "a": f"职势雷达严格遵循各招聘系统的公开授权与研究范围，对标记为仅限本机研究的 {local_only_count} 个海外 ATS 源仅在公网展示脱敏聚合计数，其余 {len(public_boards)} 个公开招聘源展示职责短摘、明薪区间与投递原链。"},
+            {"q": "为什么有些雇主招聘板能看岗位清单，有些只显示在招数量？", "a": f"AI职场雷达严格遵循各招聘系统的公开授权与研究范围，对标记为仅限本机研究的 {local_only_count} 个海外 ATS 源仅在公网展示脱敏聚合计数，其余 {len(public_boards)} 个公开招聘源展示职责短摘、明薪区间与投递原链。"},
             {"q": "如何用这些真实雇主 JD 来准备面试？", "a": f"点进任一雇主专页复制目标岗位职责短摘，即可在 {interview_site}/ 免费开启基于真实 JD 的语音模拟面试。"},
         ]
         _add(
             "radar/boards",
             "radar-boards",
-            f"{board_count} 个真实雇主与全国招聘板在招岗位追踪榜（{r_date}）｜国家24365/国聘/腾讯/美团等 - 职势雷达",
+            f"{board_count} 个真实雇主与全国招聘板在招岗位追踪榜（{r_date}）｜国家24365/国聘/腾讯/美团等 - AI职场雷达",
             f"追踪 {top_boards_summary} 等 {board_count} 个真实招聘源（收录 {distinct_employers} 家雇主 {market_total_jobs:,} 岗，含 {jobs_with_salary:,} 条明薪），附年限分布、明薪统计与官网原链。",
             f"""
             <div class="card">
@@ -1239,7 +1245,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                       "使用边界：仅证明观测当刻公开列出了该职位，实时在招状态与薪资请以官方投递页为准。",
                   ],
               )}
-              <p><a href="{site_base}/radar/">← 返回职势雷达首页</a> ｜ <a href="{site_base}/radar/daily/">今日职场日报</a> ｜ <a href="{site_base}/radar/hot/">近 7 天热点榜</a> ｜ <a href="{site_base}/company-check/">查看 15 家大厂入职前核查清单 →</a></p>
+              <p><a href="{site_base}/radar/">← 返回AI职场雷达首页</a> ｜ <a href="{site_base}/radar/daily/">今日职场日报</a> ｜ <a href="{site_base}/radar/hot/">本期双评热点</a> ｜ <a href="{site_base}/company-check/">查看 15 家大厂入职前核查清单 →</a></p>
             </div>
             {radar_cta}
             <div class="card"><div class="table-wrap"><table>
@@ -1255,7 +1261,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                 "@graph": [
                     {
                         "@type": "Dataset",
-                        "name": f"职势雷达雇主官网在招岗位追踪表 ({r_date})",
+                        "name": f"AI职场雷达雇主官网在招岗位追踪表 ({r_date})",
                         "description": "按雇主与招聘板整理观测日的在招岗位存量、年限分布和可公开的来源链接。部分来源仅展示聚合计数，实际在招状态以招聘方为准。",
                         "url": f"{site_base}/radar/boards/",
                         "creator": {"@type": "Person", "name": "欧八同学 (ouxxyy)", "url": main_site},
@@ -1263,7 +1269,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                     },
                     faq_schema_fn(boards_faqs),
                     {"@type": "BreadcrumbList", "itemListElement": [
-                        {"@type": "ListItem", "position": 1, "name": "职势雷达", "item": f"{site_base}/radar/"},
+                        {"@type": "ListItem", "position": 1, "name": "AI职场雷达", "item": f"{site_base}/radar/"},
                         {"@type": "ListItem", "position": 2, "name": "雇主招聘板", "item": f"{site_base}/radar/boards/"},
                     ]},
                 ],
@@ -1297,8 +1303,8 @@ uvx jd-resume-match-mcp --self-test</code></pre>
             _add(
                 f"radar/boards/{bid}",
                 f"radar-board-{bid}",
-                f"{bname} 2026 最新官网在招岗位与招聘要求观测（{b.get('stock', len(items))} 岗）｜职势雷达",
-                f"截至 {r_date}，职势雷达观测到 {bname} 公开在招 {b.get('stock', len(items))} 个岗位。附职位列表、工作地点、明薪区间、职责短摘、官网直达原链及简历匹配工具。",
+                f"{bname} 2026 最新官网在招岗位与招聘要求观测（{b.get('stock', len(items))} 岗）｜AI职场雷达",
+                f"截至 {r_date}，AI职场雷达观测到 {bname} 公开在招 {b.get('stock', len(items))} 个岗位。附职位列表、工作地点、明薪区间、职责短摘、官网直达原链及简历匹配工具。",
                 f"""
                 <div class="card">
                   <span class="badge">招聘源一手观测 · {bname} · {r_date}</span>
@@ -1311,7 +1317,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                           "边界说明：仅记录观测时刻公开岗位列表，不代表实时招满情况，也不做内推承诺。",
                       ],
                   )}
-                  <p><a href="{site_base}/radar/boards/">← 全部 {board_count} 个招聘板</a> ｜ <a href="{site_base}/radar/">职势雷达首页</a> ｜ <a href="{site_base}/radar/daily/">今日职场日报</a> ｜ <a href="{interview_site}/">免费练这场面试 →</a></p>
+                  <p><a href="{site_base}/radar/boards/">← 全部 {board_count} 个招聘板</a> ｜ <a href="{site_base}/radar/">AI职场雷达首页</a> ｜ <a href="{site_base}/radar/daily/">今日职场日报</a> ｜ <a href="{interview_site}/">免费练这场面试 →</a></p>
                 </div>
                 {radar_cta}
                 <h2>在招岗位明细与职责短摘（共 {len(items)} 条展示 / 存量 {b.get('stock', len(items))} 岗）</h2>
@@ -1330,7 +1336,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                         {"@type": "CollectionPage", "name": f"{bname} 官网在招岗位观测 ({r_date})", "dateModified": r_date},
                         faq_schema_fn(bfaq),
                         {"@type": "BreadcrumbList", "itemListElement": [
-                            {"@type": "ListItem", "position": 1, "name": "职势雷达", "item": f"{site_base}/radar/"},
+                            {"@type": "ListItem", "position": 1, "name": "AI职场雷达", "item": f"{site_base}/radar/"},
                             {"@type": "ListItem", "position": 2, "name": "雇主招聘板", "item": f"{site_base}/radar/boards/"},
                             {"@type": "ListItem", "position": 3, "name": bname, "item": f"{site_base}/radar/boards/{bid}/"},
                         ]},
@@ -1352,17 +1358,17 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                 for it in titems
             )
             tfaq = [
-                {"q": f"职势雷达「{tname}」主题频道覆盖哪些信息源？", "a": f"本主题目前聚合了 {t.get('sources', 1)} 个独立公开信源，累计收录 {t.get('count', len(titems))} 条相关职场动态，全部附原文链接可核验。"},
+                {"q": f"AI职场雷达「{tname}」主题频道覆盖哪些信息源？", "a": f"本主题目前聚合了 {t.get('sources', 1)} 个独立公开信源，累计收录 {t.get('count', len(titems))} 条相关职场动态，全部附原文链接可核验。"},
                 {"q": f"如何持续订阅「{tname}」与最新招聘变化？", "a": f"可订阅全站 RSS（{site_base}/radar/feed.xml），或前往 {main_site}/ 免费获取职业转型指南与开源 Agent Skills。"},
             ]
             _add(
                 f"radar/topics/{tslug}",
                 f"radar-topic-{tslug}",
-                f"{tname}最新职场动态与行业情报（{t.get('count', len(titems))} 条）｜职势雷达",
-                f"职势雷达「{tname}」专题频道：聚合 {t.get('sources', 1)} 个独立信源共 {t.get('count', len(titems))} 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。",
+                f"{tname}最新职场动态与行业情报（{t.get('count', len(titems))} 条）｜AI职场雷达",
+                f"AI职场雷达「{tname}」专题频道：聚合 {t.get('sources', 1)} 个独立信源共 {t.get('count', len(titems))} 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。",
                 f"""
                 <div class="card">
-                  <span class="badge">职势雷达主题频道 · {tname} · 更新 {r_date}</span>
+                  <span class="badge">AI职场雷达主题频道 · {tname} · 更新 {r_date}</span>
                   <h1>「{_escape(tname)}」职场情报与动态追踪（{r_date}）</h1>
                   {quotable_fn(
                       f"主题：{_escape(tname)} · 累计收录 {t.get('count', len(titems))} 条 · 覆盖 {t.get('sources', 1)} 个独立信源",
@@ -1372,7 +1378,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                           "信息边界：仅作摘要导航与行业观察参考，原文版权与事实口径归原发布媒体/机构所有。",
                       ],
                   )}
-                  <p><a href="{site_base}/radar/">← 职势雷达总览</a> ｜ <a href="{site_base}/radar/daily/">今日职场日报</a> ｜ <a href="{site_base}/radar/hot/">近 7 天热点榜</a> ｜ <a href="{site_base}/radar/weekly/">本周职场周报</a> ｜ <a href="{main_site}/guides/">阅读欧八转型指南 →</a></p>
+                  <p><a href="{site_base}/radar/">← AI职场雷达总览</a> ｜ <a href="{site_base}/radar/daily/">今日职场日报</a> ｜ <a href="{site_base}/radar/hot/">本期双评热点</a> ｜ <a href="{site_base}/radar/weekly/">本周职场周报</a> ｜ <a href="{main_site}/guides/">阅读欧八转型指南 →</a></p>
                 </div>
                 {radar_cta}
                 <h2>最新「{_escape(tname)}」动态列表</h2>
@@ -1385,10 +1391,10 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                 {
                     "@context": "https://schema.org",
                     "@graph": [
-                        {"@type": "CollectionPage", "name": f"职势雷达 · {tname}", "dateModified": r_date},
+                        {"@type": "CollectionPage", "name": f"AI职场雷达 · {tname}", "dateModified": r_date},
                         faq_schema_fn(tfaq),
                         {"@type": "BreadcrumbList", "itemListElement": [
-                            {"@type": "ListItem", "position": 1, "name": "职势雷达", "item": f"{site_base}/radar/"},
+                            {"@type": "ListItem", "position": 1, "name": "AI职场雷达", "item": f"{site_base}/radar/"},
                             {"@type": "ListItem", "position": 2, "name": tname, "item": f"{site_base}/radar/topics/{tslug}/"},
                         ]},
                     ],
@@ -1396,90 +1402,8 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                 og_img="og-radar.png",
             )
 
-        # B5. 写出公网 RSS /radar/feed.xml（全部使用本站自有 URL 以满足 GSC RSS Sitemap 归属规范）与静态只读 JSON API
-        try:
-            _pub_dt = dt.datetime.strptime(r_date[:10], "%Y-%m-%d").replace(tzinfo=dt.timezone.utc)
-        except Exception:
-            _pub_dt = dt.datetime.now(dt.timezone.utc)
-        pub_rfc822 = format_datetime(_pub_dt)
-
-        rss_entries: list[tuple[str, str, str, str]] = [
-            (
-                f"职势雷达职场日报（{r_date}）：当日招聘板与核心职场动态",
-                f"{site_base}/radar/daily/",
-                "职场日报",
-                f"截点 {r_date}：追踪 {board_count} 个招聘源 {distinct_employers} 家雇主（{market_total_jobs:,} 岗，{jobs_with_salary:,} 明薪），汇总最新求职、政策与行业异动。",
-            ),
-            (
-                f"职势雷达职场周报（{r_date}）：本周 {weekly_news_count:,} 条动态深度归纳",
-                f"{site_base}/radar/weekly/",
-                "职场周报",
-                f"基于累计 {total_runs} 批次自动观测与 {weekly_news_count:,} 条周度动态，提炼本周招聘风向与跳槽策略。",
-            ),
-            (
-                f"职势雷达近 7 天求职热点榜（{r_date}）",
-                f"{site_base}/radar/hot/",
-                "近7天热点",
-                "精选近 7 天高关注度职场热点、AI 行业招聘动向与官方数据解读，全部保留原始来源与摘要。",
-            ),
-            (
-                f"真实雇主与全国招聘板汇总（{board_count} 个源 · {distinct_employers} 家雇主 · {market_total_jobs:,} 在招岗）",
-                f"{site_base}/radar/boards/",
-                "雇主招聘板",
-                f"直接追踪 {top_boards_summary} 等公开招聘源在招岗位、明薪分布与年限要求。",
-            ),
-        ]
-        for b in boards:
-            if b.get("local_only"):
-                continue
-            b_url = f"{site_base}/radar/boards/{b['id']}/"
-            b_bands = " / ".join(str(x) for x in (b.get("bands") or [])) or "详见专页"
-            rss_entries.append(
-                (
-                    f"{b['name']} 招聘板最新在招观察（{b.get('stock', 0)} 岗 · {r_date}）",
-                    b_url,
-                    "雇主招聘板",
-                    f"{b['name']} 当前观测在招存量 {b.get('stock', 0)} 个岗位，年限分布：{b_bands}。查看真实官网岗位短摘、技能要求与原链。",
-                )
-            )
-        for t in topics:
-            t_url = f"{site_base}/radar/topics/{t['slug']}/"
-            rss_entries.append(
-                (
-                    f"职势雷达频道｜{t['topic']}（收录 {t['count']} 条动态 · {r_date}）",
-                    t_url,
-                    t["topic"],
-                    f"持续更新「{t['topic']}」方向最新招聘要求、行业动态与职场实战信号，共汇总 {t['count']} 条观测记录。",
-                )
-            )
-
-        rss_items = [
-            (
-                f"    <item>\n"
-                f"      <title>{_escape(title)}</title>\n"
-                f"      <link>{_escape(link)}</link>\n"
-                f'      <guid isPermaLink="true">{_escape(link)}</guid>\n'
-                f"      <pubDate>{pub_rfc822}</pubDate>\n"
-                f"      <category>{_escape(cat)}</category>\n"
-                f"      <description>{_escape(desc)}</description>\n"
-                f"    </item>"
-            )
-            for title, link, cat, desc in rss_entries
-        ]
-        rss_xml = (
-            '<?xml version="1.0" encoding="UTF-8"?>\n'
-            '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
-            "  <channel>\n"
-            "    <title>职势雷达 — 雇主招聘要求与职场变化情报</title>\n"
-            f"    <link>{site_base}/radar/</link>\n"
-            f'    <atom:link href="{site_base}/radar/feed.xml" rel="self" type="application/rss+xml"/>\n'
-            "    <description>每日追踪真实雇主官网招聘板、人社局薪酬基准与核心职场动态。</description>\n"
-            "    <language>zh-CN</language>\n"
-            f"    <lastBuildDate>{pub_rfc822}</lastBuildDate>\n"
-            + "\n".join(rss_items)
-            + "\n  </channel>\n</rss>\n"
-        )
-        (docs_dir / "radar" / "feed.xml").write_text(rss_xml, encoding="utf-8")
+        from radar_issue_pages import render
+        render(_add, root, docs_dir, snap, site_base, interview_site, main_site)
         api_dir = docs_dir / "radar" / "api"
         api_dir.mkdir(parents=True, exist_ok=True)
         (api_dir / "latest.json").write_text(json.dumps(snap, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -1678,7 +1602,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
             <div class="card"><div class="table-wrap"><table>
               <thead><tr><th>核查维度</th><th>查哪里（权威公开信源）</th><th>重点核对问题（写入待核实清单）</th></tr></thead>
               <tbody>
-                <tr><td><strong>1. 业务线与预算水位</strong></td><td>最新财报/官方新闻稿、官网社招岗位密度（可对照 <a href="{site_base}/radar/boards/">职势雷达</a>）</td><td>所在二级部门是现金牛/战略重点还是尝试期新业务？岗位属于 HC 扩编还是离职补坑？</td></tr>
+                <tr><td><strong>1. 业务线与预算水位</strong></td><td>最新财报/官方新闻稿、官网社招岗位密度（可对照 <a href="{site_base}/radar/boards/">AI职场雷达</a>）</td><td>所在二级部门是现金牛/战略重点还是尝试期新业务？岗位属于 HC 扩编还是离职补坑？</td></tr>
                 <tr><td><strong>2. 签约主体与合规条款</strong></td><td>国家企业信用信息公示系统、书面 Offer 附件</td><td>劳动合同签约主体是否为核心实体而非外包/劳务派遣？竞业协议触发范围与补偿标准是否写明？</td></tr>
                 <tr><td><strong>3. 薪资与奖金兑现口径</strong></td><td>Offer Letter 书面条款 + HR 邮件确认</td><td>Base 月薪占比多少？所谓“16薪/期权/签字费”的考核挂钩比例、归属期与回购条件是什么？</td></tr>
                 <tr><td><strong>4. 团队节奏与试用期目标</strong></td><td>终面业务负责人反问 + 在职/离职多方交叉验证</td><td>入职前 90 天要交付哪 2 个具体里程碑？团队日常跨时区或上线保障节奏与个人生活边界是否匹配？</td></tr>

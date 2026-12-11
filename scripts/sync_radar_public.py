@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""从本机职势雷达（127.0.0.1:8790）同步最新脱敏公网数据快照并安全发布至线上。
+"""从本机AI职场雷达（127.0.0.1:8790）同步最新脱敏公网数据快照并安全发布至线上。
 
 运行方式：
   uv run --no-project python scripts/sync_radar_public.py                  # 仅导出快照并重新构建 docs/
@@ -28,6 +28,10 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
+from radar_public_data import (LICENSE, LOCAL_ONLY_BOARDS, cards, clean, creator_topics, issue_record,
+                               job_changes, public_url, settled_day, source_link, vet_snapshot)
+from radar_salary import CITY_SLUGS, SECTORS, group_stats, label_job, monthly
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SNAPSHOT_PATH = ROOT / "data" / "radar_snapshot.json"
 DEFAULT_API_BASE = "http://127.0.0.1:8790"
@@ -37,8 +41,8 @@ INDEXNOW_STATE_FILE = WORKSPACE_LOG_DIR / "indexnow-hashes.json"
 CN_MIRROR_CONFIG = ROOT.parent / "radar-cn-sync.json"
 CN_LAST_FP_FILE = WORKSPACE_LOG_DIR / "radar-cn-last-fp.txt"
 
-# 严格遵循职势雷达本地手册：仅限本机研究的 4 个海外 ATS 源不公开具体条目，只保留统计计数
-LOCAL_ONLY_BOARDS = {"weride", "duolingo", "mongodb", "appier"}
+# 严格遵循AI职场雷达本地手册：仅限本机研究的 4 个海外 ATS 源不公开具体条目，只保留统计计数
+
 
 # 聚焦高价值职场与宏观政策主题频道（排除泛杂“其他背景”噪声）
 CAREER_TOPICS = {
@@ -67,7 +71,7 @@ def _log(msg: str) -> None:
 
 
 def fetch_json(base: str, endpoint: str, timeout: float = 15.0) -> dict:
-    """请求本机职势雷达只读 JSON 接口。"""
+    """请求本机AI职场雷达只读 JSON 接口。"""
     url = base.rstrip("/") + endpoint
     with urllib.request.urlopen(url, timeout=timeout) as resp:
         return json.loads(resp.read().decode("utf-8"))
@@ -111,14 +115,15 @@ def _format_salary(it: dict) -> str:
         return sal[:40]
     if isinstance(sal, list) and len(sal) >= 2:
         lo, hi = sal[0], sal[1]
-        unit_raw = str(sal[3]).lower() if len(sal) >= 4 and sal[3] else "month"
+        unit_raw = str(sal[3]).lower() if len(sal) >= 4 and sal[3] else ""
         unit_map = {
             "month": "元/月",
             "year": "元/年",
             "day": "元/天",
             "hour": "元/小时",
         }
-        unit = unit_map.get(unit_raw, "元")
+        unit = unit_map.get(unit_raw, "元/周期待核")
+        if len(sal)>2 and sal[2] != "CNY": unit = unit.replace("元",str(sal[2] or "币种待核"))
         try:
             lo_s = f"{int(lo):,}" if float(lo).is_integer() else f"{float(lo):g}"
             hi_s = f"{int(hi):,}" if float(hi).is_integer() else f"{float(hi):g}"
@@ -136,8 +141,12 @@ def probe_source_fingerprint(api_base: str = DEFAULT_API_BASE) -> tuple[str, dic
     daily = fetch_json(api_base, "/api/career/v1/radar/edition?kind=daily")
     weekly = fetch_json(api_base, "/api/career/v1/radar/edition?kind=weekly")
     feed1 = fetch_json(api_base, "/api/career/v1/radar/feed?page=1")
-    briefs = fetch_json_optional(api_base, "/api/career/v1/radar/briefs?day=today")
+    briefs, hot, hot_clean = settled_day(fetch_json, api_base)
 
+    return source_fingerprint(status,daily,weekly,feed1,briefs)
+
+
+def source_fingerprint(status,daily,weekly,feed1,briefs):
     runs = status.get("runs") if isinstance(status.get("runs"), list) else []
     latest_run = runs[0] if runs else {}
     boards = weekly.get("boards") or []
@@ -149,7 +158,10 @@ def probe_source_fingerprint(api_base: str = DEFAULT_API_BASE) -> tuple[str, dic
     syn = briefs.get("synthesis") or {}
 
     meta = {
-        "schema_v": 2,
+        "schema_v": 4,
+        "issue_revision": briefs.get("editionRevision"),
+        "daily_version": daily.get("version"),
+        "weekly_version": weekly.get("version"),
         "latest_run_id": latest_run.get("run_id") or "",
         "latest_run_finished": latest_run.get("finished_at") or "",
         "latest_run_status": latest_run.get("status") or "",
@@ -183,14 +195,19 @@ def load_existing_fingerprint() -> str:
 
 
 def export_snapshot(api_base: str = DEFAULT_API_BASE) -> dict:
-    """采集并清洗最新一期的职势雷达公网脱敏快照。"""
+    """采集并清洗最新一期的AI职场雷达公网脱敏快照。"""
     status = fetch_json(api_base, "/api/career/v1/radar/status")
     daily = fetch_json(api_base, "/api/career/v1/radar/edition?kind=daily")
     weekly = fetch_json(api_base, "/api/career/v1/radar/edition?kind=weekly")
-    hot = fetch_json(api_base, "/api/career/v1/radar/hot")
     feed1 = fetch_json(api_base, "/api/career/v1/radar/feed?page=1")
-    briefs = fetch_json_optional(api_base, "/api/career/v1/radar/briefs?day=today")
+    briefs, hot, hot_clean = settled_day(fetch_json, api_base)
 
+    if not any(b.get("items") for b in weekly.get("boards",[])) or not any(b.get("items") for b in daily.get("boards",[])):
+        raise ValueError("招聘刊物尚未就绪，线上保留上一完整快照")
+    if SNAPSHOT_PATH.exists():
+        old = json.loads(SNAPSHOT_PATH.read_text())
+        if old.get("issue_revision") and (briefs["day"],briefs["editionRevision"]) < (old["date"],old["issue_revision"]):
+            raise ValueError("期日或版次倒退，线上保留较新版")
     boards_clean = []
     for b in weekly.get("boards") or []:
         bid = b.get("id", "")
@@ -198,16 +215,18 @@ def export_snapshot(api_base: str = DEFAULT_API_BASE) -> dict:
         is_local_only = bid in LOCAL_ONLY_BOARDS
         clean_items = []
         if not is_local_only:
-            for it in items[:40]:
+            for it in items:
+                if not source_link(it): continue
                 clean_items.append(
                     {
-                        "title": (it.get("title") or "")[:120],
+                        "title": clean(it.get("title"),120),
                         "url": it.get("url") or "",
-                        "employer": (it.get("employer") or it.get("evidence_attribution") or "")[:60],
+                        "employer": clean(it.get("employer") or it.get("evidence_attribution") or b.get("name"),80),
                         "location": (it.get("location") or it.get("location_raw") or it.get("city") or "")[:40],
                         "experience": _format_experience(it),
                         "salary": _format_salary(it),
-                        "excerpt": (it.get("excerpt") or "")[:220],
+                        "monthly_cny": monthly(it.get("salary")),
+                        "excerpt": clean(it.get("excerpt"),160),
                         "published": (
                             it.get("published")
                             or it.get("published_at")
@@ -217,28 +236,15 @@ def export_snapshot(api_base: str = DEFAULT_API_BASE) -> dict:
                         )[:10],
                     }
                 )
+        for item in clean_items: label_job(item)
         boards_clean.append(
             {
                 "id": bid,
                 "name": b.get("name") or bid,
                 "stock": (b.get("flow") or {}).get("stock") or len(items),
-                "bands": b.get("bands") or [],
+                "bands": [] if is_local_only else b.get("bands") or [],
                 "local_only": is_local_only,
                 "items": clean_items,
-            }
-        )
-
-    hot_clean = []
-    for r in (hot.get("readings") or [])[:15]:
-        lead = r.get("lead") or r
-        hot_clean.append(
-            {
-                "title": (lead.get("title") or "")[:140],
-                "url": lead.get("url") or "",
-                "topic": lead.get("topic") or "职场动态",
-                "source": lead.get("source") or "",
-                "published_at": lead.get("published_at") or lead.get("published") or "",
-                "excerpt": (lead.get("excerpt") or "")[:260],
             }
         )
 
@@ -255,17 +261,19 @@ def export_snapshot(api_base: str = DEFAULT_API_BASE) -> dict:
             )
             for it in (t_data.get("items") or [])[:20]:
                 f = it.get("facts") or it
+                if not source_link(f) or it.get("source") in LOCAL_ONLY_BOARDS: continue
                 topic_items.append(
                     {
                         "title": (f.get("title") or "")[:140],
                         "url": f.get("url") or "",
                         "source": it.get("source") or f.get("source") or "",
                         "published_at": f.get("published_at") or it.get("observed_at") or "",
-                        "excerpt": (f.get("excerpt") or "")[:200],
+                        "excerpt": clean(f.get("excerpt"),170),
                     }
                 )
         except Exception:
             for ex in g.get("examples") or []:
+                if not source_link(ex): continue
                 topic_items.append(
                     {
                         "title": (ex.get("title") or "")[:140],
@@ -291,9 +299,9 @@ def export_snapshot(api_base: str = DEFAULT_API_BASE) -> dict:
             "source": bm.get("source") or "",
             "topic": bm.get("topic") or "官方基准",
             "url": bm.get("url") or "",
-            "excerpt": (bm.get("excerpt") or "")[:240],
+            "excerpt": clean(bm.get("excerpt"),170),
         }
-        for bm in (weekly.get("benchmarks") or [])
+        for bm in (weekly.get("benchmarks") or []) if source_link(bm)
     ]
 
     # 提取 briefs 中的宏观趋势、全国明薪岗位市场与国家重点政策传导（全量脱敏，仅保留统计与摘要原链）
@@ -334,6 +342,18 @@ def export_snapshot(api_base: str = DEFAULT_API_BASE) -> dict:
             ],
         }
 
+    public_jobs = [j for b in boards_clean for j in b["items"]]
+    market_summary["city_stats"] = group_stats(public_jobs, "city", CITY_SLUGS)
+    market_summary["region_stats"] = group_stats(public_jobs, "region", {})
+    market_summary["sector_stats_public"] = group_stats(public_jobs, "sector", {n:s for n,s,_ in SECTORS})
+    market_summary["covered_cities"] = len(market_summary["city_stats"])
+    market_summary["salary_bands"] = [b for b in market_summary["salary_bands"] if b["label"] != "日薪、时薪、外币或周期待核"]
+    comparable = sum(b["count"] for b in market_summary["salary_bands"])
+    market_summary["monthly_samples"] = comparable
+    other = market_summary["jobs_with_salary"] - comparable
+    if other < 0: raise ValueError("薪资分档超过披薪数量")
+    market_summary["salary_bands"].append({"label":"日薪、时薪、外币或周期待核","count":other})
+
     syn_raw = briefs.get("synthesis") or {}
     trend_raw = syn_raw.get("overallTrend") or {}
     overall_trend = {}
@@ -357,7 +377,8 @@ def export_snapshot(api_base: str = DEFAULT_API_BASE) -> dict:
     policies_clean = []
     policy_insights = syn_raw.get("nationalPolicyInsights") or []
     if policy_insights:
-        for p in policy_insights[:8]:
+        for p in policy_insights:
+            if p.get("url") not in {n.get("url") for n in briefs.get("nationalPolicies",[])} or not public_url(p.get("url")): continue
             policies_clean.append(
                 {
                     "title": (p.get("policyTitle") or p.get("title") or "")[:140],
@@ -369,8 +390,9 @@ def export_snapshot(api_base: str = DEFAULT_API_BASE) -> dict:
                     "strategic_advice": (p.get("strategicAdvice") or "")[:220],
                 }
             )
-    else:
-        for p in (briefs.get("nationalPolicies") or [])[:8]:
+    included_policies = {p["url"] for p in policies_clean}
+    for p in briefs.get("nationalPolicies") or []:
+            if p.get("url") in included_policies or not source_link(p): continue
             policies_clean.append(
                 {
                     "title": (p.get("title") or "")[:140],
@@ -388,12 +410,19 @@ def export_snapshot(api_base: str = DEFAULT_API_BASE) -> dict:
     total_runs = len(runs_list) if isinstance(runs_val, list) else int(runs_val or 0)
     latest_run = runs_list[0] if runs_list else {}
 
-    fingerprint, _ = probe_source_fingerprint(api_base)
+    fingerprint, _ = source_fingerprint(status,daily,weekly,feed1,briefs)
     board_jobs_sum = sum(b["stock"] for b in boards_clean)
     effective_total_jobs = max(board_jobs_sum, market_summary.get("total_jobs") or 0)
     effective_employers = max(len(boards_clean), market_summary.get("distinct_employers") or 0)
 
+    allowed = {j["url"] for j in public_jobs} | {p["url"] for p in policies_clean} | {e["url"] for c in hot_clean for e in [c,*c["evidence"]]}
+    restricted_items = [i for b in weekly.get("boards",[]) if b["id"] in LOCAL_ONLY_BOARDS for i in b.get("items",[])]
     snapshot = {
+        "_license": LICENSE,
+        "weekly_through": weekly.get("through"), "changes_through": daily.get("through"),
+        "issue_revision": briefs["editionRevision"], "issue_cutoff": briefs["cutoff"],
+        "creator_topics": creator_topics(briefs, allowed),
+        "job_changes": job_changes(daily),
         "exported_at_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "source_fingerprint": fingerprint,
         "latest_run": {
@@ -430,9 +459,51 @@ def export_snapshot(api_base: str = DEFAULT_API_BASE) -> dict:
         "benchmarks": benchmarks_clean,
         "topics": groups_clean,
     }
+    # Public aggregates may include restricted boards. Never publish their individual records,
+    # including a title embedded in an editorial paragraph or a secondary topic feed.
+    restricted_titles = {i["title"].casefold() for i in restricted_items if len(i.get("title",""))>=5}
+    def permitted(value):
+        return not any(title in json.dumps(value,ensure_ascii=False).casefold() for title in restricted_titles)
+    for t in snapshot["topics"]:
+        t["items"] = [i for i in t["items"] if permitted(i)]
+    snapshot["creator_topics"] = [t for t in snapshot["creator_topics"] if permitted(t)]
+    for k in ("regional_pay_insight","executive_summary","headline"):
+        if not permitted(overall_trend.get(k)): overall_trend[k]=""
+    overall_trend["risk_signals"] = [v for v in overall_trend.get("risk_signals",[]) if permitted(v) and "差额" not in v]
+    if "分档" in overall_trend.get("regional_pay_insight",""): overall_trend["regional_pay_insight"]=""
+    vet_snapshot(snapshot, restricted_items)
+    store_editions(daily, weekly, snapshot)
     SNAPSHOT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    SNAPSHOT_PATH.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    temp = SNAPSHOT_PATH.with_suffix(".tmp")
+    temp.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    temp.replace(SNAPSHOT_PATH)
     return snapshot
+
+
+def store_editions(daily, weekly, snap):
+    directory = ROOT / "data" / "radar_editions"
+    directory.mkdir(parents=True, exist_ok=True)
+    for edition in (daily,weekly):
+        record = issue_record(edition)
+        if record:
+            save_edition(directory,record)
+    path = directory / ("daily-" + snap["date"] + ".json")
+    if path.exists():
+        record = json.loads(path.read_text())
+    else:
+        record = {"date":snap["date"],"kind":"daily","through":snap["issue_cutoff"],"boards":[],"links":[]}
+    record.update({"events":snap["hot_readings"],"issue_revision":snap["issue_revision"]})
+    save_edition(directory,record)
+
+
+def save_edition(directory,record):
+    dt.date.fromisoformat(record["date"])
+    path = directory / (record["kind"] + "-" + record["date"] + ".json")
+    previous = json.loads(path.read_text()) if path.exists() else {}
+    value = {**previous, **record}
+    temp = path.with_suffix(".tmp")
+    temp.write_text(json.dumps(value,ensure_ascii=False,indent=2)+"\n")
+    temp.replace(path)
 
 
 def _git(*args: str, check: bool = True) -> subprocess.CompletedProcess:
@@ -538,106 +609,24 @@ def _sync_cn_mirror(current_fp: str) -> None:
     _log(f"开始构建国内宝塔直连站 ({site_base}) -> {out_dir} ...")
     subprocess.run([sys.executable, str(ROOT / "scripts" / "build_docs.py")], cwd=ROOT, env=env, check=True)
 
-    remote_cmd = (
-        "set -euo pipefail; "
-        'STAGE="/tmp/radar-cn-stage-$$"; '
-        f'TARGET="{remote_dir}"; '
-        'mkdir -p "$STAGE"; '
-        'tar xzf - -C "$STAGE"; '
-        'for d in assets benchmark company-check en interview-prep radar resume-check storyboard-prompts tools; do '
-        '  rm -rf "${TARGET:?}/${d}"; '
-        'done; '
-        'cp -a "$STAGE"/. "$TARGET"/; '
-        'chown -R www:www "$TARGET" 2>/dev/null || true; '
-        'rm -rf "$STAGE"'
-    )
-    tar_env = dict(os.environ, COPYFILE_DISABLE="1")
-    tar_proc = subprocess.Popen(
-        ["tar", "czf", "-", "--no-xattrs", "-C", str(out_dir), "."],
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
-        env=tar_env,
-    )
-    ssh_proc = subprocess.Popen(
-        [
-            "ssh",
-            "-i",
-            ssh_key,
-            "-o",
-            "BatchMode=yes",
-            "-o",
-            "ConnectTimeout=12",
-            "-o",
-            "IdentitiesOnly=yes",
-            ssh_host,
-            remote_cmd,
-        ],
-        stdin=tar_proc.stdout,
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
-    )
-    assert tar_proc.stdout is not None
-    tar_proc.stdout.close()
-    ssh_out, ssh_err = ssh_proc.communicate(timeout=90)
-    tar_err = tar_proc.stderr.read() if tar_proc.stderr else b""
-    tar_rc = tar_proc.wait(timeout=30)
-    if tar_rc != 0 or ssh_proc.returncode != 0:
-        raise RuntimeError(
-            f"宝塔国内站同步失败 (tar={tar_rc}, ssh={ssh_proc.returncode}): "
-            f"{(ssh_err or tar_err).decode('utf-8', 'ignore').strip()}"
-        )
+    import shlex
+    import tempfile
+    import tarfile
+    installer = (ROOT / "scripts/install_radar_site.py").read_text()
+    remote_command = shlex.join(["python3","-c",installer,remote_dir])
+    with tempfile.TemporaryFile() as upload:
+        with tarfile.open(fileobj=upload,mode="w:gz") as archive:
+            for path in sorted(out_dir.rglob("*")):
+                if path.is_file() and path.name != ".DS_Store":
+                    archive.add(path,arcname=str(path.relative_to(out_dir)),recursive=False)
+        upload.seek(0)
+        subprocess.run(["ssh","-i",ssh_key,"-o","BatchMode=yes","-o","IdentitiesOnly=yes",
+                        "-o","ConnectTimeout=12",ssh_host,remote_command],stdin=upload,check=True,timeout=180)
     if current_fp:
         CN_LAST_FP_FILE.write_text(current_fp + "\n", encoding="utf-8")
     _log(f"✔ 已安全同步国内宝塔直连站至 {ssh_host}:{remote_dir}/ ({site_base})")
 
-    # 推送国内站 IndexNow（Bing / Yandex / AI 引擎）
-    inow = subprocess.run(
-        [
-            sys.executable,
-            str(ROOT / "scripts" / "indexnow_push.py"),
-            "--submit",
-            "--docs-dir",
-            str(out_dir),
-            "--site-base",
-            site_base,
-            "--key",
-            indexnow_key,
-            "--state-file",
-            str(indexnow_state),
-        ],
-        cwd=ROOT,
-        text=True,
-        capture_output=True,
-        check=False,
-    )
-    for line in (inow.stdout or "").splitlines():
-        _log(f"[CN-IndexNow] {line}")
-
-    # 如已配置百度普通收录 API，按每日配额（默认单次最多 8 条）优先推送核心雷达更新页，避免触发 over quota
-    baidu_ep = str(cfg.get("baidu_push_endpoint") or "").strip()
-    if baidu_ep:
-        max_baidu = int(cfg.get("baidu_push_limit") or 6)
-        priority_urls = [
-            f"{site_base}/radar/",
-            f"{site_base}/radar/daily/",
-            f"{site_base}/radar/weekly/",
-            f"{site_base}/radar/hot/",
-            f"{site_base}/radar/boards/",
-            f"{site_base}/",
-        ][:max_baidu]
-        req = urllib.request.Request(
-            baidu_ep,
-            data=("\n".join(priority_urls) + "\n").encode("utf-8"),
-            headers={"Content-Type": "text/plain"},
-            method="POST",
-        )
-        try:
-            with urllib.request.urlopen(req, timeout=15) as resp:
-                _log(f"[Baidu-Push] HTTP {resp.status} {resp.read().decode('utf-8', 'ignore').strip()}")
-        except urllib.error.HTTPError as exc:
-            _log(f"[Baidu-Push] HTTP {exc.code} {exc.read().decode('utf-8', 'ignore').strip()}")
-        except Exception as exc:
-            _log(f"[Baidu-Push] 推送失败（不影响主同步）：{exc}")
+    # 国内域名的百度提交由独立去重台账负责。
 
 
 def _run_sync(args: argparse.Namespace) -> int:
@@ -646,7 +635,7 @@ def _run_sync(args: argparse.Namespace) -> int:
         try:
             current_fp, meta = probe_source_fingerprint(args.api_base)
         except Exception as exc:
-            _log(f"本地职势雷达（{args.api_base}）暂不可达，跳过本次增量检查：{exc}")
+            _log(f"本地AI职场雷达（{args.api_base}）暂不可达，跳过本次增量检查：{exc}")
             return 0
         existing_fp = load_existing_fingerprint()
         unpushed = _has_unpushed_commits() if args.push else False
@@ -665,7 +654,7 @@ def _run_sync(args: argparse.Namespace) -> int:
 
     # 3. 导出全量脱敏快照
     snap = export_snapshot(args.api_base)
-    _log(f"✔ 已更新职势雷达快照 ({snap['date']}): {json.dumps(snap['stats'], ensure_ascii=False)}")
+    _log(f"✔ 已更新AI职场雷达快照 ({snap['date']}): {json.dumps(snap['stats'], ensure_ascii=False)}")
 
     # 4. 重新构建静态站与 RSS/JSON API
     if not args.skip_build:
@@ -679,13 +668,13 @@ def _run_sync(args: argparse.Namespace) -> int:
 
     # 5. 提交并推送到 GitHub Pages（oubacareer.com）+ IndexNow 增量提交
     if args.push:
-        _git("add", "data/radar_snapshot.json", "docs/")
+        _git("add", "data/radar_snapshot.json", "data/radar_editions", "docs/")
         diff = subprocess.run(["git", "-C", str(ROOT), "diff", "--cached", "--quiet"])
         pushed = False
         if diff.returncode != 0:
             st = snap["stats"]
             msg = (
-                f"data: 同步职势雷达公网快照 ({snap['date']} · "
+                f"data: 同步AI职场雷达公网快照 ({snap['date']} · "
                 f"{st['board_count']}板/{st['distinct_employers']}雇主/{st['market_total_jobs']}岗)"
             )
             _git("commit", "-m", msg)
@@ -724,13 +713,14 @@ def _run_sync(args: argparse.Namespace) -> int:
             if pushed or args.force or _cn_needs_sync(snap.get("source_fingerprint") or ""):
                 _sync_cn_mirror(snap.get("source_fingerprint") or "")
         except Exception as exc:
-            _log(f"⚠ 国内宝塔站同步异常（不影响海外 GitHub Pages 主流程）：{exc}")
+            _log(f"国内站尚待重试：{exc}")
+            return 1
     return 0
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="同步职势雷达脱敏快照并发布公网静态站")
-    parser.add_argument("--api-base", default=DEFAULT_API_BASE, help="本地职势雷达地址")
+    parser = argparse.ArgumentParser(description="同步AI职场雷达脱敏快照并发布公网静态站")
+    parser.add_argument("--api-base", default=DEFAULT_API_BASE, help="本地AI职场雷达地址")
     parser.add_argument("--skip-build", action="store_true", help="仅导出快照不构建 docs/")
     parser.add_argument("--push", action="store_true", help="构建校验后自动 git pull --rebase、commit、push 并推送 IndexNow")
     parser.add_argument("--if-changed", action="store_true", help="仅当本地雷达指纹变化或存在未推送提交时才执行同步（定时任务推荐）")

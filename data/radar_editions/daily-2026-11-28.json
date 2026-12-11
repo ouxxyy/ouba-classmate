@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-28",
+  "kind": "daily",
+  "through": "2026-11-28T00:58:12.318Z",
+  "partial": false,
+  "revision": 1,
+  "boards": [
+    {
+      "name": "云简业财",
+      "count": 30
+    },
+    {
+      "name": "飞轮科技 SelectDB",
+      "count": 15
+    },
+    {
+      "name": "统信软件",
+      "count": 30
+    },
+    {
+      "name": "明道云",
+      "count": 1
+    },
+    {
+      "name": "先进数通",
+      "count": 14
+    },
+    {
+      "name": "武汉迈维代谢生物科技股份有限公司",
+      "count": 9
+    },
+    {
+      "name": "通天晓软件",
+      "count": 8
+    },
+    {
+      "name": "合肥海威客科技有限公司",
+      "count": 5
+    }
+  ],
+  "links": [
+    {
+      "title": "新媒体运营",
+      "url": "https://www.v2ex.com/t/1260463",
+      "source": "V2EX 酷工作"
+    },
+    {
+      "title": "[接单｜业余远程] Chrome / Edge 浏览器插件定制开发",
+      "url": "https://www.v2ex.com/t/1260406",
+      "source": "V2EX 酷工作"
+    },
+    {
+      "title": "NVIDIA 招聘｜AI Networking 软件工程师",
+      "url": "https://www.v2ex.com/t/1260368",
+      "source": "V2EX 酷工作"
+    },
+    {
+      "title": "[上海张江][35-45W/年] 量子计算初创公司招聘发开运维工程师（50%基础设施运维 + 50%全栈开发）",
+      "url": "https://www.v2ex.com/t/1260282",
+      "source": "V2EX 酷工作"
+    },
+    {
+      "title": "AI 普及检查清单：从试点到全员用，这五个地方最容易烧钱",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651935243&idx=3&sn=871ddac087c6e6a2ef3ebc3018189d71",
+      "source": "人人都是产品经理 · 公众号"
+    },
+    {
+      "title": "Personal Agent 大火，产品经理如何构建？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651935243&idx=2&sn=e699c4d89323d1477769df99fc86271a",
+      "source": "人人都是产品经理 · 公众号"
+    },
+    {
+      "title": "2026-11-27 校招信息精选 · 北工大就业中心",
+      "url": "https://job.bjut.edu.cn/info/1048/4723.htm",
+      "source": "北京工业大学就业创业指导中心"
+    },
+    {
+      "title": "[内推] 微软 CoreAI 团队，招人！",
+      "url": "https://www.v2ex.com/t/1260125",
+      "source": "V2EX 酷工作"
+    }
+  ]
+}

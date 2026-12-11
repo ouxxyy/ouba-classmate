@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-07",
+  "kind": "daily",
+  "through": "2026-12-07T15:33:36.058Z",
+  "partial": true,
+  "revision": 1,
+  "boards": [
+    {
+      "name": "腾讯",
+      "count": 20
+    },
+    {
+      "name": "合共软件",
+      "count": 12
+    },
+    {
+      "name": "云简业财",
+      "count": 30
+    },
+    {
+      "name": "飞轮科技 SelectDB",
+      "count": 15
+    },
+    {
+      "name": "统信软件",
+      "count": 30
+    },
+    {
+      "name": "明道云",
+      "count": 1
+    },
+    {
+      "name": "先进数通",
+      "count": 14
+    }
+  ],
+  "links": [
+    {
+      "title": "重磅非农数据“假摔”，美联储还要加息几次？",
+      "url": "https://finance.sina.com.cn/stock/roll/2026-12-07/doc-inkcimuf3405923.shtml",
+      "source": "21世纪经济报道"
+    },
+    {
+      "title": "南方财经全媒体集团",
+      "url": "https://m.sfccn.com/2026/12-7/5MMDE0MDVfMjMyOTg5Mw.html",
+      "source": "南方财经"
+    },
+    {
+      "title": "腾讯招聘「大模型评测平台研发工程师」（深圳）",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2110268821418979328",
+      "source": "腾讯"
+    },
+    {
+      "title": "Lunavia 招聘远程「AI Drama Video Editor - $2.5K–$3K/mo Base + % of Ad Spend + Uncapped Bonuses (Full-Time, Remote)」",
+      "url": "https://weworkremotely.com/remote-jobs/lunavia-ai-drama-video-editor-2-5k-3k-mo-base-of-ad-spend-uncapped",
+      "source": "Lunavia"
+    },
+    {
+      "title": "Unity 招聘「Développeur(se) logiciel sénior, écosystème Android | Senior Software Developer,」（Canada / United States）",
+      "url": "https://himalayas.app/companies/unity/jobs/developpeur-se-logiciel-senior-ecosysteme-android-senior-software-developer-9648949644",
+      "source": "Unity"
+    },
+    {
+      "title": "国产大模型，出了一口恶气",
+      "url": "http://www.geekpark.net/news/375027",
+      "source": "极客公园 · 科技职场观察"
+    },
+    {
+      "title": "政治局会议定调明年经济工作，内需与就业同列突出位置",
+      "url": "https://finance.sina.com.cn/roll/2026-12-07/doc-inkcimuk6567793.shtml",
+      "source": "新浪 · 科技财经滚动"
+    },
+    {
+      "title": "资管机构大举押注美元，非农就业数据意外不及预期，或颠覆该交易逻辑",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcimun3326189.shtml",
+      "source": "新浪 · 科技财经滚动"
+    }
+  ]
+}

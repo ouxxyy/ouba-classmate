@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-04",
+  "kind": "daily",
+  "through": "2026-12-04T15:14:44.706Z",
+  "partial": false,
+  "revision": 1,
+  "boards": [
+    {
+      "name": "腾讯",
+      "count": 20
+    },
+    {
+      "name": "合共软件",
+      "count": 12
+    },
+    {
+      "name": "云简业财",
+      "count": 30
+    },
+    {
+      "name": "飞轮科技 SelectDB",
+      "count": 15
+    },
+    {
+      "name": "统信软件",
+      "count": 30
+    },
+    {
+      "name": "明道云",
+      "count": 1
+    },
+    {
+      "name": "先进数通",
+      "count": 14
+    },
+    {
+      "name": "武汉迈维代谢生物科技股份有限公司",
+      "count": 9
+    },
+    {
+      "name": "通天晓软件",
+      "count": 8
+    },
+    {
+      "name": "合肥海威客科技有限公司",
+      "count": 5
+    }
+  ],
+  "links": [
+    {
+      "title": "[上海｜北京可远程+短期出差] 招聘 AI Infra 工程师｜百卡 GPU 集群 / 分布式训练 / RL Infra",
+      "url": "https://www.v2ex.com/t/1262280",
+      "source": "V2EX 酷工作"
+    },
+    {
+      "title": "远程全职 高级 Web 前端工程师 20K–24K/月 新媒体运营与宣发（国内&海外） 项目经理 内容运营（新媒体方向） 业务 HRBP",
+      "url": "https://www.v2ex.com/t/1262230",
+      "source": "V2EX 酷工作"
+    },
+    {
+      "title": "消息称奥迪中国持续调整人员：涉及研发、销售和公关等部门，知情人士称补偿方案为“N+4”",
+      "url": "https://www.ithome.com/1/037/283.htm",
+      "source": "IT之家 · 职场相关报道"
+    },
+    {
+      "title": "一场48小时机器人赛事背后，具身智能大模型缺的是什么？",
+      "url": "https://finance.sina.com.cn/roll/2026-12-04/doc-inkayqim5122371.shtml",
+      "source": "新浪 · 科技财经滚动"
+    },
+    {
+      "title": "红果AI短剧上线量锐减，UGC创作者和中腰部公司承压",
+      "url": "https://www.36kr.com/p/4097605259625735",
+      "source": "大厂观察 · 原文发现"
+    },
+    {
+      "title": "逛 2026 AI 产品大会，11 大展位好礼等你拿",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651935749&idx=1&sn=fc23618b3bd35ecbf2707362fe8e3036",
+      "source": "人人都是产品经理 · 公众号"
+    },
+    {
+      "title": "[远程/兼职] 招代码评测合作者，能读仓库、会做 Code Review；按项目周结，时间自由",
+      "url": "https://www.v2ex.com/t/1262177",
+      "source": "V2EX 酷工作"
+    },
+    {
+      "title": "之前发了 Java 全栈岗位，今天上架 Go 全栈，欢迎投递 上海游戏公司",
+      "url": "https://www.v2ex.com/t/1262168",
+      "source": "V2EX 酷工作"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-03",
+  "kind": "daily",
+  "through": "2026-12-03T13:25:26.646Z",
+  "partial": true,
+  "revision": 1,
+  "boards": [
+    {
+      "name": "腾讯",
+      "count": 21
+    },
+    {
+      "name": "合共软件",
+      "count": 12
+    },
+    {
+      "name": "云简业财",
+      "count": 30
+    },
+    {
+      "name": "飞轮科技 SelectDB",
+      "count": 15
+    },
+    {
+      "name": "统信软件",
+      "count": 30
+    },
+    {
+      "name": "明道云",
+      "count": 1
+    },
+    {
+      "name": "先进数通",
+      "count": 14
+    }
+  ],
+  "links": [
+    {
+      "title": "张楠退场、支颖接棒，字节AI视频从开疆转向兑现",
+      "url": "https://www.36kr.com/p/4096207757230857",
+      "source": "大厂观察 · 原文发现"
+    },
+    {
+      "title": "消息称 MiniMax、月之暗面开始招聘具身智能人才",
+      "url": "https://www.ithome.com/1/036/374.htm",
+      "source": "IT之家 · 职场相关报道"
+    },
+    {
+      "title": "《直播招聘师国家职业标准》终审会 在合肥召开",
+      "url": "https://chinajob.mohrss.gov.cn/c/2026-12-03/655045.shtml",
+      "source": "中国就业网 · 中心工作"
+    },
+    {
+      "title": "2026-12-03 校招信息精选 · 北工大就业中心",
+      "url": "https://job.bjut.edu.cn/info/1048/4729.htm",
+      "source": "北京工业大学就业创业指导中心"
+    },
+    {
+      "title": "专项治理后AI短剧盘子要变小？从业者开始自查剧本",
+      "url": "https://www.yicai.com/news/103465147.html",
+      "source": "大厂观察 · 原文发现"
+    },
+    {
+      "title": "Kimi 与 16 家互联网企业的 Agent 落地观察：写给 AI 转型期的企业",
+      "url": "https://www.kimi.com/news/kimi-best-practices-for-tech",
+      "source": "月之暗面 · Kimi 官网资讯"
+    },
+    {
+      "title": "华为：61987名员工、9356名研发OD人员获得“鸿蒙生态团队”集体大功连嘉奖",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkatvvi0899759.shtml",
+      "source": "新浪 · 科技财经滚动"
+    },
+    {
+      "title": "Meshy AI｜AI Builder 招聘中~",
+      "url": "https://www.v2ex.com/t/1261642",
+      "source": "V2EX 酷工作"
+    }
+  ]
+}

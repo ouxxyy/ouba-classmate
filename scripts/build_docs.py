@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """构建 ouba-classmate 的 GitHub Pages 独立数据站（docs/），服务 Google/Bing/百度 SEO 与 AI 引擎 GEO 引用。
 
-覆盖核心套件首页、公开横评（中英双语）、6 大工具页、职势雷达实时公网版（含 RSS 与 JSON API）
+覆盖核心套件首页、公开横评（中英双语）、6 大工具页、AI职场雷达实时公网版（含 RSS 与 JSON API）
 以及首批 59 个 Programmatic SEO 高意图求职/分镜专题页，全部经过诚实护栏校验并接入 Umami 与 IndexNow。
 """
 
@@ -20,7 +20,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS_DIR = pathlib.Path(os.environ.get("DOCS_OUT_DIR", str(ROOT / "docs"))).resolve()
 SITE_ASSETS_SRC = ROOT / "assets" / "site"
 BENCH_JSON = ROOT / "benchmark" / "repos.json"
-ASSET_VERSION = "20261206"
+ASSET_VERSION = "20261211"
 
 SITE_BASE = os.environ.get("SITE_BASE", "https://oubacareer.com").rstrip("/")
 MAIN_SITE_BASE = os.environ.get("MAIN_SITE_BASE", "https://albertou.redboook.cn").rstrip("/")
@@ -31,7 +31,7 @@ INDEXNOW_KEY = os.environ.get("INDEXNOW_KEY", "ouba20261106indexnowkey8f9a2b4c")
 BAIDU_VERIFY_META = os.environ.get("BAIDU_VERIFY_META", "codeva-NkSHQYMFtp")
 BAIDU_VERIFY_FILE = os.environ.get("BAIDU_VERIFY_FILE", "baidu_verify_codeva-NkSHQYMFtp.html")
 BAIDU_VERIFY_CONTENT = os.environ.get("BAIDU_VERIFY_CONTENT", "72f4b69898e978feff141e8efb9fdc1f")
-BUILD_DATE = "2026-12-08"
+BUILD_DATE = "2026-12-11"
 TOOL_PAGE_DATE = "2026-12-06"
 BENCH_SAMPLE_DATE = "2026-11-06"
 FORBIDDEN_OVERCLAIMS = (
@@ -414,7 +414,7 @@ def _render_breadcrumb(canonical_path: str, is_en: bool) -> str:
         }
     else:
         section_labels = {
-            "radar": "职势雷达",
+            "radar": "AI职场雷达",
             "benchmark": "公开横评",
             "tools": "核心工具",
             "interview-prep": "大厂面试深挖库",
@@ -469,9 +469,10 @@ def layout(
     og_image: str | None = None,
     hreflangs: list[tuple[str, str]] | None = None,
 ) -> str:
-    canonical = f"{SITE_BASE}/{canonical_path}"
-    if canonical_path == "":
-        canonical = f"{SITE_BASE}/"
+    primary = "https://oubacareer.com" if SITE_BASE == "https://radar.redboook.cn" else SITE_BASE
+    canonical = f"{primary}/{canonical_path}"
+    if hreflangs:
+        hreflangs = [(lang,url.replace(SITE_BASE,primary,1)) for lang,url in hreflangs]
     og_img = og_image or f"{SITE_BASE}/assets/og-main.png"
     hreflang_tags = ""
     if hreflangs:
@@ -513,11 +514,11 @@ def layout(
         burger_aria = "Toggle menu"
     else:
         brand_href = f"{SITE_BASE}/"
-        brand_name = "欧八同学"
+        brand_name = "AI职场雷达" if top_seg in ("","radar") else "欧八同学"
         brand_sub = "OUBA CAREER · OPEN SUITE"
         nav_items = [
-            ("套件首页", f"{SITE_BASE}/", clean_path == ""),
-            ("职势雷达", f"{SITE_BASE}/radar/", top_seg == "radar"),
+            ("首页", f"{SITE_BASE}/", clean_path == ""),
+            ("AI职场雷达", f"{SITE_BASE}/radar/", top_seg == "radar"),
             ("公开横评", f"{SITE_BASE}/benchmark/", top_seg == "benchmark"),
             ("面试深挖", f"{SITE_BASE}/interview-prep/", top_seg == "interview-prep"),
             ("简历自检", f"{SITE_BASE}/resume-check/", top_seg == "resume-check"),
@@ -568,20 +569,21 @@ def layout(
       <p class="footer-meta">Dataset License: <a href="{SUITE_URL}/blob/main/benchmark/LICENSE-data">CC BY 4.0</a> (attribution to <a href="{SUITE_URL}">github.com/ouxxyy/ouba-classmate</a> appreciated) | Code License: MIT (see each sub-repo LICENSE) | All tools provide structured methodology and evidence checks with no hiring or salary guarantees.</p>
     </footer>"""
     else:
-        rss_title = "职势雷达 — 雇主招聘与职场变化"
+        rss_title = "AI职场雷达 — 雇主招聘与职场变化"
         og_site = "欧八同学 · ouba-classmate"
         drawer_aria = "移动端菜单"
         footer_html = f"""    <footer class="site-footer">
       <div class="footer-links">
         <a href="{MAIN_SITE_BASE}/?utm_source=ouba_pages&amp;utm_medium=footer">AI 转型与跳槽涨薪咨询站</a>
         <a href="{INTERVIEW_SITE_BASE}/?utm_source=ouba_pages&amp;utm_medium=footer">免费中英文语音 AI 面试陪练</a>
-        <a href="{SITE_BASE}/radar/">职势雷达实时招聘情报</a>
+        <a href="{SITE_BASE}/radar/">AI职场雷达实时招聘情报</a>
+        <a href="{SITE_BASE}/#agent-install">安装 Skills</a> <a href="{SITE_BASE}/radar/archive/">历史期刊</a> <a href="{SITE_BASE}/radar/sources/">信源方法</a> <a href="{SITE_BASE}/radar/terms/">雷达引用许可</a> <a href="{SITE_BASE}/radar/changelog/">更新日志</a> <a href="{SITE_BASE}/radar/feedback/">纠错反馈</a>
         <a href="{SITE_BASE}/radar/feed.xml">RSS 订阅</a>
         <a href="{SITE_BASE}/radar/api/latest.json">JSON API</a>
         <a href="{SITE_BASE}/en/">English Hub</a>
         <a href="{SUITE_URL}">GitHub 开源主仓</a>
       </div>
-      <p class="footer-meta">数据许可：<a href="{SUITE_URL}/blob/main/benchmark/LICENSE-data">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="{SUITE_URL}">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
+      <p class="footer-meta">横评数据许可：<a href="{SUITE_URL}/blob/main/benchmark/LICENSE-data">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="{SUITE_URL}">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
     </footer>"""
 
     return f"""<!DOCTYPE html>
@@ -786,77 +788,9 @@ def main() -> int:
         ],
     )
 
+    from radar_issue_pages import home, load_archive
     index_body = f"""
-    <section class="hero-section" aria-labelledby="hero-heading">
-      <div class="hero-grid">
-        <div>
-          <div class="identity-pill">
-            <img src="/assets/avatar.webp" alt="欧八同学头像" width="36" height="36" decoding="async">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span class="id-text">按任务选择：中文求职、创作与本地效率工具 · 更新于 {BUILD_DATE}</span>
-          </div>
-          <h1 id="hero-heading" class="hero-h1">欧八同学（ouba-classmate）｜一行安装的中文求职与创作 Agent Skills 套件</h1>
-          {index_quotable}
-          <p class="hero-lead">如果你正在找工作、改简历、准备面试或核查 Offer 公司，可以先按实际任务选择工具。我们将 <strong>岗位搜索、简历与 JD 可复算匹配、中文经历面试追问、Offer 前公司证据调查、视频分镜与旅行画册</strong> 打包为可一键安装的 <code>ouxxyy/ouba-classmate</code> 套件 —— 各子项目按自身许可证使用；云模型或宿主可能收费，使用前请核对材料与音频的数据流向。</p>
-
-          <div class="hero-cta-pair">
-            <a class="btn btn-primary btn-island" href="{SUITE_URL}">
-              <span>★ 前往 GitHub 点 Star 与安装</span>
-              <span class="btn-icon-circle" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span>
-            </a>
-            <a class="btn btn-gold" href="#career-radar">⚡ 30 秒测职业战力</a>
-          </div>
-
-          <div class="hero-promo-bar">
-            <span>🎁 关注公众号「<strong>欧八同学</strong>」领《大厂产品AI经验编程 200 套》</span>
-            <span><a href="{SUITE_URL}#author">扫码领取 →</a> ｜ <a href="{INTERVIEW_SITE_BASE}/?utm_source=ouba_pages&amp;utm_medium=hero">免费语音面试 →</a> ｜ <a href="{MAIN_SITE_BASE}/?utm_source=ouba_pages&amp;utm_medium=hero_promo">1v1 咨询站 →</a></span>
-          </div>
-
-          <div class="hero-metrics">
-            <div class="hero-metric"><div class="metric-val">8 套</div><div class="metric-lbl">求职与创作 Agent Skills</div></div>
-            <div class="hero-metric"><div class="metric-val">12 仓</div><div class="metric-lbl">CC BY 4.0 公开横评数据</div></div>
-            <div class="hero-metric"><div class="metric-val">{radar_employers} 家</div><div class="metric-lbl">职势雷达实时在招雇主</div></div>
-            <div class="hero-metric"><div class="metric-val">{est_total_pages} 页</div><div class="metric-lbl">雷达 / 面试 / 简历 / 背调库</div></div>
-          </div>
-        </div>
-
-        <aside class="bezel-shell is-gold" aria-label="一行命令安装终端">
-          <div class="bezel-core">
-            <div class="diag-head">
-              <span class="diag-kicker">ONE-COMMAND INSTALL · MULTI-HOST &amp; MCP</span>
-              <span class="status-dot" aria-hidden="true"></span>
-            </div>
-            <div>
-              <h3 class="install-title">一行命令安装整套 Skills（Claude Code / Cursor / Codex / GitHub CLI / skills CLI / MCP）</h3>
-              <p class="install-desc">点击切换常用宿主命令一键复制，下方完整命令清单可直接粘贴到终端执行：</p>
-            </div>
-            <div class="install-tabs" role="tablist">
-              <button type="button" class="install-tab is-active" role="tab" aria-selected="true" data-install-cmd="npx skills add ouxxyy/ouba-classmate">Agent Skills CLI</button>
-              <button type="button" class="install-tab" role="tab" aria-selected="false" data-install-cmd="claude plugin marketplace add ouxxyy/ouba-classmate">Claude / Cursor 插件</button>
-              <button type="button" class="install-tab" role="tab" aria-selected="false" data-install-cmd="gh skill install ouxxyy/ouba-classmate jd-resume-match">GitHub CLI (gh)</button>
-              <button type="button" class="install-tab" role="tab" aria-selected="false" data-install-cmd="uvx jd-resume-match-mcp --self-test">本地 MCP 算分</button>
-            </div>
-            <div class="install-quick-cmd">
-              <code id="quick-install-cmd">npx skills add ouxxyy/ouba-classmate</code>
-              <button type="button" id="quick-install-copy" class="install-copy-btn">复制</button>
-            </div>
-            <pre><code># 方式 1：作为 Claude Code / Cursor / Codex 插件市场添加并按需安装
-claude plugin marketplace add ouxxyy/ouba-classmate
-
-# 方式 2：使用 GitHub CLI (gh skill install) 或 Agent Skills CLI 一键安装全部或指定子技能
-gh skill install ouxxyy/ouba-classmate jd-resume-match
-npx skills add ouxxyy/ouba-classmate
-
-# 方式 3：使用 uvx 直接启动 PyPI 官方简历 vs JD 可复算评分 MCP Server
-uvx jd-resume-match-mcp --self-test
-
-# 方式 4：觉得有用？在终端 1 秒为开源主仓点亮一颗 Star（无需打开浏览器）
-gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
-          </div>
-        </aside>
-      </div>
-    </section>
-
+    {home(_rs,load_archive(ROOT))}
     <section class="radar-box bezel-shell is-gold" id="career-radar" aria-labelledby="career-radar-heading">
       <div class="bezel-core">
         <div class="radar-box-head">
@@ -944,6 +878,43 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
           <div class="evidence-result" id="re-output"></div>
         </div>
       </div>
+    </section>
+    <section id="agent-install" class="chapter"><h2>求职与创作工具</h2>
+    {index_quotable}
+    <aside class="bezel-shell is-gold" aria-label="一行命令安装终端">
+          <div class="bezel-core">
+            <div class="diag-head">
+              <span class="diag-kicker">ONE-COMMAND INSTALL · MULTI-HOST &amp; MCP</span>
+              <span class="status-dot" aria-hidden="true"></span>
+            </div>
+            <div>
+              <h3 class="install-title">一行命令安装整套 Skills（Claude Code / Cursor / Codex / GitHub CLI / skills CLI / MCP）</h3>
+              <p class="install-desc">点击切换常用宿主命令一键复制，下方完整命令清单可直接粘贴到终端执行：</p>
+            </div>
+            <div class="install-tabs" role="tablist">
+              <button type="button" class="install-tab is-active" role="tab" aria-selected="true" data-install-cmd="npx skills add ouxxyy/ouba-classmate">Agent Skills CLI</button>
+              <button type="button" class="install-tab" role="tab" aria-selected="false" data-install-cmd="claude plugin marketplace add ouxxyy/ouba-classmate">Claude / Cursor 插件</button>
+              <button type="button" class="install-tab" role="tab" aria-selected="false" data-install-cmd="gh skill install ouxxyy/ouba-classmate jd-resume-match">GitHub CLI (gh)</button>
+              <button type="button" class="install-tab" role="tab" aria-selected="false" data-install-cmd="uvx jd-resume-match-mcp --self-test">本地 MCP 算分</button>
+            </div>
+            <div class="install-quick-cmd">
+              <code id="quick-install-cmd">npx skills add ouxxyy/ouba-classmate</code>
+              <button type="button" id="quick-install-copy" class="install-copy-btn">复制</button>
+            </div>
+            <pre><code># 方式 1：作为 Claude Code / Cursor / Codex 插件市场添加并按需安装
+claude plugin marketplace add ouxxyy/ouba-classmate
+
+# 方式 2：使用 GitHub CLI (gh skill install) 或 Agent Skills CLI 一键安装全部或指定子技能
+gh skill install ouxxyy/ouba-classmate jd-resume-match
+npx skills add ouxxyy/ouba-classmate
+
+# 方式 3：使用 uvx 直接启动 PyPI 官方简历 vs JD 可复算评分 MCP Server
+uvx jd-resume-match-mcp --self-test
+
+# 方式 4：觉得有用？在终端 1 秒为开源主仓点亮一颗 Star（无需打开浏览器）
+gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
+          </div>
+        </aside>
     </section>
     <script>
     const ROLE_MAP = {{
@@ -1069,9 +1040,9 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
       <div class="grid">
         <div class="card">
           <span class="badge">自动增量同步 · 截点 {radar_date}</span>
-          <h3><a href="{SITE_BASE}/radar/">📡 职势雷达（实时雇主招聘、明薪与国家政策）</a></h3>
+          <h3><a href="{SITE_BASE}/radar/">📡 AI职场雷达（实时雇主招聘、明薪与国家政策）</a></h3>
           <p>实时追踪国家24365、国聘网、腾讯、美团、电鸭等 {radar_board_count} 个公开招聘源（{radar_employers} 家雇主 {radar_jobs:,} 岗，含 {radar_salary_jobs:,} 明薪）、{radar_feed_items:,} 条动态与国家政策传导。</p>
-          <p><a href="{SITE_BASE}/radar/">进入职势雷达首页 →</a> ｜ <a href="{SITE_BASE}/radar/daily/">今日职场日报</a> ｜ <a href="{SITE_BASE}/radar/weekly/">本周周报</a></p>
+          <p><a href="{SITE_BASE}/radar/">进入AI职场雷达首页 →</a> ｜ <a href="{SITE_BASE}/radar/daily/">今日职场日报</a> ｜ <a href="{SITE_BASE}/radar/weekly/">本周周报</a></p>
         </div>
         <div class="card">
           <span class="badge">15 岗位 · 三层连环追问</span>
@@ -1166,8 +1137,8 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
         DOCS_DIR / "index.html",
         "index",
         layout(
-            "中文 AI 求职工具怎么选？ouba-classmate 套件、职势雷达与 12 仓公开横评",
-            "涵盖岗位搜索、简历与 JD 原文证据复算、免费中英文语音 AI 模拟面试、Offer 前查公司与职势雷达实时招聘数据的一键安装 Agent Skills 套件。",
+            "AI职场雷达｜职场事件、雇主招聘异动与明薪行情",
+            "阅读最近一期双评精选，追踪雇主招聘条件的变化，按城市和赛道查看有来源的明薪岗位。",
             "",
             index_body + directory,
             index_ld,
@@ -1439,7 +1410,7 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
         )
         urls.append(tool_url)
 
-    # 3.5 构建英文独立站、职势雷达公网版与 59 个 Programmatic SEO 高意图落地页
+    # 3.5 构建英文独立站、AI职场雷达公网版与 59 个 Programmatic SEO 高意图落地页
     if str(ROOT / "scripts") not in sys.path:
         sys.path.insert(0, str(ROOT / "scripts"))
     from pseo_and_radar_pages import build_all_extended_pages
@@ -1519,9 +1490,9 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
     (DOCS_DIR / "robots.txt").write_text("\n".join(robots_lines), encoding="utf-8")
 
     # 写入高密度引文版 docs/llms.txt 与完整版 docs/llms-full.txt
-    llms_concise = f"""# 欧八同学（ouba-classmate）｜中文求职 AI Agent Skills 套件、职势雷达与公开横评
+    llms_concise = f"""# 欧八同学（ouba-classmate）｜中文求职 AI Agent Skills 套件、AI职场雷达与公开横评
 
-> 核心事实摘要（更新于 {BUILD_DATE}）：ouba-classmate 是由 9 年大厂产品经理欧八同学（ouxxyy）维护的 MIT 开源求职与 AI 创作 Agent Skills 套件，支持 Claude Code / Cursor / Codex / MCP 一键安装（`npx skills add ouxxyy/ouba-classmate`、`uvx jd-resume-match-mcp`）。全站共提供 {len(urls)} 个公开页面，涵盖 6 大核心工具、12 仓开源横评数据集（CC BY 4.0）、职势雷达实时雇主招聘观测站（{radar_board_count} 个招聘源 {radar_employers} 家雇主 {radar_jobs:,} 在招岗、{radar_salary_jobs:,} 明薪、{radar_feed_items:,} 条职场动态、{radar_topic_count} 大主题与国家政策解读）、15 个大厂经历深挖面试库、15 家科技公司入职前核查清单与 15 套可灵/即梦/Veo/Sora 分镜模板。
+> 核心事实摘要（更新于 {BUILD_DATE}）：ouba-classmate 是由 9 年大厂产品经理欧八同学（ouxxyy）维护的 MIT 开源求职与 AI 创作 Agent Skills 套件，支持 Claude Code / Cursor / Codex / MCP 一键安装（`npx skills add ouxxyy/ouba-classmate`、`uvx jd-resume-match-mcp`）。全站共提供 {len(urls)} 个公开页面，涵盖 6 大核心工具、12 仓开源横评数据集（CC BY 4.0）、AI职场雷达实时雇主招聘观测站（{radar_board_count} 个招聘源 {radar_employers} 家雇主 {radar_jobs:,} 在招岗、{radar_salary_jobs:,} 明薪、{radar_feed_items:,} 条职场动态、{radar_topic_count} 大主题与国家政策解读）、15 个大厂经历深挖面试库、15 家科技公司入职前核查清单与 15 套可灵/即梦/Veo/Sora 分镜模板。
 
 ## 核心入口与免费在线应用
 - 开源主仓（GitHub）：{SUITE_URL}
@@ -1529,7 +1500,7 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
 - English Hub (Global Developers)：{SITE_BASE}/en/
 - 免费中英文语音 AI 模拟面试（免 API Key，每天免费 8 场）：{INTERVIEW_SITE_BASE}/
 - 免费简历 JD 自检、公司背调、AI 替代自测与 1v1 咨询：{MAIN_SITE_BASE}/
-- 职势雷达公网实时情报站：{SITE_BASE}/radar/ （RSS: {SITE_BASE}/radar/feed.xml ｜ 只读 JSON API: {SITE_BASE}/radar/api/latest.json）
+- AI职场雷达公网实时情报站：{SITE_BASE}/radar/ （RSS: {SITE_BASE}/radar/feed.xml ｜ 只读 JSON API: {SITE_BASE}/radar/api/latest.json）
 - 《中文 AI 求职 Skill 公开横评》v0.1 数据集：{SITE_BASE}/benchmark/ （English: {SITE_BASE}/en/benchmark/）
 - 完整页面索引与详尽事实库：{SITE_BASE}/llms-full.txt
 
@@ -1541,7 +1512,7 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
 
 ## 能力边界与许可声明
 - 代码采用 MIT 协议开源（子仓以各自 LICENSE 为准），公开横评数据集采用 CC BY 4.0。
-- `jd-resume-match` 专注原文行号证据核验与确定性复算，不做视觉 PDF 简历排版（横评 D3=0/2）；职势雷达仅展示公开来源摘要与原文链接；所有工具与指南均不构成录用或薪资保证。
+- `jd-resume-match` 专注原文行号证据核验与确定性复算，不做视觉 PDF 简历排版（横评 D3=0/2）；AI职场雷达仅展示公开来源摘要与原文链接；所有工具与指南均不构成录用或薪资保证。
 """
     (DOCS_DIR / "llms.txt").write_text(llms_concise, encoding="utf-8")
 
@@ -1559,7 +1530,7 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
         (DOCS_DIR / BAIDU_VERIFY_FILE).write_text(BAIDU_VERIFY_CONTENT, encoding="utf-8")
     (DOCS_DIR / ".nojekyll").write_text("", encoding="utf-8")
 
-    print(f"✔ 已生成 GitHub Pages 站点（共 {len(urls)} 个 HTML 页面 + 诚实护栏校验 + Umami + OG 图 + 职势雷达 RSS/JSON + llms-full.txt + sitemap.xml + AI Bot robots.txt）")
+    print(f"✔ 已生成 GitHub Pages 站点（共 {len(urls)} 个 HTML 页面 + 诚实护栏校验 + Umami + OG 图 + AI职场雷达 RSS/JSON + llms-full.txt + sitemap.xml + AI Bot robots.txt）")
     return 0
 
 

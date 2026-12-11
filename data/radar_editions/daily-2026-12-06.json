@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-06",
+  "kind": "daily",
+  "through": "2026-12-06T15:32:36.324Z",
+  "partial": true,
+  "revision": 1,
+  "boards": [
+    {
+      "name": "腾讯",
+      "count": 20
+    },
+    {
+      "name": "合共软件",
+      "count": 12
+    },
+    {
+      "name": "云简业财",
+      "count": 30
+    },
+    {
+      "name": "飞轮科技 SelectDB",
+      "count": 15
+    },
+    {
+      "name": "统信软件",
+      "count": 30
+    },
+    {
+      "name": "明道云",
+      "count": 1
+    },
+    {
+      "name": "先进数通",
+      "count": 14
+    },
+    {
+      "name": "武汉迈维代谢生物科技股份有限公司",
+      "count": 9
+    },
+    {
+      "name": "通天晓软件",
+      "count": 8
+    },
+    {
+      "name": "合肥海威客科技有限公司",
+      "count": 5
+    }
+  ],
+  "links": [
+    {
+      "title": "44%的AI应用企业预计将减少青年和新人的招聘",
+      "url": "https://www.mk.co.kr/cn/it/12227024",
+      "source": "매일경제"
+    },
+    {
+      "title": "招聘： 高级服务端开发工程师，链上数据开发工程师，EVM 交易路由工程师",
+      "url": "https://www.v2ex.com/t/1262579",
+      "source": "V2EX 酷工作"
+    },
+    {
+      "title": "Veriforce 招聘远程「Software Developer (.NETCore and React)」",
+      "url": "https://weworkremotely.com/remote-jobs/veriforce-software-developer-netcore-and-react",
+      "source": "Veriforce"
+    },
+    {
+      "title": "Karmak, Inc. 招聘「Senior Software Developer」（United States）",
+      "url": "https://himalayas.app/companies/karmak-inc/jobs/senior-software-developer",
+      "source": "Karmak, Inc."
+    },
+    {
+      "title": "Nmcareers 招聘「Senior Product Manager - Unannounced Project」（London）",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nmcareers/senior-product-manager-unannounced-project-london-68074",
+      "source": "Nmcareers"
+    },
+    {
+      "title": "顶尖工程师闪辞，痛批A\\又当又立！满嘴AI安全，满脑子却不能输",
+      "url": "https://news.cnblogs.com/n/847354/",
+      "source": "博客园 · IT 职场新闻"
+    },
+    {
+      "title": "百万英才汇南粤｜东莞103家企业携3134个岗位揽才",
+      "url": "https://www.21jingji.com/article/20261206/herald/f9afc58d2e46c60f0443be181ac3bc32.html",
+      "source": "全网新闻 · 科技与互联网招聘"
+    },
+    {
+      "title": "Franklin Electric 招聘远程「Technical Support Engineer」",
+      "url": "https://weworkremotely.com/remote-jobs/franklin-electric-technical-support-engineer",
+      "source": "WeWorkRemotely · 远程研发与设计岗"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-26",
+  "kind": "daily",
+  "through": "2026-11-26T07:29:07.051Z",
+  "partial": true,
+  "revision": 1,
+  "boards": [
+    {
+      "name": "云简业财",
+      "count": 30
+    },
+    {
+      "name": "飞轮科技 SelectDB",
+      "count": 15
+    },
+    {
+      "name": "统信软件",
+      "count": 30
+    },
+    {
+      "name": "明道云",
+      "count": 1
+    },
+    {
+      "name": "先进数通",
+      "count": 14
+    },
+    {
+      "name": "武汉迈维代谢生物科技股份有限公司",
+      "count": 9
+    },
+    {
+      "name": "通天晓软件",
+      "count": 8
+    },
+    {
+      "name": "合肥海威客科技有限公司",
+      "count": 5
+    }
+  ],
+  "links": [
+    {
+      "title": "2026-11-26 校招信息精选 · 北工大就业中心",
+      "url": "https://job.bjut.edu.cn/info/1048/4722.htm",
+      "source": "北京工业大学就业创业指导中心"
+    },
+    {
+      "title": "[北京五道口][500 元/天] VAST（Tripo）招 AI 全栈研发实习生，做运营工具和 Agent",
+      "url": "https://www.v2ex.com/t/1259822",
+      "source": "V2EX 酷工作"
+    },
+    {
+      "title": "面对频繁的组织调整，如何让自己不受影响？",
+      "url": "https://www.bilibili.com/video/BV1hGyfzLEdz",
+      "source": "产品老曾 · B站"
+    },
+    {
+      "title": "[上海/深圳] 数据安全客户成功经理-CSM（To B 数据安全安全/零信任方向）",
+      "url": "https://www.v2ex.com/t/1259710",
+      "source": "V2EX 酷工作"
+    },
+    {
+      "title": "招聘： 资深合规 / 合规专家、资深产品/产品负责人、资深运营/运营负责人、资深商务/商务合作负责人",
+      "url": "https://www.v2ex.com/t/1259704",
+      "source": "V2EX 酷工作"
+    },
+    {
+      "title": "产品经理面试逻辑变了，这2类产品经理企业正高薪急招！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651934995&idx=2&sn=e14ea05102bc7fd2e5a399fad075438a",
+      "source": "人人都是产品经理 · 公众号"
+    },
+    {
+      "title": "[成都] [硬件] 军工通信/低空经济方向-高级硬件工程师",
+      "url": "https://www.v2ex.com/t/1259614",
+      "source": "V2EX 酷工作"
+    },
+    {
+      "title": "都说前端完了，但是招个人也太难了",
+      "url": "https://www.v2ex.com/t/1259596",
+      "source": "V2EX 酷工作"
+    }
+  ]
+}

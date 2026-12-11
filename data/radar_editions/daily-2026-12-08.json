@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-08",
+  "kind": "daily",
+  "through": "2026-12-08T15:45:18.630Z",
+  "partial": true,
+  "revision": 1,
+  "boards": [
+    {
+      "name": "腾讯",
+      "count": 21
+    },
+    {
+      "name": "合共软件",
+      "count": 12
+    },
+    {
+      "name": "云简业财",
+      "count": 30
+    },
+    {
+      "name": "飞轮科技 SelectDB",
+      "count": 15
+    },
+    {
+      "name": "统信软件",
+      "count": 30
+    },
+    {
+      "name": "明道云",
+      "count": 1
+    },
+    {
+      "name": "先进数通",
+      "count": 14
+    },
+    {
+      "name": "国家24365就业平台 · 全国17城",
+      "count": 564
+    },
+    {
+      "name": "国聘网 · 全国国央企与名企",
+      "count": 223
+    },
+    {
+      "name": "电鸭社区 · 互联网与远程带薪岗",
+      "count": 24
+    },
+    {
+      "name": "美团 · 全国多城社招",
+      "count": 60
+    },
+    {
+      "name": "武汉迈维代谢生物科技股份有限公司",
+      "count": 9
+    },
+    {
+      "name": "通天晓软件",
+      "count": 8
+    },
+    {
+      "name": "合肥海威客科技有限公司",
+      "count": 5
+    }
+  ],
+  "links": [
+    {
+      "title": "Offchain Labs 招聘远程「GRC Manager」",
+      "url": "https://weworkremotely.com/remote-jobs/offchain-labs-grc-manager",
+      "source": "Offchain Labs"
+    },
+    {
+      "title": "A-LEVEL 招聘「Senior SEA / Google Ads Account Manager (m/w/d)」（Remote / Berlin）",
+      "url": "https://www.arbeitnow.com/jobs/companies/a-level/senior-sea-google-ads-account-manager-berlin-12705",
+      "source": "A-LEVEL"
+    },
+    {
+      "title": "Capital One 招聘「Principal Relationship Manager - Global Acceptance (Remote-Eligible)」（United States）",
+      "url": "https://himalayas.app/companies/capital-one/jobs/principal-relationship-manager-global-acceptance-remote-eligible",
+      "source": "Capital One"
+    },
+    {
+      "title": "Harness 招聘远程「Senior Field Marketing Manager, Events」（USA）",
+      "url": "https://jobicy.com/jobs/168042-senior-field-marketing-manager-events-2",
+      "source": "Harness"
+    },
+    {
+      "title": "招聘（HK）： 高级服务端开发工程师， 链上数据开发工程师， EVM 交易路由工程师， 做市系统后端开发工程师（交易/对冲/撮合引擎）",
+      "url": "https://www.v2ex.com/t/1263145",
+      "source": "V2EX 酷工作"
+    },
+    {
+      "title": "南京医药(600713):南京医药董事会薪酬与绩效考核委员会关于回购注销2021年限制性股票激励计划部分限制性股票暨调整回购价格的核查意见- CFi.CN 中财网",
+      "url": "https://www.cfi.net.cn/p20261208002786.html",
+      "source": "全网新闻 · 薪酬绩效、加班与求职趋势"
+    },
+    {
+      "title": "南京医药(600713):南京医药董事会薪酬与绩效考核委员会关于2021年限制性股票激励计划预留授予部分第三个解除限售期解除限售名单的核查意见- CFi.CN 中财网",
+      "url": "https://www.cfi.net.cn/p20261208002774.html",
+      "source": "全网新闻 · 薪酬绩效、加班与求职趋势"
+    },
+    {
+      "title": "卧龙电驱(600580):卧龙电驱董事会薪酬与考核委员会关于2025年限制性股票激励计划首次授予部分第一个解除限售期解除限售条件成就及回购注销部分限制性股票的核查意见- CFi.CN 中财网",
+      "url": "https://www.cfi.net.cn/p20261208002585.html",
+      "source": "全网新闻 · 薪酬绩效、加班与求职趋势"
+    }
+  ]
+}

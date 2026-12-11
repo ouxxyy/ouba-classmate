@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-25",
+  "kind": "daily",
+  "through": "2026-11-25T15:11:21.037Z",
+  "partial": true,
+  "revision": 1,
+  "boards": [
+    {
+      "name": "拳头游戏",
+      "count": 62
+    },
+    {
+      "name": "The Trade Desk",
+      "count": 2
+    }
+  ],
+  "links": [
+    {
+      "title": "招聘： 资深合规 / 合规专家、资深产品/产品负责人、资深运营/运营负责人、资深商务/商务合作负责人",
+      "url": "https://www.v2ex.com/t/1259704",
+      "source": "V2EX 酷工作"
+    },
+    {
+      "title": "[北京五道口][500 元/天] VAST（Tripo）招 AI 全栈研发实习生，做运营工具和 Agent",
+      "url": "https://www.v2ex.com/t/1259822",
+      "source": "V2EX 酷工作"
+    },
+    {
+      "title": "不用自建后端，前端页面也能接入云端数据了：Pages Data SDK 正式上线",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247524676&idx=1&sn=d3c8dba365471f3ed41af535bebbead5",
+      "source": "字节跳动技术团队 · 公众号"
+    },
+    {
+      "title": "一个向量库，两种检索：VikingDB 关键词检索实践",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247524676&idx=2&sn=d75e8a013600c2a94fb64ae29fde4d7c",
+      "source": "字节跳动技术团队 · 公众号"
+    },
+    {
+      "title": "活动报名｜一场大会看懂明年AI风向：量子位「MEET2027智能未来大会」即将启幕",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247948850&idx=4&sn=76f52f0753aac8e23c84211d54cffbb2",
+      "source": "量子位 · 公众号"
+    },
+    {
+      "title": "OpenAI两次拆掉机器人团队：只靠大模型，为什么撑不起物理AI？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247948850&idx=1&sn=ceb9e5e6e7769f185549b5dccd311d65",
+      "source": "量子位 · 公众号"
+    },
+    {
+      "title": "9400万参数硬刚50亿，权重显存直降98%！Loop架构被这家中国团队玩明白了",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247948850&idx=2&sn=61a2886291c3e9354bfb6286ce284e33",
+      "source": "量子位 · 公众号"
+    },
+    {
+      "title": "量子位编辑作者招聘",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247948850&idx=5&sn=0944b50fe8fe75fae1a0f86487fa0642",
+      "source": "量子位 · 公众号"
+    }
+  ]
+}

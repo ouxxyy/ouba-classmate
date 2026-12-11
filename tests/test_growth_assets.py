@@ -64,7 +64,8 @@ class GrowthAssetsTests(unittest.TestCase):
             (ROOT / ".claude-plugin" / "marketplace.json").read_text(encoding="utf-8")
         )
         plugin_names = [p["name"] for p in claude_market["plugins"]]
-        self.assertEqual(len(plugin_names), 8)
+        self.assertEqual(len(plugin_names), len(set(plugin_names)))
+        self.assertIn("ai-career-radar", plugin_names)
         self.assertIn("mbai", plugin_names)
 
         for rel in (

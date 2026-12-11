@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-01",
+  "kind": "daily",
+  "through": "2026-12-01T08:12:23.728Z",
+  "partial": false,
+  "revision": 1,
+  "boards": [
+    {
+      "name": "腾讯",
+      "count": 21
+    },
+    {
+      "name": "合共软件",
+      "count": 12
+    },
+    {
+      "name": "云简业财",
+      "count": 30
+    },
+    {
+      "name": "飞轮科技 SelectDB",
+      "count": 15
+    },
+    {
+      "name": "统信软件",
+      "count": 30
+    },
+    {
+      "name": "明道云",
+      "count": 1
+    },
+    {
+      "name": "先进数通",
+      "count": 14
+    },
+    {
+      "name": "武汉迈维代谢生物科技股份有限公司",
+      "count": 9
+    },
+    {
+      "name": "通天晓软件",
+      "count": 8
+    },
+    {
+      "name": "合肥海威客科技有限公司",
+      "count": 5
+    }
+  ],
+  "links": [
+    {
+      "title": "招聘：资深 Agent 工程师 / 全栈工程师",
+      "url": "https://www.v2ex.com/t/1261098",
+      "source": "V2EX 酷工作"
+    },
+    {
+      "title": "2026-12-01 校招信息精选 · 北工大就业中心",
+      "url": "https://job.bjut.edu.cn/info/1048/4727.htm",
+      "source": "北京工业大学就业创业指导中心"
+    },
+    {
+      "title": "[全职远程]Senior Java Engineer (Spring Boot + React)，该岗位直接参与德国团队，要求英语口语流利。",
+      "url": "https://www.v2ex.com/t/1261082",
+      "source": "V2EX 酷工作"
+    },
+    {
+      "title": "谁在招人？（2026年12月）",
+      "url": "https://github.com/ruanyf/weekly/issues/14058",
+      "source": "科技爱好者周刊 · 谁在招人"
+    },
+    {
+      "title": "想借组织调整上位？时机选错全白费！",
+      "url": "https://www.bilibili.com/video/BV1xv1DznEo5",
+      "source": "产品老曾 · B站"
+    },
+    {
+      "title": "[内推]20261130 渣打银行 广州 & 天津 | 62 个在招岗位",
+      "url": "https://www.v2ex.com/t/1260974",
+      "source": "V2EX 酷工作"
+    },
+    {
+      "title": "[杭州] 之江实验室 科学数据枢纽研究中心 招 大模型 / 搜索 / 数据平台 工程师（校招+社招+博后）",
+      "url": "https://www.v2ex.com/t/1260945",
+      "source": "V2EX 酷工作"
+    },
+    {
+      "title": "Kimi AI | Design Engineer 全职",
+      "url": "https://www.v2ex.com/t/1260924",
+      "source": "V2EX 酷工作"
+    }
+  ]
+}

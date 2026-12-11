@@ -101,12 +101,14 @@ def main() -> int:
         content = target_file.read_text(encoding="utf-8")
         all_errors.extend(validate_frontmatter(repo_name, content))
 
+    native = SKILLS_DIR / "ai-career-radar" / "SKILL.md"
+    all_errors.extend(validate_frontmatter("ai-career-radar", native.read_text()) if native.is_file() else ["缺少 ai-career-radar"])
     if all_errors:
         for err in all_errors:
             print(f"[错误] {err}", file=sys.stderr)
         return 1
 
-    print(f"✔ 全部 {len(SKILL_SOURCES)} 个 Skill 的 SKILL.md 校验通过")
+    print(f"✔ 全部 {len(SKILL_SOURCES) + 1} 个 Skill 的 SKILL.md 校验通过")
     return 0
 
 

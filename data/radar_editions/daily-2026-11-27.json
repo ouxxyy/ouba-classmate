@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-27",
+  "kind": "daily",
+  "through": "2026-11-27T02:32:20.436Z",
+  "partial": true,
+  "revision": 1,
+  "boards": [
+    {
+      "name": "云简业财",
+      "count": 30
+    },
+    {
+      "name": "飞轮科技 SelectDB",
+      "count": 15
+    },
+    {
+      "name": "统信软件",
+      "count": 30
+    },
+    {
+      "name": "明道云",
+      "count": 1
+    },
+    {
+      "name": "先进数通",
+      "count": 14
+    },
+    {
+      "name": "拳头游戏",
+      "count": 62
+    },
+    {
+      "name": "The Trade Desk",
+      "count": 2
+    },
+    {
+      "name": "武汉迈维代谢生物科技股份有限公司",
+      "count": 9
+    },
+    {
+      "name": "通天晓软件",
+      "count": 8
+    },
+    {
+      "name": "合肥海威客科技有限公司",
+      "count": 5
+    }
+  ],
+  "links": [
+    {
+      "title": "2026-11-27 校招信息精选 · 北工大就业中心",
+      "url": "https://job.bjut.edu.cn/info/1048/4723.htm",
+      "source": "北京工业大学就业创业指导中心"
+    },
+    {
+      "title": "[内推] 微软 CoreAI 团队，招人！",
+      "url": "https://www.v2ex.com/t/1260125",
+      "source": "V2EX 酷工作"
+    },
+    {
+      "title": "[北京] VAST (Tripo AI) 招 AI 全栈研发实习生 | 500 元/天 + Claude/Codex Token 自由 | 附全岗位内推",
+      "url": "https://www.v2ex.com/t/1260112",
+      "source": "V2EX 酷工作"
+    },
+    {
+      "title": "社招｜腾讯云Agent Runtime团队期待你的加入",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTkyNTM0MzA4MQ==&mid=2650971775&idx=2&sn=c360ed603da15d63f2f7608acdc6a240&chksm=4044fdf16951cafad3bed943ba496c4fdd3956f3a0aa398c35f52231a8909a70a66e816dbcec&scene=126&sessionid=1795737722",
+      "source": "腾讯招聘 · 公众号"
+    },
+    {
+      "title": "48小时！腾讯互娱「胖鹅来」AI快闪限时营业，清华站现场回顾！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTkyNTM0MzA4MQ==&mid=2650971775&idx=1&sn=55560c868f3034c26944e3f7ade79e14&chksm=4064dff2854ce3aabbfbb3e568eddba99c8b8a2224b230607c57b9793c9ab924cc080994cf62&scene=126&sessionid=1795737722",
+      "source": "腾讯招聘 · 公众号"
+    },
+    {
+      "title": "[北京/上海/深圳/西安/南京][地瓜机器人] 热招安全渗透工程师/芯片架构/AI 编译器/SoC 系统软件等 24 岗，无偿内推",
+      "url": "https://www.v2ex.com/t/1260075",
+      "source": "V2EX 酷工作"
+    },
+    {
+      "title": "不用辞职，不用考试！预算5万就能读到美国AI硕士？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTE3NTgyNA==&mid=2650959888&idx=2&sn=dd3d333c9ff0a7fae58105819c7aec63",
+      "source": "PM圈子 · 公众号"
+    },
+    {
+      "title": "西安、宝鸡找一个 FDE，要求 Java 技术栈",
+      "url": "https://www.v2ex.com/t/1260004",
+      "source": "V2EX 酷工作"
+    }
+  ]
+}

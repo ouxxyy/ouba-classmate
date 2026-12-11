@@ -12,7 +12,7 @@
   <link rel="alternate" hreflang="x-default" href="https://oubacareer.com/">
   <link rel="alternate" type="application/rss+xml" title="Career Radar — Employer Hiring & Job Market Signals" href="https://oubacareer.com/radar/feed.xml">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-  <link rel="stylesheet" href="/assets/site.css?v=20261206">
+  <link rel="stylesheet" href="/assets/site.css?v=20261211">
   <meta property="og:site_name" content="Ouba Classmate · Open AI Career Suite">
   <meta property="og:title" content="Ouba Classmate — Open-Source AI Career Agent Skills &amp; Local MCP Server">
   <meta property="og:description" content="One-command Agent Skills suite for Claude Code, Cursor &amp; Codex: deterministic resume-to-JD evidence matching (MCP), free voice AI mock interviews, pre-offer due diligence, and 12-repo benchmark.">
@@ -39,7 +39,7 @@
       "url": "https://oubacareer.com/en/",
       "codeRepository": "https://github.com/ouxxyy/ouba-classmate",
       "license": "https://opensource.org/license/mit",
-      "dateModified": "2026-12-08"
+      "dateModified": "2026-12-11"
     },
     {
       "@type": "FAQPage",
@@ -49,7 +49,7 @@
           "name": "How do I install Ouba Classmate skills into Claude Code, Cursor, or Codex?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Run `claude plugin marketplace add ouxxyy/ouba-classmate` or `npx skills add ouxxyy/ouba-classmate` to install all 8 open-source career & creative skills in one command."
+            "text": "Run `claude plugin marketplace add ouxxyy/ouba-classmate` or `npx skills add ouxxyy/ouba-classmate` to install all 9 open-source career & creative skills in one command."
           }
         },
         {
@@ -57,7 +57,7 @@
           "name": "Does jd-resume-match upload my private resume or fabricate bullet points?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. The local MCP server (`jd-resume-match-mcp`) runs 100% locally with zero network requests and cites exact resume line numbers (L1..Ln) using deterministic scoring (`jd-match-rubric/0.1.0`)."
+            "text": "No. The resume-scoring tool runs locally with zero network requests and cites exact resume line numbers (L1..Ln) using deterministic scoring (`jd-match-rubric/0.1.0`)."
           }
         },
         {
@@ -133,9 +133,9 @@
   <main id="main-content" class="container">
     
     <div class="card">
-      <span class="badge">Open Source · MIT · Updated 2026-12-08</span>
+      <span class="badge">Open Source · MIT · Updated 2026-12-11</span>
       <h1>Ouba Classmate — Open-Source AI Career Agent Skills &amp; Local MCP Suite</h1>
-      <div class="quotable-summary"><div class="quotable-kicker">⚡ 30-Second Executive Summary · $0 Open Source (MIT) · 8 Agent Skills · 1 PyPI Local MCP · 12-Repo Benchmark · 8 Free Mock Interviews/Day · Updated 2026-12-08</div><ul><li>One-command install for Claude Code, Cursor &amp;amp; Codex: `npx skills add ouxxyy/ouba-classmate` and `uvx jd-resume-match-mcp --self-test` ($0 free, MIT licensed).</li><li>Deterministic Resume-to-JD Matcher (`jd-resume-match`): scores every JD requirement against exact resume lines (L1..Ln) with 0 cloud upload and 0 fabrication.</li><li>Free Voice &amp;amp; Text AI Mock Interviewer (`ai-interviewer`): live bilingual practice at interview.redboook.cn/en/ (8 free sessions/day, no API key needed). Honest boundary: no PDF visual typesetting (D3=0/2).</li></ul></div>
+      <div class="quotable-summary"><div class="quotable-kicker">⚡ 30-Second Executive Summary · $0 Open Source (MIT) · 9 Agent Skills · 1 PyPI Local MCP · 12-Repo Benchmark · 8 Free Mock Interviews/Day · Updated 2026-12-11</div><ul><li>One-command install for Claude Code, Cursor &amp;amp; Codex: `npx skills add ouxxyy/ouba-classmate` and `uvx jd-resume-match-mcp --self-test` ($0 free, MIT licensed).</li><li>Deterministic Resume-to-JD Matcher (`jd-resume-match`): scores every JD requirement against exact resume lines (L1..Ln) with 0 cloud upload and 0 fabrication.</li><li>Free Voice &amp;amp; Text AI Mock Interviewer (`ai-interviewer`): live bilingual practice at interview.redboook.cn/en/ (8 free sessions/day, no API key needed). Honest boundary: no PDF visual typesetting (D3=0/2).</li></ul></div>
       <p><strong>Ouba Classmate</strong> is an open-source career engineering suite built for software engineers, product managers, and AI practitioners. Instead of black-box resume rewriting, it combines multi-platform job discovery, deterministic evidence-based JD matching, voice mock interviews, and pre-offer employer due diligence.</p>
       <p>
         <a class="btn-star" href="https://github.com/ouxxyy/ouba-classmate">★ Star on GitHub (ouxxyy/ouba-classmate)</a>
@@ -180,8 +180,8 @@ uvx jd-resume-match-mcp --self-test</code></pre>
     <div class="card">
       <p><strong>Capability Boundaries &amp; Pricing ($0 Open Source):</strong> <code>jd-resume-match</code> focuses strictly on deterministic line-number evidence verification rather than visual PDF typesetting (scored 0/2 on D3 in our public benchmark). Hosted interview demos offer 8 free sessions per visitor per day (30/IP) with zero API key required; self-hosting uses your own LLM API key.</p>
     </div>
-    <details class="faq-item"><summary>How do I install Ouba Classmate skills into Claude Code, Cursor, or Codex?</summary><p>Run `claude plugin marketplace add ouxxyy/ouba-classmate` or `npx skills add ouxxyy/ouba-classmate` to install all 8 open-source career &amp; creative skills in one command.</p></details>
-<details class="faq-item"><summary>Does jd-resume-match upload my private resume or fabricate bullet points?</summary><p>No. The local MCP server (`jd-resume-match-mcp`) runs 100% locally with zero network requests and cites exact resume line numbers (L1..Ln) using deterministic scoring (`jd-match-rubric/0.1.0`).</p></details>
+    <details class="faq-item"><summary>How do I install Ouba Classmate skills into Claude Code, Cursor, or Codex?</summary><p>Run `claude plugin marketplace add ouxxyy/ouba-classmate` or `npx skills add ouxxyy/ouba-classmate` to install all 9 open-source career &amp; creative skills in one command.</p></details>
+<details class="faq-item"><summary>Does jd-resume-match upload my private resume or fabricate bullet points?</summary><p>No. The resume-scoring tool runs locally with zero network requests and cites exact resume line numbers (L1..Ln) using deterministic scoring (`jd-match-rubric/0.1.0`).</p></details>
 <details class="faq-item"><summary>What are the honest boundaries and limitations of this suite?</summary><p>Self-developed tools focus on evidence auditing and mock interview drilling; `jd-resume-match` does not export visual PDF resumes (D3=0/2 in our public benchmark). Pair with dedicated PDF template skills when visual typesetting is needed.</p></details>
     
     <footer class="site-footer">
@@ -198,6 +198,6 @@ uvx jd-resume-match-mcp --self-test</code></pre>
       <p class="footer-meta">Dataset License: <a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/LICENSE-data">CC BY 4.0</a> (attribution to <a href="https://github.com/ouxxyy/ouba-classmate">github.com/ouxxyy/ouba-classmate</a> appreciated) | Code License: MIT (see each sub-repo LICENSE) | All tools provide structured methodology and evidence checks with no hiring or salary guarantees.</p>
     </footer>
   </main>
-  <script defer src="/assets/site.js?v=20261206"></script>
+  <script defer src="/assets/site.js?v=20261211"></script>
 </body>
 </html>
