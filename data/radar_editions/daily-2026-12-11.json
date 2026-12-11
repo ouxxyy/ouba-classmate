@@ -1348,5 +1348,774 @@
         "median": 12500
       }
     }
-  }
+  },
+  "events": [
+    {
+      "title": "中央经济工作会议提出监测人工智能就业影响",
+      "url": "https://www.nbd.com.cn/articles/2026-12-11/4676128.html",
+      "source": "每日经济新闻",
+      "topic": "就业与工作",
+      "published_at": "2026-12-11T12:25:00.000Z",
+      "excerpt": "会议提出加强对人工智能就业影响的监测评估和有效应对；受访专家建议拓展服务业、绿色产业和数字消费就业容量。",
+      "score": 85,
+      "score1": 86,
+      "score2": 84,
+      "independent_sources": 2,
+      "roles": [
+        "数字经济从业者",
+        "传统岗位劳动者"
+      ],
+      "domestic_relevance": "受人工智能影响的劳动者可关注就业监测和新就业领域",
+      "evidence": [
+        {
+          "title": "解读中央经济工作会议｜首提“人工智能就业影响”！专访张燕生：需大力拓展服务业、绿色产业、数字消费等领域就业容量",
+          "url": "https://www.nbd.com.cn/articles/2026-12-11/4676128.html",
+          "source": "每日经济新闻"
+        },
+        {
+          "title": "关注人工智能就业影响，中央经济工作会议作出部署",
+          "url": "https://finance.sina.com.cn/wm/2026-12-10/doc-inkcsaxz5995548.shtml",
+          "source": "新浪财经"
+        }
+      ]
+    },
+    {
+      "title": "中央经济工作会议强调就业优先并应对人工智能就业影响",
+      "url": "https://m.21jingji.com/article/20261210/herald/b48108ed9051f0162abc000890d92d74.html",
+      "source": "21财经",
+      "topic": "国家政策",
+      "published_at": "2026-12-10T11:36:00.000Z",
+      "excerpt": "会议提出强化就业优先政策，加强人工智能就业影响监测评估和应对，并稳定高校毕业生等重点群体就业。",
+      "score": 84,
+      "score1": 84,
+      "score2": 84,
+      "independent_sources": 5,
+      "roles": [
+        "高校毕业生",
+        "人工智能影响岗位劳动者",
+        "灵活就业人员"
+      ],
+      "domestic_relevance": "高校毕业生和受人工智能影响的劳动者可关注就业支持方向",
+      "evidence": [
+        {
+          "title": "稳、就业、科技革命：2027年宏观政策三个关键词",
+          "url": "https://opinion.caixin.com/2026-12-11/102514195.html",
+          "source": "财新"
+        },
+        {
+          "title": "稳就业被摆在突出位置！与内需协同发力，积极应对AI就业变化",
+          "url": "https://m.21jingji.com/article/20261210/herald/b48108ed9051f0162abc000890d92d74.html",
+          "source": "21财经"
+        },
+        {
+          "title": "监测评估和有效应对人工智能就业影响 构建就业友好型发展方式",
+          "url": "https://news.china.com/socialgd/10000169/20261211/50032863.html",
+          "source": "中华网"
+        },
+        {
+          "title": "中央经济工作会议点评：扩内需与稳就业并重_宏观研究_研报",
+          "url": "https://stock.stockstar.com/JC2026121100010144.shtml",
+          "source": "证券之星"
+        },
+        {
+          "title": "关注人工智能就业影响，中央经济工作会议：加强监测评估与有效应对",
+          "url": "https://mobile.bjd.com.cn/pages/article/detail?id",
+          "source": "北京日报"
+        },
+        {
+          "title": "中央经济工作会议首提对人工智能就业影响应对，释放重要信号",
+          "url": "https://www.wyzxwk.com/Article/jingji/2026/12/539663.html",
+          "source": "乌有之乡网刊"
+        },
+        {
+          "title": "中央经济工作会议：强化就业优先政策，加强对人工智能就业影响的监测评估- 7×24 快讯",
+          "url": "https://www.jinguxun.com/kuaixun/7092",
+          "source": "金股讯"
+        }
+      ]
+    },
+    {
+      "title": "中央经济工作会议部署稳就业和人工智能就业应对",
+      "url": "https://www.hkcna.hk/h5/cn/content/s6b1bf825e4b0a7a0379f48b5.html",
+      "source": "www.hkcna.hk",
+      "topic": "国家政策",
+      "published_at": "2026-12-11T13:18:00.000Z",
+      "excerpt": "会议于12月9日至10日举行，部署2027年加力稳就业，并要求监测评估和应对人工智能对就业的影响。",
+      "score": 82,
+      "score1": 82,
+      "score2": 82,
+      "independent_sources": 2,
+      "roles": [
+        "求职者",
+        "人力资源从业者",
+        "人工智能从业者"
+      ],
+      "domestic_relevance": "求职者和人力资源从业者可关注稳就业及人工智能就业影响监测。",
+      "evidence": [
+        {
+          "title": "中央经济工作会议12次提到“就业”二字！稳就业、稳企业、稳市场、稳预期，就业优先首列突出位置！提高 劳动报酬 和 居民收入（记者：郭晋晖 编辑：树苗）#一财情报局",
+          "url": "https://m.sohu.com/a/1113561878_114986?scm",
+          "source": "Sohu"
+        },
+        {
+          "title": "中国定调明年经济 扩内需稳就业促转型",
+          "url": "https://www.hkcna.hk/h5/cn/content/s6b1bf825e4b0a7a0379f48b5.html",
+          "source": "www.hkcna.hk"
+        }
+      ]
+    },
+    {
+      "title": "工人日报调查平台骑手劳动关系认定难题",
+      "url": "https://www.workercn.cn/papers/grrb/2026/12/11/5/news-1.html",
+      "source": "工人日报",
+      "topic": "其他背景",
+      "published_at": "2026-12-11",
+      "excerpt": "报道援引研究称，642份新就业形态劳动争议判决平均每案涉及4.32个主体，并讨论穿透审查等路径。",
+      "score": 80,
+      "score1": 80,
+      "score2": 80,
+      "independent_sources": 1,
+      "roles": [
+        "外卖骑手",
+        "快递员"
+      ],
+      "domestic_relevance": "骑手和平台用工管理人员可参考多主体用工的劳动关系认定难点。",
+      "evidence": [
+        {
+          "title": "【用工迷局里，小哥如何寻路？③】劳动关系认定如何穿透碎片化用工迷局？",
+          "url": "https://www.workercn.cn/papers/grrb/2026/12/11/5/news-1.html",
+          "source": "工人日报"
+        }
+      ]
+    },
+    {
+      "title": "报道梳理腾讯、字节和阿里的人工智能组织调整",
+      "url": "https://www.huxiu.com/article/4912625.html?f=rss",
+      "source": "虎嗅 · 原生RSS",
+      "topic": "其他背景",
+      "published_at": "2026-12-11T00:19:09.000Z",
+      "excerpt": "报道提到字节拆除事业部制、阿里整合企业人工智能业务，以及腾讯管理层预警管理岗位需求变化。",
+      "score": 79,
+      "score1": 79,
+      "score2": 79,
+      "independent_sources": 1,
+      "roles": [
+        "人工智能工程师",
+        "互联网管理人员"
+      ],
+      "domestic_relevance": "互联网管理人员和人工智能从业者可参考组织调整与岗位变化。",
+      "evidence": [
+        {
+          "title": "算力倒逼大厂集权",
+          "url": "https://www.huxiu.com/article/4912625.html?f=rss",
+          "source": "虎嗅 · 原生RSS"
+        }
+      ]
+    },
+    {
+      "title": "报道称阿里整合企业人工智能业务，字节调整大模型组织",
+      "url": "https://www.tmtpost.com/8236505.html",
+      "source": "钛媒体 · 大公司",
+      "topic": "AI 应用",
+      "published_at": "2026-12-11T07:24:00.000Z",
+      "excerpt": "报道指阿里12月9日成立企业人工智能事业部，整合钉钉等团队；字节随后调整组织，梁汝波兼任大模型部门负责人。",
+      "score": 78.5,
+      "score1": 79,
+      "score2": 78,
+      "independent_sources": 1,
+      "roles": [
+        "人工智能产品经理",
+        "人工智能研发人员",
+        "企业软件开发者"
+      ],
+      "domestic_relevance": "人工智能产品经理和研发人员可关注大厂组织整合方向。",
+      "evidence": [
+        {
+          "title": "阿里急着卖AI，字节忙着补模型",
+          "url": "https://www.tmtpost.com/8236505.html",
+          "source": "钛媒体 · 大公司"
+        }
+      ]
+    },
+    {
+      "title": "苹果上海活动展示企业用端侧人工智能改造工作流",
+      "url": "https://www.ithome.com/1/040/757.htm",
+      "source": "IT之家 · 职场相关报道",
+      "topic": "AI 应用",
+      "published_at": "2026-12-11T13:27:03.000Z",
+      "excerpt": "三顿半用图像识别辅助门店清点，哈啰用模型识别故障工单并交由人工复核，设计团队可用自然语言搜索素材。",
+      "score": 78,
+      "score1": 78,
+      "score2": 78,
+      "independent_sources": 1,
+      "roles": [
+        "门店店员",
+        "设计师",
+        "算法工程师"
+      ],
+      "domestic_relevance": "门店员工、设计师和算法工程师可参考人工智能工作流。",
+      "evidence": [
+        {
+          "title": "苹果在上海办了场 Apple at Work，用 Mac 和 iPad 跑端侧 AI，这几家企业都干了",
+          "url": "https://www.ithome.com/1/040/757.htm",
+          "source": "IT之家"
+        }
+      ]
+    },
+    {
+      "title": "字节跳动整合多业务产品研发与算法团队",
+      "url": "https://www.eeo.com.cn/2026/1211/1122298.shtml",
+      "source": "经济观察报 · 科技与互联网",
+      "topic": "工程与技能",
+      "published_at": "2026-12-11T09:55:00.000Z",
+      "excerpt": "报道指字节调整组织架构，梁汝波兼任大模型部门负责人，多个业务的产品战略、研发和算法团队跨业务整合。",
+      "score": 77,
+      "score1": 77,
+      "score2": 77,
+      "independent_sources": 1,
+      "roles": [
+        "产品经理",
+        "研发工程师",
+        "算法工程师"
+      ],
+      "domestic_relevance": "产品、研发和算法人员可参考大厂跨业务团队整合趋势",
+      "evidence": [
+        {
+          "title": "字节、腾讯、阿里调整组织架构：AI时代，事业部制还成立吗？| 蔚言大义",
+          "url": "https://www.eeo.com.cn/2026/1211/1122298.shtml",
+          "source": "经济观察报 · 科技与互联网"
+        }
+      ]
+    },
+    {
+      "title": "报道称字节公布员工人工智能额度方案",
+      "url": "https://www.bianews.com/news/details?id=250719",
+      "source": "鞭牛士 · 职场与组织",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-11T05:47:00.000Z",
+      "excerpt": "报道指研发和测试个人办公额度为每人每月1500美元，其他序列为500美元，并限制个人人工智能账号处理公司内部特定级别文档或代码；另称美团部分校招面试更看重人工智能能力。",
+      "score": 76.5,
+      "score1": 77,
+      "score2": 76,
+      "independent_sources": 1,
+      "roles": [
+        "研发工程师",
+        "测试工程师",
+        "校招求职者"
+      ],
+      "domestic_relevance": "研发、测试和校招求职者可参考人工智能工具额度及面试能力要求。",
+      "evidence": [
+        {
+          "title": "今日大厂员工事：字节公布token新方案；美团校招开奖",
+          "url": "https://www.bianews.com/news/details?id=250719",
+          "source": "鞭牛士 · 职场与组织"
+        }
+      ]
+    },
+    {
+      "title": "报道梳理微软和甲骨文等科技企业裁员",
+      "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-the-job-losses-across-spotify-amazon-intel-disney-apple-meta-and-others-142610830.html",
+      "source": "Yahoo Tech",
+      "topic": "组织变化",
+      "published_at": "2026-12-11T14:26:10.000Z",
+      "excerpt": "报道汇总微软7月裁减4800个岗位，以及甲骨文披露过去一年减少2.1万个岗位。",
+      "score": 75,
+      "score1": 75,
+      "score2": 75,
+      "independent_sources": 1,
+      "roles": [
+        "软件工程师",
+        "游戏开发人员"
+      ],
+      "domestic_relevance": "科技从业者可参考海外企业裁员规模及人工智能对组织的影响。",
+      "evidence": [
+        {
+          "title": "Tech layoffs 2026: Tracking the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
+          "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-the-job-losses-across-spotify-amazon-intel-disney-apple-meta-and-others-142610830.html",
+          "source": "Yahoo Tech"
+        }
+      ]
+    },
+    {
+      "title": "腾讯招聘混元大语言模型后训练算法工程师",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2009467972866957312",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-11",
+      "excerpt": "岗位负责奖励模型、强化学习、人类反馈强化学习、个性化与长期记忆、数据合成及模型评测。",
+      "score": 74,
+      "score1": 75,
+      "score2": 73,
+      "independent_sources": 1,
+      "roles": [
+        "大模型后训练算法工程师"
+      ],
+      "domestic_relevance": "大模型算法工程师可参考后训练、奖励模型和长期记忆研发职责。",
+      "evidence": [
+        {
+          "title": "腾讯招聘「混元大语言模型后训练算法工程师（深圳/北京/上海）」（北京）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2009467972866957312",
+          "source": "腾讯"
+        }
+      ]
+    },
+    {
+      "title": "浙江升级骑手服务码并试点红灯停表",
+      "url": "https://www.workercn.cn/papers/grrb/2026/12/11/6/news-4.html",
+      "source": "工人日报",
+      "topic": "其他背景",
+      "published_at": "2026-12-11",
+      "excerpt": "浙江发布浙里小哥码3.0，支持社保参保、技能认证等服务，并在杭州、绍兴、金华试点红灯停表。",
+      "score": 74,
+      "score1": 74,
+      "score2": 74,
+      "independent_sources": 1,
+      "roles": [
+        "外卖骑手",
+        "网约配送员"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "护航骑手跑单路，“浙里小哥码”再升级",
+          "url": "https://www.workercn.cn/papers/grrb/2026/12/11/6/news-4.html",
+          "source": "工人日报"
+        }
+      ]
+    },
+    {
+      "title": "腾讯在重庆招聘电商Java后端工程师",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2098594909744443392",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-11",
+      "excerpt": "岗位负责电商系统交付与稳定性治理，并要求在研发中使用人工智能、沉淀可验证的项目知识和工作流；签约主体为云智。",
+      "score": 74,
+      "score1": 73,
+      "score2": 75,
+      "independent_sources": 1,
+      "roles": [
+        "Java后端工程师"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "腾讯招聘「云mall-java后端开发工程师-电商」（重庆）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2098594909744443392",
+          "source": "腾讯"
+        }
+      ]
+    },
+    {
+      "title": "腾讯在上海招聘智能NPC大模型数据与评测工程师",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2075037597444521984",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-11",
+      "excerpt": "岗位负责搭建智能角色多模态数据处理管线、自动化质检及评测体系，并结合玩家反馈优化数据策略。",
+      "score": 74,
+      "score1": 75,
+      "score2": 73,
+      "independent_sources": 1,
+      "roles": [
+        "大模型数据工程师",
+        "大模型评测工程师"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "腾讯招聘「腾讯游戏-大模型数据与评测高级工程师-智能NPC」（上海）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2075037597444521984",
+          "source": "腾讯"
+        }
+      ]
+    },
+    {
+      "title": "腾讯云在深圳招聘大模型服务资源运营高级工程师",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2117789742866280448",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-11",
+      "excerpt": "岗位负责预测图形处理器算力及模型服务需求、规划自建与外采资源，并参与采购、交付和供应风险管理。",
+      "score": 73,
+      "score1": 73,
+      "score2": 73,
+      "independent_sources": 1,
+      "roles": [
+        "资源运营高级工程师",
+        "算力资源运营"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "腾讯招聘「腾讯云-MaaS资源运营高级工程师」（深圳）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2117789742866280448",
+          "source": "腾讯"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI展示人工智能智能体分析冷冻电镜数据",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI News",
+      "topic": "AI 应用",
+      "published_at": "2026-12-10T08:00:00.000Z",
+      "excerpt": "公司称智能体可从原始显微镜影片重建密度图，并根据密度图和蛋白质序列构建原子模型。",
+      "score": 72.5,
+      "score1": 74,
+      "score2": 71,
+      "independent_sources": 1,
+      "roles": [
+        "结构生物学研究人员",
+        "药物研发人员"
+      ],
+      "domestic_relevance": "结构生物学研究人员可参考人工智能辅助冷冻电镜分析",
+      "evidence": [
+        {
+          "title": "Reconstructing molecular structures with AI",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "source": "OpenAI"
+        }
+      ]
+    },
+    {
+      "title": "广东大型招聘会拟提供超8.5万个岗位",
+      "url": "https://www.gz.gov.cn/zwfw/zxfw/jyfw/content/post_11147426.html",
+      "source": "广州市人民政府",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-11T02:57:10.000Z",
+      "excerpt": "招聘会计划12月12日至13日在深圳举行，全省超2000家单位提供超8.5万个岗位；广州企业提供1.6万余岗，年薪均在8万元以上。",
+      "score": 72,
+      "score1": 71,
+      "score2": 73,
+      "independent_sources": 1,
+      "roles": [
+        "高校毕业生",
+        "软件工程师",
+        "人工智能从业者"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "“百万英才汇南粤”2026年秋季大型综合招聘会周六启幕",
+          "url": "https://www.gz.gov.cn/zwfw/zxfw/jyfw/content/post_11147426.html",
+          "source": "广州市人民政府"
+        }
+      ]
+    },
+    {
+      "title": "员工称续签合同要求承诺不追讨既往工资等费用",
+      "url": "https://www.v2ex.com/t/1263752",
+      "source": "V2EX 多节点 · 职场招聘与程序员",
+      "topic": "其他背景",
+      "published_at": "2026-12-10T15:35:25.000Z",
+      "excerpt": "发帖人称续签文件要求承诺不追讨既往工资、社保、加班费等，自己尚未签署。",
+      "score": 69.5,
+      "score1": 70,
+      "score2": 69,
+      "independent_sources": 1,
+      "roles": [
+        "在职员工"
+      ],
+      "domestic_relevance": "在职者可参考劳动合同续签条款核对。",
+      "evidence": [
+        {
+          "title": "好郁闷，关于劳动合同续签的问题",
+          "url": "https://www.v2ex.com/t/1263752",
+          "source": "V2EX用户"
+        }
+      ]
+    },
+    {
+      "title": "调查称网络安全岗位裁减比例持平，人工智能改变技能需求",
+      "url": "https://www.channeldive.com/news/cybersecurity-workforce-holds-steady-amid-tech-layoffs/876893/",
+      "source": "Channel Dive",
+      "topic": "组织变化",
+      "published_at": "2026-12-09T22:54:54.000Z",
+      "excerpt": "调查覆盖逾1.7万名网络安全专业人士，12%的招聘经理称2026年团队人数减少，三分之一受访者对未来技能要求感到不确定。",
+      "score": 69.5,
+      "score1": 69,
+      "score2": 70,
+      "independent_sources": 1,
+      "roles": [
+        "网络安全从业者",
+        "招聘经理"
+      ],
+      "domestic_relevance": "网络安全从业者可参考人工智能对岗位技能需求的影响。",
+      "evidence": [
+        {
+          "title": "Cybersecurity workforce holds steady amid tech layoffs",
+          "url": "https://www.channeldive.com/news/cybersecurity-workforce-holds-steady-amid-tech-layoffs/876893/",
+          "source": "Channel Dive"
+        }
+      ]
+    },
+    {
+      "title": "比亚迪回应一线薪酬改革及劳务派遣管理",
+      "url": "https://tech.ifeng.com/c/8ylrm1BbeTO",
+      "source": "凤凰网科技",
+      "topic": "其他背景",
+      "published_at": "2026-12-11T08:54:07.000Z",
+      "excerpt": "比亚迪称基地考勤与薪酬制度发布前经法务、人事、财务联合审核，并对派遣及外包服务商核验薪酬和社保等事项。",
+      "score": 69,
+      "score1": 68,
+      "score2": 70,
+      "independent_sources": 1,
+      "roles": [
+        "制造业一线员工",
+        "劳务派遣员工",
+        "人力资源人员"
+      ],
+      "domestic_relevance": "制造业一线员工及人力资源人员可参考企业披露的薪酬和派遣管理流程。",
+      "evidence": [
+        {
+          "title": "比亚迪回应劳务派遣及薪酬管理问题：制度依据法律法规并经联合合规审核",
+          "url": "https://tech.ifeng.com/c/8ylrm1BbeTO",
+          "source": "凤凰网科技"
+        }
+      ]
+    },
+    {
+      "title": "调查称多数一线员工认为企业偏重办公人员的人工智能收益",
+      "url": "https://www.fastcompany.com/91654017/a-new-report-shows-the-ai-revolution-is-creating-a-two-tier-workforce-even-executives-admit-it-technology-ai-inequality?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "FastCompany",
+      "topic": "就业与工作",
+      "published_at": "2026-12-11T10:24:00.000Z",
+      "excerpt": "覆盖10国逾9000人的调查显示，71%一线员工认为公司帮助办公人员受益于人工智能却未同等帮助他们，78%的高管认同。",
+      "score": 69,
+      "score1": 68,
+      "score2": 70,
+      "independent_sources": 1,
+      "roles": [
+        "一线员工",
+        "企业管理者"
+      ],
+      "domestic_relevance": "企业管理者和一线员工可参考人工智能工具普及差异。",
+      "evidence": [
+        {
+          "title": "A new report shows the ‌AI ‌revolution ‌is creating a two-tier workforce. Even executives admit it",
+          "url": "https://www.fastcompany.com/91654017/a-new-report-shows-the-ai-revolution-is-creating-a-two-tier-workforce-even-executives-admit-it-technology-ai-inequality?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+          "source": "FastCompany"
+        }
+      ]
+    },
+    {
+      "title": "开发者分享20多个智能体并行开发工作流",
+      "url": "https://www.v2ex.com/t/1263900",
+      "source": "V2EX 多节点 · 职场招聘与程序员",
+      "topic": "工程与技能",
+      "published_at": "2026-12-11T06:34:25.000Z",
+      "excerpt": "作者称在约百万行代码的电子桌面应用仓库中并发运行20多个智能体，并分享工作区隔离、项目记忆和编排方法。",
+      "score": 69,
+      "score1": 68,
+      "score2": 70,
+      "independent_sources": 1,
+      "roles": [
+        "软件开发工程师"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "# 分享我的 AI Native 开发工作流",
+          "url": "https://www.v2ex.com/t/1263900",
+          "source": "V2EX开发者"
+        }
+      ]
+    },
+    {
+      "title": "报道称印度人工智能岗位招聘同比增长20%",
+      "url": "https://www.indiatoday.in/jobs/story/ai-jobs-india-rise-20-auto-hiring-grows-16-it-recruitment-falls-5-per-cent-report-educ-3058523-2026-12-11",
+      "source": "India Today",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-11T02:00:00.000Z",
+      "excerpt": "报道援引招聘数据称，2026年10月至11月印度人工智能及机器学习岗位招聘同比增20%，传统信息技术及软件服务招聘降5%。",
+      "score": 69,
+      "score1": 69,
+      "score2": 69,
+      "independent_sources": 1,
+      "roles": [
+        "人工智能工程师",
+        "机器学习工程师",
+        "软件工程师"
+      ],
+      "domestic_relevance": "国内人工智能和软件工程求职者可参考印度不同岗位的招聘变化。",
+      "evidence": [
+        {
+          "title": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report",
+          "url": "https://www.indiatoday.in/jobs/story/ai-jobs-india-rise-20-auto-hiring-grows-16-it-recruitment-falls-5-per-cent-report-educ-3058523-2026-12-11",
+          "source": "India Today"
+        }
+      ]
+    },
+    {
+      "title": "滴滴国际化现金贷团队内推招聘研发人员",
+      "url": "https://www.v2ex.com/t/1263910",
+      "source": "V2EX 多节点 · 职场招聘与程序员",
+      "topic": "工程与技能",
+      "published_at": "2026-12-11T06:56:04.000Z",
+      "excerpt": "发帖称招聘要求金融或信贷经验、职级P6及以上，并要求至少3年Java研发经验及熟练使用人工智能研发工具。",
+      "score": 68,
+      "score1": 66,
+      "score2": 70,
+      "independent_sources": 1,
+      "roles": [
+        "Java研发工程师"
+      ],
+      "domestic_relevance": "金融科技研发人员可参考岗位经验、职级和人工智能工具要求。",
+      "evidence": [
+        {
+          "title": "滴滴国际化现金贷团队组内急招直推，求研发简历",
+          "url": "https://www.v2ex.com/t/1263910",
+          "source": "V2EX 发帖人"
+        }
+      ]
+    },
+    {
+      "title": "报道称奥迪中国调整人员，涉及研发销售公关",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkctvit6377586.shtml",
+      "source": "新浪财经",
+      "topic": "组织变化",
+      "published_at": "2026-12-11T06:56:00.000Z",
+      "excerpt": "报道援引消息称奥迪中国10月至11月较大范围人员变动涉及研发、销售和公关，补偿为“N+4”；文中公司回应针对的是长春工厂生产计划。",
+      "score": 68,
+      "score1": 69,
+      "score2": 67,
+      "independent_sources": 1,
+      "roles": [
+        "汽车研发人员",
+        "销售人员",
+        "公关人员"
+      ],
+      "domestic_relevance": "汽车研发、销售和公关人员可关注组织调整传闻及补偿信息。",
+      "evidence": [
+        {
+          "title": "奥迪中国被传裁员？是真的吗？前三季度在华销量已下滑24.5%",
+          "url": "https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkctvit6377586.shtml",
+          "source": "新浪财经"
+        }
+      ]
+    },
+    {
+      "title": "前端工程师被裁后转投智能体岗位并降薪入职",
+      "url": "https://www.v2ex.com/t/1263956",
+      "source": "V2EX 多节点 · 职场招聘与程序员",
+      "topic": "职业发展",
+      "published_at": "2026-12-11T08:49:16.000Z",
+      "excerpt": "作者称7月底被裁，找前端工作三个半月收到的4个录用意向均未兑现；学习智能体两个月并扩大求职城市后降薪入职。",
+      "score": 67.5,
+      "score1": 64,
+      "score2": 71,
+      "independent_sources": 1,
+      "roles": [
+        "前端工程师",
+        "智能体开发工程师"
+      ],
+      "domestic_relevance": "前端工程师可参考拓宽岗位方向和求职城市的经历。",
+      "evidence": [
+        {
+          "title": "决定不再做潜水员—关于我失业、转行、做自媒体和开源项目的故事",
+          "url": "https://www.v2ex.com/t/1263956",
+          "source": "当事人社区发帖"
+        }
+      ]
+    },
+    {
+      "title": "青年从业者分享转行景区互动演员经历",
+      "url": "http://m.cyol.com/gb/wenhua/articles/2026-12/11/content_enMGNWc4eM.html",
+      "source": "中青在线",
+      "topic": "其他背景",
+      "published_at": "2026-12-11T00:29:00.000Z",
+      "excerpt": "报道介绍刘成林从餐饮服务和陪爬转行景区互动演员，并提到该群体多以兼职、外包形式就业，缺少职业保障。",
+      "score": 66.5,
+      "score1": 66,
+      "score2": 67,
+      "independent_sources": 1,
+      "roles": [
+        "景区互动演员",
+        "文旅从业者"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "青年职业选择的图谱在扩大",
+          "url": "http://m.cyol.com/gb/wenhua/articles/2026-12/11/content_enMGNWc4eM.html",
+          "source": "中青在线"
+        }
+      ]
+    },
+    {
+      "title": "报道分析网约车平台降低抽成与司机收入压力",
+      "url": "https://www.tmtpost.com/8237674.html",
+      "source": "钛媒体",
+      "topic": "其他背景",
+      "published_at": "2026-12-11T13:14:09.000Z",
+      "excerpt": "文章称平台一边宣布降低抽成、改善司机体验，一边控制补贴和提高运营效率，未列具体平台调整细节。",
+      "score": 66,
+      "score1": 66,
+      "score2": 66,
+      "independent_sources": 1,
+      "roles": [
+        "网约车司机",
+        "平台运营人员"
+      ],
+      "domestic_relevance": "网约车司机和平台运营人员可关注抽成、司机收入与运营规则。",
+      "evidence": [
+        {
+          "title": "告别规模安慰，出行市场进入盈利验证期",
+          "url": "https://www.tmtpost.com/8237674.html",
+          "source": "钛媒体"
+        }
+      ]
+    },
+    {
+      "title": "佳能中国销售体系人员调整传闻尚未获确认",
+      "url": "https://caifuhao.eastmoney.com/news/20261210160504265113950",
+      "source": "财富号",
+      "topic": "组织变化",
+      "published_at": "2026-12-10T08:05:00.000Z",
+      "excerpt": "报道指佳能国内销售体系传出人员调整消息，称京津冀销售岗位可能受影响，但佳能官方尚未确认。",
+      "score": 65,
+      "score1": 67,
+      "score2": 63,
+      "independent_sources": 1,
+      "roles": [
+        "销售人员",
+        "医疗业务人员"
+      ],
+      "domestic_relevance": "影像行业销售人员可关注组织调整消息及官方回应",
+      "evidence": [
+        {
+          "title": "影像巨头中国区裁员?",
+          "url": "https://caifuhao.eastmoney.com/news/20261210160504265113950",
+          "source": "财富号"
+        }
+      ]
+    },
+    {
+      "title": "报道称理想考虑拆分人工智能眼镜业务",
+      "url": "https://www.leiphone.com/category/transportation/0APvM4FYc5RAYGzj.html",
+      "source": "雷峰网",
+      "topic": "AI 应用",
+      "published_at": "2026-12-10T13:51:00.000Z",
+      "excerpt": "雷峰网称理想考虑拆分人工智能眼镜业务，由范皓宇负责，可能于2027年初启动融资。",
+      "score": 65,
+      "score1": 65,
+      "score2": 65,
+      "independent_sources": 1,
+      "roles": [
+        "智能硬件产品经理",
+        "研发工程师",
+        "业务负责人"
+      ],
+      "domestic_relevance": "智能硬件产品及运营岗位可关注业务独立后的团队变化。",
+      "evidence": [
+        {
+          "title": "独家丨理想AI眼镜或将独立融资，范皓宇担任负责人",
+          "url": "https://www.leiphone.com/category/transportation/0APvM4FYc5RAYGzj.html",
+          "source": "雷峰网"
+        }
+      ]
+    }
+  ],
+  "issue_revision": 4
 }
