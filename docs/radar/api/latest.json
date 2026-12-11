@@ -1231,13 +1231,13 @@
       "observed": "2026-12-10T15:01:23.645Z"
     }
   ],
-  "exported_at_utc": "2026-12-11T03:12:12Z",
-  "source_fingerprint": "ba6503f000607b81d3a1",
+  "exported_at_utc": "2026-12-11T15:07:01Z",
+  "source_fingerprint": "b12cf107397e41f1c1bc",
   "latest_run": {
-    "run_id": "daily-2026-12-10-2300-manual-1",
-    "trigger_kind": "retry",
-    "finished_at": "2026-12-11T00:10:05.495Z",
-    "status": "failed"
+    "run_id": "daily-2026-12-11-2300",
+    "trigger_kind": "scheduled",
+    "finished_at": "",
+    "status": "running"
   },
   "date": "2026-12-10",
   "weekly_range": "2026-12-07 ~ 2026-12-11",
@@ -19984,84 +19984,84 @@
           "title": "Impacts of in-person school days on student outcomes and inequality: Evidence from Korean high schools during the pandemic",
           "url": "https://doi.org/10.1016/j.labeco.2026.102961",
           "source": "labeco",
-          "published_at": "2026-12-10T15:01:31.734Z",
+          "published_at": "2026-12-11T15:01:42.413Z",
           "excerpt": ""
         },
         {
           "title": "Evaluating the impact of a professional development program for principals on school management practices: Evidence from Brazil",
           "url": "https://doi.org/10.1016/j.labeco.2026.102991",
           "source": "labeco",
-          "published_at": "2026-12-10T15:01:31.734Z",
+          "published_at": "2026-12-11T15:01:42.413Z",
           "excerpt": ""
         },
         {
           "title": "Visa design in an imperfectly competitive labor market: Comment on Borjas and Clemens",
           "url": "https://doi.org/10.1016/j.labeco.2026.102992",
           "source": "labeco",
-          "published_at": "2026-12-10T15:01:31.734Z",
+          "published_at": "2026-12-11T15:01:42.413Z",
           "excerpt": ""
         },
         {
           "title": "The impact of fear of automation",
           "url": "https://doi.org/10.1016/j.labeco.2026.102979",
           "source": "labeco",
-          "published_at": "2026-12-10T15:01:31.734Z",
+          "published_at": "2026-12-11T15:01:42.413Z",
           "excerpt": ""
         },
         {
           "title": "Accounting for the gender wage gap in 29 European countries",
           "url": "https://doi.org/10.1016/j.labeco.2026.102987",
           "source": "labeco",
-          "published_at": "2026-12-10T15:01:31.734Z",
+          "published_at": "2026-12-11T15:01:42.413Z",
           "excerpt": ""
         },
         {
           "title": "Estimating the impact of a star scientist move on their own research productivity",
           "url": "https://doi.org/10.1016/j.labeco.2026.102973",
           "source": "labeco",
-          "published_at": "2026-12-10T15:01:31.734Z",
+          "published_at": "2026-12-11T15:01:42.413Z",
           "excerpt": ""
         },
         {
           "title": "Time varying effects of elite schools: Evidence from Mexico City",
           "url": "https://doi.org/10.1016/j.labeco.2026.102993",
           "source": "labeco",
-          "published_at": "2026-12-10T15:01:31.734Z",
+          "published_at": "2026-12-11T15:01:42.413Z",
           "excerpt": ""
         },
         {
           "title": "Off the clock? Working time misperceptions and labour market outcomes",
           "url": "https://doi.org/10.1016/j.labeco.2026.102971",
           "source": "labeco",
-          "published_at": "2026-12-10T15:01:31.734Z",
+          "published_at": "2026-12-11T15:01:42.413Z",
           "excerpt": ""
         },
         {
           "title": "Online job posts contain very little wage information",
           "url": "https://doi.org/10.1016/j.labeco.2026.102976",
           "source": "labeco",
-          "published_at": "2026-12-10T15:01:31.734Z",
+          "published_at": "2026-12-11T15:01:42.413Z",
           "excerpt": ""
         },
         {
           "title": "How demand for new skills affects wage inequality: The case of software programmers",
           "url": "https://doi.org/10.1016/j.labeco.2026.102981",
           "source": "labeco",
-          "published_at": "2026-12-10T15:01:31.734Z",
+          "published_at": "2026-12-11T15:01:42.413Z",
           "excerpt": ""
         },
         {
           "title": "Job attribute dissatisfaction and turnover: New job or no job?",
           "url": "https://doi.org/10.1016/j.labeco.2026.102956",
           "source": "labeco",
-          "published_at": "2026-12-10T15:01:31.734Z",
+          "published_at": "2026-12-11T15:01:42.413Z",
           "excerpt": ""
         },
         {
           "title": "Income changes and measurement error in single-question measures of household income*",
           "url": "https://doi.org/10.1016/j.labeco.2026.102977",
           "source": "labeco",
-          "published_at": "2026-12-10T15:01:31.734Z",
+          "published_at": "2026-12-11T15:01:42.413Z",
           "excerpt": ""
         },
         {
