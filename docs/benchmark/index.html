@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0C0B0A">
   <title>《中文 AI 求职 Skill 公开横评》v0.1 数据表与评测方法｜ouba-classmate</title>
   <meta name="description" content="12 个主流中英文求职与简历 Agent Skills 公开资料对比表（含证据引用、可复算性、PDF 排版模板、隐私脱敏等 6 大维度与 CSV 原始数据下载）。">
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
@@ -12,7 +13,7 @@
   <link rel="alternate" hreflang="x-default" href="https://oubacareer.com/benchmark/">
   <link rel="alternate" type="application/rss+xml" title="AI职场雷达 — 雇主招聘与职场变化" href="https://oubacareer.com/radar/feed.xml">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-  <link rel="stylesheet" href="/assets/site.css?v=20261211">
+  <link rel="stylesheet" href="/assets/site.css?v=20261211b">
   <meta property="og:site_name" content="欧八同学 · ouba-classmate">
   <meta property="og:title" content="《中文 AI 求职 Skill 公开横评》v0.1 数据表与评测方法｜ouba-classmate">
   <meta property="og:description" content="12 个主流中英文求职与简历 Agent Skills 公开资料对比表（含证据引用、可复算性、PDF 排版模板、隐私脱敏等 6 大维度与 CSV 原始数据下载）。">
@@ -119,7 +120,7 @@
       <nav class="nav-links" aria-label="主导航">
         <a href="https://oubacareer.com/">首页</a>
         <a href="https://oubacareer.com/radar/">AI职场雷达</a>
-        <a href="https://oubacareer.com/benchmark/" class="is-active">公开横评</a>
+        <a href="https://oubacareer.com/benchmark/" class="is-active" aria-current="page">公开横评</a>
         <a href="https://oubacareer.com/interview-prep/">面试深挖</a>
         <a href="https://oubacareer.com/resume-check/">简历自检</a>
         <a href="https://oubacareer.com/company-check/">查公司</a>
@@ -141,7 +142,7 @@
   <nav id="mobile-drawer" class="mobile-drawer" aria-hidden="true" aria-label="移动端菜单">
     <a href="https://oubacareer.com/">首页</a>
   <a href="https://oubacareer.com/radar/">AI职场雷达</a>
-  <a href="https://oubacareer.com/benchmark/" class="is-active">公开横评</a>
+  <a href="https://oubacareer.com/benchmark/" class="is-active" aria-current="page">公开横评</a>
   <a href="https://oubacareer.com/interview-prep/">面试深挖</a>
   <a href="https://oubacareer.com/resume-check/">简历自检</a>
   <a href="https://oubacareer.com/company-check/">查公司</a>
@@ -151,28 +152,24 @@
   <a class="btn btn-primary drawer-cta" href="https://github.com/ouxxyy/ouba-classmate">★ Star 合集</a>
   </nav>
 
-  <div class="sub-breadcrumb-wrap"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://oubacareer.com/">套件首页</a><span class="bc-sep" aria-hidden="true">/</span><span>公开横评</span></nav></div>
+  <div class="sub-breadcrumb-wrap"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://oubacareer.com/">套件首页</a><span class="bc-sep" aria-hidden="true">/</span><span aria-current="page">公开横评</span></nav></div>
 
   <main id="main-content" class="container">
     
     <div class="card">
       <span class="badge">Dataset · CC BY 4.0 · API 采样：2026-11-06 · 更新日期：2026-12-11</span>
       <h1>《中文 AI 求职 Skill 公开横评》v0.1 数据集与可复现报告</h1>
+      <div class="hero-visual-card"><div class="showcase-stage"><a class="showcase-stage-link" href="https://github.com/ouxxyy/ouba-classmate/tree/main/benchmark" aria-label="ouba-classmate · 12 仓中文 AI 求职 Skill 公开横评"><img class="showcase-svg" src="/assets/cards/card-suite.svg?v=20261211b" width="1300" height="360" loading="eager" fetchpriority="high" decoding="async" alt="ouba-classmate 动态卡片：11 个项目与 8 个求职创作技能、12 仓公开横评与 30 秒在线战力小票"></a></div><div class="showcase-stage-tools"><button type="button" class="stage-tool-btn" data-preview-card data-preview-src="/assets/cards/card-suite.svg?v=20261211b" data-preview-title="ouba-classmate · 12 仓中文 AI 求职 Skill 公开横评" data-preview-desc="CC BY 4.0 开放数据 · 6 维 12 分制 · 利益相关与 D3 短板全透明" data-preview-href="https://github.com/ouxxyy/ouba-classmate/tree/main/benchmark">🔍 放大看动效</button><button type="button" class="stage-tool-btn" data-toggle-motion aria-pressed="false">⏸ 暂停动效</button></div><div class="hero-visual-caption"><strong>ouba-classmate · 12 仓中文 AI 求职 Skill 公开横评</strong><span>CC BY 4.0 开放数据 · 6 维 12 分制 · 利益相关与 D3 短板全透明</span></div></div>
       <div class="quotable-summary"><div class="quotable-kicker">⚡ 30 秒核心结论 · 12 个仓库资料比较 · 6 维 12 分制 · 3 组合成用例（仅运行自家评分器） · 采样 2026-11-06 / 更新 2026-12-11</div><ul><li>第 1 梯队（≥9/12 分）：Claycui828/ASu-resume-skills（10 分，排版首选）、ouxxyy/jd-resume-match（10 分，可复算算分首选）、job-search（10 分）、ai-interviewer（10 分）、StoneLL1/resume-builder（9 分）。</li><li>核心差异：自家工具强在 D1 原文行号证据引用（2/2）与 D2 确定性公式复算（2/2）；外部竞品强在 D3 视觉 PDF 简历导出（2/2）。</li><li>利益相关与短板披露：自家 4 仓均在 D3 PDF 排版维度得 0 分，且 jd-resume-match 不支持中文 CID 字体 PDF 直接解码。</li></ul></div>
       <p>本页面提供 GitHub 上 12 个主流中英文求职与简历类 Agent Skills 的结构化公开资料对比数据。所有仓库元数据（Star 数、脚本数、模板数、单测状态）均于 <strong>2026-11-06 通过 GitHub REST API 实测核验</strong>，三组合成用例记录仅调用自家的确定性评分器，不是 12 个工具逐一运行的对照实验；总分为历史资料的维护者赋分。</p>
-      <p>
+      <div class="action-bar">
         <a class="btn-star" href="https://github.com/ouxxyy/ouba-classmate">★ Star ouba-classmate 合集仓库</a>
-        &nbsp;·&nbsp;
-        <a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/results.csv">下载原始 CSV (results.csv)</a>
-        &nbsp;·&nbsp;
-        <a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/METHOD.md">阅读完整评分标准 (METHOD.md)</a>
-        &nbsp;·&nbsp;
-        <a href="https://github.com/ouxxyy/ouba-classmate/tree/main/benchmark/cases">查看 3 组合成测试简历与 JD</a>
-        &nbsp;·&nbsp;
-        <a href="https://oubacareer.com/#career-radar">30 秒在线职业战力诊断 →</a>
-        &nbsp;·&nbsp;
-        <a href="https://oubacareer.com/tools/jd-resume-match/">简历与 JD 证据匹配详情</a>
-      </p>
+        <a class="btn-pill is-gold" href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/results.csv">下载原始 CSV</a>
+        <a class="btn-pill" href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/METHOD.md">完整评分标准 (METHOD.md)</a>
+        <a class="btn-pill" href="https://github.com/ouxxyy/ouba-classmate/tree/main/benchmark/cases">3 组合成测试简历与 JD</a>
+        <a class="btn-pill" href="https://oubacareer.com/#career-radar">30 秒在线职业战力诊断 →</a>
+        <a class="btn-pill" href="https://oubacareer.com/tools/jd-resume-match/">简历与 JD 证据匹配详情</a>
+      </div>
     </div>
 
     <h2>一、利益冲突披露与自家项目短板说明（COI Disclosure）</h2>
@@ -457,6 +454,6 @@
       <p class="footer-meta">横评数据许可：<a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/LICENSE-data">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="https://github.com/ouxxyy/ouba-classmate">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
     </footer>
   </main>
-  <script defer src="/assets/site.js?v=20261211"></script>
+  <script defer src="/assets/site.js?v=20261211b"></script>
 </body>
 </html>

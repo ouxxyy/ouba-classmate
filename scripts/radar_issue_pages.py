@@ -4,7 +4,7 @@ import json
 import re
 from collections import Counter, defaultdict
 from email.utils import format_datetime
-from html import escape
+from html import escape, unescape
 from xml.etree import ElementTree as ET
 
 from radar_public_data import LICENSE, PRIMARY
@@ -12,7 +12,7 @@ from radar_salary import slug
 
 def a(url,title,event=""):
     tag=f' data-umami-event="{escape(event)}"' if event else ""
-    return f'<a href="{escape(url,quote=True)}"{tag}>{escape(str(title))}</a>'
+    return f'<a href="{escape(unescape(str(url)),quote=True)}"{tag}>{escape(str(title))}</a>'
 
 def li(lines):
     return "<ul>"+"".join("<li>"+line+"</li>" for line in lines)+"</ul>"
@@ -45,15 +45,15 @@ def home(s, archive):
     counts=Counter(i["state"] for i in s["job_changes"])
     changes=" · ".join(f'{escape(k)} {v}' for k,v in counts.most_common(3)) or "本期没有可公开的岗位异动"
     return f'''<section class="radar-front" aria-labelledby="hero-heading">
-      <div class="radar-mast"><span>欧八同学 / 职场情报</span><span>{day} 期 · 连续归档 {streak} 天</span></div>
+      <div class="radar-mast"><span class="radar-mast-pill"><span class="status-dot" aria-hidden="true"></span>欧八同学 / 职场情报</span><span>{day} 期 · 连续归档 {streak} 天</span></div>
       <h1 id="hero-heading">AI职场雷达</h1>
-      <div class="radar-front-grid"><article><p class="radar-label">本期头条</p>
+      <div class="radar-front-grid"><article class="radar-front-lead"><p class="radar-label">本期头条</p>
       <h2>{a("/radar/daily/"+day+"/#event-"+str(first_rank),first["title"],"radar-open-story")}</h2>
       <p>{escape(first["excerpt"])}</p><small>双评 {first["score1"]} / {first["score2"]} · {escape(first["source"])}</small>
-      <p>{a("/radar/daily/"+day+"/","阅读本期日报 →","radar-open-edition")}</p></article>
+      <div class="action-bar"><a class="btn-pill is-gold" href="/radar/daily/{day}/" data-umami-event="radar-open-edition">阅读本期日报 →</a><a class="btn-pill" href="#core-tools">浏览动态项目卡片 ↓</a></div></article>
       <section aria-label="本期其他精选"><p class="radar-label">同期选读</p><ul>{others}</ul></section></div>
-      <div class="radar-changes"><strong>招聘板异动</strong> {a("/radar/jobs-diff/",changes,"radar-open-changes")}</div>
-      <nav class="radar-shortcuts" aria-label="雷达工具">{' '.join(a(url,label,"radar-navigation") for url,label in NAV)}</nav><details><summary>关注公众号「欧八同学」</summary><img loading="lazy" src="/assets/wechat-qr.jpg" width="172" height="172" alt="欧八同学微信公众号二维码"></details></section>'''
+      <div class="radar-changes"><span class="radar-changes-tag"><span class="status-dot" aria-hidden="true"></span>招聘板异动</span>{a("/radar/jobs-diff/",changes,"radar-open-changes")}</div>
+      <nav class="radar-shortcuts" aria-label="雷达工具">{' '.join(a(url,label,"radar-navigation") for url,label in NAV)}</nav><details class="wechat-qr-details"><summary>🎁 关注公众号「欧八同学」· 领《大厂产品 AI 经验编程 200 套》</summary><div class="wechat-qr-panel"><img loading="lazy" src="/assets/wechat-qr.jpg" width="164" height="164" alt="欧八同学微信公众号二维码"><div class="wechat-qr-copy"><strong>微信扫码关注「欧八同学」</strong><p>9 年网易、搜狐大厂产品经理｜跳槽换行 7 次、涨薪 10 倍。关注即可免费领取 AI 案例与开源求职 Skill 合集更新推送。</p></div></div></details></section>'''
 
 NAV=[("/radar/archive/","历史期刊"),("/radar/salary/","查明薪"),("/radar/employers/","查雇主"),("/radar/creator-topics/","找选题"),("/radar/policies/","看政策"),("/radar/feed.xml","订阅 RSS"),("/radar/agent/","Agent 接入")]
 
@@ -79,10 +79,18 @@ def render(add,root,out,s,site,interview,main):
             dest=issue_path(i); date=i["date"]
             events=i.get("events",[])
             sources=source_links(i["links"]) if i["links"] else ""
-            cards="".join(f'<section id="event-{k}"><h2>{escape(c["title"])}</h2><p>{escape(c["excerpt"])}</p>{a(c["url"],c["source"]+" · 原始报道","radar-source")}{evidence_list(c)}</section>' for k,c in enumerate(events,1))
+            cards="".join(
+                f'<section id="event-{k}" class="issue-event-card">'
+                f'<div class="issue-event-head"><span class="issue-event-num">EVENT {k:02d}</span>'
+                f'<a class="issue-source-link" href="{escape(unescape(str(c["url"])), quote=True)}" data-umami-event="radar-source">{escape(c["source"])} · 原始报道 ↗</a></div>'
+                f'<h2>{escape(c["title"])}</h2><p>{escape(c["excerpt"])}</p>{evidence_list(c)}</section>'
+                for k,c in enumerate(events,1)
+            )
             board=li(f'{escape(b["name"])} · {b["count"]} 条岗位记录' for b in i["boards"])
-            nav=" ｜ ".join(a(issue_path(issues[j]),issues[j]["date"]+label) for j,label in [(n-1," 上一期"),(n+1," 下一期")] if 0<=j<len(issues))
-            page(f"{kind}/{date}",f"{date} 职场{name}",f'观测截至 {i["through"][:10]}（UTC 日期），收录 {len(i["links"])} 条公开出处，含 {len(i["boards"])} 个可展示明细的招聘板。',cards+"<h2>当期来源</h2>"+sources+"<h2>招聘板样本</h2>"+board+"<p>"+nav+" ｜ "+a("/radar/archive/","所有期号")+"</p>",date=date)
+            nav_items=[f'<a class="btn-pill" href="{escape(issue_path(issues[j]), quote=True)}">{escape(issues[j]["date"]+label)}</a>' for j,label in [(n-1," · 上一期"),(n+1," · 下一期")] if 0<=j<len(issues)]
+            nav_items.append('<a class="btn-pill is-gold" href="/radar/archive/">所有期号</a>')
+            nav='<div class="pager-bar">'+"".join(nav_items)+'</div>'
+            page(f"{kind}/{date}",f"{date} 职场{name}",f'观测截至 {i["through"][:10]}（UTC 日期），收录 {len(i["links"])} 条公开出处，含 {len(i["boards"])} 个可展示明细的招聘板。',cards+"<h2>当期来源</h2>"+sources+"<h2>招聘板样本</h2>"+board+nav,date=date)
     archive_links=lambda k: li(a(issue_path(i),i["date"]+" "+("职场日报" if k=="daily" else "职场周报")) for i in reversed(archive) if i["kind"]==k)
     page("archive","职场雷达历史期刊",f"已归档 {len(archive)} 份公开刊物。日报按观测日、周报按周起始日保存。","<h2>日报</h2>"+archive_links("daily")+"<h2>周报</h2>"+archive_links("weekly"))
     jobs=[j for b in s["boards"] for j in b["items"]]

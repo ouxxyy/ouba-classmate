@@ -595,6 +595,8 @@ def build_all_extended_pages(
     quotable_fn: Callable,
     faq_details_fn: Callable,
     faq_schema_fn: Callable,
+    hero_card_fn: Callable | None = None,
+    showcase_fn: Callable | None = None,
 ) -> tuple[list[str], list[dict]]:
     """构建英文站、AI职场雷达公网版与 59 个 pSEO 高意图页面。
 
@@ -637,58 +639,110 @@ def build_all_extended_pages(
             "a": "Self-developed tools focus on evidence auditing and mock interview drilling; `jd-resume-match` does not export visual PDF resumes (D3=0/2 in our public benchmark). Pair with dedicated PDF template skills when visual typesetting is needed.",
         },
     ]
+    en_hero_card = (
+        hero_card_fn(
+            "ouba-classmate",
+            "Ouba Classmate · Open-Source Career & Creative Agent Suite",
+            "11 Original Repos · 8 Agent Skills · 12-Repo Benchmark · Local-First MCP",
+            suite_url,
+            is_en=True,
+            eager=True,
+        )
+        if hero_card_fn
+        else ""
+    )
+    en_modules_html = ""
+    if showcase_fn:
+        en_modules_html = (
+            '<div class="showcase-toolbar">'
+            '<div class="filter-pills" data-filter-scope="en-core-modules" role="group" aria-label="Filter modules">'
+            '<button type="button" class="filter-pill is-active" data-filter-val="all" aria-pressed="true">All Core <span class="pill-count">4</span></button>'
+            '<button type="button" class="filter-pill" data-filter-val="career" aria-pressed="false">Career <span class="pill-count">3</span></button>'
+            '<button type="button" class="filter-pill" data-filter-val="creative" aria-pressed="false">AI Video <span class="pill-count">1</span></button>'
+            '</div>'
+            '<div class="showcase-controls"><button type="button" class="ctrl-btn" data-toggle-motion aria-pressed="false">⏸ Pause Motion</button></div>'
+            '</div>'
+            '<div id="en-core-modules" class="showcase-list">'
+            + showcase_fn(
+                "jd-resume-match",
+                "1. Deterministic Resume vs. JD Matcher (jd-resume-match)",
+                "Audits every JD requirement against exact resume lines (L1..Ln) using deterministic rubric scoring. Includes a zero-dependency Python stdio MCP Server.",
+                f"{site_base}/tools/jd-resume-match/",
+                "Tool Details →",
+                "https://github.com/ouxxyy/jd-resume-match",
+                index_label="01",
+                install_cmd="uvx jd-resume-match-mcp --self-test",
+                is_en=True,
+            )
+            + showcase_fn(
+                "ai-interviewer",
+                "2. Bilingual Voice AI Mock Interviewer (ai-interviewer)",
+                "Drills real project stories with 2-level follow-up pressure testing, quote-cited 5-dimension scoring, and first-vs-retry answer comparisons.",
+                f"{interview_site}/en/",
+                "Launch Free Hosted App →",
+                "https://github.com/ouxxyy/ai-interviewer",
+                index_label="02",
+                install_cmd="npx skills add ouxxyy/ouba-classmate --skill ai-interviewer",
+                is_en=True,
+            )
+            + showcase_fn(
+                "sherlock-company",
+                "3. Pre-Offer Employer Research (sherlock-company)",
+                "Separates verified filings, leads, conflicting claims, and unknowns before signing an offer. Outputs an offline HTML due-diligence dossier.",
+                f"{site_base}/company-check/",
+                "15 Tech Company Checklists →",
+                "https://github.com/ouxxyy/sherlock-company",
+                index_label="03",
+                install_cmd="npx skills add ouxxyy/ouba-classmate --skill sherlock-company",
+                is_en=True,
+            )
+            + showcase_fn(
+                "storyboard-scavenger",
+                "4. AI Video Storyboard & Prompt Skill (storyboard-scavenger)",
+                "Breaks creative briefs into 7-element camera storyboards tailored for Kling, Seedance 2.0, Google Veo 3, and OpenAI Sora 2.",
+                f"{site_base}/storyboard-prompts/",
+                "15 Prompt Templates →",
+                "https://github.com/ouxxyy/storyboard-scavenger",
+                index_label="04",
+                install_cmd="npx skills add ouxxyy/ouba-classmate --skill seedance-storyboard",
+                is_en=True,
+            )
+            + "</div>"
+        )
+    else:
+        en_modules_html = f"""<div class="grid">
+      <div class="card"><h3>1. Deterministic Resume vs. JD Matcher (<code>jd-resume-match</code>)</h3><p>Audits every JD requirement against exact resume lines (L1..Ln).</p></div>
+    </div>"""
+
     en_home_body = f"""
     <div class="card">
       <span class="badge">Open Source · MIT · Updated {build_date}</span>
       <h1>Ouba Classmate — Open-Source AI Career Agent Skills &amp; Local MCP Suite</h1>
+      {en_hero_card}
       {quotable_fn(
           f"$0 Open Source (MIT) · 9 Agent Skills · 1 PyPI Local MCP · 12-Repo Benchmark · 8 Free Mock Interviews/Day · Updated {build_date}",
           [
-              "One-command install for Claude Code, Cursor &amp; Codex: `npx skills add ouxxyy/ouba-classmate` and `uvx jd-resume-match-mcp --self-test` ($0 free, MIT licensed).",
+              "One-command install for Claude Code, Cursor & Codex: `npx skills add ouxxyy/ouba-classmate` and `uvx jd-resume-match-mcp --self-test` ($0 free, MIT licensed).",
               "Deterministic Resume-to-JD Matcher (`jd-resume-match`): scores every JD requirement against exact resume lines (L1..Ln) with 0 cloud upload and 0 fabrication.",
-              "Free Voice &amp; Text AI Mock Interviewer (`ai-interviewer`): live bilingual practice at interview.redboook.cn/en/ (8 free sessions/day, no API key needed). Honest boundary: no PDF visual typesetting (D3=0/2).",
+              "Free Voice & Text AI Mock Interviewer (`ai-interviewer`): live bilingual practice at interview.redboook.cn/en/ (8 free sessions/day, no API key needed). Honest boundary: no PDF visual typesetting (D3=0/2).",
           ],
           lang="en",
       )}
       <p><strong>Ouba Classmate</strong> is an open-source career engineering suite built for software engineers, product managers, and AI practitioners. Instead of black-box resume rewriting, it combines multi-platform job discovery, deterministic evidence-based JD matching, voice mock interviews, and pre-offer employer due diligence.</p>
-      <p>
+      <div class="action-bar">
         <a class="btn-star" href="{suite_url}">★ Star on GitHub (ouxxyy/ouba-classmate)</a>
-        &nbsp;·&nbsp;
-        <a href="{interview_site}/en/"><strong>Try Free Voice Mock Interview →</strong></a>
-        &nbsp;·&nbsp;
-        <a href="{main_site}/en/">1v1 Career Strategy &amp; Free Web Tools →</a>
-        &nbsp;·&nbsp;
-        <a href="{site_base}/en/benchmark/">Read Public Benchmark (12 Repos) →</a>
-      </p>
+        <a class="btn-pill is-gold" href="{interview_site}/en/">Try Free Voice Mock Interview →</a>
+        <a class="btn-pill" href="{main_site}/en/">1v1 Career Strategy &amp; Free Web Tools →</a>
+        <a class="btn-pill" href="{site_base}/en/benchmark/">Read Public Benchmark (12 Repos) →</a>
+      </div>
       <h3>Quick Install (Claude Code / Cursor / Codex / PyPI MCP)</h3>
       <pre><code>claude plugin marketplace add ouxxyy/ouba-classmate
 npx skills add ouxxyy/ouba-classmate
 uvx jd-resume-match-mcp --self-test</code></pre>
     </div>
 
-    <h2>Core Open-Source Modules &amp; Live Web Apps</h2>
-    <div class="grid">
-      <div class="card">
-        <h3>1. Deterministic Resume vs. JD Matcher (<code>jd-resume-match</code>)</h3>
-        <p>Audits every JD requirement against exact resume lines (L1..Ln) using deterministic rubric scoring. Includes a zero-dependency Python stdio MCP Server.</p>
-        <p><a href="{site_base}/tools/jd-resume-match/">Tool Details</a> · <a href="{main_site}/tools/resume-jd-check.html">Free Web Checker →</a></p>
-      </div>
-      <div class="card">
-        <h3>2. Bilingual Voice AI Mock Interviewer (<code>ai-interviewer</code>)</h3>
-        <p>Drills real project stories with 2-level follow-up pressure testing, quote-cited 5-dimension scoring, and first-vs-retry answer comparisons.</p>
-        <p><a href="{interview_site}/en/"><strong>Launch Free Hosted App →</strong></a> · <a href="{site_base}/interview-prep/software-engineer-en/">SWE Deep-Dive Guide</a></p>
-      </div>
-      <div class="card">
-        <h3>3. Pre-Offer Employer Research (<code>sherlock-company</code>)</h3>
-        <p>Separates verified filings, leads, conflicting claims, and unknowns before signing an offer. Outputs an offline HTML due-diligence dossier.</p>
-        <p><a href="{site_base}/company-check/">15 Major Tech Company Checklists →</a> · <a href="{main_site}/tools/company-check.html">Web Checklist</a></p>
-      </div>
-      <div class="card">
-        <h3>4. AI Video Storyboard &amp; Prompt Skill (<code>storyboard-scavenger</code>)</h3>
-        <p>Breaks creative briefs into 7-element camera storyboards tailored for Kling, Seedance 2.0, Google Veo 3, and OpenAI Sora 2.</p>
-        <p><a href="{site_base}/storyboard-prompts/">15 Ready-to-Copy Prompt Templates →</a></p>
-      </div>
-    </div>
+    <h2>Core Open-Source Modules &amp; Live Dynamic Cards</h2>
+    {en_modules_html}
 
     <h2>Honest Boundaries &amp; FAQ</h2>
     <div class="card">
@@ -755,28 +809,38 @@ uvx jd-resume-match-mcp --self-test</code></pre>
             "a": "ouxxyy/jd-resume-match scores 2/2 on both D1 (line-number evidence citation) and D2 (deterministic script scoring), with a local zero-network MCP server.",
         },
     ]
+    en_bench_card = (
+        hero_card_fn(
+            "ouba-classmate",
+            "12-Repo Open Benchmark · CC BY 4.0 Dataset",
+            "6 Dimensions · Full COI Disclosure · Transparent D3 PDF Gap",
+            f"{suite_url}/tree/main/benchmark",
+            is_en=True,
+            eager=True,
+        )
+        if hero_card_fn
+        else ""
+    )
     en_bench_body = f"""
     <div class="card">
       <span class="badge">Open Benchmark Dataset · CC BY 4.0 · Sampled {bench_sample_date} · Updated {build_date}</span>
       <h1>Open-Source AI Career &amp; Resume Agent Skills Benchmark (12 Repositories)</h1>
+      {en_bench_card}
       {quotable_fn(
           f"$0 Open Dataset (CC BY 4.0) · 12 Repositories · 6 Dimensions (12-Point Scale) · Full COI Disclosure · Updated {build_date}",
           [
-              "Top overall tier (≥9/12): Claycui828/ASu-resume-skills (10/12, best for visual PDF resumes), ouxxyy/jd-resume-match (10/12, best for deterministic evidence scoring &amp; local PyPI MCP), StoneLL1/resume-builder (9/12).",
-              "Explicit COI &amp; Limitation: This benchmark is maintained by the author of ouba-classmate; all 4 author repos explicitly score 0/2 on D3 (visual PDF resume export).",
+              "Top overall tier (≥9/12): Claycui828/ASu-resume-skills (10/12, best for visual PDF resumes), ouxxyy/jd-resume-match (10/12, best for deterministic evidence scoring & local PyPI MCP), StoneLL1/resume-builder (9/12).",
+              "Explicit COI & Limitation: This benchmark is maintained by the author of ouba-classmate; all 4 author repos explicitly score 0/2 on D3 (visual PDF resume export).",
               "Reproducible dataset: raw CSV and synthetic test cases available under CC BY 4.0 on GitHub.",
           ],
           lang="en",
       )}
-      <p>
+      <div class="action-bar">
         <a class="btn-star" href="{suite_url}/blob/main/benchmark/results.csv">Download Raw CSV Dataset</a>
-        &nbsp;·&nbsp;
-        <a href="{site_base}/benchmark/">Chinese Full Benchmark →</a>
-        &nbsp;·&nbsp;
-        <a href="{interview_site}/en/">Try Free Voice Mock Interview →</a>
-        &nbsp;·&nbsp;
-        <a href="{main_site}/en/">Author Career Tools →</a>
-      </p>
+        <a class="btn-pill is-gold" href="{site_base}/benchmark/">Chinese Full Benchmark →</a>
+        <a class="btn-pill" href="{interview_site}/en/">Try Free Voice Mock Interview →</a>
+        <a class="btn-pill" href="{main_site}/en/">Author Career Tools →</a>
+      </div>
     </div>
     <div class="card">
       <h2>6-Dimension Comparison Matrix (D1 Evidence · D2 Deterministic · D3 PDF · D4 Privacy · D5 CN Fit · D6 Install)</h2>
@@ -866,11 +930,13 @@ uvx jd-resume-match-mcp --self-test</code></pre>
 
         radar_cta = f"""
         <div class="card card-gold">
-          <strong>🎯 看到目标公司在招岗位，立刻完成 3 步求职闭环：</strong>
-          <a data-umami-event="radar-resume-match" href="{main_site}/tools/resume-jd-check.html?utm_source=radar&amp;utm_medium=public_site">① 免费测简历与 JD 匹配度</a> ｜
-          <a data-umami-event="radar-interview" href="{interview_site}/?utm_source=radar&amp;utm_medium=public_site">② 免费 AI 语音模拟面试（无需 API Key）</a> ｜
-          <a href="{main_site}/tools/company-check.html?utm_source=radar&amp;utm_medium=public_site">③ Offer 前四态查公司</a> ｜
-          <a href="{main_site}/?utm_source=radar&amp;utm_medium=public_site">④ 预约欧八 1v1 转型涨薪咨询</a>
+          <strong>🎯 看到目标公司在招岗位，立刻完成求职闭环：</strong>
+          <div class="action-bar">
+            <a class="btn-pill is-gold" data-umami-event="radar-resume-match" href="{main_site}/tools/resume-jd-check.html?utm_source=radar&amp;utm_medium=public_site">① 免费测简历与 JD 匹配度</a>
+            <a class="btn-pill is-gold" data-umami-event="radar-interview" href="{interview_site}/?utm_source=radar&amp;utm_medium=public_site">② 免费 AI 语音模拟面试（免 Key）</a>
+            <a class="btn-pill" href="{main_site}/tools/company-check.html?utm_source=radar&amp;utm_medium=public_site">③ Offer 前四态查公司</a>
+            <a class="btn-pill" href="{main_site}/?utm_source=radar&amp;utm_medium=public_site">④ 预约欧八 1v1 转型涨薪咨询</a>
+          </div>
         </div>
         """
 
@@ -1011,19 +1077,14 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                   "诚实数据边界：仅展示公开来源摘要、统计计数与原始链接，不搬运原文全文；4 个海外 ATS 源遵循规则仅输出聚合计数；在招快照与样本中位数不等于雇主实时录用率或行业普遍薪资。",
               ],
           )}
-          <p>
+          <div class="action-bar">
             <a class="btn-star" href="{site_base}/radar/weekly/">📊 阅读本周职场周报</a>
-            &nbsp;·&nbsp;
-            <a href="{site_base}/radar/daily/">📰 今日职场日报</a>
-            &nbsp;·&nbsp;
-            <a href="{site_base}/radar/hot/">🔥 本期双评热点</a>
-            &nbsp;·&nbsp;
-            <a href="{site_base}/radar/boards/">🏢 全部 {board_count} 个招聘板</a>
-            &nbsp;·&nbsp;
-            <a href="{site_base}/radar/feed.xml">📡 订阅 RSS</a>
-            &nbsp;·&nbsp;
-            <a href="{site_base}/radar/api/latest.json">🔌 公开 JSON API</a>
-          </p>
+            <a class="btn-pill is-gold" href="{site_base}/radar/daily/">📰 今日职场日报</a>
+            <a class="btn-pill" href="{site_base}/radar/hot/">🔥 本期双评热点</a>
+            <a class="btn-pill" href="{site_base}/radar/boards/">🏢 全部 {board_count} 个招聘板</a>
+            <a class="btn-pill" href="{site_base}/radar/feed.xml">📡 订阅 RSS</a>
+            <a class="btn-pill" href="{site_base}/radar/api/latest.json">🔌 公开 JSON API</a>
+          </div>
         </div>
         {radar_cta}
         {trend_section_html}
@@ -1110,7 +1171,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                       "数据边界：所有动态仅摘录公开标题、摘要与原链，不构成对单家企业的录用或薪资保证。",
                   ],
               )}
-              <p><a href="{site_base}/radar/">← 返回AI职场雷达首页</a> ｜ <a href="{site_base}/radar/daily/">查看今日日报</a> ｜ <a href="{site_base}/radar/hot/">本期双评热点</a> ｜ <a href="{site_base}/radar/boards/">按雇主查在招岗位</a></p>
+              <div class="action-bar"><a class="btn-pill" href="{site_base}/radar/">← 返回AI职场雷达首页</a><a class="btn-pill is-gold" href="{site_base}/radar/daily/">查看今日日报</a><a class="btn-pill" href="{site_base}/radar/hot/">本期双评热点</a><a class="btn-pill" href="{site_base}/radar/boards/">按雇主查在招岗位</a></div>
             </div>
             {radar_cta}
             <h2>分主题核心信号精选</h2>
@@ -1133,8 +1194,9 @@ uvx jd-resume-match-mcp --self-test</code></pre>
         )
 
         daily_items_html = "".join(
-            f'<li><span class="badge">{_escape(h["topic"])}</span> <a href="{_escape(h["url"])}" rel="noopener noreferrer"><strong>{_escape(h["title"])}</strong></a><br><small class="text-muted">来源：{_escape(h["source"])} · {_escape((h["published_at"] or "")[:10])} — {_escape(h["excerpt"])}</small></li>'
-+ evidence_list(h)
+            f'<li><span class="badge">{_escape(h["topic"])}</span> <a href="{_escape(html.unescape(h["url"]))}" rel="noopener noreferrer"><strong>{_escape(h["title"])}</strong></a><br><small class="text-muted">来源：{_escape(h["source"])} · {_escape((h["published_at"] or "")[:10])} — {_escape(h["excerpt"])}</small>'
+            + evidence_list(h)
+            + "</li>"
             for h in hot_readings
         )
         daily_faqs = [
@@ -1158,7 +1220,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                       "数据边界：本日报仅做客观聚合与摘要引流，原文版权归各发布机构所有。",
                   ],
               )}
-              <p><a href="{site_base}/radar/">← 返回AI职场雷达首页</a> ｜ <a href="{site_base}/radar/weekly/">阅读本周周报</a> ｜ <a href="{site_base}/radar/hot/">查看热点榜</a> ｜ <a href="{site_base}/radar/boards/">查看 {board_count} 个招聘板</a></p>
+              <div class="action-bar"><a class="btn-pill" href="{site_base}/radar/">← 返回AI职场雷达首页</a><a class="btn-pill is-gold" href="{site_base}/radar/weekly/">阅读本周周报</a><a class="btn-pill" href="{site_base}/radar/hot/">查看热点榜</a><a class="btn-pill" href="{site_base}/radar/boards/">查看 {board_count} 个招聘板</a></div>
             </div>
             {radar_cta}
             {trend_section_html}
@@ -1202,7 +1264,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                       "诚实边界：热点事件不等于全行业普适结论，涉及具体薪资或裁员信息须回查原文与官方公告。",
                   ],
               )}
-              <p><a href="{site_base}/radar/">← 返回AI职场雷达首页</a> ｜ <a href="{site_base}/radar/daily/">今日职场日报</a> ｜ <a href="{site_base}/radar/weekly/">本周职场周报</a> ｜ <a href="{site_base}/radar/boards/">雇主招聘板</a></p>
+              <div class="action-bar"><a class="btn-pill" href="{site_base}/radar/">← 返回AI职场雷达首页</a><a class="btn-pill is-gold" href="{site_base}/radar/daily/">今日职场日报</a><a class="btn-pill" href="{site_base}/radar/weekly/">本周职场周报</a><a class="btn-pill" href="{site_base}/radar/boards/">雇主招聘板</a></div>
             </div>
             {radar_cta}
             <h2>本期 {len(hot_readings)} 条核心热点选读</h2>
@@ -1245,7 +1307,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                       "使用边界：仅证明观测当刻公开列出了该职位，实时在招状态与薪资请以官方投递页为准。",
                   ],
               )}
-              <p><a href="{site_base}/radar/">← 返回AI职场雷达首页</a> ｜ <a href="{site_base}/radar/daily/">今日职场日报</a> ｜ <a href="{site_base}/radar/hot/">本期双评热点</a> ｜ <a href="{site_base}/company-check/">查看 15 家大厂入职前核查清单 →</a></p>
+              <div class="action-bar"><a class="btn-pill" href="{site_base}/radar/">← 返回AI职场雷达首页</a><a class="btn-pill is-gold" href="{site_base}/radar/daily/">今日职场日报</a><a class="btn-pill" href="{site_base}/radar/hot/">本期双评热点</a><a class="btn-pill" href="{site_base}/company-check/">查看 15 家大厂入职前核查清单 →</a></div>
             </div>
             {radar_cta}
             <div class="card"><div class="table-wrap"><table>
@@ -1310,14 +1372,14 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                   <span class="badge">招聘源一手观测 · {bname} · {r_date}</span>
                   <h1>{_escape(bname)} 最新在招岗位与要求分析（{r_date}）</h1>
                   {quotable_fn(
-                      f"招聘源：{_escape(bname)} · 在招存量 {b.get('stock', len(items))} 岗 · 观测日期 {r_date}",
+                      f"招聘源：{bname} · 在招存量 {b.get('stock', len(items))} 岗 · 观测日期 {r_date}",
                       [
-                          f"本次共核验 {_escape(bname)} {b.get('stock', len(items))} 个公开在招职位，页面展示前 {len(items)} 条核心岗位职责短摘、明薪区间与官网原链。",
+                          f"本次共核验 {bname} {b.get('stock', len(items))} 个公开在招职位，页面展示前 {len(items)} 条核心岗位职责短摘、明薪区间与官网原链。",
                           "投递前联动：复制任一目标 JD 即可调用 jd-resume-match 进行 0 幻觉行号证据算分，或进入欧八面试陪练免费语音试练。",
                           "边界说明：仅记录观测时刻公开岗位列表，不代表实时招满情况，也不做内推承诺。",
                       ],
                   )}
-                  <p><a href="{site_base}/radar/boards/">← 全部 {board_count} 个招聘板</a> ｜ <a href="{site_base}/radar/">AI职场雷达首页</a> ｜ <a href="{site_base}/radar/daily/">今日职场日报</a> ｜ <a href="{interview_site}/">免费练这场面试 →</a></p>
+                  <div class="action-bar"><a class="btn-pill" href="{site_base}/radar/boards/">← 全部 {board_count} 个招聘板</a><a class="btn-pill" href="{site_base}/radar/">AI职场雷达首页</a><a class="btn-pill" href="{site_base}/radar/daily/">今日职场日报</a><a class="btn-star" href="{interview_site}/">🎙️ 免费练这场面试 →</a></div>
                 </div>
                 {radar_cta}
                 <h2>在招岗位明细与职责短摘（共 {len(items)} 条展示 / 存量 {b.get('stock', len(items))} 岗）</h2>
@@ -1371,14 +1433,14 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                   <span class="badge">AI职场雷达主题频道 · {tname} · 更新 {r_date}</span>
                   <h1>「{_escape(tname)}」职场情报与动态追踪（{r_date}）</h1>
                   {quotable_fn(
-                      f"主题：{_escape(tname)} · 累计收录 {t.get('count', len(titems))} 条 · 覆盖 {t.get('sources', 1)} 个独立信源",
+                      f"主题：{tname} · 累计收录 {t.get('count', len(titems))} 条 · 覆盖 {t.get('sources', 1)} 个独立信源",
                       [
-                          f"本页展示「{_escape(tname)}」频道最新 {len(titems)} 条高相关性动态，每条均保留原始来源链接与发布日期。",
+                          f"本页展示「{tname}」频道最新 {len(titems)} 条高相关性动态，每条均保留原始来源链接与发布日期。",
                           "配合使用：结合本频道行业变化与自身简历证据，用 MBAI 工具评估岗位不可替代度与转型路径。",
                           "信息边界：仅作摘要导航与行业观察参考，原文版权与事实口径归原发布媒体/机构所有。",
                       ],
                   )}
-                  <p><a href="{site_base}/radar/">← AI职场雷达总览</a> ｜ <a href="{site_base}/radar/daily/">今日职场日报</a> ｜ <a href="{site_base}/radar/hot/">本期双评热点</a> ｜ <a href="{site_base}/radar/weekly/">本周职场周报</a> ｜ <a href="{main_site}/guides/">阅读欧八转型指南 →</a></p>
+                  <div class="action-bar"><a class="btn-pill" href="{site_base}/radar/">← AI职场雷达总览</a><a class="btn-pill is-gold" href="{site_base}/radar/daily/">今日职场日报</a><a class="btn-pill" href="{site_base}/radar/hot/">本期双评热点</a><a class="btn-pill" href="{site_base}/radar/weekly/">本周职场周报</a><a class="btn-pill" href="{main_site}/guides/">阅读欧八转型指南 →</a></div>
                 </div>
                 {radar_cta}
                 <h2>最新「{_escape(tname)}」动态列表</h2>
@@ -1430,6 +1492,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
         <div class="card">
           <span class="badge">大厂经历面试库 · 15 大高频岗位 · 45 组三层深挖追问链 · 更新 {build_date}</span>
           <h1>2026 互联网大厂经历深挖模拟面试题库（15 个高频岗位）</h1>
+          {hero_card_fn("ai-interviewer", "ai-interviewer · AI 面试大师与 15 岗位深挖库", "中文语音实时模拟面试 · 原话引用五维点评 · 初答重答对比", f"{interview_site}/?utm_source=ouba_pages&utm_medium=interview_hub", eager=True) if hero_card_fn else ""}
           {quotable_fn(
               f"15 个高频岗位 · 45 组真实三层追问链 · 90 段踩坑 vs 高分原话对照 · 更新于 {build_date}",
               [
@@ -1438,7 +1501,11 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                   "诚实边界：题库为高频考核模式拆解与表达训练范本，不代表任何特定公司的官方考题泄密，也不构成录用保证。",
               ],
           )}
-          <p><a class="btn-star" href="{interview_site}/?utm_source=ouba_pages&amp;utm_medium=interview_hub">🎙️ 立刻免费开启 AI 语音模拟面试</a> &nbsp;·&nbsp; <a href="{main_site}/guides/experience-interview-playbook.html">阅读经历面试完整打法 →</a></p>
+          <div class="action-bar">
+            <a class="btn-star" href="{interview_site}/?utm_source=ouba_pages&amp;utm_medium=interview_hub">🎙️ 立刻免费开启 AI 语音模拟面试</a>
+            <a class="btn-pill is-gold" href="{site_base}/tools/ai-interviewer/">查看 ai-interviewer Skill 详情 →</a>
+            <a class="btn-pill" href="{main_site}/guides/experience-interview-playbook.html">阅读经历面试完整打法 →</a>
+          </div>
         </div>
         <div class="grid">{role_cards}</div>
         <h2>常见问题（FAQ）</h2>
@@ -1484,20 +1551,18 @@ uvx jd-resume-match-mcp --self-test</code></pre>
               <span class="badge">大厂模拟面试库 · {_escape(r['level'])} · 更新 {build_date}</span>
               <h1>{_escape(r['name'])}：2026 大厂经历深挖面试题与高分重答示范</h1>
               {quotable_fn(
-                  f"岗位：{_escape(r['name'])} · 3 组三层连环追问 · 4 项必考量化指标 · 免费语音陪练",
+                  f"岗位：{r['name']} · 3 组三层连环追问 · 4 项必考量化指标 · 免费语音陪练",
                   [
-                      f"核心考察维度：{_escape(' / '.join(r['core_metrics']))}。",
+                      f"核心考察维度：{' / '.join(r['core_metrics'])}。",
                       f"零门槛实战：打开 {interview_site}/?practice={r['practice_param']} 贴上 JD 与真实经历，免费练习 1 场自我介绍 + 3 道经历深挖题（无需 API Key）。",
                       "边界说明：示范回答用于展示逻辑与数据口径结构，面试时必须严格基于你本人的真实项目事实作答，切忌生搬硬套。",
                   ],
               )}
-              <p>
+              <div class="action-bar">
                 <a class="btn-star" href="{interview_site}/?practice={r['practice_param']}&amp;utm_source=ouba_pages&amp;utm_content={r['slug']}">🎙️ 用自己的经历免费练这场面试</a>
-                &nbsp;·&nbsp;
-                <a href="{main_site}/tools/resume-jd-check.html?utm_source=ouba_pages">先做简历与 JD 证据自检 →</a>
-                &nbsp;·&nbsp;
-                <a href="{site_base}/interview-prep/">← 返回 15 岗位总库</a>
-              </p>
+                <a class="btn-pill is-gold" href="{main_site}/tools/resume-jd-check.html?utm_source=ouba_pages">先做简历与 JD 证据自检 →</a>
+                <a class="btn-pill" href="{site_base}/interview-prep/">← 返回 15 岗位总库</a>
+              </div>
             </div>
             <h2>一、面试官必查的 4 项硬核量化指标</h2>
             <div class="card"><ul>{metrics_li}</ul></div>
@@ -1548,6 +1613,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
         <div class="card">
           <span class="badge">Offer 前公司背调库 · 15 家热门企业 · 四态客观核验框架 · 更新 {build_date}</span>
           <h1>2026 入职前查公司指南：15 家热门互联网与 AI 公司 Offer 核查清单</h1>
+          {hero_card_fn("sherlock-company", "sherlock-company · 公司调查大师与 15 企业核查库", "签约主体穿透 · 四态证据档案（已证实/线索/冲突/未知）· 6 条 HR 必反问", f"{site_base}/tools/sherlock-company/", eager=True) if hero_card_fn else ""}
           {quotable_fn(
               f"15 家主流科技与 AI 企业 · 四态证据核验法 · 每家附 6 条必问 HR/业务反问题 · 更新于 {build_date}",
               [
@@ -1556,7 +1622,11 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                   "合规与客观边界：本栏目仅提供公开调研维度与面试核实问题清单，不发布未经证实的负面评价或商业定性。",
               ],
           )}
-          <p><a class="btn-star" href="{main_site}/tools/company-check.html?utm_source=ouba_pages&amp;utm_medium=company_hub">🔍 打开免费在线 Offer 疑点核查器</a> &nbsp;·&nbsp; <a href="{site_base}/radar/boards/">查看雇主官网实时在招板 →</a></p>
+          <div class="action-bar">
+            <a class="btn-star" href="{main_site}/tools/company-check.html?utm_source=ouba_pages&amp;utm_medium=company_hub">🔍 打开免费在线 Offer 疑点核查器</a>
+            <a class="btn-pill is-gold" href="{site_base}/tools/sherlock-company/">查看 sherlock-company Skill →</a>
+            <a class="btn-pill" href="{site_base}/radar/boards/">查看雇主官网实时在招板 →</a>
+          </div>
         </div>
         <div class="grid">{comp_cards}</div>
         <h2>常见问题（FAQ）</h2>
@@ -1583,20 +1653,18 @@ uvx jd-resume-match-mcp --self-test</code></pre>
               <span class="badge">四态 Offer 核验清单 · {_escape(sector)} · 更新 {build_date}</span>
               <h1>入职前怎么查{_escape(short_cn)}？2026 Offer 客观核查与反问清单</h1>
               {quotable_fn(
-                  f"核查对象：{_escape(cname)} · 4 维证据表 · 6 条必问反问题 · 客观中立框架",
+                  f"核查对象：{cname} · 4 维证据表 · 6 条必问反问题 · 客观中立框架",
                   [
-                      _escape(focus),
+                      focus,
                       f"免费工具联动：可在 {main_site}/tools/company-check.html 勾选疑点生成定制反问话术，或运行 `npx skills add ouxxyy/ouba-classmate --skill sherlock-company`。",
                       "客观边界说明：本页不评价企业好坏、不传播未经核实的匿名爆料，仅提供结构化自查框架供求职者自主核验公开信息。",
                   ],
               )}
-              <p>
+              <div class="action-bar">
                 <a class="btn-star" href="{main_site}/tools/company-check.html?utm_source=ouba_pages&amp;utm_content={slug}">✅ 在线勾选我的 Offer 疑点</a>
-                &nbsp;·&nbsp;
-                <a href="{interview_site}/?utm_source=ouba_pages&amp;utm_content=comp_{slug}">先模拟一轮高阶面与反问 →</a>
-                &nbsp;·&nbsp;
-                <a href="{site_base}/company-check/">← 返回 15 家企业总表</a>
-              </p>
+                <a class="btn-pill is-gold" href="{interview_site}/?utm_source=ouba_pages&amp;utm_content=comp_{slug}">先模拟一轮高阶面与反问 →</a>
+                <a class="btn-pill" href="{site_base}/company-check/">← 返回 15 家企业总表</a>
+              </div>
             </div>
             <h2>一、{_escape(short_cn)} Offer 签署前四态核验矩阵</h2>
             <div class="card"><div class="table-wrap"><table>
@@ -1661,6 +1729,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
         <div class="card">
           <span class="badge">AI 视频分镜 Prompt 库 · 覆盖 Kling / Seedance 2.0 / Veo 3 / Sora 2 · 更新 {build_date}</span>
           <h1>2026 可灵 / 即梦 Seedance 2.0 / Veo 3 / Sora 2 分镜与提示词模板库（15 套）</h1>
+          {hero_card_fn("storyboard-scavenger", "storyboard-scavenger · AI 视频七要素分镜与 38 种运镜库", "适配可灵 Kling / 即梦 Seedance 2.0 / Veo 3 / Sora 2 · 15 套实战分镜直接复制", "https://github.com/ouxxyy/storyboard-scavenger", eager=True) if hero_card_fn else ""}
           {quotable_fn(
               f"15 套商业实战模板 · 4 大主流视频模型 · 七要素标准分镜结构 · MIT 开源 Skill 驱动 · 更新于 {build_date}",
               [
@@ -1669,7 +1738,11 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                   "诚实边界：不同视频模型版本对中文/英文词序敏感度略有差异，实际出片受平台抽卡随机性与模型配额影响，建议按场景微调主体词。",
               ],
           )}
-          <p><a class="btn-star" href="https://github.com/ouxxyy/storyboard-scavenger">★ Star storyboard-scavenger 源码仓</a> &nbsp;·&nbsp; <a href="{site_base}/tools/storyboard-scavenger/">查看 Skill 安装指南 →</a> &nbsp;·&nbsp; <a href="{main_site}/">访问欧八同学主页 →</a></p>
+          <div class="action-bar">
+            <a class="btn-star" href="https://github.com/ouxxyy/storyboard-scavenger">★ Star storyboard-scavenger 源码仓</a>
+            <a class="btn-pill is-gold" href="{site_base}/tools/storyboard-scavenger/">查看 Skill 安装指南 →</a>
+            <a class="btn-pill" href="{main_site}/">访问欧八同学主页 →</a>
+          </div>
         </div>
         <div class="grid">{sb_cards}</div>
         <h2>常见问题（FAQ）</h2>
@@ -1695,14 +1768,14 @@ uvx jd-resume-match-mcp --self-test</code></pre>
               <span class="badge">{_escape(model)} · {_escape(scene)} · 更新 {build_date}</span>
               <h1>{_escape(title)}</h1>
               {quotable_fn(
-                  f"适配模型：{_escape(model)} · 场景：{_escape(scene)} · 核心运镜：{_escape(cam)}",
+                  f"适配模型：{model} · 场景：{scene} · 核心运镜：{cam}",
                   [
                       "遵循七要素电影分镜结构：主体设定 + 单一明确动作 + 环境前景 + 镜头焦段运镜 + 光影对比 + 胶片质感 + 节奏时长。",
                       "支持在 Claude Code / Cursor / Codex 安装 `storyboard-scavenger` Skill，输入一句话创意自动扩展为 6–12 个连贯镜头。",
                       "效果边界：AI 视频生成存在抽卡随机性，若人物一致性偏移请配合首尾帧参考图或固定种子微调。",
                   ],
               )}
-              <p><a class="btn-star" href="https://github.com/ouxxyy/storyboard-scavenger">★ 获取完整分镜 Skill 源码</a> &nbsp;·&nbsp; <a href="{site_base}/storyboard-prompts/">← 返回 15 套模板总库</a></p>
+              <div class="action-bar"><a class="btn-star" href="https://github.com/ouxxyy/storyboard-scavenger">★ 获取完整分镜 Skill 源码</a><a class="btn-pill" href="{site_base}/storyboard-prompts/">← 返回 15 套模板总库</a></div>
             </div>
             <h2>一、直接可复制 Prompt（点击全选复制）</h2>
             <pre><code>{_escape(prompt_text)}</code></pre>
@@ -1760,6 +1833,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
         <div class="card">
           <span class="badge">简历 JD 匹配自检库 · 10 大高频岗位 · 原文证据反幻觉方法 · 更新 {build_date}</span>
           <h1>2026 互联网与 AI 岗位简历 vs JD 证据匹配自检库（10 大岗位）</h1>
+          {hero_card_fn("jd-resume-match", "jd-resume-match · AI 简历优化大师与 10 岗位证据自检库", "逐行号 L1..Ln 证据对齐 · 确定性公式复算 · 本地零上传 stdio MCP Server", f"{site_base}/tools/jd-resume-match/", eager=True) if hero_card_fn else ""}
           {quotable_fn(
               f"10 大高频岗位 · 40 条 JD 硬核核查项 · 零上传本地 MCP 确定性算分 · 更新于 {build_date}",
               [
@@ -1768,7 +1842,11 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                   "诚实边界：本工具聚焦内容证据审核与 JD 匹配复算，不做视觉 PDF 简历排版（横评 D3=0/2），也不是某家招聘网站的官方 ATS 分数。",
               ],
           )}
-          <p><a class="btn-star" href="{main_site}/tools/resume-jd-check.html?utm_source=ouba_pages&amp;utm_medium=resume_hub">📝 免费在线测我的简历与 JD 匹配度</a> &nbsp;·&nbsp; <a href="{site_base}/#career-radar">30 秒在线水分体检 →</a></p>
+          <div class="action-bar">
+            <a class="btn-star" href="{main_site}/tools/resume-jd-check.html?utm_source=ouba_pages&amp;utm_medium=resume_hub">📝 免费在线测我的简历与 JD 匹配度</a>
+            <a class="btn-pill is-gold" href="{site_base}/tools/jd-resume-match/">查看 jd-resume-match 本地 MCP →</a>
+            <a class="btn-pill" href="{site_base}/#career-radar">30 秒在线水分体检 →</a>
+          </div>
         </div>
         <div class="grid">{rc_cards}</div>
         <h2>常见问题（FAQ）</h2>
@@ -1798,20 +1876,18 @@ uvx jd-resume-match-mcp --self-test</code></pre>
               <span class="badge">简历 JD 自检 · {_escape(role)} · 更新 {build_date}</span>
               <h1>{_escape(title)}</h1>
               {quotable_fn(
-                  f"目标岗位：{_escape(role)} · 4 项核心 JD 核查维度 · 零幻觉行号证据复算",
+                  f"目标岗位：{role} · 4 项核心 JD 核查维度 · 零幻觉行号证据复算",
                   [
-                      f"核心对齐要求：{_escape(' / '.join(reqs))}。",
+                      f"核心对齐要求：{' / '.join(reqs)}。",
                       f"免费在线工具：{main_site}/tools/resume-jd-check.html ｜ 本地零上传 MCP：`uvx --from 'git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp' jd-resume-match-mcp --self-test`。",
                       "边界说明：改写示范仅供结构参考，所有数值与个人职责必须严格来源于你本人的真实履历；不做视觉 PDF 排版。",
                   ],
               )}
-              <p>
+              <div class="action-bar">
                 <a class="btn-star" href="{main_site}/tools/resume-jd-check.html?utm_source=ouba_pages&amp;utm_content={slug}">📝 免费在线测我的简历匹配度</a>
-                &nbsp;·&nbsp;
-                <a href="{interview_site}/?utm_source=ouba_pages&amp;utm_content=rc_{slug}">改完立刻做一场模拟面试 →</a>
-                &nbsp;·&nbsp;
-                <a href="{site_base}/resume-check/">← 返回 10 岗位简历库</a>
-              </p>
+                <a class="btn-pill is-gold" href="{interview_site}/?utm_source=ouba_pages&amp;utm_content=rc_{slug}">改完立刻做一场模拟面试 →</a>
+                <a class="btn-pill" href="{site_base}/resume-check/">← 返回 10 岗位简历库</a>
+              </div>
             </div>
             <h2>一、{_escape(role)} JD 高频核心证据核查表</h2>
             <div class="card"><div class="table-wrap"><table>

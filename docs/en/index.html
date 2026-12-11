@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0C0B0A">
   <title>Ouba Classmate — Open-Source AI Career Agent Skills &amp; Local MCP Server</title>
   <meta name="description" content="One-command Agent Skills suite for Claude Code, Cursor &amp; Codex: deterministic resume-to-JD evidence matching (MCP), free voice AI mock interviews, pre-offer due diligence, and 12-repo benchmark.">
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
@@ -12,7 +13,7 @@
   <link rel="alternate" hreflang="x-default" href="https://oubacareer.com/">
   <link rel="alternate" type="application/rss+xml" title="Career Radar — Employer Hiring & Job Market Signals" href="https://oubacareer.com/radar/feed.xml">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-  <link rel="stylesheet" href="/assets/site.css?v=20261211">
+  <link rel="stylesheet" href="/assets/site.css?v=20261211b">
   <meta property="og:site_name" content="Ouba Classmate · Open AI Career Suite">
   <meta property="og:title" content="Ouba Classmate — Open-Source AI Career Agent Skills &amp; Local MCP Server">
   <meta property="og:description" content="One-command Agent Skills suite for Claude Code, Cursor &amp; Codex: deterministic resume-to-JD evidence matching (MCP), free voice AI mock interviews, pre-offer due diligence, and 12-repo benchmark.">
@@ -100,7 +101,7 @@
         </div>
       </a>
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="https://oubacareer.com/en/" class="is-active">Suite Home</a>
+        <a href="https://oubacareer.com/en/" class="is-active" aria-current="page">Suite Home</a>
         <a href="https://oubacareer.com/en/benchmark/">Benchmark</a>
         <a href="https://oubacareer.com/en/radar/">Career Radar</a>
         <a href="https://interview.redboook.cn/en/?utm_source=ouba_pages&amp;utm_medium=nav">Voice Interview</a>
@@ -120,7 +121,7 @@
   </div>
 
   <nav id="mobile-drawer" class="mobile-drawer" aria-hidden="true" aria-label="Mobile navigation menu">
-    <a href="https://oubacareer.com/en/" class="is-active">Suite Home</a>
+    <a href="https://oubacareer.com/en/" class="is-active" aria-current="page">Suite Home</a>
   <a href="https://oubacareer.com/en/benchmark/">Benchmark</a>
   <a href="https://oubacareer.com/en/radar/">Career Radar</a>
   <a href="https://interview.redboook.cn/en/?utm_source=ouba_pages&amp;utm_medium=nav">Voice Interview</a>
@@ -135,54 +136,31 @@
     <div class="card">
       <span class="badge">Open Source · MIT · Updated 2026-12-11</span>
       <h1>Ouba Classmate — Open-Source AI Career Agent Skills &amp; Local MCP Suite</h1>
-      <div class="quotable-summary"><div class="quotable-kicker">⚡ 30-Second Executive Summary · $0 Open Source (MIT) · 9 Agent Skills · 1 PyPI Local MCP · 12-Repo Benchmark · 8 Free Mock Interviews/Day · Updated 2026-12-11</div><ul><li>One-command install for Claude Code, Cursor &amp;amp; Codex: `npx skills add ouxxyy/ouba-classmate` and `uvx jd-resume-match-mcp --self-test` ($0 free, MIT licensed).</li><li>Deterministic Resume-to-JD Matcher (`jd-resume-match`): scores every JD requirement against exact resume lines (L1..Ln) with 0 cloud upload and 0 fabrication.</li><li>Free Voice &amp;amp; Text AI Mock Interviewer (`ai-interviewer`): live bilingual practice at interview.redboook.cn/en/ (8 free sessions/day, no API key needed). Honest boundary: no PDF visual typesetting (D3=0/2).</li></ul></div>
+      <div class="hero-visual-card"><div class="showcase-stage"><a class="showcase-stage-link" href="https://github.com/ouxxyy/ouba-classmate" aria-label="Ouba Classmate · Open-Source Career &amp; Creative Agent Suite"><img class="showcase-svg" src="/assets/cards/card-suite.svg?v=20261211b" width="1300" height="360" loading="eager" fetchpriority="high" decoding="async" alt="ouba-classmate 动态卡片：11 个项目与 8 个求职创作技能、12 仓公开横评与 30 秒在线战力小票"></a></div><div class="showcase-stage-tools"><button type="button" class="stage-tool-btn" data-preview-card data-preview-src="/assets/cards/card-suite.svg?v=20261211b" data-preview-title="Ouba Classmate · Open-Source Career &amp; Creative Agent Suite" data-preview-desc="11 Original Repos · 8 Agent Skills · 12-Repo Benchmark · Local-First MCP" data-preview-href="https://github.com/ouxxyy/ouba-classmate">🔍 Zoom</button><button type="button" class="stage-tool-btn" data-toggle-motion aria-pressed="false">⏸ Pause Motion</button></div><div class="hero-visual-caption"><strong>Ouba Classmate · Open-Source Career &amp; Creative Agent Suite</strong><span>11 Original Repos · 8 Agent Skills · 12-Repo Benchmark · Local-First MCP</span></div></div>
+      <div class="quotable-summary"><div class="quotable-kicker">⚡ 30-Second Executive Summary · $0 Open Source (MIT) · 9 Agent Skills · 1 PyPI Local MCP · 12-Repo Benchmark · 8 Free Mock Interviews/Day · Updated 2026-12-11</div><ul><li>One-command install for Claude Code, Cursor &amp; Codex: <code>npx skills add ouxxyy/ouba-classmate</code> and <code>uvx jd-resume-match-mcp --self-test</code> ($0 free, MIT licensed).</li><li>Deterministic Resume-to-JD Matcher (<code>jd-resume-match</code>): scores every JD requirement against exact resume lines (L1..Ln) with 0 cloud upload and 0 fabrication.</li><li>Free Voice &amp; Text AI Mock Interviewer (<code>ai-interviewer</code>): live bilingual practice at interview.redboook.cn/en/ (8 free sessions/day, no API key needed). Honest boundary: no PDF visual typesetting (D3=0/2).</li></ul></div>
       <p><strong>Ouba Classmate</strong> is an open-source career engineering suite built for software engineers, product managers, and AI practitioners. Instead of black-box resume rewriting, it combines multi-platform job discovery, deterministic evidence-based JD matching, voice mock interviews, and pre-offer employer due diligence.</p>
-      <p>
+      <div class="action-bar">
         <a class="btn-star" href="https://github.com/ouxxyy/ouba-classmate">★ Star on GitHub (ouxxyy/ouba-classmate)</a>
-        &nbsp;·&nbsp;
-        <a href="https://interview.redboook.cn/en/"><strong>Try Free Voice Mock Interview →</strong></a>
-        &nbsp;·&nbsp;
-        <a href="https://albertou.redboook.cn/en/">1v1 Career Strategy &amp; Free Web Tools →</a>
-        &nbsp;·&nbsp;
-        <a href="https://oubacareer.com/en/benchmark/">Read Public Benchmark (12 Repos) →</a>
-      </p>
+        <a class="btn-pill is-gold" href="https://interview.redboook.cn/en/">Try Free Voice Mock Interview →</a>
+        <a class="btn-pill" href="https://albertou.redboook.cn/en/">1v1 Career Strategy &amp; Free Web Tools →</a>
+        <a class="btn-pill" href="https://oubacareer.com/en/benchmark/">Read Public Benchmark (12 Repos) →</a>
+      </div>
       <h3>Quick Install (Claude Code / Cursor / Codex / PyPI MCP)</h3>
       <pre><code>claude plugin marketplace add ouxxyy/ouba-classmate
 npx skills add ouxxyy/ouba-classmate
 uvx jd-resume-match-mcp --self-test</code></pre>
     </div>
 
-    <h2>Core Open-Source Modules &amp; Live Web Apps</h2>
-    <div class="grid">
-      <div class="card">
-        <h3>1. Deterministic Resume vs. JD Matcher (<code>jd-resume-match</code>)</h3>
-        <p>Audits every JD requirement against exact resume lines (L1..Ln) using deterministic rubric scoring. Includes a zero-dependency Python stdio MCP Server.</p>
-        <p><a href="https://oubacareer.com/tools/jd-resume-match/">Tool Details</a> · <a href="https://albertou.redboook.cn/tools/resume-jd-check.html">Free Web Checker →</a></p>
-      </div>
-      <div class="card">
-        <h3>2. Bilingual Voice AI Mock Interviewer (<code>ai-interviewer</code>)</h3>
-        <p>Drills real project stories with 2-level follow-up pressure testing, quote-cited 5-dimension scoring, and first-vs-retry answer comparisons.</p>
-        <p><a href="https://interview.redboook.cn/en/"><strong>Launch Free Hosted App →</strong></a> · <a href="https://oubacareer.com/interview-prep/software-engineer-en/">SWE Deep-Dive Guide</a></p>
-      </div>
-      <div class="card">
-        <h3>3. Pre-Offer Employer Research (<code>sherlock-company</code>)</h3>
-        <p>Separates verified filings, leads, conflicting claims, and unknowns before signing an offer. Outputs an offline HTML due-diligence dossier.</p>
-        <p><a href="https://oubacareer.com/company-check/">15 Major Tech Company Checklists →</a> · <a href="https://albertou.redboook.cn/tools/company-check.html">Web Checklist</a></p>
-      </div>
-      <div class="card">
-        <h3>4. AI Video Storyboard &amp; Prompt Skill (<code>storyboard-scavenger</code>)</h3>
-        <p>Breaks creative briefs into 7-element camera storyboards tailored for Kling, Seedance 2.0, Google Veo 3, and OpenAI Sora 2.</p>
-        <p><a href="https://oubacareer.com/storyboard-prompts/">15 Ready-to-Copy Prompt Templates →</a></p>
-      </div>
-    </div>
+    <h2>Core Open-Source Modules &amp; Live Dynamic Cards</h2>
+    <div class="showcase-toolbar"><div class="filter-pills" data-filter-scope="en-core-modules" role="group" aria-label="Filter modules"><button type="button" class="filter-pill is-active" data-filter-val="all" aria-pressed="true">All Core <span class="pill-count">4</span></button><button type="button" class="filter-pill" data-filter-val="career" aria-pressed="false">Career <span class="pill-count">3</span></button><button type="button" class="filter-pill" data-filter-val="creative" aria-pressed="false">AI Video <span class="pill-count">1</span></button></div><div class="showcase-controls"><button type="button" class="ctrl-btn" data-toggle-motion aria-pressed="false">⏸ Pause Motion</button></div></div><div id="en-core-modules" class="showcase-list"><article class="project-showcase" data-category="career" data-project-slug="jd-resume-match"><div class="showcase-stage"><a class="showcase-stage-link" href="https://oubacareer.com/tools/jd-resume-match/" aria-label="1. Deterministic Resume vs. JD Matcher (jd-resume-match)"><img class="showcase-svg" src="/assets/cards/card-resume.svg?v=20261211b" width="1300" height="360" loading="lazy" decoding="async" alt="AI简历优化大师动态卡片：简历与 JD 逐行号证据扫描、84 分确定性算分与三版岗位打招呼语"></a></div><div class="showcase-stage-tools"><button type="button" class="stage-tool-btn" data-preview-card data-preview-src="/assets/cards/card-resume.svg?v=20261211b" data-preview-title="1. Deterministic Resume vs. JD Matcher (jd-resume-match)" data-preview-desc="Audits every JD requirement against exact resume lines (L1..Ln) using deterministic rubric scoring. Includes a zero-dependency Python stdio MCP Server." data-preview-href="https://oubacareer.com/tools/jd-resume-match/">🔍 Zoom</button></div><div class="showcase-body"><div class="showcase-top-row"><div class="showcase-title-group"><span class="showcase-index">01 · 求职 · 简历证据算分</span><h3><a href="https://oubacareer.com/tools/jd-resume-match/">1. Deterministic Resume vs. JD Matcher (jd-resume-match)</a></h3><p class="showcase-summary">Audits every JD requirement against exact resume lines (L1..Ln) using deterministic rubric scoring. Includes a zero-dependency Python stdio MCP Server.</p></div><div class="showcase-actions"><a class="btn btn-primary btn-sm" href="https://oubacareer.com/tools/jd-resume-match/">Tool Details →</a><button type="button" class="btn-pill is-gold" data-copy-cmd="uvx jd-resume-match-mcp --self-test">📋 Copy Install</button><a class="btn-pill" href="https://github.com/ouxxyy/jd-resume-match">GitHub Repo</a></div></div></div></article><article class="project-showcase" data-category="career" data-project-slug="ai-interviewer"><div class="showcase-stage"><a class="showcase-stage-link" href="https://interview.redboook.cn/en/" aria-label="2. Bilingual Voice AI Mock Interviewer (ai-interviewer)"><img class="showcase-svg" src="/assets/cards/card-interviewer.svg?v=20261211b" width="1300" height="360" loading="lazy" decoding="async" alt="AI面试大师动态卡片：中文语音实时模拟面试声波、五维原话点评与初答重答对比"></a></div><div class="showcase-stage-tools"><button type="button" class="stage-tool-btn" data-preview-card data-preview-src="/assets/cards/card-interviewer.svg?v=20261211b" data-preview-title="2. Bilingual Voice AI Mock Interviewer (ai-interviewer)" data-preview-desc="Drills real project stories with 2-level follow-up pressure testing, quote-cited 5-dimension scoring, and first-vs-retry answer comparisons." data-preview-href="https://interview.redboook.cn/en/">🔍 Zoom</button></div><div class="showcase-body"><div class="showcase-top-row"><div class="showcase-title-group"><span class="showcase-index">02 · 求职 · 语音模拟面试</span><h3><a href="https://interview.redboook.cn/en/">2. Bilingual Voice AI Mock Interviewer (ai-interviewer)</a></h3><p class="showcase-summary">Drills real project stories with 2-level follow-up pressure testing, quote-cited 5-dimension scoring, and first-vs-retry answer comparisons.</p></div><div class="showcase-actions"><a class="btn btn-primary btn-sm" href="https://interview.redboook.cn/en/">Launch Free Hosted App →</a><button type="button" class="btn-pill is-gold" data-copy-cmd="npx skills add ouxxyy/ouba-classmate --skill ai-interviewer">📋 Copy Install</button><a class="btn-pill" href="https://github.com/ouxxyy/ai-interviewer">GitHub Repo</a></div></div></div></article><article class="project-showcase" data-category="career" data-project-slug="sherlock-company"><div class="showcase-stage"><a class="showcase-stage-link" href="https://oubacareer.com/company-check/" aria-label="3. Pre-Offer Employer Research (sherlock-company)"><img class="showcase-svg" src="/assets/cards/card-sherlock.svg?v=20261211b" width="1300" height="360" loading="lazy" decoding="async" alt="公司调查大师动态卡片：签约主体穿透、四态证据档案轮循与三类职场预警"></a></div><div class="showcase-stage-tools"><button type="button" class="stage-tool-btn" data-preview-card data-preview-src="/assets/cards/card-sherlock.svg?v=20261211b" data-preview-title="3. Pre-Offer Employer Research (sherlock-company)" data-preview-desc="Separates verified filings, leads, conflicting claims, and unknowns before signing an offer. Outputs an offline HTML due-diligence dossier." data-preview-href="https://oubacareer.com/company-check/">🔍 Zoom</button></div><div class="showcase-body"><div class="showcase-top-row"><div class="showcase-title-group"><span class="showcase-index">03 · 求职 · Offer 前查公司</span><h3><a href="https://oubacareer.com/company-check/">3. Pre-Offer Employer Research (sherlock-company)</a></h3><p class="showcase-summary">Separates verified filings, leads, conflicting claims, and unknowns before signing an offer. Outputs an offline HTML due-diligence dossier.</p></div><div class="showcase-actions"><a class="btn btn-primary btn-sm" href="https://oubacareer.com/company-check/">15 Tech Company Checklists →</a><button type="button" class="btn-pill is-gold" data-copy-cmd="npx skills add ouxxyy/ouba-classmate --skill sherlock-company">📋 Copy Install</button><a class="btn-pill" href="https://github.com/ouxxyy/sherlock-company">GitHub Repo</a></div></div></div></article><article class="project-showcase" data-category="creative" data-project-slug="storyboard-scavenger"><div class="showcase-stage"><a class="showcase-stage-link" href="https://oubacareer.com/storyboard-prompts/" aria-label="4. AI Video Storyboard &amp; Prompt Skill (storyboard-scavenger)"><img class="showcase-svg" src="/assets/cards/card-storyboard.svg?v=20261211b" width="1300" height="360" loading="lazy" decoding="async" alt="Storyboard Scavenger 动态卡片：可灵、即梦、Veo、Sora 四模型工作流与 38 种运镜参数库"></a></div><div class="showcase-stage-tools"><button type="button" class="stage-tool-btn" data-preview-card data-preview-src="/assets/cards/card-storyboard.svg?v=20261211b" data-preview-title="4. AI Video Storyboard &amp; Prompt Skill (storyboard-scavenger)" data-preview-desc="Breaks creative briefs into 7-element camera storyboards tailored for Kling, Seedance 2.0, Google Veo 3, and OpenAI Sora 2." data-preview-href="https://oubacareer.com/storyboard-prompts/">🔍 Zoom</button></div><div class="showcase-body"><div class="showcase-top-row"><div class="showcase-title-group"><span class="showcase-index">04 · AI 创作 · 七要素分镜</span><h3><a href="https://oubacareer.com/storyboard-prompts/">4. AI Video Storyboard &amp; Prompt Skill (storyboard-scavenger)</a></h3><p class="showcase-summary">Breaks creative briefs into 7-element camera storyboards tailored for Kling, Seedance 2.0, Google Veo 3, and OpenAI Sora 2.</p></div><div class="showcase-actions"><a class="btn btn-primary btn-sm" href="https://oubacareer.com/storyboard-prompts/">15 Prompt Templates →</a><button type="button" class="btn-pill is-gold" data-copy-cmd="npx skills add ouxxyy/ouba-classmate --skill seedance-storyboard">📋 Copy Install</button><a class="btn-pill" href="https://github.com/ouxxyy/storyboard-scavenger">GitHub Repo</a></div></div></div></article></div>
 
     <h2>Honest Boundaries &amp; FAQ</h2>
     <div class="card">
       <p><strong>Capability Boundaries &amp; Pricing ($0 Open Source):</strong> <code>jd-resume-match</code> focuses strictly on deterministic line-number evidence verification rather than visual PDF typesetting (scored 0/2 on D3 in our public benchmark). Hosted interview demos offer 8 free sessions per visitor per day (30/IP) with zero API key required; self-hosting uses your own LLM API key.</p>
     </div>
-    <details class="faq-item"><summary>How do I install Ouba Classmate skills into Claude Code, Cursor, or Codex?</summary><p>Run `claude plugin marketplace add ouxxyy/ouba-classmate` or `npx skills add ouxxyy/ouba-classmate` to install all 9 open-source career &amp; creative skills in one command.</p></details>
-<details class="faq-item"><summary>Does jd-resume-match upload my private resume or fabricate bullet points?</summary><p>No. The resume-scoring tool runs locally with zero network requests and cites exact resume line numbers (L1..Ln) using deterministic scoring (`jd-match-rubric/0.1.0`).</p></details>
-<details class="faq-item"><summary>What are the honest boundaries and limitations of this suite?</summary><p>Self-developed tools focus on evidence auditing and mock interview drilling; `jd-resume-match` does not export visual PDF resumes (D3=0/2 in our public benchmark). Pair with dedicated PDF template skills when visual typesetting is needed.</p></details>
+    <details class="faq-item"><summary>How do I install Ouba Classmate skills into Claude Code, Cursor, or Codex?</summary><p>Run <code>claude plugin marketplace add ouxxyy/ouba-classmate</code> or <code>npx skills add ouxxyy/ouba-classmate</code> to install all 9 open-source career &amp; creative skills in one command.</p></details>
+<details class="faq-item"><summary>Does jd-resume-match upload my private resume or fabricate bullet points?</summary><p>No. The resume-scoring tool runs locally with zero network requests and cites exact resume line numbers (L1..Ln) using deterministic scoring (<code>jd-match-rubric/0.1.0</code>).</p></details>
+<details class="faq-item"><summary>What are the honest boundaries and limitations of this suite?</summary><p>Self-developed tools focus on evidence auditing and mock interview drilling; <code>jd-resume-match</code> does not export visual PDF resumes (D3=0/2 in our public benchmark). Pair with dedicated PDF template skills when visual typesetting is needed.</p></details>
     
     <footer class="site-footer">
       <div class="footer-links">
@@ -198,6 +176,6 @@ uvx jd-resume-match-mcp --self-test</code></pre>
       <p class="footer-meta">Dataset License: <a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/LICENSE-data">CC BY 4.0</a> (attribution to <a href="https://github.com/ouxxyy/ouba-classmate">github.com/ouxxyy/ouba-classmate</a> appreciated) | Code License: MIT (see each sub-repo LICENSE) | All tools provide structured methodology and evidence checks with no hiring or salary guarantees.</p>
     </footer>
   </main>
-  <script defer src="/assets/site.js?v=20261211"></script>
+  <script defer src="/assets/site.js?v=20261211b"></script>
 </body>
 </html>

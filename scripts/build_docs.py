@@ -20,7 +20,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS_DIR = pathlib.Path(os.environ.get("DOCS_OUT_DIR", str(ROOT / "docs"))).resolve()
 SITE_ASSETS_SRC = ROOT / "assets" / "site"
 BENCH_JSON = ROOT / "benchmark" / "repos.json"
-ASSET_VERSION = "20261211"
+ASSET_VERSION = "20261211b"
 
 SITE_BASE = os.environ.get("SITE_BASE", "https://oubacareer.com").rstrip("/")
 MAIN_SITE_BASE = os.environ.get("MAIN_SITE_BASE", "https://albertou.redboook.cn").rstrip("/")
@@ -44,7 +44,7 @@ FORBIDDEN_OVERCLAIMS = (
 )
 
 def sync_site_assets() -> None:
-    """将统一黑曜石暗金设计系统资源及 OG 卡片同步到目标输出目录的 assets/。"""
+    """将统一黑曜石暗金设计系统资源、动态项目卡片 SVG 及 OG 卡片同步到目标输出目录的 assets/。"""
     dst_dir = DOCS_DIR / "assets"
     dst_dir.mkdir(parents=True, exist_ok=True)
     for name in ("site.css", "site.js", "favicon.svg", "avatar.webp"):
@@ -52,7 +52,14 @@ def sync_site_assets() -> None:
         if not src.is_file():
             raise FileNotFoundError(f"缺少站点设计资源文件：{src}")
         shutil.copy2(src, dst_dir / name)
-    shutil.copy2(ROOT / "assets/wechat-qr.jpg",dst_dir / "wechat-qr.jpg")
+    # 同步 GitHub 主页同源动态项目卡片 SVG（1300x360）
+    cards_src = SITE_ASSETS_SRC / "cards"
+    cards_dst = dst_dir / "cards"
+    if cards_src.is_dir():
+        cards_dst.mkdir(parents=True, exist_ok=True)
+        for svg in sorted(cards_src.glob("*.svg")):
+            shutil.copy2(svg, cards_dst / svg.name)
+    shutil.copy2(ROOT / "assets/wechat-qr.jpg", dst_dir / "wechat-qr.jpg")
     # 若输出到非默认 docs/ 目录（如国内宝塔镜像站），顺手补齐 4 张 OG 卡片
     default_assets = ROOT / "docs" / "assets"
     if dst_dir.resolve() != default_assets.resolve():
@@ -60,6 +67,200 @@ def sync_site_assets() -> None:
             src_og = default_assets / og
             if src_og.is_file():
                 shutil.copy2(src_og, dst_dir / og)
+
+
+# 全部 12 个原创项目/套件与 GitHub 主页动态卡片 SVG 的完整映射
+PROJECT_CARDS: dict[str, dict[str, str]] = {
+    "ouba-classmate": {
+        "svg": "/assets/cards/card-suite.svg",
+        "category": "career creative",
+        "tag": "旗舰合集 · 11 仓",
+        "install": "npx skills add ouxxyy/ouba-classmate",
+        "alt": "ouba-classmate 动态卡片：11 个项目与 8 个求职创作技能、12 仓公开横评与 30 秒在线战力小票",
+    },
+    "job-search": {
+        "svg": "/assets/cards/card-job-search.svg",
+        "category": "career",
+        "tag": "求职 · 多平台找岗",
+        "install": "npx skills add ouxxyy/ouba-classmate --skill job-search",
+        "alt": "AI岗位搜索大师动态卡片：跨 5 大招聘平台筛选带来源链接与核验状态的岗位短名单",
+    },
+    "jd-resume-match": {
+        "svg": "/assets/cards/card-resume.svg",
+        "category": "career",
+        "tag": "求职 · 简历证据算分",
+        "install": "uvx jd-resume-match-mcp --self-test",
+        "alt": "AI简历优化大师动态卡片：简历与 JD 逐行号证据扫描、84 分确定性算分与三版岗位打招呼语",
+    },
+    "ai-interviewer": {
+        "svg": "/assets/cards/card-interviewer.svg",
+        "category": "career",
+        "tag": "求职 · 语音模拟面试",
+        "install": "npx skills add ouxxyy/ouba-classmate --skill ai-interviewer",
+        "alt": "AI面试大师动态卡片：中文语音实时模拟面试声波、五维原话点评与初答重答对比",
+    },
+    "sherlock-company": {
+        "svg": "/assets/cards/card-sherlock.svg",
+        "category": "career",
+        "tag": "求职 · Offer 前查公司",
+        "install": "npx skills add ouxxyy/ouba-classmate --skill sherlock-company",
+        "alt": "公司调查大师动态卡片：签约主体穿透、四态证据档案轮循与三类职场预警",
+    },
+    "mbai": {
+        "svg": "/assets/cards/card-mbai.svg",
+        "category": "career",
+        "tag": "求职 · AI 转型自评",
+        "install": "npx skills add ouxxyy/ouba-classmate --skill mbai",
+        "alt": "AI转型大师动态卡片：任务级工作拆解、MBAI 不可替代指数仪表与 7 天行动证据",
+    },
+    "storyboard-scavenger": {
+        "svg": "/assets/cards/card-storyboard.svg",
+        "category": "creative",
+        "tag": "AI 创作 · 七要素分镜",
+        "install": "npx skills add ouxxyy/ouba-classmate --skill seedance-storyboard",
+        "alt": "Storyboard Scavenger 动态卡片：可灵、即梦、Veo、Sora 四模型工作流与 38 种运镜参数库",
+    },
+    "codex-gif-video": {
+        "svg": "/assets/cards/card-gif.svg",
+        "category": "creative",
+        "tag": "AI 创作 · 原生 GIF 短视频",
+        "install": "https://github.com/ouxxyy/codex-gif-video",
+        "alt": "Codex GIF Video 动态卡片：69 种内置画风瀑布流与 GPT Image 2.6 原生无字幕 GIF/MP4",
+    },
+    "travel-art-album-skill": {
+        "svg": "/assets/cards/card-album.svg",
+        "category": "creative",
+        "tag": "AI 创作 · 3D 翻页画册",
+        "install": "npx skills add ouxxyy/ouba-classmate --skill travel-art-album",
+        "alt": "重拍画册动态卡片：4 种艺术风格小样门禁轮循与单文件离线 3D 翻页精装画册",
+    },
+    "mystery-skill": {
+        "svg": "/assets/cards/card-mystery.svg",
+        "category": "efficiency",
+        "tag": "认知 · 职场沟通博弈",
+        "install": "npx skills add ouxxyy/ouba-classmate --skill mystery-skill",
+        "alt": "Mystery 认知框架动态卡片：面试压力、谈薪底牌与向上管理三套职场沟通博弈框架",
+    },
+    "Attention": {
+        "svg": "/assets/cards/card-attention.svg",
+        "category": "efficiency",
+        "tag": "效率 · 本地专注仪表盘",
+        "install": "https://github.com/ouxxyy/Attention",
+        "alt": "Attention 本地专注力仪表盘动态卡片：ActivityWatch 25m+ 深度心流时段与任务切换统计",
+    },
+    "postapp": {
+        "svg": "/assets/cards/card-postapp.svg",
+        "category": "efficiency",
+        "tag": "效率 · 本地坐姿守护",
+        "install": "https://github.com/ouxxyy/postapp",
+        "alt": "姿势企鹅动态卡片：Chrome MV3 本地 MoveNet 姿态关键点扫描与零上传坐姿提醒",
+    },
+}
+
+
+def _inline_md_escape(text: str) -> str:
+    """先安全转义 HTML，再将反引号包裹的命令/代码片段渲染为 <code>。"""
+    escaped = html.escape(text)
+    return re.sub(r"`([^`]+)`", r"<code>\1</code>", escaped)
+
+
+def render_hero_visual_card(
+    card_key: str,
+    title: str,
+    caption: str,
+    href: str,
+    *,
+    is_en: bool = False,
+    eager: bool = False,
+) -> str:
+    """为工具详情页、横评页、专题 Hub 页与英文首页渲染 GitHub 同源全宽动态卡片横幅。"""
+    meta = PROJECT_CARDS.get(card_key)
+    if not meta:
+        return ""
+    src = f"{meta['svg']}?v={ASSET_VERSION}"
+    loading = "eager" if eager else "lazy"
+    fetch_attr = ' fetchpriority="high"' if eager else ""
+    zoom_lbl = "🔍 Zoom" if is_en else "🔍 放大看动效"
+    pause_lbl = "⏸ Pause Motion" if is_en else "⏸ 暂停动效"
+    return (
+        '<div class="hero-visual-card">'
+        '<div class="showcase-stage">'
+        f'<a class="showcase-stage-link" href="{html.escape(href, quote=True)}" aria-label="{html.escape(title)}">'
+        f'<img class="showcase-svg" src="{src}" width="1300" height="360" loading="{loading}"{fetch_attr} decoding="async" alt="{html.escape(meta["alt"])}">'
+        "</a>"
+        "</div>"
+        '<div class="showcase-stage-tools">'
+        f'<button type="button" class="stage-tool-btn" data-preview-card data-preview-src="{src}" '
+        f'data-preview-title="{html.escape(title)}" data-preview-desc="{html.escape(caption)}" '
+        f'data-preview-href="{html.escape(href, quote=True)}">{zoom_lbl}</button>'
+        f'<button type="button" class="stage-tool-btn" data-toggle-motion aria-pressed="false">{pause_lbl}</button>'
+        "</div>"
+        f'<div class="hero-visual-caption"><strong>{html.escape(title)}</strong><span>{html.escape(caption)}</span></div>'
+        "</div>"
+    )
+
+
+def render_project_showcase(
+    slug: str,
+    title: str,
+    summary: str,
+    primary_href: str,
+    primary_label: str,
+    repo_url: str,
+    *,
+    index_label: str = "",
+    en_sub: str = "",
+    install_cmd: str = "",
+    details_html: str = "",
+    is_en: bool = False,
+) -> str:
+    """渲染电影级双层暗金动态项目卡片展示项（复用 GitHub 主页动态 SVG 效果）。"""
+    meta = PROJECT_CARDS.get(slug, PROJECT_CARDS["ouba-classmate"])
+    src = f"{meta['svg']}?v={ASSET_VERSION}"
+    cat = meta["category"]
+    tag = meta["tag"]
+    zoom_lbl = "🔍 Zoom" if is_en else "🔍 放大预览"
+    cmd_btn = ""
+    if install_cmd and not install_cmd.startswith("http"):
+        copy_lbl = "📋 Copy Install" if is_en else "📋 复制安装命令"
+        cmd_btn = (
+            f'<button type="button" class="btn-pill is-gold" data-copy-cmd="{html.escape(install_cmd, quote=True)}">'
+            f"{copy_lbl}</button>"
+        )
+    idx_html = f'<span class="showcase-index">{html.escape(index_label)} · {html.escape(tag)}</span>' if index_label else f'<span class="showcase-index">{html.escape(tag)}</span>'
+    en_html = f'<p class="project-en-sub" lang="en">{html.escape(en_sub)}</p>' if en_sub else ""
+    sum_html = f'<p class="showcase-summary">{_inline_md_escape(summary)}</p>' if summary else ""
+    src_lbl = "GitHub Repo" if is_en else "GitHub 源码"
+    return (
+        f'<article class="project-showcase" data-category="{html.escape(cat)}" data-project-slug="{html.escape(slug)}">'
+        '<div class="showcase-stage">'
+        f'<a class="showcase-stage-link" href="{html.escape(primary_href, quote=True)}" aria-label="{html.escape(title)}">'
+        f'<img class="showcase-svg" src="{src}" width="1300" height="360" loading="lazy" decoding="async" alt="{html.escape(meta["alt"])}">'
+        "</a>"
+        "</div>"
+        '<div class="showcase-stage-tools">'
+        f'<button type="button" class="stage-tool-btn" data-preview-card data-preview-src="{src}" '
+        f'data-preview-title="{html.escape(title)}" data-preview-desc="{html.escape(summary or en_sub)}" '
+        f'data-preview-href="{html.escape(primary_href, quote=True)}">{zoom_lbl}</button>'
+        "</div>"
+        '<div class="showcase-body">'
+        '<div class="showcase-top-row">'
+        '<div class="showcase-title-group">'
+        f"{idx_html}"
+        f'<h3><a href="{html.escape(primary_href, quote=True)}">{html.escape(title)}</a></h3>'
+        f"{en_html}"
+        f"{sum_html}"
+        "</div>"
+        '<div class="showcase-actions">'
+        f'<a class="btn btn-primary btn-sm" href="{html.escape(primary_href, quote=True)}">{html.escape(primary_label)}</a>'
+        f"{cmd_btn}"
+        f'<a class="btn-pill" href="{html.escape(repo_url, quote=True)}">{src_lbl}</a>'
+        "</div>"
+        "</div>"
+        f"{details_html}"
+        "</div>"
+        "</article>"
+    )
 
 
 def check_guardrails(page_slug: str, html_text: str) -> None:
@@ -355,7 +556,7 @@ BENCH_FAQS = [
 
 
 def render_quotable_box(kicker: str, bullets: list[str], *, lang: str = "zh-CN") -> str:
-    items = "".join(f"<li>{html.escape(b)}</li>" for b in bullets)
+    items = "".join(f"<li>{_inline_md_escape(b)}</li>" for b in bullets)
     prefix = "⚡ 30-Second Executive Summary" if lang.lower().startswith("en") else "⚡ 30 秒核心结论"
     return (
         '<div class="quotable-summary">'
@@ -367,7 +568,7 @@ def render_quotable_box(kicker: str, bullets: list[str], *, lang: str = "zh-CN")
 
 def render_faq_details(faqs: list[dict[str, str]]) -> str:
     return "\n".join(
-        f'<details class="faq-item"><summary>{html.escape(f["q"])}</summary><p>{html.escape(f["a"])}</p></details>'
+        f'<details class="faq-item"><summary>{html.escape(f["q"])}</summary><p>{_inline_md_escape(f["a"])}</p></details>'
         for f in faqs
     )
 
@@ -449,7 +650,7 @@ def _render_breadcrumb(canonical_path: str, is_en: bool) -> str:
             else:
                 crumbs.append(f'<a href="{SITE_BASE}/{acc}/">{html.escape(label)}</a>')
         else:
-            crumbs.append(f'<span>{html.escape(label)}</span>')
+            crumbs.append(f'<span aria-current="page">{html.escape(label)}</span>')
 
     joined = '<span class="bc-sep" aria-hidden="true">/</span>'.join(crumbs)
     return (
@@ -538,11 +739,11 @@ def layout(
         burger_aria = "展开导航菜单"
 
     desktop_links = "\n        ".join(
-        f'<a href="{href}"{" class=\"is-active\"" if active else ""}>{label}</a>'
+        f'<a href="{href}"{" class=\"is-active\" aria-current=\"page\"" if active else ""}>{label}</a>'
         for label, href, active in nav_items
     )
     drawer_links_list = [
-        f'<a href="{href}"{" class=\"is-active\"" if active else ""}>{label}</a>'
+        f'<a href="{href}"{" class=\"is-active\" aria-current=\"page\"" if active else ""}>{label}</a>'
         for label, href, active in nav_items
     ]
     for label, href in drawer_extra:
@@ -592,6 +793,7 @@ def layout(
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0C0B0A">
   <title>{html.escape(title)}</title>
   <meta name="description" content="{html.escape(description)}">
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
@@ -748,19 +950,55 @@ def main() -> int:
         tool["highlights"] = [item["answer"], item["en"], item["boundary"]]
         tool["faqs"] = [{"q": item["question"], "a": item["answer"]},
                         {"q": "开始使用前需要了解哪些限制？", "a": item["boundary"]}]
-    directory = (
-        '<section id="all-projects" class="chapter">'
-        '<div class="chapter-head">'
-        '<span class="chapter-kicker">ALL OPEN-SOURCE PROJECTS · BY TASK</span>'
-        '<h2>按任务选全部项目 / All projects by task</h2>'
-        '</div>'
-        '<div class="all-projects-grid">'
-    )
+    tool_slugs = {t["slug"] for t in TOOLS_DETAIL}
+    directory_cards = []
     for name, item in discovery.items():
         if name == "ouba-classmate":
             continue
-        directory += ('<div class="card"><h3><a href="https://github.com/ouxxyy/' + name + '">' + html.escape(item["zh"]) + '</a></h3><p lang="en">' + html.escape(item["en"]) + '</p><details><summary>' + html.escape(item["question"]) + '</summary><p>' + html.escape(item["answer"]) + '</p><p>使用边界：' + html.escape(item["boundary"]) + '</p></details></div>')
-    directory += '</div></section>'
+        card_meta = PROJECT_CARDS.get(name, {})
+        repo_url = f"https://github.com/ouxxyy/{name}"
+        primary_href = f"{SITE_BASE}/tools/{name}/" if name in tool_slugs else repo_url
+        primary_label = "查看详情与安装 →" if name in tool_slugs else "前往 GitHub 主页 →"
+        details_block = (
+            f'<details><summary>{html.escape(item["question"])}</summary>'
+            f'<p>{_inline_md_escape(item["answer"])}</p>'
+            f'<p>使用边界：{_inline_md_escape(item["boundary"])}</p></details>'
+        )
+        directory_cards.append(
+            render_project_showcase(
+                name,
+                item["zh"],
+                "",
+                primary_href,
+                primary_label,
+                repo_url,
+                en_sub=item["en"],
+                install_cmd=card_meta.get("install", ""),
+                details_html=details_block,
+            )
+        )
+    directory = (
+        '<section id="all-projects" class="chapter">'
+        '<div class="chapter-head">'
+        '<span class="chapter-kicker">ALL OPEN-SOURCE PROJECTS · 11 DYNAMIC CARDS</span>'
+        '<h2>按任务选全部项目 / All projects by task</h2>'
+        '<p class="chapter-desc">复刻 GitHub 主页（github.com/ouxxyy）全部动态项目卡片效果，支持按任务赛道筛选、切换宽幅影院/双列画廊与一键高清预览。</p>'
+        '</div>'
+        '<div class="showcase-toolbar">'
+        '<div class="filter-pills" data-filter-scope="all-projects" role="group" aria-label="按赛道筛选全部项目">'
+        '<button type="button" class="filter-pill is-active" data-filter-val="all" aria-pressed="true">全部项目 <span class="pill-count">11</span></button>'
+        '<button type="button" class="filter-pill" data-filter-val="career" aria-pressed="false">求职闭环 <span class="pill-count">5</span></button>'
+        '<button type="button" class="filter-pill" data-filter-val="creative" aria-pressed="false">AI 创作 <span class="pill-count">3</span></button>'
+        '<button type="button" class="filter-pill" data-filter-val="efficiency" aria-pressed="false">认知与效率 <span class="pill-count">3</span></button>'
+        '</div>'
+        '<div class="showcase-controls">'
+        '<button type="button" class="ctrl-btn" data-view-toggle="all-projects-grid" aria-pressed="true">▬ 宽幅影院</button>'
+        '<button type="button" class="ctrl-btn" data-toggle-motion aria-pressed="false">⏸ 暂停动效</button>'
+        '</div>'
+        '</div>'
+        f'<div id="all-projects-grid" class="all-projects-grid is-grid-view">{"".join(directory_cards)}</div>'
+        '</section>'
+    )
     # Attribute hosted benchmark CTAs to the publishing domain; GitHub README links stay separate.
     benchmark_source = html.escape(urlsplit(SITE_BASE).hostname or "", quote=True)
     if not benchmark_source:
@@ -771,13 +1009,18 @@ def main() -> int:
 
     # 1. docs/index.html
     tool_cards = []
-    for t in TOOLS_DETAIL:
+    for idx, t in enumerate(TOOLS_DETAIL, 1):
         tool_cards.append(
-            f"""<div class="card">
-              <h3><a href="{SITE_BASE}/tools/{t['slug']}/">{html.escape(t['title'])}</a></h3>
-              <p>{html.escape(t['summary'])}</p>
-              <p><a href="{SITE_BASE}/tools/{t['slug']}/">查看详情与安装命令 →</a> ｜ <a href="{SUITE_URL}">在合集主仓点 Star ★</a></p>
-            </div>"""
+            render_project_showcase(
+                t["slug"],
+                t["title"],
+                t["summary"],
+                f"{SITE_BASE}/tools/{t['slug']}/",
+                "查看详情与安装命令 →",
+                t["repo_url"],
+                index_label=f"0{idx}",
+                install_cmd=t["install_cmd"],
+            )
         )
 
     index_quotable = render_quotable_box(
@@ -855,7 +1098,8 @@ def main() -> int:
                 <span class="receipt-score-label">综合防身与不可替代分</span>
                 <span class="receipt-score" id="rc-total">62 / 100</span>
               </div>
-              <div class="receipt-row"><strong>段位判定：</strong><span id="rc-tier">B 级 · 转型跃迁临界区</span></div>
+              <div class="receipt-meter" aria-hidden="true"><div class="receipt-meter-fill is-b" id="rc-meter"></div></div>
+              <div class="receipt-row"><strong>段位判定：</strong><span class="tier-badge is-b" id="rc-tier">B 级 · 转型跃迁临界区</span></div>
               <div class="receipt-row"><strong>面试必考母题预警：</strong><span id="rc-question">“去掉队友工作，哪个具体决策是只有你做了才成立的？基线分母是多少？”</span></div>
               <div class="receipt-row"><strong>优先装配武器：</strong><br><code class="receipt-cmd" id="rc-cmd">npx skills add ouxxyy/ouba-classmate</code></div>
               <div class="receipt-actions">
@@ -863,7 +1107,7 @@ def main() -> int:
                 <button type="button" class="btn-action secondary" onclick="downloadReceiptPng()">🖼️ 导出暗金海报 (PNG)</button>
                 <a class="btn-action ghost" href="{SUITE_URL}">★ 去 GitHub 点 Star</a>
               </div>
-              <div id="rc-toast" class="receipt-toast"></div>
+              <div id="rc-toast" class="receipt-toast" role="status" aria-live="polite"></div>
             </div>
           </div>
         </div>
@@ -871,17 +1115,29 @@ def main() -> int:
         <div class="evidence-checker" id="resume-evidence-checker">
           <h3>🔍 10 秒简历经历水分与证据密度实时检测器（纯浏览器本地正则运算 · 0 网络上传）</h3>
           <p class="radar-sub">直接粘贴你简历里的一段项目经历（不上传服务器），即刻揪出容易被大厂面试官一秒打穿的「弱主语水分词」与「缺失分母基线」：</p>
-          <textarea id="re-input">负责订单中心微服务重构，参与高并发性能优化，配合产品团队完成需求落地，系统稳定性得到显著提升，转化率提升30%。</textarea>
+          <div class="preset-row">
+            <span class="preset-label">快速体验对比：</span>
+            <button type="button" class="ctrl-btn" onclick="fillResumePreset('weak')">填入弱经历示例（踩坑版）</button>
+            <button type="button" class="ctrl-btn" onclick="fillResumePreset('strong')">填入强证据示例（高分版）</button>
+            <button type="button" class="ctrl-btn" onclick="fillResumePreset('clear')">清空</button>
+          </div>
+          <label for="re-input" class="skip-link">粘贴简历项目经历文本</label>
+          <textarea id="re-input" placeholder="粘贴一段简历项目经历或工作成果描述…">负责订单中心微服务重构，参与高并发性能优化，配合产品团队完成需求落地，系统稳定性得到显著提升，转化率提升30%。</textarea>
           <div class="receipt-actions">
             <button type="button" class="btn-action" onclick="checkResumeEvidence()">🔍 立即扫描这段经历的水分词与证据缺口</button>
             <a class="btn-action ghost" href="{SITE_BASE}/tools/jd-resume-match/">用完整版 jd-resume-match 绑定 L1..Ln 复算 →</a>
           </div>
-          <div class="evidence-result" id="re-output"></div>
+          <div class="evidence-result" id="re-output" aria-live="polite"></div>
         </div>
       </div>
     </section>
-    <section id="agent-install" class="chapter"><h2>求职与创作工具</h2>
-    {index_quotable}
+    <section id="agent-install" class="chapter">
+      <div class="chapter-head">
+        <span class="chapter-kicker">FLAGSHIP OPEN-SOURCE SUITE · GITHUB PROFILE EDITION</span>
+        <h2>求职与创作工具旗舰套件（ouba-classmate）</h2>
+      </div>
+      {render_hero_visual_card("ouba-classmate", "ouba-classmate · 中文求职与 AI 创作旗舰套件", "11 个原创项目 · 8 个可选 Agent Skills · 12 仓公开横评 · 零订阅费", SUITE_URL)}
+      {index_quotable}
     <aside class="bezel-shell is-gold" aria-label="一行命令安装终端">
           <div class="bezel-core">
             <div class="diag-head">
@@ -933,14 +1189,35 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
       const pScore = parseInt(document.getElementById('r-prep').value, 10);
       const total = Math.round(tScore * 0.4 + rScore * 0.35 + pScore * 0.25);
       let tier = "B 级 · 转型跃迁临界区（建议补齐原文证据链）";
-      if (total >= 85) tier = "S 级 · 高护城河架构定义者（溢价谈薪区）";
-      else if (total >= 70) tier = "A 级 · AI 杠杆实干派（微调证据即可冲高薪）";
-      else if (total < 45) tier = "C 级 · 高危替代与面试穿帮预警（急需重塑简历与追问防御）";
+      let tierCls = "is-b";
+      if (total >= 85) {{ tier = "S 级 · 高护城河架构定义者（溢价谈薪区）"; tierCls = "is-s"; }}
+      else if (total >= 70) {{ tier = "A 级 · AI 杠杆实干派（微调证据即可冲高薪）"; tierCls = "is-a"; }}
+      else if (total < 45) {{ tier = "C 级 · 高危替代与面试穿帮预警（急需重塑简历与追问防御）"; tierCls = "is-c"; }}
       const info = ROLE_MAP[roleKey] || ROLE_MAP.pm;
       document.getElementById('rc-total').textContent = total + " / 100";
-      document.getElementById('rc-tier').textContent = tier;
+      const tierEl = document.getElementById('rc-tier');
+      tierEl.textContent = tier;
+      tierEl.className = "tier-badge " + tierCls;
+      const meterEl = document.getElementById('rc-meter');
+      if (meterEl) {{
+        meterEl.style.width = Math.max(8, Math.min(100, total)) + "%";
+        meterEl.className = "receipt-meter-fill " + tierCls;
+      }}
       document.getElementById('rc-question').textContent = info.q;
       document.getElementById('rc-cmd').textContent = "npx skills add ouxxyy/ouba-classmate (" + info.skill + ")";
+    }}
+    function fillResumePreset(mode) {{
+      const el = document.getElementById('re-input');
+      if (!el) return;
+      if (mode === 'weak') {{
+        el.value = "负责订单中心微服务重构，参与高并发性能优化，配合产品团队完成需求落地，系统稳定性得到显著提升，转化率提升30%。";
+      }} else if (mode === 'strong') {{
+        el.value = "独立设计订单中心读写分离与 Redis 多级缓存架构，定位并拦截大促峰值慢查询瓶颈，在 8000 QPS 压测基线下将下单 P99 延迟由 480ms 降至 92ms，支付转化率对比前 14 天基线由 3.8% 提升至 4.6%（退款率无上升）。";
+      }} else {{
+        el.value = "";
+      }}
+      checkResumeEvidence();
+      el.focus();
     }}
     function copyReceiptText() {{
       const roleKey = document.getElementById('r-role').value;
@@ -953,11 +1230,18 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
         "▸ 面试必考追问预警：" + info.q + "\\n" +
         "▸ 30秒在线自测 & 12仓开源求职 Skill 横评：{SITE_BASE}/#career-radar\\n" +
         "▸ GitHub 开源套件（Star 收藏防丢）：https://github.com/ouxxyy/ouba-classmate";
-      navigator.clipboard.writeText(text).then(() => {{
+      const showDone = () => {{
         const toast = document.getElementById('rc-toast');
         toast.style.display = 'block';
         toast.textContent = '✔ 已复制诊断战报！可直接粘贴到 V2EX / 群聊 / 笔记，别忘了给主仓点个 Star ★';
-      }});
+      }};
+      if (navigator.clipboard && navigator.clipboard.writeText) {{
+        navigator.clipboard.writeText(text).then(showDone).catch(() => {{
+          const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta); showDone();
+        }});
+      }} else {{
+        const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta); showDone();
+      }}
     }}
     function downloadReceiptPng() {{
       const canvas = document.createElement('canvas');
@@ -1068,10 +1352,21 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
 
     <section id="core-tools" class="chapter">
       <div class="chapter-head">
-        <span class="chapter-kicker">OPEN-SOURCE AGENT SKILLS · CORE MODULES</span>
+        <span class="chapter-kicker">OPEN-SOURCE AGENT SKILLS · LIVE DYNAMIC CARDS</span>
         <h2>一、套件内 6 大核心工具详情</h2>
+        <p class="chapter-desc">完整复刻 GitHub 主页同款动态交互视觉卡片，点击任意卡片进入详情与安装指南，或直接一键复制安装命令。</p>
       </div>
-      <div class="grid cols-3">
+      <div class="showcase-toolbar">
+        <div class="filter-pills" data-filter-scope="core-tools" role="group" aria-label="按赛道筛选核心工具">
+          <button type="button" class="filter-pill is-active" data-filter-val="all" aria-pressed="true">全部核心工具 <span class="pill-count">6</span></button>
+          <button type="button" class="filter-pill" data-filter-val="career" aria-pressed="false">求职全链路 <span class="pill-count">4</span></button>
+          <button type="button" class="filter-pill" data-filter-val="creative" aria-pressed="false">AI 创作工具 <span class="pill-count">2</span></button>
+        </div>
+        <div class="showcase-controls">
+          <button type="button" class="ctrl-btn" data-toggle-motion aria-pressed="false">⏸ 暂停动效</button>
+        </div>
+      </div>
+      <div class="showcase-list">
         {''.join(tool_cards)}
       </div>
     </section>
@@ -1166,21 +1461,17 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
     <div class="card">
       <span class="badge">Dataset · CC BY 4.0 · API 采样：{BENCH_SAMPLE_DATE} · 更新日期：{BUILD_DATE}</span>
       <h1>《中文 AI 求职 Skill 公开横评》v0.1 数据集与可复现报告</h1>
+      {render_hero_visual_card("ouba-classmate", "ouba-classmate · 12 仓中文 AI 求职 Skill 公开横评", "CC BY 4.0 开放数据 · 6 维 12 分制 · 利益相关与 D3 短板全透明", SUITE_URL + "/tree/main/benchmark", eager=True)}
       {bench_quotable}
       <p>本页面提供 GitHub 上 12 个主流中英文求职与简历类 Agent Skills 的结构化公开资料对比数据。所有仓库元数据（Star 数、脚本数、模板数、单测状态）均于 <strong>{BENCH_SAMPLE_DATE} 通过 GitHub REST API 实测核验</strong>，三组合成用例记录仅调用自家的确定性评分器，不是 12 个工具逐一运行的对照实验；总分为历史资料的维护者赋分。</p>
-      <p>
+      <div class="action-bar">
         <a class="btn-star" href="{SUITE_URL}">★ Star ouba-classmate 合集仓库</a>
-        &nbsp;·&nbsp;
-        <a href="{SUITE_URL}/blob/main/benchmark/results.csv">下载原始 CSV (results.csv)</a>
-        &nbsp;·&nbsp;
-        <a href="{SUITE_URL}/blob/main/benchmark/METHOD.md">阅读完整评分标准 (METHOD.md)</a>
-        &nbsp;·&nbsp;
-        <a href="{SUITE_URL}/tree/main/benchmark/cases">查看 3 组合成测试简历与 JD</a>
-        &nbsp;·&nbsp;
-        <a href="{SITE_BASE}/#career-radar">30 秒在线职业战力诊断 →</a>
-        &nbsp;·&nbsp;
-        <a href="{SITE_BASE}/tools/jd-resume-match/">简历与 JD 证据匹配详情</a>
-      </p>
+        <a class="btn-pill is-gold" href="{SUITE_URL}/blob/main/benchmark/results.csv">下载原始 CSV</a>
+        <a class="btn-pill" href="{SUITE_URL}/blob/main/benchmark/METHOD.md">完整评分标准 (METHOD.md)</a>
+        <a class="btn-pill" href="{SUITE_URL}/tree/main/benchmark/cases">3 组合成测试简历与 JD</a>
+        <a class="btn-pill" href="{SITE_BASE}/#career-radar">30 秒在线职业战力诊断 →</a>
+        <a class="btn-pill" href="{SITE_BASE}/tools/jd-resume-match/">简历与 JD 证据匹配详情</a>
+      </div>
     </div>
 
     <h2>一、利益冲突披露与自家项目短板说明（COI Disclosure）</h2>
@@ -1324,18 +1615,25 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
             if other["slug"] != t["slug"]
         )
         t_quotable = render_quotable_box(t["quotable_stats"], t["essentials_30s"])
+        t_hero_card = render_hero_visual_card(
+            t["slug"],
+            t["short_name"] + " · " + t["slug"],
+            t["summary"],
+            t["repo_url"],
+            eager=True,
+        )
         t_body = f"""
         <div class="card">
           <span class="badge">ouba-classmate 套件核心组件 · 更新于 {TOOL_PAGE_DATE}</span>
           <h1>{html.escape(t['title'])}</h1>
+          {t_hero_card}
           {t_quotable}
-          <p>
-            <a class="btn-star" href="{SUITE_URL}">查看合集与其他安装方式</a>
-            &nbsp;·&nbsp;
-            <a href="{t['repo_url']}">查看组件源码仓 ({t['slug']})</a>
-            &nbsp;·&nbsp;
-            <a href="{SITE_BASE}/benchmark/">查看 12 仓公开横评对比</a>
-          </p>
+          <div class="action-bar">
+            <a class="btn-star" href="{SUITE_URL}">★ 查看合集与其他安装方式</a>
+            <button type="button" class="btn-pill is-gold" data-copy-cmd="{html.escape(t['install_cmd'], quote=True)}">📋 一键复制安装命令</button>
+            <a class="btn-pill" href="{t['repo_url']}">查看组件源码仓 ({t['slug']})</a>
+            <a class="btn-pill" href="{SITE_BASE}/benchmark/">查看 12 仓公开横评对比</a>
+          </div>
         </div>
 
         <h2>适用场景</h2>
@@ -1431,6 +1729,8 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
         quotable_fn=render_quotable_box,
         faq_details_fn=render_faq_details,
         faq_schema_fn=faq_schema_node,
+        hero_card_fn=render_hero_visual_card,
+        showcase_fn=render_project_showcase,
     )
     urls.extend(ext_urls)
 
