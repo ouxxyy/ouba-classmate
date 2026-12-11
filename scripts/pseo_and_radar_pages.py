@@ -867,8 +867,8 @@ uvx jd-resume-match-mcp --self-test</code></pre>
         radar_cta = f"""
         <div class="card card-gold">
           <strong>🎯 看到目标公司在招岗位，立刻完成 3 步求职闭环：</strong>
-          <a href="{main_site}/tools/resume-jd-check.html?utm_source=radar&amp;utm_medium=public_site">① 免费测简历与 JD 匹配度</a> ｜
-          <a href="{interview_site}/?utm_source=radar&amp;utm_medium=public_site">② 免费 AI 语音模拟面试（无需 API Key）</a> ｜
+          <a data-umami-event="radar-resume-match" href="{main_site}/tools/resume-jd-check.html?utm_source=radar&amp;utm_medium=public_site">① 免费测简历与 JD 匹配度</a> ｜
+          <a data-umami-event="radar-interview" href="{interview_site}/?utm_source=radar&amp;utm_medium=public_site">② 免费 AI 语音模拟面试（无需 API Key）</a> ｜
           <a href="{main_site}/tools/company-check.html?utm_source=radar&amp;utm_medium=public_site">③ Offer 前四态查公司</a> ｜
           <a href="{main_site}/?utm_source=radar&amp;utm_medium=public_site">④ 预约欧八 1v1 转型涨薪咨询</a>
         </div>

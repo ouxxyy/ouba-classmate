@@ -46,5 +46,880 @@
       "url": "https://www.bilibili.com/video/BV1cHsS6zEns",
       "source": "产品老曾 · B站"
     }
-  ]
+  ],
+  "events": [
+    {
+      "title": "字节调整组织，归并多款产品的产研算法团队",
+      "url": "http://www.geekpark.net/news/375150",
+      "source": "极客公园",
+      "topic": "其他背景",
+      "published_at": "2026-12-09T13:05:15.000Z",
+      "excerpt": "报道指字节将抖音、TikTok等产品的战略、工程研发和算法团队分别归并，梁汝波兼任Seed Model负责人。",
+      "score": 81.5,
+      "score1": 81,
+      "score2": 82,
+      "independent_sources": 17,
+      "roles": [
+        "产品经理",
+        "研发工程师",
+        "算法工程师",
+        "大模型研发人员"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "字节告别移动互联网时代",
+          "url": "https://www.huxiu.com/article/4912211.html?f=rss",
+          "source": "虎嗅 · 原生RSS"
+        },
+        {
+          "title": "字节大重构 大厂等不起了",
+          "url": "https://www.tmtpost.com/8233577.html",
+          "source": "钛媒体 · 大公司"
+        },
+        {
+          "title": "字节不再需要那么多“小字节”",
+          "url": "https://www.huxiu.com/article/4912133.html?f=rss",
+          "source": "虎嗅 · 原生RSS"
+        },
+        {
+          "title": "字节组织巨震，一切都指向「在AI上必须要赢」",
+          "url": "https://www.bianews.com/news/details?id=250562",
+          "source": "鞭牛士 · 职场与组织"
+        },
+        {
+          "title": "梁汝波挂帅Seed：字节把AI底座攥回手里",
+          "url": "https://www.donews.com/news/detail/1/6795373.html",
+          "source": "DoNews · 互联网商业"
+        },
+        {
+          "title": "评论｜字节跳动大调整，AI正在改变大厂的组织逻辑",
+          "url": "https://tech.ifeng.com/c/8ygm2zburrB",
+          "source": "凤凰网科技 · 互联网"
+        },
+        {
+          "title": "早报｜曝苹果明年推机械臂版HomeView/卢伟冰回应小米18定价：做不到4999起/Nano Banana 3发布，生图进入「图层时代」",
+          "url": "https://www.ifanr.com/1699752?utm_source=rss&utm_medium=rss&utm_campaign",
+          "source": "爱范儿"
+        },
+        {
+          "title": "字节不再以APP为单位思考",
+          "url": "https://www.woshipm.com/it/6507288.html",
+          "source": "人人都是产品经理 · 业界动态"
+        },
+        {
+          "title": "字节不再以APP为单位思考",
+          "url": "https://www.tmtpost.com/8233525.html",
+          "source": "钛媒体 · 大公司"
+        },
+        {
+          "title": "字节跳动重回中台化，梁汝波收拢AI大权",
+          "url": "https://www.huxiu.com/article/4912200.html?f=rss",
+          "source": "虎嗅 · 原生RSS"
+        },
+        {
+          "title": "字节组织大变阵：CEO亲自带队大模型，抖音红果加速打通",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTgyNTA0MQ==&mid=2650543226&idx=1&sn=74c19d69b6d5d3dab84303f187400cfe",
+          "source": "网易科技 · 商业与职场"
+        },
+        {
+          "title": "梁汝波捶碎了字节AI的部门墙",
+          "url": "https://www.tmtpost.com/8234265.html",
+          "source": "钛媒体 · 大公司"
+        },
+        {
+          "title": "字节跳动组织调整：梁汝波兼任大模型部门负责人 张楠成最大失意者",
+          "url": "https://wallstreetcn.com/articles/3787647",
+          "source": "华尔街见闻 · 国内互联网"
+        },
+        {
+          "title": "张一鸣杯酒释兵权",
+          "url": "https://www.tmtpost.com/8233917.html",
+          "source": "钛媒体 · 大公司"
+        },
+        {
+          "title": "字节启动最大规模架构调整 CEO梁汝波亲掌AI大模型业务",
+          "url": "https://www.zaobao.com.sg/news/china/story20261209-10127303",
+          "source": "联合早报"
+        },
+        {
+          "title": "架构大调整，字节没有功臣文化",
+          "url": "https://www.huxiu.com/article/4912089.html?f=rss",
+          "source": "虎嗅 · 原生RSS"
+        },
+        {
+          "title": "字节告别「APP 工厂」",
+          "url": "http://www.geekpark.net/news/375150",
+          "source": "极客公园"
+        },
+        {
+          "title": "字节不再需要那么多“小字节”",
+          "url": "https://www.tmtpost.com/8234173.html",
+          "source": "钛媒体 · 大公司"
+        },
+        {
+          "title": "字节组织调整，CEO 任大模型负责人；国内首推智驾险，覆盖小米理想赛力斯等公司；卢伟冰谈小米 18 定价，肯定高过 4899｜极客早知道",
+          "url": "http://www.geekpark.net/news/375087",
+          "source": "极客公园"
+        },
+        {
+          "title": "字节跳动就是一个大模型",
+          "url": "https://www.huxiu.com/article/4912045.html?f=rss",
+          "source": "虎嗅 · 原生RSS"
+        },
+        {
+          "title": "梁汝波捶碎了字节AI的部门墙",
+          "url": "https://www.huxiu.com/article/4912156.html?f=rss",
+          "source": "虎嗅 · 原生RSS"
+        },
+        {
+          "title": "字节没有山头",
+          "url": "https://www.huxiu.com/article/4912090.html?f=rss",
+          "source": "虎嗅 · 原生RSS"
+        },
+        {
+          "title": "ByteDance Reshuffles Leadership to Quicken AI Development",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/bytedance-reshuffles-leadership-to-quicken-ai-development",
+          "source": "Bloomberg · 科技"
+        },
+        {
+          "title": "字节组织巨震，一切都指向“在AI上必须要赢”",
+          "url": "https://www.36kr.com/p/4104383594759937?f=rss",
+          "source": "36氪 · RSS"
+        },
+        {
+          "title": "字节跳动大调整，AI正在改变大厂的组织逻辑",
+          "url": "https://www.huxiu.com/article/4912019.html?f=rss",
+          "source": "虎嗅 · 原生RSS"
+        }
+      ]
+    },
+    {
+      "title": "阿里成立企业人工智能事业部，由陈宇森统筹",
+      "url": "https://www.yicai.com/news/103475178.html",
+      "source": "第一财经",
+      "topic": "AI 应用",
+      "published_at": "2026-12-09T11:00:03.000Z",
+      "excerpt": "阿里宣布整合千问办公、钉钉、Qoder和瓴羊团队及企业软件产品，由陈宇森统筹，并调整相关负责人汇报及职责。",
+      "score": 80.5,
+      "score1": 81,
+      "score2": 80,
+      "independent_sources": 3,
+      "roles": [
+        "人工智能产品经理",
+        "软件研发人员",
+        "技术服务人员"
+      ],
+      "domestic_relevance": "企业软件产品经理和研发人员可关注人工智能业务整合与汇报关系变化。",
+      "evidence": [
+        {
+          "title": "大厂打响“组织变革战”，告别流量赛马，重构AI时代的资源分配逻辑｜每经热评",
+          "url": "https://www.nbd.com.cn/articles/2026-12-09/4674026.html",
+          "source": "每日经济新闻 · 公司"
+        },
+        {
+          "title": "阿里成立企业AI事业部，90后高管陈宇森再扩权",
+          "url": "https://www.yicai.com/news/103475178.html",
+          "source": "第一财经"
+        },
+        {
+          "title": "阿里成立企业AI事业部，90后高管陈宇森再扩权",
+          "url": "https://finance.sina.com.cn/roll/2026-12-09/doc-inkcptti0130587.shtml",
+          "source": "第一财经"
+        },
+        {
+          "title": "每经热评 | 大厂打响“组织变革战”，告别流量赛马，重构AI时代的资源分配逻辑",
+          "url": "https://www.nbd.com.cn/articles/2026-12-09/4673890.html",
+          "source": "每日经济新闻 · 公司"
+        },
+        {
+          "title": "陈宇森“四合一”，阿里把办公AI拧成一股绳",
+          "url": "https://www.tmtpost.com/8234368.html",
+          "source": "钛媒体"
+        },
+        {
+          "title": "阿里巴巴成立企业AI事业部 陈宇森领衔",
+          "url": "https://www.leiphone.com/category/industrynews/GKrcRuG5diVUp3xp.html",
+          "source": "雷峰网"
+        }
+      ]
+    },
+    {
+      "title": "报道披露智能体占OpenRouter平台八成词元用量",
+      "url": "https://www.ifanr.com/1699870?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "topic": "AI 应用",
+      "published_at": "2026-12-09T05:53:55.000Z",
+      "excerpt": "报道引用平台年度报告称，11月智能体贡献79%的词元用量，并描述开发者向编程智能体布置任务的方式；数据仅代表该平台。",
+      "score": 80,
+      "score1": 80,
+      "score2": 80,
+      "independent_sources": 1,
+      "roles": [
+        "软件工程师",
+        "人工智能产品经理"
+      ],
+      "domestic_relevance": "软件工程师和人工智能产品经理可参考智能体调用工具与执行任务的工作方式。",
+      "evidence": [
+        {
+          "title": "人类已经不是 AI 最大的用户：3130万亿Token智能体接管八成 ，国产模型成最大赢家",
+          "url": "https://www.ifanr.com/1699870?utm_source=rss&utm_medium=rss&utm_campaign",
+          "source": "爱范儿"
+        }
+      ]
+    },
+    {
+      "title": "阿里成立企业AI事业部，字节调整大模型组织",
+      "url": "https://www.eeo.com.cn/2026/1209/1118924.shtml",
+      "source": "经济观察报 · 科技与互联网",
+      "topic": "工程与技能",
+      "published_at": "2026-12-09T06:45:00.000Z",
+      "excerpt": "12月9日阿里宣布整合千问办公、钉钉、Qoder和瓴羊等团队；12月8日晚字节宣布调整产品战略和大模型团队。",
+      "score": 79,
+      "score1": 79,
+      "score2": 79,
+      "independent_sources": 2,
+      "roles": [
+        "企业软件产品经理",
+        "人工智能研发人员",
+        "算法工程师"
+      ],
+      "domestic_relevance": "企业软件、产品和人工智能研发人员可关注两家公司的组织整合。",
+      "evidence": [
+        {
+          "title": "字节阿里前后脚调整组织架构",
+          "url": "https://www.eeo.com.cn/2026/1209/1118924.shtml",
+          "source": "经济观察报 · 科技与互联网"
+        }
+      ]
+    },
+    {
+      "title": "亚马逊通过学徒项目培养机器人维护人员",
+      "url": "https://www.businessinsider.com/amazon-warehouse-robots-new-jobs-worker-training-2026-11",
+      "source": "Business Insider · 企业与职场",
+      "topic": "就业与工作",
+      "published_at": "2026-12-09T10:00:01.000Z",
+      "excerpt": "学徒项目要求约三个月带薪课程和2000小时实操，已有超3000人毕业；部分毕业生称薪资上升。",
+      "score": 79,
+      "score1": 79,
+      "score2": 79,
+      "independent_sources": 1,
+      "roles": [
+        "仓储员工",
+        "机器人维护技术员"
+      ],
+      "domestic_relevance": "仓储员工和机器人维护人员可参考带薪培训与转岗门槛。",
+      "evidence": [
+        {
+          "title": "The new jobs created by Amazon's robot boom: Way more pay, way harder to get",
+          "url": "https://www.businessinsider.com/amazon-warehouse-robots-new-jobs-worker-training-2026-11",
+          "source": "Business Insider · 企业与职场"
+        }
+      ]
+    },
+    {
+      "title": "大众集团启动遣散计划，短期拟削减约7500岗",
+      "url": "https://chedongxi.com/p/381295.html",
+      "source": "车东西",
+      "topic": "组织变化",
+      "published_at": "2026-12-09T03:50:46.000Z",
+      "excerpt": "大众宣布遣散及部分退休方案预计涉及约1.5万人，其中短期削减约7500岗，主要集中在德国间接职能部门。",
+      "score": 78,
+      "score1": 79,
+      "score2": 77,
+      "independent_sources": 1,
+      "roles": [
+        "汽车企业职能人员",
+        "管理人员"
+      ],
+      "domestic_relevance": "汽车行业职能和管理岗位可参考重组中的遣散与部分退休安排",
+      "evidence": [
+        {
+          "title": "大众集团：立即裁员7500人！",
+          "url": "https://chedongxi.com/p/381295.html",
+          "source": "车东西"
+        }
+      ]
+    },
+    {
+      "title": "上海发布金融紧缺人才目录，金融科技五方向列五星",
+      "url": "https://www.21jingji.com/article/20261209/herald/a61a5681593a100348521c1c79f31341.html",
+      "source": "21财经",
+      "topic": "教育与人才",
+      "published_at": "2026-12-09T11:07:00.000Z",
+      "excerpt": "目录涵盖六大板块、58类岗位；大数据、人工智能、云计算、区块链金融和网络安全应用均为五星，支持企业向五星人才提供高于同职级水平的薪酬包。",
+      "score": 77,
+      "score1": 74,
+      "score2": 80,
+      "independent_sources": 1,
+      "roles": [
+        "金融科技工程师",
+        "人工智能工程师",
+        "金融科技监管人员"
+      ],
+      "domestic_relevance": "金融科技人才可参考紧缺岗位、能力要求及薪酬支持政策。",
+      "evidence": [
+        {
+          "title": "支持五颗星人才拿更高薪酬包！上海公布急需紧缺金融人才目录",
+          "url": "https://www.21jingji.com/article/20261209/herald/a61a5681593a100348521c1c79f31341.html",
+          "source": "21财经"
+        }
+      ]
+    },
+    {
+      "title": "美团回应骑手超时扣款传闻并解释积分规则",
+      "url": "https://www.ithome.com/1/039/239.htm",
+      "source": "IT之家",
+      "topic": "其他背景",
+      "published_at": "2026-12-09T08:07:01.000Z",
+      "excerpt": "美团否认按总收入0.25%扣款及超时扣收入，称低积分会影响最大接单量，积分低于零须参加培训。",
+      "score": 74.5,
+      "score1": 76,
+      "score2": 73,
+      "independent_sources": 5,
+      "roles": [
+        "外卖骑手"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "美团：“扣总收入 0.25%”在美团并不存在，也不存在因配送超时扣减骑手收入的情况",
+          "url": "https://www.ithome.com/1/039/239.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "骑手配送超时扣总收入0.25%？美团辟谣：不存在这种情况",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcppkq2378220.shtml",
+          "source": "新浪科技"
+        },
+        {
+          "title": "网传美团扣骑手“总收入0.25%”，官方回应：不存在，超时也不扣钱",
+          "url": "https://tech.ifeng.com/c/8yiXGphFLG0",
+          "source": "凤凰网科技 · 互联网"
+        },
+        {
+          "title": "网传美团扣骑手“总收入0.25%” 官方回应：不存在，超时也不扣钱",
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590050.htm",
+          "source": "cnBeta"
+        },
+        {
+          "title": "美团辟谣骑手超时扣总收入0.25%：不存在超时罚款 主要调整最大接单量",
+          "url": "https://news.mydrivers.com/1/1172/1172104.htm",
+          "source": "快科技 · 业界"
+        }
+      ]
+    },
+    {
+      "title": "国家电网回应校招笔试泄题质疑，纪检组办理",
+      "url": "https://finance.sina.com.cn/tech/shenji/2026-12-09/doc-inkcnwpp6443481.shtml",
+      "source": "新浪科技",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-09T02:29:47.000Z",
+      "excerpt": "多名网友质疑培训机构题库与12月6日笔试真题高度重合；国家电网工作人员称相关部门正在办理。",
+      "score": 73,
+      "score1": 71,
+      "score2": 75,
+      "independent_sources": 2,
+      "roles": [
+        "应届毕业生",
+        "电网求职者"
+      ],
+      "domestic_relevance": "电网考生可关注招聘考试调查及官方信息渠道",
+      "evidence": [
+        {
+          "title": "国家电网回应招聘笔试被指泄题：有关部门正在办理，由驻公司纪检监察组负责",
+          "url": "https://finance.sina.com.cn/tech/shenji/2026-12-09/doc-inkcnwpp6443481.shtml",
+          "source": "新浪科技"
+        }
+      ]
+    },
+    {
+      "title": "即梦负责人讨论人工智能视频工具如何改变创作流程",
+      "url": "http://www.geekpark.net/news/375098",
+      "source": "极客公园",
+      "topic": "AI 应用",
+      "published_at": "2026-12-09T02:36:51.000Z",
+      "excerpt": "对谈提到即梦工具覆盖剧本、角色场景管理、分镜及后期，人工智能正在改变内容行业分工。",
+      "score": 73,
+      "score1": 73,
+      "score2": 73,
+      "independent_sources": 1,
+      "roles": [
+        "视频创作者",
+        "动画创作者",
+        "广告从业者"
+      ],
+      "domestic_relevance": "视频创作者与广告从业者可参考人工智能工具对制作流程的影响。",
+      "evidence": [
+        {
+          "title": "对话即梦 AI：500 天后，视频能像文字一样被编辑吗？",
+          "url": "http://www.geekpark.net/news/375098",
+          "source": "极客公园"
+        }
+      ]
+    },
+    {
+      "title": "出版营销团队用人工智能筛选达人并提高邀约量",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU4MTcxODM2MA==&mid=2247753921&idx=3&sn=2047a9892e634413c0599625f6b996b2",
+      "source": "运营研究社 · 公众号",
+      "topic": "AI 应用",
+      "published_at": "2026-12-09T06:19:00.000Z",
+      "excerpt": "受访者称团队用人工智能整理并初筛达人信息、人工复核，成功发出的邀约私信数约为人工的11倍；文章同时推广大会。",
+      "score": 72.5,
+      "score1": 71,
+      "score2": 74,
+      "independent_sources": 1,
+      "roles": [
+        "品牌运营",
+        "达人运营",
+        "出版营销人员"
+      ],
+      "domestic_relevance": "品牌运营人员可参考人工智能筛选达人与人工复核的分工。",
+      "evidence": [
+        {
+          "title": "她用AI做小红书真KOC种草，达人邀约量做到人工11倍",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4MTcxODM2MA==&mid=2247753921&idx=3&sn=2047a9892e634413c0599625f6b996b2",
+          "source": "运营操盘手俱乐部"
+        }
+      ]
+    },
+    {
+      "title": "文章关注人工智能游戏创作与开发者成本",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651935900&idx=1&sn=9850fb66af5fe09551becd9e18ac5cb2",
+      "source": "人人都是产品经理 · 公众号",
+      "topic": "其他背景",
+      "published_at": "2026-12-09T12:43:00.000Z",
+      "excerpt": "文章称部分人工智能游戏创作平台支持对话生成游戏，开发者需承担部分创作成本。",
+      "score": 71,
+      "score1": 71,
+      "score2": 71,
+      "independent_sources": 1,
+      "roles": [
+        "游戏开发者",
+        "产品经理",
+        "设计师"
+      ],
+      "domestic_relevance": "游戏开发者、产品经理和设计师可参考人工智能创作流程及成本。",
+      "evidence": [
+        {
+          "title": "马化腾，又找到一个离钱近的生意",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651935900&idx=1&sn=9850fb66af5fe09551becd9e18ac5cb2",
+          "source": "人人都是产品经理"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI介绍安全团队使用人工智能协同响应漏洞",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI News",
+      "topic": "其他背景",
+      "published_at": "2026-12-08T18:00:00.000Z",
+      "excerpt": "OpenAI称与安全研究员、开发者和安全服务商协作，使用Codex及模型追踪漏洞影响并测试防护方法。",
+      "score": 70,
+      "score1": 70,
+      "score2": 70,
+      "independent_sources": 1,
+      "roles": [
+        "安全研究员",
+        "软件工程师",
+        "安全服务人员"
+      ],
+      "domestic_relevance": "安全研究员和软件工程师可参考人工智能辅助漏洞追踪与防护测试。",
+      "evidence": [
+        {
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "source": "OpenAI"
+        }
+      ]
+    },
+    {
+      "title": "马克·库班称需要实习生协助管理人工智能代理",
+      "url": "https://www.fastcompany.com/91655046/heres-when-mark-cuban-wants-an-intern-in-the-loop?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "FastCompany",
+      "topic": "其他背景",
+      "published_at": "2026-12-08T18:30:00.000Z",
+      "excerpt": "库班称代理处理行政积压任务后又生成大量价值不明的信息，他正在训练代理筛选并提出由实习生介入。",
+      "score": 69.5,
+      "score1": 68,
+      "score2": 71,
+      "independent_sources": 1,
+      "roles": [
+        "实习生",
+        "行政人员",
+        "知识工作者"
+      ],
+      "domestic_relevance": "行政人员和知识工作者可参考人工智能代理的信息筛选与复核问题。",
+      "evidence": [
+        {
+          "title": "Here’s when Mark Cuban wants ‘an intern in the loop’",
+          "url": "https://www.fastcompany.com/91655046/heres-when-mark-cuban-wants-an-intern-in-the-loop?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+          "source": "FastCompany"
+        }
+      ]
+    },
+    {
+      "title": "腾讯招聘混元大模型量化压缩高级算法工程师",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2008479663327956992",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-09",
+      "excerpt": "岗位涉及稀疏化、低比特量化、软硬协同及模型压缩部署，官网更新日期为12月9日。",
+      "score": 69,
+      "score1": 71,
+      "score2": 67,
+      "independent_sources": 1,
+      "roles": [
+        "大模型算法工程师"
+      ],
+      "domestic_relevance": "大模型算法工程师可参考压缩、量化和推理优化职责。",
+      "evidence": [
+        {
+          "title": "腾讯招聘「混元LLM大模型量化压缩高级算法工程师（北京/深圳/上海）」（深圳）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2008479663327956992",
+          "source": "腾讯"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI等发起人工智能上下文互通倡议",
+      "url": "https://www.ifanr.com/1699637?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "topic": "AI 应用",
+      "published_at": "2026-12-09T07:00:38.000Z",
+      "excerpt": "报道指OpenAI、Notion、微软和英伟达发起倡议，推动不同智能体之间互通知识库、技能、插件、指令和工作产物。",
+      "score": 69,
+      "score1": 69,
+      "score2": 69,
+      "independent_sources": 1,
+      "roles": [
+        "人工智能产品经理",
+        "开发者",
+        "知识工作者"
+      ],
+      "domestic_relevance": "人工智能产品经理和开发者可关注工作资料与流程跨平台迁移",
+      "evidence": [
+        {
+          "title": "英伟达和 OpenAI 联手，想让你的 AI 也能「携号转网」",
+          "url": "https://www.ifanr.com/1699637?utm_source=rss&utm_medium=rss&utm_campaign",
+          "source": "爱范儿"
+        }
+      ]
+    },
+    {
+      "title": "招聘帖在上海招智能体全栈工程师和人工智能产品经理",
+      "url": "https://www.v2ex.com/t/1263226",
+      "source": "V2EX 多节点 · 职场招聘与程序员",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-09T01:15:15.000Z",
+      "excerpt": "招聘帖要求两类岗位具备智能体应用搭建或交付经验，并在电商场景中验证业务价值。",
+      "score": 68.5,
+      "score1": 71,
+      "score2": 66,
+      "independent_sources": 1,
+      "roles": [
+        "全栈工程师",
+        "人工智能产品经理"
+      ],
+      "domestic_relevance": "人工智能工程师与产品经理可参考电商场景的招聘要求。",
+      "evidence": [
+        {
+          "title": "[招聘｜base 上海] Agent 全栈工程师 & AI 产品经理",
+          "url": "https://www.v2ex.com/t/1263226",
+          "source": "V2EX招聘帖"
+        }
+      ]
+    },
+    {
+      "title": "腾讯在深圳招聘光子人工智能应用开发工程师",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2008789833664847872",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-09",
+      "excerpt": "岗位负责游戏场景智能体和生成式人工智能工具后台，以及模型接入、任务编排和线上稳定性。",
+      "score": 68,
+      "score1": 66,
+      "score2": 70,
+      "independent_sources": 1,
+      "roles": [
+        "人工智能应用开发工程师",
+        "后台研发工程师"
+      ],
+      "domestic_relevance": "人工智能应用工程师可参考游戏场景的后台与服务工程化职责。",
+      "evidence": [
+        {
+          "title": "腾讯招聘「光子 AI-AI应用开发工程师」（深圳）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2008789833664847872",
+          "source": "腾讯"
+        }
+      ]
+    },
+    {
+      "title": "报道讨论美国就业增长疲弱与劳动力收缩",
+      "url": "https://www.fastcompany.com/91654999/what-if-weak-job-growth-is-the-new-normal?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "FastCompany",
+      "topic": "就业与工作",
+      "published_at": "2026-12-09T08:00:00.000Z",
+      "excerpt": "文章称美国11月减少6000个岗位但失业率降至4%，并讨论人口老龄化与移民减少对劳动力的影响。",
+      "score": 68,
+      "score1": 69,
+      "score2": 67,
+      "independent_sources": 1,
+      "roles": [
+        "招聘人员",
+        "求职者",
+        "劳动市场研究人员"
+      ],
+      "domestic_relevance": "招聘人员和求职者可参考劳动力变化对就业数据解读的影响。",
+      "evidence": [
+        {
+          "title": "What if weak job growth is the new normal?",
+          "url": "https://www.fastcompany.com/91654999/what-if-weak-job-growth-is-the-new-normal?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+          "source": "FastCompany"
+        }
+      ]
+    },
+    {
+      "title": "百度开发者分享浏览器内核升级中的AI提效实践",
+      "url": "https://juejin.cn/post/7717174690699051018",
+      "source": "掘金 · 开发者职场与 AI 实战",
+      "topic": "AI 应用",
+      "published_at": "2026-12-09T09:35:21.000Z",
+      "excerpt": "作者称内核跨45个大版本升级，需求比上次多约两成，投入人力约为上次一半，周期仍约3.5个月。",
+      "score": 68,
+      "score1": 69,
+      "score2": 67,
+      "independent_sources": 1,
+      "roles": [
+        "浏览器内核工程师",
+        "软件工程师"
+      ],
+      "domestic_relevance": "浏览器内核工程师可参考人工智能辅助大型版本升级的团队实践。",
+      "evidence": [
+        {
+          "title": "浏览内核 M142 升级的 AI 提效实践",
+          "url": "https://juejin.cn/post/7717174690699051018",
+          "source": "掘金，百度Geek说"
+        }
+      ]
+    },
+    {
+      "title": "FanDuel招聘美国远程高级安全工程师",
+      "url": "https://jobicy.com/jobs/168217-senior-staff-security-engineer",
+      "source": "FanDuel",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-09T12:07:25.000Z",
+      "excerpt": "岗位年薪19.6万至24.5万美元，负责组建攻击性安全团队，并测试人工智能系统及基础设施。",
+      "score": 67.5,
+      "score1": 67,
+      "score2": 68,
+      "independent_sources": 1,
+      "roles": [
+        "安全工程师",
+        "红队负责人"
+      ],
+      "domestic_relevance": "安全工程师可参考红队负责人职责、人工智能安全要求及美国薪资区间。",
+      "evidence": [
+        {
+          "title": "FanDuel 招聘远程「Senior Staff Security Engineer」（USA）",
+          "url": "https://jobicy.com/jobs/168217-senior-staff-security-engineer",
+          "source": "FanDuel"
+        }
+      ]
+    },
+    {
+      "title": "腾讯招聘大模型训练算子性能优化工程师",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=1958568465963044864",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-09",
+      "excerpt": "岗位负责训练算子设计与优化、性能调优及并行训练体系下的算子和通信方案。",
+      "score": 67,
+      "score1": 67,
+      "score2": 67,
+      "independent_sources": 1,
+      "roles": [
+        "大模型训练工程师",
+        "算子开发工程师"
+      ],
+      "domestic_relevance": "训练系统工程师可参考算子开发和分布式训练要求。",
+      "evidence": [
+        {
+          "title": "腾讯招聘「大模型训练性能优化工程师（训练算子）（深圳/北京/上海/杭州）」（北京）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=1958568465963044864",
+          "source": "腾讯"
+        }
+      ]
+    },
+    {
+      "title": "Brix在上海招聘人工智能数据质量技术产品经理",
+      "url": "https://www.v2ex.com/t/1263436",
+      "source": "V2EX 多节点 · 职场招聘与程序员",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-09T12:02:23.000Z",
+      "excerpt": "岗位负责制定数据验收标准、检查供应商样例和跟进交付，不限数据行业背景，初筛不做无偿试题。",
+      "score": 67,
+      "score1": 67,
+      "score2": 67,
+      "independent_sources": 1,
+      "roles": [
+        "技术产品经理",
+        "研发工程师"
+      ],
+      "domestic_relevance": "技术产品经理和研发人员可参考人工智能数据质量岗位要求。",
+      "evidence": [
+        {
+          "title": "「上海全职」Brix 招聘技术 PM（AI 数据质量与 RL 环境验收），不卡数据背景",
+          "url": "https://www.v2ex.com/t/1263436",
+          "source": "V2EX"
+        }
+      ]
+    },
+    {
+      "title": "温州就人工智能一人公司社区管理办法征求意见",
+      "url": "https://www.66wz.com/wendu/system/2026/12/09/105886595.shtml",
+      "source": "温州新闻网",
+      "topic": "AI 应用",
+      "published_at": "2026-12-09T02:40:47.000Z",
+      "excerpt": "征求意见稿拟要求社区配备至少三名专职服务人员和三名创业导师，并提供算力、政策申报等服务。",
+      "score": 67,
+      "score1": 67,
+      "score2": 67,
+      "independent_sources": 1,
+      "roles": [
+        "人工智能创业者",
+        "创业服务人员"
+      ],
+      "domestic_relevance": "人工智能创业者可参考社区拟提供的算力、政策和创业服务。",
+      "evidence": [
+        {
+          "title": "AI“一人公司”将有自己的“社区管家”",
+          "url": "https://www.66wz.com/wendu/system/2026/12/09/105886595.shtml",
+          "source": "温州新闻网"
+        }
+      ]
+    },
+    {
+      "title": "美国记者遭遇虚假招聘并支付500美元改简历",
+      "url": "https://www.fastcompany.com/91651589/the-most-common-linkedin-scams-and-how-to-avoid-them?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "FastCompany",
+      "topic": "其他背景",
+      "published_at": "2026-12-09T10:00:00.000Z",
+      "excerpt": "一名失业记者被冒充招聘人员的人诱导支付500美元修改简历，随后向目标机构核实发现岗位不存在。",
+      "score": 64,
+      "score1": 64,
+      "score2": 64,
+      "independent_sources": 1,
+      "roles": [
+        "求职者",
+        "记者"
+      ],
+      "domestic_relevance": "国内求职者可参考核实招聘方身份和付费要求的经验。",
+      "evidence": [
+        {
+          "title": "The most common LinkedIn scams—and how to avoid them",
+          "url": "https://www.fastcompany.com/91651589/the-most-common-linkedin-scams-and-how-to-avoid-them?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+          "source": "FastCompany"
+        }
+      ]
+    },
+    {
+      "title": "开发者制作智能体后获公司加薪并组建团队",
+      "url": "https://www.v2ex.com/t/1263305",
+      "source": "V2EX 多节点 · 职场招聘与程序员",
+      "topic": "AI 应用",
+      "published_at": "2026-12-09T03:37:53.000Z",
+      "excerpt": "发帖者称用现有工具制作智能体后，公司为其成立团队、加薪并给予招聘及项目预算申请权限。",
+      "score": 64,
+      "score1": 64,
+      "score2": 64,
+      "independent_sources": 1,
+      "roles": [
+        "软件工程师",
+        "人工智能应用开发人员",
+        "技术负责人"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "因为套壳搓了个 agent，公司给我开了个 ai 应用开发组",
+          "url": "https://www.v2ex.com/t/1263305",
+          "source": "V2EX发帖者"
+        }
+      ]
+    },
+    {
+      "title": "深圳秋季招聘会计划提供超8.5万个岗位",
+      "url": "https://huacheng.gz-cmc.com/pages/2026/12/09/daeafaca2eb8482cad1f2398acdf66c3.html",
+      "source": "广州日报新花城",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-09T14:51:17.000Z",
+      "excerpt": "招聘会计划于12月12日至13日在深圳举行，超过2000家用人单位提供超8.5万个岗位，并配套校企对接等活动。",
+      "score": 63,
+      "score1": 67,
+      "score2": 59,
+      "independent_sources": 1,
+      "roles": [
+        "应届毕业生",
+        "社会求职者"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "机遇无限，参加秋季大型综合招聘会，这些配套活动别错过",
+          "url": "https://huacheng.gz-cmc.com/pages/2026/12/09/daeafaca2eb8482cad1f2398acdf66c3.html",
+          "source": "广州日报新花城"
+        }
+      ]
+    },
+    {
+      "title": "招聘帖招两名远程高级Go工程师，月薪20至37K",
+      "url": "https://www.v2ex.com/t/1263373",
+      "source": "V2EX 多节点 · 职场招聘与程序员",
+      "topic": "其他背景",
+      "published_at": "2026-12-09T07:30:20.000Z",
+      "excerpt": "招聘两人，要求五年以上Go后端经验、前端交付能力，并熟练使用人工智能编程工具及审查其产出。",
+      "score": 63,
+      "score1": 66,
+      "score2": 60,
+      "independent_sources": 1,
+      "roles": [
+        "Go后端工程师",
+        "全栈工程师"
+      ],
+      "domestic_relevance": "后端工程师可参考远程岗位薪资及全栈、人工智能应用要求",
+      "evidence": [
+        {
+          "title": "远程高级 GO 开发工程师",
+          "url": "https://www.v2ex.com/t/1263373",
+          "source": "V2EX招聘帖"
+        }
+      ]
+    },
+    {
+      "title": "调查显示部分离职员工愿对人工智能更坦诚",
+      "url": "https://www.fastcompany.com/91654438/many-dislike-ai-job-interviews-ai-exit-interviews-could-be-a-different-story?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "FastCompany",
+      "topic": "就业与工作",
+      "published_at": "2026-12-08T16:00:00.000Z",
+      "excerpt": "调查覆盖8100名多地区员工；过去两年离职者中44%称面对人工智能可能更坦诚，但仅19%的受访员工对人工智能离职面谈感到自在。",
+      "score": 62.5,
+      "score1": 64,
+      "score2": 61,
+      "independent_sources": 1,
+      "roles": [
+        "人力资源人员",
+        "离职员工"
+      ],
+      "domestic_relevance": "人力资源人员可参考员工对人工智能离职面谈的接受度",
+      "evidence": [
+        {
+          "title": "Many dislike AI job interviews. AI exit interviews could be a different story",
+          "url": "https://www.fastcompany.com/91654438/many-dislike-ai-job-interviews-ai-exit-interviews-could-be-a-different-story?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+          "source": "FastCompany"
+        }
+      ]
+    }
+  ],
+  "issue_revision": 6
 }

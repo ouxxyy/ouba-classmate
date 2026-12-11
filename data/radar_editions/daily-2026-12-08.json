@@ -103,5 +103,906 @@
       "url": "https://www.cfi.net.cn/p20261208002585.html",
       "source": "全网新闻 · 薪酬绩效、加班与求职趋势"
     }
-  ]
+  ],
+  "events": [
+    {
+      "title": "字节跳动整合产品研发算法团队并调整汇报关系",
+      "url": "https://www.eeo.com.cn/2026/1208/1118126.shtml",
+      "source": "经济观察报 · 科技与互联网",
+      "topic": "组织变化",
+      "published_at": "2026-12-08T12:40:00.000Z",
+      "excerpt": "报道指字节整合信息平台产品战略、研发和算法团队，梁汝波兼任大模型部门负责人。",
+      "score": 90,
+      "score1": 90,
+      "score2": 90,
+      "independent_sources": 11,
+      "roles": [
+        "产品经理",
+        "研发工程师",
+        "算法工程师",
+        "大模型研发人员"
+      ],
+      "domestic_relevance": "产品、研发和算法人员可参考大厂职能化组织调整。",
+      "evidence": [
+        {
+          "title": "字节跳动组织调整：抖音、TikTok、头条、番茄小说和红果短剧等信息平台业务团队整合",
+          "url": "https://www.eeo.com.cn/2026/1208/1118162.shtml",
+          "source": "经济观察报 · 科技与互联网"
+        },
+        {
+          "title": "字节跳动，组织架构重大调整！",
+          "url": "https://m.21jingji.com/article/20261208/herald/63b35d8d88c4094575f45a073522f50a.html",
+          "source": "21世纪经济报道 · 公司"
+        },
+        {
+          "title": "字节跳动组织架构调整",
+          "url": "https://www.eeo.com.cn/2026/1208/1118106.shtml",
+          "source": "经济观察报 · 科技与互联网"
+        },
+        {
+          "title": "字节跳动组织架构调整：梁汝波兼任大模型负责人",
+          "url": "https://www.huxiu.com/article/4911912.html?f=rss",
+          "source": "虎嗅 · 原生RSS"
+        },
+        {
+          "title": "字节跳动组织调整，打造以产品技术驱动的职能型组织",
+          "url": "https://www.eeo.com.cn/2026/1208/1118126.shtml",
+          "source": "经济观察报 · 科技与互联网"
+        },
+        {
+          "title": "字节跳动组织调整，加强产品技术职能化，提升计算换智能效率",
+          "url": "https://www.bianews.com/news/details?id=250545",
+          "source": "鞭牛士 · 职场与组织"
+        },
+        {
+          "title": "字节梁汝波发全员信：组织架构+高层超级大调整",
+          "url": "https://tech.ifeng.com/c/8ygm2zburqs",
+          "source": "凤凰网科技 · 互联网"
+        },
+        {
+          "title": "字节跳动组织调整，打造以产品技术驱动的职能型组织",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcmqtf3042332.shtml",
+          "source": "新浪科技"
+        },
+        {
+          "title": "字节跳动组织架构调整：抖音 TikTok 头条 番茄小说和红果短剧等信息平台业务整合",
+          "url": "https://www.cls.cn/detail/2556542",
+          "source": "财联社 · 公司报道"
+        },
+        {
+          "title": "字节跳动组织调整 打造以产品技术驱动的职能型组织",
+          "url": "https://www.eeo.com.cn/2026/1208/1118147.shtml",
+          "source": "经济观察报 · 科技与互联网"
+        },
+        {
+          "title": "字节跳动组织调整 打造以产品技术驱动的职能型组织",
+          "url": "https://www.eeo.com.cn/2026/1208/1118156.shtml",
+          "source": "经济观察报 · 科技与互联网"
+        },
+        {
+          "title": "梁汝波亲自挂帅大模型！字节跳动，组织架构调整",
+          "url": "https://www.nbd.com.cn/articles/2026-12-08/4673081.html",
+          "source": "每日经济新闻 · 公司"
+        },
+        {
+          "title": "字节跳动宣布组织架构调整：CEO 梁汝波兼任大模型负责人，推动产品与技术职能化以适应 AI 快速发展带来的挑战",
+          "url": "https://www.ithome.com/1/038/841.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "字节跳动组织调整：打造以产品技术驱动的职能型组织",
+          "url": "https://news.mydrivers.com/1/1171/1171834.htm",
+          "source": "快科技 · 业界"
+        },
+        {
+          "title": "梁汝波亲自挂帅大模型！字节跳动，组织架构调整",
+          "url": "https://m.21jingji.com/article/20261208/herald/f4be6f37dda8089ff402cf768612f272.html",
+          "source": "21世纪经济报道 · 公司"
+        },
+        {
+          "title": "字节跳动组织架构调整",
+          "url": "https://www.cls.cn/detail/2556507",
+          "source": "财联社 · 公司报道"
+        },
+        {
+          "title": "刚刚！字节跳动宣布再调组织架构，梁汝波挂帅大模型，AI业务进入“CEO直辖”时代",
+          "url": "https://m.jellow.club/originalPosts/6b17fbab5001870246c7d610",
+          "source": "互联网坊间八卦 · 即刻公开动态"
+        },
+        {
+          "title": "字节组织调整：原抖音负责人韩尚佑转向AI新业务孵化",
+          "url": "https://www.bianews.com/news/details?id=250548",
+          "source": "鞭牛士 · 职场与组织"
+        },
+        {
+          "title": "字节跳动组织调整，内部全员信曝光",
+          "url": "https://www.donews.com/news/detail/1/6794243.html",
+          "source": "DoNews · 互联网商业"
+        },
+        {
+          "title": "字节跳动组织调整，打造以产品技术驱动的职能型组织",
+          "url": "https://36kr.com/newsflashes/4103488011585024?f=rss",
+          "source": "36氪 · RSS"
+        },
+        {
+          "title": "字节回归创始人模式，梁汝波亲自挂帅Seed Model，核心业务收归职能化统筹",
+          "url": "https://www.huxiu.com/article/4911926.html?f=rss",
+          "source": "虎嗅 · 原生RSS"
+        },
+        {
+          "title": "字节磨刀：梁汝波上一线，抖音、TikTok、红果收权",
+          "url": "https://www.huxiu.com/article/4911948.html?f=rss",
+          "source": "虎嗅 · 原生RSS"
+        },
+        {
+          "title": "字节跳动组织调整，加强产品技术职能化，CEO梁汝波兼任大模型部门负责人",
+          "url": "https://m.sohu.com/a/1112054022_116237?scm",
+          "source": "Sohu"
+        },
+        {
+          "title": "字节跳动组织架构调整 CEO梁汝波兼任大模型部门负责人",
+          "url": "http://stock.stockstar.com/IG2026120800035872.shtml",
+          "source": "证券之星"
+        },
+        {
+          "title": "字节跳动组织调整：韩尚佑卸任抖音负责人，转岗AI孵化",
+          "url": "http://www.sycaijing.com/news/details?id=169555",
+          "source": "三言科技 · 职场与组织"
+        },
+        {
+          "title": "字节跳动组织调整，打造以产品技术驱动的职能型组织",
+          "url": "https://36kr.com/newsflashes/4103488011585024",
+          "source": "36Kr"
+        }
+      ]
+    },
+    {
+      "title": "人社部等16部门部署服务业发展促就业行动",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744885.shtml",
+      "source": "中国新闻网",
+      "topic": "国家政策",
+      "published_at": "2026-12-08T07:43:05.000Z",
+      "excerpt": "通知提出发展软件信息、养老托育等领域就业，实施技能培训，并规范重点服务业用工。",
+      "score": 81.5,
+      "score1": 83,
+      "score2": 80,
+      "independent_sources": 1,
+      "roles": [
+        "软件工程师",
+        "养老服务人员",
+        "人力资源服务人员",
+        "家政服务人员"
+      ],
+      "domestic_relevance": "软件、养老及人力资源从业者可参考政策支持方向。",
+      "evidence": [
+        {
+          "title": "【财闻联播】字节跳动，组织架构重大调整！又一家公司，被ETF举牌后再增持",
+          "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-08/doc-inkcmuzc3027395.shtml",
+          "source": "券商中国"
+        },
+        {
+          "title": "人社部等16部门印发通知部署开展服务业发展促就业行动",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744885.shtml",
+          "source": "中国新闻网"
+        }
+      ]
+    },
+    {
+      "title": "多家制作团队调整人工智能短剧生产流程",
+      "url": "https://www.yicai.com/news/103473104.html",
+      "source": "第一财经",
+      "topic": "AI 应用",
+      "published_at": "2026-12-08T08:40:19.000Z",
+      "excerpt": "报道指出多位从业者调整剧本、制作和发行节奏，部分团队将合规审核前置到创作及人工智能生成环节。",
+      "score": 80,
+      "score1": 80,
+      "score2": 80,
+      "independent_sources": 1,
+      "roles": [
+        "短剧编剧",
+        "短剧制作人员",
+        "内容审核人员",
+        "人工智能视频产品人员"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "撤标签、改剧名、闯海外,AI短剧产业进入调整期",
+          "url": "https://www.yicai.com/news/103473104.html",
+          "source": "第一财经"
+        }
+      ]
+    },
+    {
+      "title": "腾讯暂停模型额度试点并取消外部模型比例限制",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651935825&idx=1&sn=359735a23bfa295376d06c0e96814550",
+      "source": "人人都是产品经理 · 公众号",
+      "topic": "其他背景",
+      "published_at": "2026-12-07T11:05:00.000Z",
+      "excerpt": "文章援引腾讯内部通知称，项目组暂停试点，12月7日起取消外部模型额度比例限制并向员工道歉。",
+      "score": 80,
+      "score1": 79,
+      "score2": 81,
+      "independent_sources": 2,
+      "roles": [
+        "产品经理",
+        "研发人员",
+        "非技术岗位员工"
+      ],
+      "domestic_relevance": "产品经理和研发人员可参考企业人工智能工具使用政策",
+      "evidence": [
+        {
+          "title": "腾讯向员工的道歉",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651935825&idx=1&sn=359735a23bfa295376d06c0e96814550",
+          "source": "人人都是产品经理"
+        },
+        {
+          "title": "腾讯被曝已正式取消对外部模型额度比例的限制",
+          "url": "https://www.donews.com/news/detail/1/6793340.html",
+          "source": "DoNews · 互联网商业"
+        }
+      ]
+    },
+    {
+      "title": "中央政治局会议强调突出就业优先战略",
+      "url": "https://www.tmtpost.com/8231961.html",
+      "source": "钛媒体",
+      "topic": "其他背景",
+      "published_at": "2026-12-07T23:20:00.000Z",
+      "excerpt": "12月7日会议研究2027年经济工作，提出把扩大内需战略和就业优先战略摆在突出位置。",
+      "score": 79,
+      "score1": 80,
+      "score2": 78,
+      "independent_sources": 1,
+      "roles": [
+        "求职者",
+        "在职员工"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "【钛晨报】政治局会议定调2027年经济工作，楼市、股市释放新信号；特斯拉与SpaceX终止合并谈判；社保基金投资范围大幅放宽，权益投资上限可达40%",
+          "url": "https://www.tmtpost.com/8231961.html",
+          "source": "钛媒体"
+        },
+        {
+          "title": "实施积极有为宏观政策 加力稳就业、稳企业、稳市场、稳预期",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkckase3068585.shtml",
+          "source": "证券时报"
+        },
+        {
+          "title": "中信建投期货：12月8日黑色系早报",
+          "url": "https://finance.sina.com.cn/money/future/2026-12-08/doc-inkckpfy3001016.shtml",
+          "source": "市场资讯"
+        }
+      ]
+    },
+    {
+      "title": "报道披露办公智能体销售转化与推广投入",
+      "url": "https://www.tmtpost.com/8231658.html",
+      "source": "钛媒体",
+      "topic": "AI 应用",
+      "published_at": "2026-12-08T01:41:07.000Z",
+      "excerpt": "文章称一名腾讯云资深销售八个月售出100至200个席位，部分销售尚未开单或客户仍在免费试用。",
+      "score": 79,
+      "score1": 79,
+      "score2": 79,
+      "independent_sources": 1,
+      "roles": [
+        "云销售",
+        "产品经理",
+        "销售管理人员"
+      ],
+      "domestic_relevance": "云销售和办公智能体产品经理可参考席位销售与试用转化情况。",
+      "evidence": [
+        {
+          "title": "办公agent的红火，可能只是为了划地盘的“内部路演”",
+          "url": "https://www.tmtpost.com/8231658.html",
+          "source": "钛媒体"
+        }
+      ]
+    },
+    {
+      "title": "海信试跑AI研发流程，增加多岗位需求澄清",
+      "url": "https://www.tmtpost.com/8233169.html",
+      "source": "钛媒体",
+      "topic": "工程与技能",
+      "published_at": "2026-12-08T11:33:39.000Z",
+      "excerpt": "报道介绍海信用原需求文档交给人工智能开发时，首轮验证通过率约40%；随后组建三个先锋团队试跑新流程，让产品、开发和测试共同澄清规格。",
+      "score": 78.5,
+      "score1": 79,
+      "score2": 78,
+      "independent_sources": 1,
+      "roles": [
+        "产品经理",
+        "开发工程师",
+        "测试工程师"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "企业AI Coding的生产率J曲线，怎样越过谷底",
+          "url": "https://www.tmtpost.com/8233169.html",
+          "source": "钛媒体"
+        }
+      ]
+    },
+    {
+      "title": "报道梳理海外软件企业裁员，涉及规模约1.5万人",
+      "url": "https://m.zhidx.com/p/616396.html",
+      "source": "智东西",
+      "topic": "组织变化",
+      "published_at": "2026-12-07T10:20:36.000Z",
+      "excerpt": "报道粗略汇总11家企业约1.5万人，包含已宣布、媒体报道及仍在考虑的调整；其中Freshworks裁员约500人。",
+      "score": 78,
+      "score1": 78,
+      "score2": 78,
+      "independent_sources": 1,
+      "roles": [
+        "软件工程师",
+        "产品经理",
+        "销售人员",
+        "客户成功人员"
+      ],
+      "domestic_relevance": "软件工程师、产品经理和销售人员可参考海外软件企业裁员及技能变化。",
+      "evidence": [
+        {
+          "title": "或波及1.5万人！AI掀起SaaS裁员风暴",
+          "url": "https://m.zhidx.com/p/616396.html",
+          "source": "智东西"
+        }
+      ]
+    },
+    {
+      "title": "报道称腾讯、阿里和字节收紧外部大模型使用权限",
+      "url": "https://m.21jingji.com/article/20261208/herald/1e83eca16b82cb31c872c7948e0e4aad.html",
+      "source": "21世纪经济报道 · 公司",
+      "topic": "AI 应用",
+      "published_at": "2026-12-08T01:43:00.000Z",
+      "excerpt": "报道列出腾讯调整非技术岗位外部模型额度、阿里禁用相关产品及字节收紧部分内部资源访问权限。",
+      "score": 78,
+      "score1": 77,
+      "score2": 79,
+      "independent_sources": 1,
+      "roles": [
+        "产品经理",
+        "运营人员",
+        "软件工程师"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "腾讯、阿里、字节收紧外部大模型使用：大厂的AI自由正在消失？",
+          "url": "https://m.21jingji.com/article/20261208/herald/1e83eca16b82cb31c872c7948e0e4aad.html",
+          "source": "21世纪经济报道 · 公司"
+        }
+      ]
+    },
+    {
+      "title": "半月谈调查应届生遭遇AI面试体验与公平争议",
+      "url": "http://www.banyuetan.org/jrt/detail/20261208/1000200033134991796714169989827383_1.html",
+      "source": "半月谈",
+      "topic": "职业发展",
+      "published_at": "2026-12-08T07:16:10.000Z",
+      "excerpt": "受访毕业生反映面试缺乏互动、问题同质和评分不透明；北森称企业应用后招聘时长平均缩短超过五成。",
+      "score": 78,
+      "score1": 77,
+      "score2": 79,
+      "independent_sources": 1,
+      "roles": [
+        "应届毕业生",
+        "招聘专员"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "AI面试：冰冷机器OR效率神器？",
+          "url": "http://www.banyuetan.org/jrt/detail/20261208/1000200033134991796714169989827383_1.html",
+          "source": "半月谈"
+        }
+      ]
+    },
+    {
+      "title": "GitHub推出面向所有套餐的Copilot Fusion",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "source": "GitHub 工程博客",
+      "topic": "工程与技能",
+      "published_at": "2026-12-07T16:54:29.000Z",
+      "excerpt": "GitHub称该工具已面向所有套餐正式推出，可逐轮选择模型，并提供适用于日常编辑、调试和大型重构的不同档位。",
+      "score": 78,
+      "score1": 78,
+      "score2": 78,
+      "independent_sources": 1,
+      "roles": [
+        "软件工程师",
+        "开发者"
+      ],
+      "domestic_relevance": "软件工程师可参考按任务复杂度选择编程智能体的方式。",
+      "evidence": [
+        {
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "source": "GitHub工程博客"
+        }
+      ]
+    },
+    {
+      "title": "报道称奥迪提出再裁员及降薪方案，尚在谈判",
+      "url": "http://laoyaoba.com/n/1153219",
+      "source": "集微网",
+      "topic": "组织变化",
+      "published_at": "2026-12-08T07:51:52.000Z",
+      "excerpt": "报道称奥迪向员工代表提出2030年代初前再裁员1.25万人、缩短工时并相应减薪及冻结学徒招聘等要求；公司称方案尚未获同意。",
+      "score": 77,
+      "score1": 77,
+      "score2": 77,
+      "independent_sources": 4,
+      "roles": [
+        "汽车制造员工",
+        "汽车研发人员",
+        "学徒"
+      ],
+      "domestic_relevance": "汽车研发和制造人员可参考重组谈判中的裁员、工时与薪酬方案。",
+      "evidence": [
+        {
+          "title": "据报奥迪拟裁员最多12500个职位 同时要求员工减工时、减薪",
+          "url": "https://news.tvb.com/sc/1210637-%E6%8D%AE%E6%8A%A5%E5%A5%A5%E8%BF%AA%E6%8B%9F%E8%A3%81%E5%91%98%E6%9C%80%E5%A4%9A12500%E4%B8%AA%E8%81%8C%E4%BD%8D%E5%90%8C%E6%97%B6%E8%A6%81%E6%B1%82%E5%91%98%E5%B7%A5%E5%87%8F%E5%B7%A5%E6%97%B6%E5%87%8F%E8%96%AA",
+          "source": "TVB"
+        },
+        {
+          "title": "奥迪拟到2030年代初再裁员1.25万人 并提出降薪、缩短工时等降本方案",
+          "url": "http://laoyaoba.com/n/1153219",
+          "source": "集微网"
+        },
+        {
+          "title": "据德国媒体报道，奥迪将在未来几年内再裁员12,500人",
+          "url": "https://es.tradingview.com/news/reuters.com,2026:newsml_L4S47I1G0:0/",
+          "source": "TradingView"
+        },
+        {
+          "title": "奥迪未来几年将再裁员12500人",
+          "url": "https://feng.ifeng.com/c/8ygXwvTOefj",
+          "source": "凤凰网"
+        },
+        {
+          "title": "奥迪又要大裁员：计划到2030年代初再裁掉12500人",
+          "url": "https://news.mydrivers.com/1/1171/1171697.htm",
+          "source": "驱动之家"
+        },
+        {
+          "title": "奥迪将在未来几年内再裁员12,500人--德媒",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6S47I11L:0/",
+          "source": "TradingView"
+        }
+      ]
+    },
+    {
+      "title": "腾讯在杭州招聘人工智能代码质量治理专家",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2105251549516312576",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-08",
+      "excerpt": "岗位负责建立可用性风险规则、自动化验证能力，并治理人工智能编程带来的长期代码腐化。",
+      "score": 76,
+      "score1": 77,
+      "score2": 75,
+      "independent_sources": 1,
+      "roles": [
+        "代码质量专家",
+        "云基础设施工程师"
+      ],
+      "domestic_relevance": "研发与质量工程师可参考人工智能生成代码的风险治理职责。",
+      "evidence": [
+        {
+          "title": "腾讯招聘「云基础设施可用性技术专家-AI 代码质量与可用性治理」（杭州）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2105251549516312576",
+          "source": "腾讯"
+        }
+      ]
+    },
+    {
+      "title": "报道关注招聘平台加码蓝领业务",
+      "url": "http://www.eeo.com.cn/2026/1208/1117798.shtml",
+      "source": "经济观察网",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-08T08:50:00.000Z",
+      "excerpt": "报道援引数据称，BOSS直聘已验证蓝领求职者从2023年末约5490万增至2025年末约9420万。",
+      "score": 75,
+      "score1": 80,
+      "score2": 70,
+      "independent_sources": 1,
+      "roles": [
+        "招聘专员",
+        "蓝领求职者",
+        "制造业工人"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "蓝领招聘成为一门好生意",
+          "url": "http://www.eeo.com.cn/2026/1208/1117798.shtml",
+          "source": "经济观察网"
+        }
+      ]
+    },
+    {
+      "title": "百度招聘移动端研发工程师，要求掌握人工智能编程",
+      "url": "https://talent.baidu.com/jobs/detail/SOCIAL/06138ce6-8716-4f48-89e3-4a9c97a2ba33",
+      "source": "百度",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-08",
+      "excerpt": "岗位要求三年以上安卓开发经验，了解跨端技术，并能独立判断和验证人工智能生成结果。",
+      "score": 75,
+      "score1": 75,
+      "score2": 75,
+      "independent_sources": 1,
+      "roles": [
+        "安卓开发工程师",
+        "跨端研发工程师"
+      ],
+      "domestic_relevance": "安卓工程师可参考跨端开发与人工智能辅助研发要求。",
+      "evidence": [
+        {
+          "title": "移动端研发工程师(Android/kmp)（J107849）",
+          "url": "https://talent.baidu.com/jobs/detail/SOCIAL/06138ce6-8716-4f48-89e3-4a9c97a2ba33",
+          "source": "百度"
+        },
+        {
+          "title": "移动端研发工程师（ios）（J107848）",
+          "url": "https://talent.baidu.com/jobs/detail/SOCIAL/ff335d6a-2bcc-4937-97a5-748a34bf94f1",
+          "source": "百度"
+        }
+      ]
+    },
+    {
+      "title": "腾讯在北京招聘微信小微对话方向大模型研究员",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2084268346076999680",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-07",
+      "excerpt": "岗位涉及对话效果优化、追问推荐、记忆系统及人脸识别评测，并与产品和工程团队推动能力上线。",
+      "score": 75,
+      "score1": 73,
+      "score2": 77,
+      "independent_sources": 1,
+      "roles": [
+        "大模型算法研究员"
+      ],
+      "domestic_relevance": "大模型算法研究员可参考对话优化、后训练、评测和线上实验的岗位要求。",
+      "evidence": [
+        {
+          "title": "腾讯招聘「微信小微-大模型算法研究员-对话方向」（北京）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2084268346076999680",
+          "source": "腾讯"
+        }
+      ]
+    },
+    {
+      "title": "腾讯在北京招聘智能座舱AI语音产品经理",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2129931834300219392",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-08",
+      "excerpt": "岗位负责语音场景与版本规划、模型需求、智能体任务路由及体验评测。",
+      "score": 74,
+      "score1": 75,
+      "score2": 73,
+      "independent_sources": 1,
+      "roles": [
+        "人工智能语音产品经理"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "腾讯招聘「AI语音产品经理-智能座舱」（北京）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2129931834300219392",
+          "source": "腾讯"
+        }
+      ]
+    },
+    {
+      "title": "阿里巴巴推出可生成45秒视频的HappyWan模型",
+      "url": "https://www.ithome.com/1/038/316.htm",
+      "source": "IT之家 · 职场相关报道",
+      "topic": "AI 应用",
+      "published_at": "2026-12-07T23:08:16.000Z",
+      "excerpt": "模型支持单次生成最长45秒视频、最多70个参考素材及按时间戳修改镜头或动作，可用于视频制作流程。",
+      "score": 73,
+      "score1": 73,
+      "score2": 73,
+      "independent_sources": 1,
+      "roles": [
+        "视频创作者",
+        "视频剪辑师"
+      ],
+      "domestic_relevance": "视频创作者和剪辑师可参考长视频生成、素材输入和定点编辑能力。",
+      "evidence": [
+        {
+          "title": "阿里巴巴推出 AI 视频生成模型 HappyWan：支持单次直出 45 秒视频，API 价格最低每秒 0.3 元",
+          "url": "https://www.ithome.com/1/038/316.htm",
+          "source": "IT之家"
+        }
+      ]
+    },
+    {
+      "title": "报道称比亚迪2025年为员工缴纳社保超200亿元",
+      "url": "https://www.bianews.com/news/details?id=250478",
+      "source": "鞭牛士 · 职场与组织",
+      "topic": "其他背景",
+      "published_at": "2026-12-08T00:01:00.000Z",
+      "excerpt": "报道称比亚迪公关负责人披露，2025年社保缴费超200亿元，现有员工含产线工人全员缴纳五险一金。",
+      "score": 71,
+      "score1": 71,
+      "score2": 71,
+      "independent_sources": 1,
+      "roles": [
+        "产线操作工",
+        "研发工程师",
+        "人力资源人员"
+      ],
+      "domestic_relevance": "企业员工和人力资源人员可参考社保缴纳及员工规模披露。",
+      "evidence": [
+        {
+          "title": "比亚迪去年为员工缴纳社保超200亿元",
+          "url": "https://www.bianews.com/news/details?id=250478",
+          "source": "鞭牛士 · 职场与组织"
+        }
+      ]
+    },
+    {
+      "title": "圣莫尼卡市拟补充89个员工离职后的岗位",
+      "url": "https://www.smdp.com/santa-monica-to-refill-89-jobs-after-workers-take-paid-leave-buyouts-over-return-to-office-mandate/",
+      "source": "Santa Monica Daily Press",
+      "topic": "就业与工作",
+      "published_at": "2026-12-07T17:57:54.000Z",
+      "excerpt": "市政府要求员工自2027年1月起每周至少到岗三天；89名员工选择最长六个月的带薪休假过渡方案，空缺岗位将补招。",
+      "score": 71,
+      "score1": 71,
+      "score2": 71,
+      "independent_sources": 1,
+      "roles": [
+        "市政府员工",
+        "人力资源人员"
+      ],
+      "domestic_relevance": "国内人力资源及组织管理人员可参考返岗政策与员工过渡安排。",
+      "evidence": [
+        {
+          "title": "Santa Monica to refill 89 jobs after workers take paid-leave buyouts over return-to-office mandate",
+          "url": "https://www.smdp.com/santa-monica-to-refill-89-jobs-after-workers-take-paid-leave-buyouts-over-return-to-office-mandate/",
+          "source": "Santa Monica Daily Press"
+        }
+      ]
+    },
+    {
+      "title": "大模型厂商布局机器人并招募具身智能人才",
+      "url": "https://www.36kr.com/p/4099276800857734?f=rss",
+      "source": "36氪 · 国内大厂文章",
+      "topic": "其他背景",
+      "published_at": "2026-12-07T01:17:00.000Z",
+      "excerpt": "材料称MiniMax新增具身智能算法工程师岗位，DeepSeek此前开始招募相关人才，月之暗面接触相关人才。",
+      "score": 71,
+      "score1": 71,
+      "score2": 71,
+      "independent_sources": 2,
+      "roles": [
+        "大模型算法工程师",
+        "具身智能研究员"
+      ],
+      "domestic_relevance": "算法工程师可关注具身智能招聘及研究方向。",
+      "evidence": [
+        {
+          "title": "DeepSeek、MiniMax、Kimi跑步入局，为何基模厂商全都盯上了机器人？",
+          "url": "https://www.36kr.com/p/4099276800857734?f=rss",
+          "source": "36氪 · 国内大厂文章"
+        },
+        {
+          "title": "DeepSeek再投一家机器人公司，大模型厂商集体盯上具身智能",
+          "url": "https://www.cls.cn/detail/2555847",
+          "source": "财联社 · 公司报道"
+        }
+      ]
+    },
+    {
+      "title": "Brix长期采购智能体强化学习环境",
+      "url": "https://www.v2ex.com/t/1263184",
+      "source": "V2EX 多节点 · 职场招聘与程序员",
+      "topic": "工程与技能",
+      "published_at": "2026-12-08T14:14:06.000Z",
+      "excerpt": "采购面向个人及团队，要求环境原创、可运行、可重置、可自动判分，并提供样例。",
+      "score": 70,
+      "score1": 71,
+      "score2": 69,
+      "independent_sources": 1,
+      "roles": [
+        "独立开发者",
+        "强化学习工程师",
+        "前端开发工程师"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "「长期采购」Agent RL 环境（私有代码库 / three.js / 终端任务等，团队及个人均可）",
+          "url": "https://www.v2ex.com/t/1263184",
+          "source": "V2EX 发布者 Brix"
+        }
+      ]
+    },
+    {
+      "title": "报道称美国农业部用新平台追踪员工办公位置",
+      "url": "https://www.washingtonsun.com/administration/usda-tracking-workers-palantir-platform",
+      "source": "NOTUS",
+      "topic": "就业与工作",
+      "published_at": "2026-12-08T10:00:52.000Z",
+      "excerpt": "报道称美国农业部上月启用平台记录员工位置，以核查返岗政策执行，并涉及帕兰提尔公司。",
+      "score": 69.5,
+      "score1": 68,
+      "score2": 71,
+      "independent_sources": 1,
+      "roles": [
+        "政府雇员",
+        "人力资源人员",
+        "信息技术人员"
+      ],
+      "domestic_relevance": "国内人力资源及员工关系人员可参考返岗管理中员工位置数据使用和告知问题。",
+      "evidence": [
+        {
+          "title": "USDA Is Tracking Workers With a New Palantir-Backed Platform",
+          "url": "https://www.washingtonsun.com/administration/usda-tracking-workers-palantir-platform",
+          "source": "NOTUS"
+        }
+      ]
+    },
+    {
+      "title": "报道称苹果招聘人工智能零售体验策略人才",
+      "url": "https://www.ifanr.com/1699414?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "topic": "其他背景",
+      "published_at": "2026-12-08T01:48:02.000Z",
+      "excerpt": "报道援引招聘信息称苹果线上零售岗位覆盖智能体体验策略、平台集成与商业分析。",
+      "score": 69,
+      "score1": 69,
+      "score2": 69,
+      "independent_sources": 1,
+      "roles": [
+        "人工智能体验策略师",
+        "产品经理"
+      ],
+      "domestic_relevance": "产品经理和人工智能策略人员可参考零售智能体岗位的新职责。",
+      "evidence": [
+        {
+          "title": "苹果准备开一家没有人味的苹果店，以及开更多有人味的 Apple Store",
+          "url": "https://www.ifanr.com/1699414?utm_source=rss&utm_medium=rss&utm_campaign",
+          "source": "爱范儿"
+        }
+      ]
+    },
+    {
+      "title": "比亚迪称2025年为员工缴纳社保超200亿元",
+      "url": "https://www.ithome.com/1/038/917.htm",
+      "source": "IT之家 · 职场相关报道",
+      "topic": "其他背景",
+      "published_at": "2026-12-08T14:02:28.000Z",
+      "excerpt": "公司称2025年为员工缴纳社会保险费超过200亿元，并表示要求合作伙伴一起做好保障。",
+      "score": 69,
+      "score1": 69,
+      "score2": 69,
+      "independent_sources": 1,
+      "roles": [
+        "产线操作工",
+        "研发工程师",
+        "职能人员"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "比亚迪何志奇谈“去年为员工缴纳社保超 200 亿”：不仅自己带头做，也要求合作伙伴一起做",
+          "url": "https://www.ithome.com/1/038/917.htm",
+          "source": "IT之家"
+        }
+      ]
+    },
+    {
+      "title": "途游游戏招聘2027届毕业生，披露综合薪酬",
+      "url": "https://www.scfai.edu.cn/xsc/info/1015/22902.htm",
+      "source": "四川美术学院学生处",
+      "topic": "其他背景",
+      "published_at": "2026-12-08",
+      "excerpt": "招聘覆盖技术、产品、发行、美术等岗位，工作地点包括北京等六城；公告称各岗位平均综合薪酬为每月1.8万至3万元、13至16薪。",
+      "score": 69,
+      "score1": 65,
+      "score2": 73,
+      "independent_sources": 1,
+      "roles": [
+        "游戏开发工程师",
+        "游戏策划",
+        "人工智能产品经理",
+        "游戏美术设计师"
+      ],
+      "domestic_relevance": "游戏、人工智能和运营方向应届生可参考招聘岗位、城市及薪酬口径。",
+      "evidence": [
+        {
+          "title": "在线途游（北京）科技有限公司（途游游戏）27届秋招倒计时！！",
+          "url": "https://www.scfai.edu.cn/xsc/info/1015/22902.htm",
+          "source": "四川美术学院学生处"
+        }
+      ]
+    },
+    {
+      "title": "淘宝闪购升级听障骑手无障碍沟通功能",
+      "url": "https://www.leiphone.com/category/industrynews/fzh0XMQPChhQ0lY5.html",
+      "source": "雷峰网",
+      "topic": "其他背景",
+      "published_at": "2026-12-08T06:37:00.000Z",
+      "excerpt": "报道引述研究称工具缩小约三分之一小时工资差距，并介绍震动预警、电子沟通卡等功能。",
+      "score": 68,
+      "score1": 68,
+      "score2": 68,
+      "independent_sources": 2,
+      "roles": [
+        "听障骑手",
+        "平台运营人员"
+      ],
+      "domestic_relevance": "骑手及平台运营人员可参考无障碍沟通工具的应用。",
+      "evidence": [
+        {
+          "title": "淘宝闪购“无声骑士”AI项目获选硅谷全球“创新图谱2026”",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTg0NDE1Mw==&mid=2652628481&idx=1&sn=1a306bfe3f30abf8494cbe83bdb38c38",
+          "source": "阿里研究院 · 官方公众号"
+        },
+        {
+          "title": "帮听障骑手缩小收入差距，淘宝闪购“无声骑士”项目入选硅谷全球“创新图谱”",
+          "url": "https://www.leiphone.com/category/industrynews/fzh0XMQPChhQ0lY5.html",
+          "source": "雷峰网"
+        }
+      ]
+    },
+    {
+      "title": "flomo团队用人工智能辅助开发鸿蒙版笔记应用",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651935856&idx=2&sn=9d26aecd39921d100a0c1202b0cb18b6",
+      "source": "人人都是产品经理 · 公众号",
+      "topic": "其他背景",
+      "published_at": "2026-12-08T07:02:00.000Z",
+      "excerpt": "报道介绍团队使用人工智能辅助实现缺失组件和功能，鸿蒙生态团队也参与基础代码开发。",
+      "score": 67,
+      "score1": 67,
+      "score2": 67,
+      "independent_sources": 1,
+      "roles": [
+        "鸿蒙开发工程师",
+        "产品经理"
+      ],
+      "domestic_relevance": "鸿蒙开发者可参考人工智能辅助补齐组件的工作方式。",
+      "evidence": [
+        {
+          "title": "做一款鸿蒙版笔记应用：flomo 如何从功能补齐走到抢先试水",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651935856&idx=2&sn=9d26aecd39921d100a0c1202b0cb18b6",
+          "source": "人人都是产品经理"
+        }
+      ]
+    },
+    {
+      "title": "奥迪职工委员会称管理层拟再削减1.25万个岗位",
+      "url": "https://www.ifanr.com/1699340?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "topic": "其他背景",
+      "published_at": "2026-12-08T00:17:44.000Z",
+      "excerpt": "早报引述奥迪职工委员会称，管理层拟再削减1.25万个岗位；所给内容未提供更多裁员细节。",
+      "score": 67,
+      "score1": 64,
+      "score2": 70,
+      "independent_sources": 1,
+      "roles": [
+        "汽车行业员工"
+      ],
+      "domestic_relevance": "汽车行业员工可关注海外车企拟削减岗位的组织风险。",
+      "evidence": [
+        {
+          "title": "早报｜特斯拉与SpaceX终止合并谈判/卢伟冰：手机还会继续涨价/高德为iPhone Duo推出分屏导航",
+          "url": "https://www.ifanr.com/1699340?utm_source=rss&utm_medium=rss&utm_campaign",
+          "source": "爱范儿"
+        }
+      ]
+    }
+  ],
+  "issue_revision": 5
 }

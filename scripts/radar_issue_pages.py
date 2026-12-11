@@ -53,7 +53,7 @@ def home(s, archive):
       <p>{a("/radar/daily/"+day+"/","阅读本期日报 →","radar-open-edition")}</p></article>
       <section aria-label="本期其他精选"><p class="radar-label">同期选读</p><ul>{others}</ul></section></div>
       <div class="radar-changes"><strong>招聘板异动</strong> {a("/radar/jobs-diff/",changes,"radar-open-changes")}</div>
-      <nav class="radar-shortcuts" aria-label="雷达工具">{' '.join(a(url,label,"radar-navigation") for url,label in NAV)}</nav></section>'''
+      <nav class="radar-shortcuts" aria-label="雷达工具">{' '.join(a(url,label,"radar-navigation") for url,label in NAV)}</nav><details><summary>关注公众号「欧八同学」</summary><img loading="lazy" src="/assets/wechat-qr.jpg" width="172" height="172" alt="欧八同学微信公众号二维码"></details></section>'''
 
 NAV=[("/radar/archive/","历史期刊"),("/radar/salary/","查明薪"),("/radar/employers/","查雇主"),("/radar/creator-topics/","找选题"),("/radar/policies/","看政策"),("/radar/feed.xml","订阅 RSS"),("/radar/agent/","Agent 接入")]
 
@@ -118,6 +118,10 @@ def render(add,root,out,s,site,interview,main):
     page("employers","重点雇主招聘观察",f"本期 {len(company_nav)} 家雇主达到至少 3 条公开岗位记录。",li(company_nav))
     page("creator-topics","本期职场创作者选题",f'本期有 {len(s["creator_topics"])} 个可以追溯到公开证据的切入点。',"".join(f'<h2>{escape(t["title"])}</h2><p>{escape(t["thesis"])}</p>{source_links(t["evidence"])}' for t in s["creator_topics"]))
     page("policies","就业相关政策与原文",f'收录 {len(s["national_policies"])} 份文件，政策条文与编辑研判可逐项回查。',"".join(f'<h2>{a(p["url"],p["title"],"radar-source")}</h2><small>{escape(p["issuer"])} · {escape(p["date"])}</small><p>{escape(p["policy_core"])}</p><p>{escape(p["employment_transmission"])}</p>' for p in s["national_policies"]))
+    en_title = "AI Career Radar"
+    en_intro = f"The {day} China career edition contains {len(s['hot_readings'])} scored events. Each story links to its sources. This sample tracks employer postings, salary disclosures and changes between observations."
+    en_body = '<article class="card"><h1>AI Career Radar</h1><div class="quotable-summary"><strong>'+escape(day)+'</strong><p>'+escape(en_intro)+'</p></div><h2>Latest headlines in Chinese</h2>'+source_links(s["hot_readings"][:8])+'<h2>Explore the data</h2>'+li([a("/radar/archive/","Dated editions"),a("/radar/salary/","Salary benchmarks"),a("/radar/jobs-diff/","Changes to sampled job listings"),a("/radar/openapi.json","OpenAPI specification"),a("/radar/feed.xml","RSS feed")])+'<details><summary>Coverage, limitations and usage</summary><p>Amounts are sample statistics. A missing posting can reflect a change in coverage. Original analysis is available under CC BY 4.0. Third-party materials retain their own terms.</p></details></article>'
+    add("en/radar","en-radar",en_title,en_intro,en_body,{"@context":"https://schema.org","@type":"CollectionPage","name":en_title,"inLanguage":"en","dateModified":day},lang="en",og_img="og-radar.png",hreflangs=[("en",PRIMARY+"/en/radar/"),("zh-CN",PRIMARY+"/radar/")])
     page("sources","信源与选题方法","事件经预筛、两次独立评分和跨来源归组，再投影为公开日刊。","<p>政策原始材料、一手官方资料、权威媒体及其他来源依次采用 56、58、60、62 分的入选门槛。展开日报的依据可以核对报道、转载和原始文件。</p><p>雇主官网与全国招聘平台保留原链。仅限本机研究的招聘板只进入汇总计数。</p>")
     page("terms","署名与使用规则","AI职场雷达原创的分析、说明及编排以 CC BY 4.0 发布，允许商业使用和改编。","<p>引用时请署名「AI职场雷达 · 欧八同学」，附上原刊及许可链接，注明改动。新闻原文、第三方摘录、岗位描述和商标的权利归各权利人。</p>"+a(LICENSE["url"],"CC BY 4.0 许可全文与说明"))
     page("feedback","纠错与版权反馈","提交期号、出错条目与原始链接，可协助核对招聘记录、薪资口径和引用。",a("https://github.com/ouxxyy/ouba-classmate/issues/new","提交纠错或版权反馈"))
@@ -136,7 +140,7 @@ def render(add,root,out,s,site,interview,main):
             props[k]=({"type":"array","items":{"type":"object","additionalProperties":True}} if isinstance(v,list) else {"type":"object","additionalProperties":True} if isinstance(v,dict) else {"type":"string"})
         paths["/radar/api/v1/"+endpoint+".json"]={"get":{"operationId":"get_"+endpoint.replace("-","_"),"summary":{"daily":"读取最新完整日报","jobs-diff":"查公开招聘样本与变化","salary":"查分组薪资口径"}[endpoint],"responses":{"200":{"description":"公开期次数据","content":{"application/json":{"schema":{"type":"object","properties":props}}}}}}}
     (out/"radar/openapi.json").write_text(json.dumps({"openapi":"3.1.0","info":{"title":"AI职场雷达","version":"1.0"},"servers":[{"url":PRIMARY}],"paths":paths},ensure_ascii=False,indent=2)+"\n")
-    page("agent","订阅与 Agent 接入","可用 RSS、JSON 或 OpenAPI 获取同一期公开数据。",li([a("/radar/feed.xml","全部期刊 RSS"),a("/radar/daily-feed.xml","日报 RSS"),a("/radar/openapi.json","OpenAPI 3.1"),*(a(p,p.rsplit("/",1)[-1]) for p in paths),a("/radar/brief.txt","可复制的飞书群早报")])+"<pre><code>npx skills add ouxxyy/ouba-classmate --skill ai-career-radar</code></pre>"+a("/radar/terms/","引用许可"))
+    page("agent","订阅与 Agent 接入","可用 RSS、JSON 或 OpenAPI 获取同一期公开数据。",li([a("/radar/feed.xml","全部期刊 RSS"),a("/radar/daily-feed.xml","日报 RSS"),a("/radar/openapi.json","OpenAPI 3.1"),*(a(p,p.rsplit("/",1)[-1]) for p in paths),a("/radar/brief.txt","可复制的飞书群早报"),a("https://pypi.org/project/jd-resume-match-mcp/0.2.0/","PyPI · MCP 0.2.0")])+"<pre><code>npx skills add ouxxyy/ouba-classmate --skill ai-career-radar\nuvx jd-resume-match-mcp</code></pre>"+a("/radar/terms/","引用许可"))
     (out/"radar/brief.txt").write_text("AI职场雷达 · "+day+"\n\n"+"\n".join(f'{n}. {c["title"]}\n{c["url"]}' for n,c in enumerate(s["hot_readings"][:5],1))+f"\n\n完整日报 {PRIMARY}/radar/daily/{day}/\n")
     for filename,kinds in [("feed.xml",{"daily","weekly"}),("daily-feed.xml",{"daily"})]:
         root_xml=ET.Element("rss",version="2.0");channel=ET.SubElement(root_xml,"channel")

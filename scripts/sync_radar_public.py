@@ -412,8 +412,8 @@ def export_snapshot(api_base: str = DEFAULT_API_BASE) -> dict:
 
     fingerprint, _ = source_fingerprint(status,daily,weekly,feed1,briefs)
     board_jobs_sum = sum(b["stock"] for b in boards_clean)
-    effective_total_jobs = max(board_jobs_sum, market_summary.get("total_jobs") or 0)
-    effective_employers = max(len(boards_clean), market_summary.get("distinct_employers") or 0)
+    effective_total_jobs = market_summary.get("total_jobs", board_jobs_sum)
+    effective_employers = market_summary.get("distinct_employers", 0)
 
     allowed = {j["url"] for j in public_jobs} | {p["url"] for p in policies_clean} | {e["url"] for c in hot_clean for e in [c,*c["evidence"]]}
     restricted_items = [i for b in weekly.get("boards",[]) if b["id"] in LOCAL_ONLY_BOARDS for i in b.get("items",[])]
@@ -640,6 +640,9 @@ def _run_sync(args: argparse.Namespace) -> int:
         existing_fp = load_existing_fingerprint()
         unpushed = _has_unpushed_commits() if args.push else False
         cn_pending = _cn_needs_sync(current_fp) if args.push else False
+        if current_fp == existing_fp and cn_pending and not unpushed:
+            _sync_cn_mirror(current_fp)
+            return 0
         if current_fp == existing_fp and not unpushed and not cn_pending:
             _log(f"本地雷达无新批次变更（fingerprint={current_fp}, run={meta.get('latest_run_id')}），跳过同步。")
             return 0

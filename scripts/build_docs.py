@@ -52,6 +52,7 @@ def sync_site_assets() -> None:
         if not src.is_file():
             raise FileNotFoundError(f"缺少站点设计资源文件：{src}")
         shutil.copy2(src, dst_dir / name)
+    shutil.copy2(ROOT / "assets/wechat-qr.jpg",dst_dir / "wechat-qr.jpg")
     # 若输出到非默认 docs/ 目录（如国内宝塔镜像站），顺手补齐 4 张 OG 卡片
     default_assets = ROOT / "docs" / "assets"
     if dst_dir.resolve() != default_assets.resolve():
@@ -70,7 +71,7 @@ def check_guardrails(page_slug: str, html_text: str) -> None:
         raise ValueError(f"[{page_slug}] 缺少首屏 30 秒可引用块 (.quotable-summary)")
     if "<details" not in html_text:
         raise ValueError(f"[{page_slug}] 缺少 <details> 折叠问答块")
-    if not re.search(r"(边界|局限|不做|不提供|不构成|短板|D3)", html_text):
+    if not re.search(r"(边界|局限|不做|不提供|不构成|短板|D3|\blimitations?\b)", html_text, flags=re.I):
         raise ValueError(f"[{page_slug}] 缺少诚实能力边界/短板披露")
     if not re.search(r"\d+", html_text):
         raise ValueError(f"[{page_slug}] 缺少可引用量化数字锚点")
@@ -501,7 +502,7 @@ def layout(
         nav_items = [
             ("Suite Home", f"{SITE_BASE}/en/", clean_path == "en"),
             ("Benchmark", f"{SITE_BASE}/en/benchmark/", clean_path == "en/benchmark"),
-            ("Career Radar", f"{SITE_BASE}/radar/", False),
+            ("Career Radar", f"{SITE_BASE}/en/radar/", clean_path == "en/radar"),
             ("Voice Interview", f"{INTERVIEW_SITE_BASE}/en/?utm_source=ouba_pages&amp;utm_medium=nav", False),
             ("Advisory", f"{MAIN_SITE_BASE}/en/?utm_source=ouba_pages&amp;utm_medium=nav", False),
         ]
@@ -529,7 +530,7 @@ def layout(
             ("免费语音面试", f"{INTERVIEW_SITE_BASE}/?utm_source=ouba_pages&amp;utm_medium=nav"),
             ("欧八咨询站", f"{MAIN_SITE_BASE}/?utm_source=ouba_pages&amp;utm_medium=nav"),
         ]
-        lang_href = f"{SITE_BASE}/en/"
+        lang_href = f"{SITE_BASE}/en/radar/" if top_seg == "radar" else f"{SITE_BASE}/en/"
         lang_label = "EN"
         cta_label = "★ Star 合集"
         skip_text = "跳至正文"

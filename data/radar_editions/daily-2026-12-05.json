@@ -87,5 +87,819 @@
       "url": "https://www.51ldb.com/shsldb/hq/content/d27b43f26d8d42b195a33a8220b8645d.html",
       "source": "劳动观察 · 行业用工"
     }
-  ]
+  ],
+  "events": [
+    {
+      "title": "重庆咨询公司以人工智能替岗解雇员工，法院判赔",
+      "url": "http://www.legaldaily.com.cn/index_article/content/2026-12/04/content_9503291.html",
+      "source": "法治日报-法治网",
+      "topic": "组织变化",
+      "published_at": "2026-12-04T11:20:20.000Z",
+      "excerpt": "公司未提供正在招聘的财务岗位，也未就调岗进行实质协商，法院认定违法解除并判赔9万余元。",
+      "score": 88,
+      "score1": 88,
+      "score2": 88,
+      "independent_sources": 1,
+      "roles": [
+        "财务咨询人员",
+        "人力资源人员"
+      ],
+      "domestic_relevance": "财务咨询人员可参考人工智能替岗争议中的协商与转岗要求。",
+      "evidence": [
+        {
+          "title": "拥抱AI≠随意裁员 “法院判决+司法建议”助力企业规范用工",
+          "url": "http://www.legaldaily.com.cn/index_article/content/2026-12/04/content_9503291.html",
+          "source": "法治日报-法治网"
+        }
+      ]
+    },
+    {
+      "title": "从业者披露人工智能短剧制作成本与收入压力",
+      "url": "https://www.51ldb.com/shsldb/zg/content/01a2403d8475c001000066d533acd97d.html",
+      "source": "劳动观察",
+      "topic": "AI 应用",
+      "published_at": "2026-12-04T09:26:00.000Z",
+      "excerpt": "受访者称一部短剧签约制作费3万元、平台积分花费两万多元，一人团队需制作一个月；行业报价和分账也在下降。",
+      "score": 82,
+      "score1": 82,
+      "score2": 82,
+      "independent_sources": 1,
+      "roles": [
+        "短剧制作人",
+        "影视导演",
+        "剪辑师"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "AI短剧让“草根”逆袭,《持械入宋》的神话可以复制吗?——AI短剧大火之下的“冷”思考",
+          "url": "https://www.51ldb.com/shsldb/zg/content/01a2403d8475c001000066d533acd97d.html",
+          "source": "劳动观察"
+        }
+      ]
+    },
+    {
+      "title": "驻店骑手摔伤后起诉五个用工主体",
+      "url": "https://www.workercn.cn/papers/grrb/2026/12/04/5/news-1.html",
+      "source": "工人日报",
+      "topic": "其他背景",
+      "published_at": "2026-12-04",
+      "excerpt": "骑手老王受伤后无人认领用工责任，遂起诉五个主体；报道引用研究称驻店骑手劳动关系认定率为58.8%。",
+      "score": 82,
+      "score1": 80,
+      "score2": 84,
+      "independent_sources": 1,
+      "roles": [
+        "驻店骑手"
+      ],
+      "domestic_relevance": "驻店骑手可参考通过排班、派单和发薪记录识别实际用工主体。",
+      "evidence": [
+        {
+          "title": "【用工迷局里，小哥如何寻路？②】做了12年驻店骑手，一次摔伤引出5个用工主体",
+          "url": "https://www.workercn.cn/papers/grrb/2026/12/04/5/news-1.html",
+          "source": "工人日报"
+        }
+      ]
+    },
+    {
+      "title": "腾讯暂停模型额度试点并向员工致歉",
+      "url": "https://www.nbd.com.cn/articles/2026-12-05/4669574.html",
+      "source": "每日经济新闻 · 公司",
+      "topic": "其他背景",
+      "published_at": "2026-12-05T03:18:43.000Z",
+      "excerpt": "报道指腾讯叫停额度试点，自12月7日起取消外部模型额度比例限制，2027年1月起由部门按预算分配。",
+      "score": 81,
+      "score1": 81,
+      "score2": 81,
+      "independent_sources": 6,
+      "roles": [
+        "腾讯员工",
+        "人力资源项目人员"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "腾讯向员工致歉",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5MDU1Mzg3Mw==&mid=2651771348&idx=1&sn=c8ab25000b36aebd4c888551aebbe5c1",
+          "source": "中国新闻周刊 · 互联网与职场"
+        },
+        {
+          "title": "腾讯向员工致歉！取消对外部模型额度比例限制",
+          "url": "https://www.bianews.com/news/details?id=250345",
+          "source": "鞭牛士 · 职场与组织"
+        },
+        {
+          "title": "腾讯致歉！取消对外部模型额度比例的限制",
+          "url": "https://www.eeo.com.cn/2026/1205/1114059.shtml",
+          "source": "经济观察报 · 科技与互联网"
+        },
+        {
+          "title": "腾讯致歉：叫停Token额度试点",
+          "url": "https://www.nbd.com.cn/articles/2026-12-05/4669574.html",
+          "source": "每日经济新闻 · 公司"
+        },
+        {
+          "title": "腾讯取消外部模型额度比例限制，称前期调研论证不够充分",
+          "url": "https://www.eeo.com.cn/2026/1205/1113845.shtml",
+          "source": "经济观察报 · 科技与互联网"
+        },
+        {
+          "title": "腾讯致歉",
+          "url": "https://www.eeo.com.cn/2026/1205/1114513.shtml",
+          "source": "经济观察报 · 科技与互联网"
+        },
+        {
+          "title": "腾讯向员工致歉",
+          "url": "https://www.cls.cn/detail/2553916",
+          "source": "财联社 · 公司报道"
+        },
+        {
+          "title": "腾讯致歉！从12月7日起取消对外部模型额度比例的限制",
+          "url": "https://www.eeo.com.cn/2026/1205/1114311.shtml",
+          "source": "经济观察报 · 科技与互联网"
+        },
+        {
+          "title": "腾讯致歉",
+          "url": "https://m.21jingji.com/article/20261205/herald/266df4c25749fdb3b6a810a099cbeb56.html",
+          "source": "21世纪经济报道 · 公司"
+        },
+        {
+          "title": "腾讯向员工致歉：取消外部模型额度比例限制！",
+          "url": "https://news.mydrivers.com/1/1171/1171050.htm",
+          "source": "快科技 · 业界"
+        }
+      ]
+    },
+    {
+      "title": "豆包工作向企业开放人工智能同事功能",
+      "url": "https://www.tmtpost.com/8229788.html",
+      "source": "钛媒体 · 大公司",
+      "topic": "AI 应用",
+      "published_at": "2026-12-05T08:16:00.000Z",
+      "excerpt": "豆包工作于12月3日向企业开放人工智能同事，可在授权后参与会议、处理审批，并接入业务系统执行数据查询等任务。",
+      "score": 79,
+      "score1": 79,
+      "score2": 79,
+      "independent_sources": 1,
+      "roles": [
+        "运营人员",
+        "采购人员",
+        "行政人员"
+      ],
+      "domestic_relevance": "运营、采购和行政岗位可参考智能体参与协作及业务流程的方式。",
+      "evidence": [
+        {
+          "title": "豆包开始卖AI同事：字节想让AI真正进入企业",
+          "url": "https://www.tmtpost.com/8229788.html",
+          "source": "钛媒体 · 大公司"
+        }
+      ]
+    },
+    {
+      "title": "极客公园团队试用豆包工作人工智能同事",
+      "url": "http://www.geekpark.net/news/374935",
+      "source": "极客公园",
+      "topic": "AI 应用",
+      "published_at": "2026-12-05T08:38:28.000Z",
+      "excerpt": "文章称豆包工作于12月3日向所有飞书企业客户开放该功能；团队实测让其读取授权群聊和文档，整理周报及活动进度。",
+      "score": 78,
+      "score1": 78,
+      "score2": 78,
+      "independent_sources": 1,
+      "roles": [
+        "内容运营",
+        "活动运营",
+        "团队管理者"
+      ],
+      "domestic_relevance": "国内内容和活动运营人员可参考团队智能体汇总群聊、文档和项目进度的做法。",
+      "evidence": [
+        {
+          "title": "豆包工作 AI 同事发布：Agent 进企业，换了一种方式",
+          "url": "http://www.geekpark.net/news/374935",
+          "source": "极客公园"
+        },
+        {
+          "title": "豆包工作 AI 同事发布：Agent 进企业，换了一种方式",
+          "url": "https://www.geekpark.net/news/374935",
+          "source": "极客公园"
+        }
+      ]
+    },
+    {
+      "title": "报告称美国十一月逾两万裁员提及人工智能",
+      "url": "https://explainx.ai/blog/challenger-november-2026-ai-job-cuts-20992-28-percent-insurers-consumer-products-december-2026",
+      "source": "explainx.ai",
+      "topic": "就业与工作",
+      "published_at": "2026-12-05T00:00:00.000Z",
+      "excerpt": "报道引述统计称，美国11月宣布裁员75321人，其中20992人被雇主归因于人工智能；统计以企业或高管提及人工智能为依据。",
+      "score": 78,
+      "score1": 79,
+      "score2": 77,
+      "independent_sources": 1,
+      "roles": [
+        "科技行业员工",
+        "消费品行业员工",
+        "保险业员工"
+      ],
+      "domestic_relevance": "国内科技及其他行业从业者可参考裁员统计口径，避免将提及人工智能等同于证明替代。",
+      "evidence": [
+        {
+          "title": "AI Job Cuts November 2026: 20,992 Cited, 28% of All",
+          "url": "https://explainx.ai/blog/challenger-november-2026-ai-job-cuts-20992-28-percent-insurers-consumer-products-december-2026",
+          "source": "explainx.ai"
+        }
+      ]
+    },
+    {
+      "title": "求职者称近两万元陪跑服务提供免费内推码",
+      "url": "http://www.36kr.com/p/4098619562444040",
+      "source": "36Kr",
+      "topic": "职业发展",
+      "published_at": "2026-12-05T00:59:56.000Z",
+      "excerpt": "报道采访多名购买求职陪跑服务的年轻人，其中一人称花近两万元后发现机构提供的内推码可在网上免费获取。",
+      "score": 77.5,
+      "score1": 74,
+      "score2": 81,
+      "independent_sources": 1,
+      "roles": [
+        "应届求职者",
+        "市场求职者",
+        "运营求职者"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "花上万元找“求职教练”，我被坑惨了",
+          "url": "http://www.36kr.com/p/4098619562444040",
+          "source": "36Kr"
+        },
+        {
+          "title": "花上万元找“求职教练”，我被坑惨了",
+          "url": "https://www.tmtpost.com/8230129.html",
+          "source": "钛媒体"
+        }
+      ]
+    },
+    {
+      "title": "货车司机贺升军受聘平台算法协商专家委员",
+      "url": "https://www.workercn.cn/papers/grrb/2026/12/04/1/news-3.html",
+      "source": "工人日报",
+      "topic": "其他背景",
+      "published_at": "2026-12-04",
+      "excerpt": "12月2日，贺升军等49人受聘专家委员会委员；文中称其中包括12名一线劳动者代表，参与反映诉求和监督协商成果。",
+      "score": 76,
+      "score1": 75,
+      "score2": 77,
+      "independent_sources": 1,
+      "roles": [
+        "货车司机",
+        "外卖骑手",
+        "快递员",
+        "网约车司机"
+      ],
+      "domestic_relevance": "货车司机和平台劳动者可参考参与算法协商的方式。",
+      "evidence": [
+        {
+          "title": "贺升军：跑单跑成“算法专家”",
+          "url": "https://www.workercn.cn/papers/grrb/2026/12/04/1/news-3.html",
+          "source": "工人日报"
+        }
+      ]
+    },
+    {
+      "title": "腾讯在北京招聘人工智能影视编剧及文学统筹",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2128997590006677504",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-05",
+      "excerpt": "岗位要求承担剧本创作、文学策划和镜头拆解，并用大模型辅助创作、适配人工智能生产流程。",
+      "score": 75.5,
+      "score1": 77,
+      "score2": 74,
+      "independent_sources": 1,
+      "roles": [
+        "影视编剧",
+        "文学统筹"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "腾讯招聘「AI影视编剧/文学统筹」（北京）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2128997590006677504",
+          "source": "腾讯"
+        }
+      ]
+    },
+    {
+      "title": "海外科技裁员追踪：微软7月削减4800个岗位",
+      "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-amazon-intel-disney-microsoft-apple-meta-and-others-131254161.html",
+      "source": "Yahoo Tech",
+      "topic": "组织变化",
+      "published_at": "2026-12-05T11:57:34.000Z",
+      "excerpt": "报道列出微软7月削减4800个岗位，多集中在游戏部门；甲骨文披露过去一年削减21000个岗位。",
+      "score": 74,
+      "score1": 75,
+      "score2": 73,
+      "independent_sources": 1,
+      "roles": [
+        "游戏从业者",
+        "科技公司员工"
+      ],
+      "domestic_relevance": "国内科技与游戏从业者可参考海外裁员规模及人工智能转型影响。",
+      "evidence": [
+        {
+          "title": "Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others",
+          "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-amazon-intel-disney-microsoft-apple-meta-and-others-131254161.html",
+          "source": "Yahoo Tech"
+        }
+      ]
+    },
+    {
+      "title": "腾讯视频在北京招聘人工智能影视技术导演",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2128999094201532416",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-05",
+      "excerpt": "岗位要求主导人工智能生成短片全流程，并与编剧、产品和技术角色协作。",
+      "score": 74,
+      "score1": 75,
+      "score2": 73,
+      "independent_sources": 1,
+      "roles": [
+        "人工智能影视技术导演",
+        "编剧",
+        "产品经理",
+        "技术人员"
+      ],
+      "domestic_relevance": "影视创作者可参考人工智能导演岗位的全流程要求。",
+      "evidence": [
+        {
+          "title": "腾讯招聘「腾讯视频-AI影视导演」（北京）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2128998990912598016",
+          "source": "腾讯"
+        },
+        {
+          "title": "腾讯招聘「腾讯视频-AI影视技术导演」（北京）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2128999094201532416",
+          "source": "腾讯"
+        }
+      ]
+    },
+    {
+      "title": "成都景区启用人形机器人承担迎宾与讲解",
+      "url": "https://www.tmtpost.com/8229920.html",
+      "source": "钛媒体",
+      "topic": "其他背景",
+      "published_at": "2026-12-05T08:52:02.000Z",
+      "excerpt": "报道列举成都宽窄巷子机器人承担迎宾咨询和文化讲解，基础任务与讲解员工作重叠。",
+      "score": 74,
+      "score1": 74,
+      "score2": 74,
+      "independent_sources": 1,
+      "roles": [
+        "景区讲解员",
+        "售货员",
+        "机器人运维人员"
+      ],
+      "domestic_relevance": "景区讲解员、售货员及机器人的运维人员可参考岗位任务变化。",
+      "evidence": [
+        {
+          "title": "人形机器人正在逃离替代窄门",
+          "url": "https://www.tmtpost.com/8229920.html",
+          "source": "钛媒体"
+        }
+      ]
+    },
+    {
+      "title": "乔治·霍兹称人工智能在多个编程领域超过自己",
+      "url": "https://www.ithome.com/1/037/528.htm",
+      "source": "IT之家 · 职场相关报道",
+      "topic": "工程与技能",
+      "published_at": "2026-12-05T11:46:55.000Z",
+      "excerpt": "报道转述霍兹的个人测试：模型分别在小规模编码、图形处理器内核和服务器开发中超过其表现。",
+      "score": 73.5,
+      "score1": 69,
+      "score2": 78,
+      "independent_sources": 1,
+      "roles": [
+        "软件工程师",
+        "底层开发工程师"
+      ],
+      "domestic_relevance": "软件和底层开发工程师可参考人工智能参与代码、内核和服务器开发的实例。",
+      "evidence": [
+        {
+          "title": "首位破解苹果 iPhone 的传奇黑客乔治 · 霍兹自认编程能力不如 AI：190 天前还曾断言“智能体不会编程”，称 DeepSeek 梁文锋将成为这个时代的英雄",
+          "url": "https://www.ithome.com/1/037/528.htm",
+          "source": "IT之家"
+        }
+      ]
+    },
+    {
+      "title": "河北出台18条措施支持人工智能一人公司人才",
+      "url": "http://epaper.hbjjrb.com/Pad/jjrb/202612/04/con203469.html",
+      "source": "河北经济日报",
+      "topic": "其他背景",
+      "published_at": "2026-12-05T07:11:37.000Z",
+      "excerpt": "报道介绍三部门联合印发18条措施，包括最高1200元创业培训补贴，以及符合条件的创业和社保补贴。",
+      "score": 72,
+      "score1": 72,
+      "score2": 72,
+      "independent_sources": 1,
+      "roles": [
+        "人工智能创业者",
+        "高校毕业生",
+        "人工智能训练师"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "数字报河北发布18条“政策包”支持OPC",
+          "url": "http://epaper.hbjjrb.com/Pad/jjrb/202612/04/con203469.html",
+          "source": "河北经济日报"
+        }
+      ]
+    },
+    {
+      "title": "VOGUE停职公开学生求职邮件的编辑",
+      "url": "https://www.21jingji.com/article/20261205/herald/f2846262bbd2e538948d0fafece24c6e.html",
+      "source": "21财经",
+      "topic": "职业发展",
+      "published_at": "2026-12-05T10:16:15.000Z",
+      "excerpt": "杂志称涉事编辑严重违反员工行为准则，已停职并将按制度处分；主编此前致歉并邀请学生实习。",
+      "score": 72,
+      "score1": 71,
+      "score2": 73,
+      "independent_sources": 5,
+      "roles": [
+        "杂志编辑",
+        "大学生求职者"
+      ],
+      "domestic_relevance": "求职者和招聘管理者可参考求职邮件处理与职业边界。",
+      "evidence": [
+        {
+          "title": "VOGUE编辑公开大三学生求职邮件，配文“扶贫中”；编辑总监刘冲凌晨致歉：团队管理存在疏漏，将严肃处理，邀请这位学弟来实习",
+          "url": "https://m.sohu.com/a/1110714673_161795?scm",
+          "source": "Sohu"
+        },
+        {
+          "title": "VOGUE旗下编辑公开大三学生求职邮件，配文“扶贫中”，总监刘冲凌晨致歉：团队管理存在疏漏，将严肃处理，邀请该男生来实习-中国吉林网",
+          "url": "https://news.cnjiwang.com/gn/202612/4104577.html",
+          "source": "第一新闻"
+        },
+        {
+          "title": "时尚杂志编辑公开大三学生求职邮件，配文“扶贫中”，VOGUE最新回应：已对其停职处理",
+          "url": "https://m.sohu.com/a/1110804292_115479?scm",
+          "source": "Sohu"
+        },
+        {
+          "title": "公开大三学生求职邮件并配文“扶贫中”，VOGUE发布声明：涉事编辑停职处理",
+          "url": "https://m.sohu.com/a/1110817360_121218495?scm",
+          "source": "Sohu"
+        },
+        {
+          "title": "VOGUE 编辑拒求职：行业正常人背锅|VOGUE|Skye|编辑_新浪新闻",
+          "url": "https://www.sina.cn/news/detail/5372746341027424.html",
+          "source": "新浪网"
+        },
+        {
+          "title": "冲上热搜！时尚杂志《VOGUE》发文，涉事编辑被停职，此前嘲讽求职学生“扶贫中”",
+          "url": "https://www.21jingji.com/article/20261205/herald/f2846262bbd2e538948d0fafece24c6e.html",
+          "source": "21财经"
+        },
+        {
+          "title": "《VOGUE》编辑“辣堡”已停职，将被处分，此前她“晒出”大三学生求职信并配文“扶贫中”，总监刘冲凌晨致歉，媒体：莫欺少年穷",
+          "url": "https://m.sohu.com/a/1110821464_255783?scm",
+          "source": "Sohu"
+        },
+        {
+          "title": "VOGUE编辑挂求职学生邮件配文“扶贫中”引争议，主编刘冲凌晨发文道歉：会严肃处理，邀请该生来实习",
+          "url": "https://www.jiemian.com/video/AGUCMghmB2UBOFVr.html",
+          "source": "Jiemian.com"
+        },
+        {
+          "title": "VOGUE编辑公开大三学生求职邮件并配文“扶贫中”，总监刘冲凌晨致歉，邀请该男生来实习",
+          "url": "https://news.qq.com/rain/a/20261205V08F1J00",
+          "source": "腾讯新闻"
+        },
+        {
+          "title": "VOGUE回应“编辑挂人”事件：员工张某某存在严重违规行为，已被停职，将对其进行处分；此前公开大三学生求职邮件，并配文“扶贫中”",
+          "url": "https://www.nbd.com.cn/articles/2026-12-05/4669871.html",
+          "source": "每日经济新闻"
+        },
+        {
+          "title": "《VOGUE》杂志声明：员工张某某存在一系列严重违规行为，已被停职，此前该杂志编辑公开求职学生邮件，配文“扶贫中”",
+          "url": "https://m.sohu.com/a/1110851915_255783?scm",
+          "source": "Sohu"
+        }
+      ]
+    },
+    {
+      "title": "亚马逊零售及人力资源相关团队裁撤约300个岗位",
+      "url": "https://www.retaildive.com/news/amazon-hundreds-job-cuts-retail-hr/876352/",
+      "source": "Retail Dive",
+      "topic": "就业与工作",
+      "published_at": "2026-12-04T16:47:56.000Z",
+      "excerpt": "报道指亚马逊在门店团队及人员、体验和技术组织裁撤约300个岗位；未在公司内部找到新职位者可获离职支持。",
+      "score": 72,
+      "score1": 72,
+      "score2": 72,
+      "independent_sources": 1,
+      "roles": [
+        "零售团队员工",
+        "人力资源团队员工"
+      ],
+      "domestic_relevance": "零售和人力资源从业者可参考科技公司组织调整及内部转岗支持。",
+      "evidence": [
+        {
+          "title": "Amazon retail division sees job cuts, again",
+          "url": "https://www.retaildive.com/news/amazon-hundreds-job-cuts-retail-hr/876352/",
+          "source": "Retail Dive"
+        }
+      ]
+    },
+    {
+      "title": "多地落地一人公司保险，覆盖侵权和创业失败风险",
+      "url": "https://news.qq.com/rain/a/20261205A0C7LY00",
+      "source": "news.qq.com",
+      "topic": "其他背景",
+      "published_at": "2026-12-05T11:37:27.000Z",
+      "excerpt": "报道介绍上海人工智能内容侵权责任险及宁波创业失败生活补助等保障，并指出数据泄露和业务损失等尚未覆盖。",
+      "score": 72,
+      "score1": 72,
+      "score2": 72,
+      "independent_sources": 1,
+      "roles": [
+        "一人公司创业者",
+        "自由职业者"
+      ],
+      "domestic_relevance": "一人公司创业者可参考保险保障范围、补贴及未覆盖风险。",
+      "evidence": [
+        {
+          "title": "“一人公司”保险陆续落地 记者观察：“一人公司”保险保什么？未来前景怎么看？",
+          "url": "https://news.qq.com/rain/a/20261205A0C7LY00",
+          "source": "news.qq.com"
+        }
+      ]
+    },
+    {
+      "title": "杭州试运行外卖骑手等红灯补时功能",
+      "url": "https://www.workercn.cn/papers/grrb/2026/12/04/6/news-3.html",
+      "source": "工人日报",
+      "topic": "其他背景",
+      "published_at": "2026-12-04",
+      "excerpt": "杭州萧山区、钱塘区试运行自动识别等灯并追加配送时间；仅因等红灯超时的订单免除处罚。",
+      "score": 72,
+      "score1": 72,
+      "score2": 72,
+      "independent_sources": 1,
+      "roles": [
+        "外卖骑手"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "杭州上线外卖骑手“等灯不计时”功能",
+          "url": "https://www.workercn.cn/papers/grrb/2026/12/04/6/news-3.html",
+          "source": "工人日报"
+        }
+      ]
+    },
+    {
+      "title": "明略科技高管谈人工智能增加程序员并行任务",
+      "url": "https://www.yicai.com/news/103467846.html",
+      "source": "第一财经",
+      "topic": "AI 应用",
+      "published_at": "2026-12-04T07:39:40.000Z",
+      "excerpt": "受访高管称程序员可同时开展多项任务，工作量可能增加；员工还需分配、汇总并审核多个人工智能助手的成果。",
+      "score": 72,
+      "score1": 73,
+      "score2": 71,
+      "independent_sources": 1,
+      "roles": [
+        "程序员",
+        "人工智能应用人员"
+      ],
+      "domestic_relevance": "程序员可参考人工智能并行开发与任务管理变化。",
+      "evidence": [
+        {
+          "title": "人工智能时代,人们更需要干点“笨活儿”",
+          "url": "https://www.yicai.com/news/103467846.html",
+          "source": "第一财经"
+        }
+      ]
+    },
+    {
+      "title": "报道指MiniMax招聘具身智能算法工程师",
+      "url": "https://www.leikeji.com/article/80972",
+      "source": "雷科技",
+      "topic": "其他背景",
+      "published_at": "2026-12-05T11:27:58.000Z",
+      "excerpt": "报道援引财经称，MiniMax新增具身智能方向算法岗位，优先考虑部分人形机器人企业的候选人；月之暗面通过内部人脉接触人才。",
+      "score": 72,
+      "score1": 71,
+      "score2": 73,
+      "independent_sources": 2,
+      "roles": [
+        "大模型算法工程师",
+        "具身智能研究员"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "当大模型与具身智能握手，「混合AI」又近了一步",
+          "url": "https://caifuhao.eastmoney.com/news/20261205091212769759980?from",
+          "source": "财富号"
+        },
+        {
+          "title": "DeepSeek、MiniMax、Kimi跑步入局！为何基模厂商全都盯上了机器人？",
+          "url": "https://www.leikeji.com/article/80972",
+          "source": "雷科技"
+        }
+      ]
+    },
+    {
+      "title": "字节调整剪映业务负责人，支颖接手整体业务",
+      "url": "https://www.ichaoqi.com/guandian/2026/1205/91475.html",
+      "source": "潮起网",
+      "topic": "AI 应用",
+      "published_at": "2026-12-05T10:30:52.000Z",
+      "excerpt": "报道援引12月2日消息称，张楠转任内部顾问，支颖接手剪映等业务，曾妍接管即梦模型算法团队。",
+      "score": 71.5,
+      "score1": 69,
+      "score2": 74,
+      "independent_sources": 1,
+      "roles": [
+        "产品经理",
+        "运营人员",
+        "人工智能算法工程师",
+        "业务负责人"
+      ],
+      "domestic_relevance": "国内产品、运营和人工智能算法从业者可关注视频业务管理与团队归属变化。",
+      "evidence": [
+        {
+          "title": "张楠退场、支颖接棒，字节AI视频从开疆转向兑现",
+          "url": "https://www.ichaoqi.com/guandian/2026/1205/91475.html",
+          "source": "潮起网"
+        },
+        {
+          "title": "张楠退场、支颖接棒，字节AI视频从开疆转向兑现",
+          "url": "https://www.tmtpost.com/8229727.html",
+          "source": "钛媒体 · 大公司"
+        },
+        {
+          "title": "张楠退场、支颖接棒，字节AI视频从开疆转向兑现",
+          "url": "https://m.21jingji.com/article/20261205/herald/d3e5d52a057c871333ab20acb36acb2b.html",
+          "source": "21世纪经济报道 · 公司"
+        }
+      ]
+    },
+    {
+      "title": "字节扣子计划更名为TRAE轻量版",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651935751&idx=1&sn=37323326b9bb921bf94c01cd30376671",
+      "source": "人人都是产品经理 · 公众号",
+      "topic": "其他背景",
+      "published_at": "2026-12-04T15:30:00.000Z",
+      "excerpt": "扣子宣布12月11日起更名并纳入TRAE生态；原有功能、会员权益和工作区数据保留。文章讨论了工作流编排与人工智能编程工具的变化。",
+      "score": 71,
+      "score1": 71,
+      "score2": 71,
+      "independent_sources": 1,
+      "roles": [
+        "产品经理",
+        "运营人员",
+        "人工智能应用开发者"
+      ],
+      "domestic_relevance": "产品经理和运营人员可参考人工智能应用开发工具变化。",
+      "evidence": [
+        {
+          "title": "字节跳动，又一个明星产品谢幕",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651935751&idx=1&sn=37323326b9bb921bf94c01cd30376671",
+          "source": "人人都是产品经理"
+        }
+      ]
+    },
+    {
+      "title": "底层技术团队员工分享制定绩效目标的困境",
+      "url": "https://www.v2ex.com/t/1262161",
+      "source": "V2EX 职场话题",
+      "topic": "其他背景",
+      "published_at": "2026-12-04T06:25:16.000Z",
+      "excerpt": "发帖人称指标数量、准确率和人工智能生产覆盖率均受到领导质疑，正在修改两年量化目标。",
+      "score": 71,
+      "score1": 71,
+      "score2": 71,
+      "independent_sources": 1,
+      "roles": [
+        "底层技术人员",
+        "数据指标开发人员"
+      ],
+      "domestic_relevance": "底层技术团队可参考绩效指标制定中的实际难点。",
+      "evidence": [
+        {
+          "title": "工作中，如何制定绩效目标？",
+          "url": "https://www.v2ex.com/t/1262161",
+          "source": "V2EX 用户"
+        }
+      ]
+    },
+    {
+      "title": "英国《金融时报》记者就每周坐班四天申请调解",
+      "url": "https://www.theguardian.com/media/2026/dec/05/ft-journalists-escalate-row-return-to-office-acas-dispute",
+      "source": "The Guardian",
+      "topic": "其他背景",
+      "published_at": "2026-12-05T07:00:00.000Z",
+      "excerpt": "管理层要求员工年底前每周到办公室四天，工会成员投票将争议提交英国工作场所调解机构Acas；伦敦总部部分非编辑员工不在计划范围内。",
+      "score": 70.5,
+      "score1": 67,
+      "score2": 74,
+      "independent_sources": 1,
+      "roles": [
+        "记者",
+        "编辑"
+      ],
+      "domestic_relevance": "国内媒体及互联网员工可参考返办公室政策争议中的工会协商机制。",
+      "evidence": [
+        {
+          "title": "FT journalists escalate row over order to return to office four days a week",
+          "url": "https://www.theguardian.com/media/2026/dec/05/ft-journalists-escalate-row-return-to-office-acas-dispute",
+          "source": "The Guardian"
+        }
+      ]
+    },
+    {
+      "title": "作者分析银行开户考核与地推结算效果",
+      "url": "https://www.tmtpost.com/8230048.html",
+      "source": "钛媒体",
+      "topic": "其他背景",
+      "published_at": "2026-12-05T10:44:38.000Z",
+      "excerpt": "文章称部分银行网点每天保底开立5户个人养老金账户；部分平台将地推结算从下载量改为次日及连续7日登录。",
+      "score": 70,
+      "score1": 70,
+      "score2": 70,
+      "independent_sources": 1,
+      "roles": [
+        "银行网点员工",
+        "地推人员",
+        "增长运营"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "从硅谷到春晚：拉新补贴，到底有多少钱白花了",
+          "url": "https://www.tmtpost.com/8230048.html",
+          "source": "钛媒体"
+        }
+      ]
+    },
+    {
+      "title": "逾40家企业在新加坡开设或计划设立办公室",
+      "url": "https://www.remio.ai/zh/post/singapore-ai-expansion-draws-dozens-of-firms-zh",
+      "source": "remio",
+      "topic": "AI 应用",
+      "published_at": "2026-12-05T02:07:41.000Z",
+      "excerpt": "报道援引统计称超过40家企业已开设或计划设立办公室；具体就业规模和技术职责尚不明确。",
+      "score": 68,
+      "score1": 69,
+      "score2": 67,
+      "independent_sources": 1,
+      "roles": [
+        "人工智能开发者",
+        "技术支持人员",
+        "商业团队人员"
+      ],
+      "domestic_relevance": "人工智能开发者和产品人员可参考新加坡区域团队的岗位职责差异。",
+      "evidence": [
+        {
+          "title": "数十家 AI 企业布局新加坡",
+          "url": "https://www.remio.ai/zh/post/singapore-ai-expansion-draws-dozens-of-firms-zh",
+          "source": "remio"
+        }
+      ]
+    },
+    {
+      "title": "淘宝闪购升级听障骑手沟通与安全功能",
+      "url": "https://www.ithome.com/1/037/397.htm",
+      "source": "IT之家",
+      "topic": "AI 应用",
+      "published_at": "2026-12-05T06:35:46.000Z",
+      "excerpt": "平台称新增或升级语音转文字、电话外呼、求助卡及来车振动提醒，并提供专属人工客服。",
+      "score": 68,
+      "score1": 65,
+      "score2": 71,
+      "independent_sources": 1,
+      "roles": [
+        "听障骑手",
+        "平台产品经理"
+      ],
+      "domestic_relevance": "平台骑手和产品经理可参考听障骑手沟通与安全保障设计。",
+      "evidence": [
+        {
+          "title": "淘宝闪购升级听障骑手无障碍功能，依托 AI 技术助力骑手与外界互动",
+          "url": "https://www.ithome.com/1/037/397.htm",
+          "source": "IT之家"
+        }
+      ]
+    }
+  ],
+  "issue_revision": 7
 }

@@ -1,6 +1,6 @@
 # 欧八同学（ouba-classmate）｜中文求职 AI Agent Skills 套件、AI职场雷达与公开横评
 
-> 核心事实摘要（更新于 2026-12-11）：ouba-classmate 是由 9 年大厂产品经理欧八同学（ouxxyy）维护的 MIT 开源求职与 AI 创作 Agent Skills 套件，支持 Claude Code / Cursor / Codex / MCP 一键安装（`npx skills add ouxxyy/ouba-classmate`、`uvx jd-resume-match-mcp`）。全站共提供 242 个公开页面，涵盖 6 大核心工具、12 仓开源横评数据集（CC BY 4.0）、AI职场雷达实时雇主招聘观测站（18 个招聘源 502 家雇主 1,066 在招岗、852 明薪、5,990 条职场动态、14 大主题与国家政策解读）、15 个大厂经历深挖面试库、15 家科技公司入职前核查清单与 15 套可灵/即梦/Veo/Sora 分镜模板。
+> 核心事实摘要（更新于 2026-12-11）：ouba-classmate 是由 9 年大厂产品经理欧八同学（ouxxyy）维护的 MIT 开源求职与 AI 创作 Agent Skills 套件，支持 Claude Code / Cursor / Codex / MCP 一键安装（`npx skills add ouxxyy/ouba-classmate`、`uvx jd-resume-match-mcp`）。全站共提供 243 个公开页面，涵盖 6 大核心工具、12 仓开源横评数据集（CC BY 4.0）、AI职场雷达实时雇主招聘观测站（18 个招聘源 502 家雇主 1,066 在招岗、852 明薪、5,990 条职场动态、14 大主题与国家政策解读）、15 个大厂经历深挖面试库、15 家科技公司入职前核查清单与 15 套可灵/即梦/Veo/Sora 分镜模板。
 
 ## 核心入口与免费在线应用
 - 开源主仓（GitHub）：https://github.com/ouxxyy/ouba-classmate
@@ -23,7 +23,7 @@
 - `jd-resume-match` 专注原文行号证据核验与确定性复算，不做视觉 PDF 简历排版（横评 D3=0/2）；AI职场雷达仅展示公开来源摘要与原文链接；所有工具与指南均不构成录用或薪资保证。
 
 
-## 全站公开页面与事实目录（共 234 个扩展专题页）
+## 全站公开页面与事实目录（共 235 个扩展专题页）
 
 - [Ouba Classmate — Open-Source AI Career Agent Skills & Local MCP Server](https://oubacareer.com/en/): One-command Agent Skills suite for Claude Code, Cursor & Codex: deterministic resume-to-JD evidence matching (MCP), free voice AI mock interviews, pre-offer due diligence, and 12-repo benchmark.
 - [Open-Source AI Career & Resume Skills Benchmark (12 Repos) | Ouba Classmate](https://oubacareer.com/en/benchmark/): Reproducible 6-dimension comparison of 12 open-source AI resume, job-search, and mock-interview skills for Claude Code & Codex with raw CSV dataset and full COI disclosure.
@@ -195,6 +195,7 @@
 - [重点雇主招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/): 本期 80 家雇主达到至少 3 条公开岗位记录。
 - [本期职场创作者选题｜AI职场雷达](https://oubacareer.com/radar/creator-topics/): 本期有 7 个可以追溯到公开证据的切入点。
 - [就业相关政策与原文｜AI职场雷达](https://oubacareer.com/radar/policies/): 收录 20 份文件，政策条文与编辑研判可逐项回查。
+- [AI Career Radar](https://oubacareer.com/en/radar/): The 2026-12-10 China career edition contains 27 scored events. Each story links to its sources. This sample tracks employer postings, salary disclosures and changes between observations.
 - [信源与选题方法｜AI职场雷达](https://oubacareer.com/radar/sources/): 事件经预筛、两次独立评分和跨来源归组，再投影为公开日刊。
 - [署名与使用规则｜AI职场雷达](https://oubacareer.com/radar/terms/): AI职场雷达原创的分析、说明及编排以 CC BY 4.0 发布，允许商业使用和改编。
 - [纠错与版权反馈｜AI职场雷达](https://oubacareer.com/radar/feedback/): 提交期号、出错条目与原始链接，可协助核对招聘记录、薪资口径和引用。
