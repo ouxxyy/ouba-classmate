@@ -1,20 +1,20 @@
 {
-  "exported_at_utc": "2026-12-10T17:14:31Z",
-  "source_fingerprint": "742552376ed51adc25d9",
+  "exported_at_utc": "2026-12-11T00:15:04Z",
+  "source_fingerprint": "ccef136d4a88b4830c07",
   "latest_run": {
-    "run_id": "daily-2026-12-10-2300-retry-4",
-    "trigger_kind": "scheduled",
-    "finished_at": "2026-12-10T17:07:24.214Z",
+    "run_id": "daily-2026-12-10-2300-manual-1",
+    "trigger_kind": "retry",
+    "finished_at": "2026-12-11T00:10:05.495Z",
     "status": "failed"
   },
   "date": "2026-12-11",
-  "weekly_range": "2026-12-07 ~ 2026-12-10",
+  "weekly_range": "2026-12-07 ~ 2026-12-11",
   "stats": {
     "total_runs": 60,
     "total_feed_items": 5990,
-    "daily_news_count": 0,
+    "daily_news_count": 1569,
     "weekly_news_count": 4363,
-    "hot_candidates": 4980,
+    "hot_candidates": 4972,
     "board_count": 18,
     "public_board_count": 14,
     "topic_count": 14,
@@ -25,7 +25,7 @@
     "covered_cities": 84,
     "overall_median_monthly_cny": 8350,
     "national_policies_count": 20,
-    "receipts_count": 1
+    "receipts_count": 115
   },
   "market_summary": {
     "as_of_day": "2026-12-11",
