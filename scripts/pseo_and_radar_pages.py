@@ -623,6 +623,8 @@ def build_all_extended_pages(
         llms_entries.append({"title": title, "url": full_url, "summary": summary_line or desc})
 
     # ------------------------------------------------------------------
+    from search_journeys import extra_pages, topic_hub, job_row, work_filter
+    extra_pages(_add,json.loads((root/"content/discovery.json").read_text()),site_base)
     # 模块 A：原生英文独立站（/en/ 与 /en/benchmark/，含双向 hreflang）
     # ------------------------------------------------------------------
     en_faqs = [
@@ -946,8 +948,8 @@ uvx jd-resume-match-mcp --self-test</code></pre>
         # B1. /radar/ AI职场雷达总览首页
         board_rows = "".join(
             f"<tr><td>{'<a href=\"' + site_base + '/radar/boards/' + _escape(b['id']) + '/\"><strong>' + _escape(b['name']) + '</strong></a>' if not b.get('local_only') else _escape(b['name']) + '（仅展示统计计数）'}</td>"
-            f"<td><strong>{b.get('stock', 0)}</strong> 个在招</td>"
-            f"<td>{' / '.join(str(x) for x in (b.get('bands') or [])) or '详见官网'}</td>"
+            f"<td><strong>{b.get('stock', 0)}</strong> 条记录</td>"
+            f"<td>{' / '.join(str(x) for x in (b.get('bands') or [])) or '未分组'}</td>"
             f"<td>{'<a href=\"' + site_base + '/radar/boards/' + _escape(b['id']) + '/\">查看岗位短摘与原链 →</a>' if not b.get('local_only') else '遵循信源规则仅保留脱敏计数'}</td></tr>"
             for b in boards
         )
@@ -1042,14 +1044,14 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                 else ""
             )
             sector_table_html = (
-                f'<h3>分行业赛道样本薪资概览</h3><div class="table-wrap"><table><thead><tr><th>行业 / 职能赛道</th><th>样本岗位数</th><th>明薪岗位数</th><th>样本月薪中位数</th></tr></thead><tbody>{sector_rows}</tbody></table></div>'
+                f'<h3>分行业样本薪资概览</h3><div class="table-wrap"><table><thead><tr><th>行业 / 职能赛道</th><th>样本岗位数</th><th>明薪岗位数</th><th>样本月薪中位数</th></tr></thead><tbody>{sector_rows}</tbody></table></div>'
                 if sector_rows
                 else ""
             )
             salary_section_html = f"""
             <h2>二、全国多城明薪样本与行业薪资分布（{covered_cities} 城 · {distinct_employers} 雇主 · {jobs_with_salary} 明薪岗）</h2>
             <div class="card">
-              <p>本期全国快照汇总 <strong>{distinct_employers} 家雇主</strong> 的 <strong>{market_total_jobs:,} 条在招岗位</strong>，其中 <strong>{jobs_with_salary:,} 条</strong> 披露明确薪资，样本月薪中位数 <strong>{median_label}</strong>（注意：仅反映当期采样岗位分布，不代表全社会或单家企业的平均薪资）。</p>
+              <p>本期从招聘板观测到 <strong>{distinct_employers} 家雇主</strong> 的 <strong>{market_total_jobs:,} 条岗位记录</strong>，其中 <strong>{jobs_with_salary:,} 条</strong> 披露明确薪资，样本月薪中位数 <strong>{median_label}</strong>（注意：仅反映当期采样岗位分布，不代表全社会或单家企业的平均薪资）。</p>
               {city_table_html}
               {sector_table_html}
             </div>
@@ -1067,10 +1069,10 @@ uvx jd-resume-match-mcp --self-test</code></pre>
         ]
         radar_home_body = f"""
         <div class="card">
-          <span class="badge">AI职场雷达 · 公网实时情报站 · 数据截点 {r_date}</span>
-          <h1>AI职场雷达 — 雇主官网招聘要求、薪资基准与职场变化实时追踪</h1>
+          <span class="badge">AI职场雷达 · 公开职场情报 · 数据截点 {r_date}</span>
+          <h1>AI职场雷达 — 雇主官网招聘要求、薪资基准与职场变化定期观测</h1>
           {quotable_fn(
-              f"累计 {total_runs} 批观测 · {total_feed_items:,} 条职场动态 · {board_count} 个招聘源 / {distinct_employers} 家雇主（{market_total_jobs:,} 在招岗 · {jobs_with_salary:,} 明薪）· 更新于 {r_date}",
+              f"累计 {total_runs} 批观测 · {total_feed_items:,} 条职场动态 · {board_count} 个招聘源 / {distinct_employers} 家雇主（{market_total_jobs:,} 条岗位 · {jobs_with_salary:,} 明薪）· 更新于 {r_date}",
               [
                   f"雇主与多城招聘基线：覆盖 {top_boards_summary} 等 {board_count} 个公开招聘源（合计观测 {distinct_employers} 家雇主、{covered_cities or '多'} 城 {market_total_jobs:,} 条岗位，其中 {jobs_with_salary:,} 条带明确薪资区间），逐条保留官网原链与职责短摘。",
                   f"政策、宏观与热点三维度：追踪 {len(national_policies)} 份最新国家重点政策及岗位传导解读、{len(benchmarks)} 份人社部/统计局/地方人社局官方薪酬基准，本周沉淀 {weekly_news_count:,} 条动态与 {len(hot_readings)} 条核心热点选读。",
@@ -1088,9 +1090,9 @@ uvx jd-resume-match-mcp --self-test</code></pre>
         </div>
         {radar_cta}
         {trend_section_html}
-        <h2>一、雇主官网与区域招聘板实时追踪（共 {board_count} 个源 · {observed_jobs:,} 条在招记录）</h2>
+        <h2>一、雇主官网与区域招聘板定期观测（共 {board_count} 个源 · {observed_jobs:,} 条在招记录）</h2>
         <div class="card"><div class="table-wrap"><table>
-          <thead><tr><th>雇主 / 招聘板</th><th>当前在招存量</th><th>年限分布（0-2 / 3-5 / 6-8 / 9+ 年）</th><th>核对官网原文</th></tr></thead>
+          <thead><tr><th>雇主 / 招聘板</th><th>本期岗位样本</th><th>年限分布（0-2 / 3-5 / 6-8 / 9+ 年）</th><th>核对发布原文</th></tr></thead>
           <tbody>{board_rows}</tbody>
         </table></div></div>
         {salary_section_html}
@@ -1111,7 +1113,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
             "radar",
             "radar-home",
             f"AI职场雷达 — 雇主招聘要求、明薪基准与国家政策职场变化情报（{r_date}）｜欧八同学",
-            f"基于 {total_runs} 批次自动观测，追踪 {board_count} 个招聘源 {distinct_employers} 家雇主共 {market_total_jobs:,} 个在招岗位（{jobs_with_salary:,} 明薪）、{total_feed_items:,} 条职场动态、国家重点政策与人社局薪酬基准。",
+            f"基于 {total_runs} 批次自动观测，追踪 {board_count} 个招聘源 {distinct_employers} 家雇主共 {market_total_jobs:,} 条岗位记录（{jobs_with_salary:,} 明薪）、{total_feed_items:,} 条职场动态、国家重点政策与人社局薪酬基准。",
             radar_home_body,
             {
                 "@context": "https://schema.org",
@@ -1164,7 +1166,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
               <span class="badge">职场周报 · 周期 {snap.get('weekly_range', r_date)}</span>
               <h1>AI职场雷达职场周报（{snap.get('weekly_range', r_date)}）</h1>
               {quotable_fn(
-                  f"周期 {snap.get('weekly_range', r_date)} · {weekly_news_count:,} 条周度动态 · {market_total_jobs:,} 个核验在招岗（{jobs_with_salary:,} 明薪）",
+                  f"周期 {snap.get('weekly_range', r_date)} · {weekly_news_count:,} 条周度动态 · {market_total_jobs:,} 条岗位记录（{jobs_with_salary:,} 明薪）",
                   [
                       f"雇主招聘存量：本期观测 {board_count} 个公开招聘源共 {distinct_employers} 家雇主 {market_total_jobs:,} 条岗位，重点源包括 {top_boards_summary}。",
                       f"官方薪酬与宏观基准：同步追踪 {len(national_policies)} 份国家重点政策与 {len(benchmarks)} 份人社部/统计局/地方人社局最新公报，避免被自媒体焦虑文案误导。",
@@ -1213,7 +1215,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
               <span class="badge">职场日报 · 观测日期 {r_date}</span>
               <h1>AI职场雷达职场日报（{r_date}）</h1>
               {quotable_fn(
-                  f"观测日 {r_date} · 今日动态 {daily_news_count:,} 条 · {receipts_count} 个信源回执 · {market_total_jobs:,} 在招岗",
+                  f"观测日 {r_date} · 今日动态 {daily_news_count:,} 条 · {receipts_count} 个信源回执 · {market_total_jobs:,} 条岗位",
                   [
                       f"覆盖 {board_count} 个雇主与区域招聘板（{distinct_employers} 家雇主、{jobs_with_salary:,} 条明薪）与 {topic_count} 个核心职场主题频道，全部附可溯源原始网址。",
                       f"重点看点：包含 {len(hot_readings)} 条高权重事件选读、{len(national_policies)} 份最新国家重点政策传导分析与 {len(benchmarks)} 份官方就业薪酬基准。",
@@ -1297,21 +1299,21 @@ uvx jd-resume-match-mcp --self-test</code></pre>
             f"追踪 {top_boards_summary} 等 {board_count} 个真实招聘源（收录 {distinct_employers} 家雇主 {market_total_jobs:,} 岗，含 {jobs_with_salary:,} 条明薪），附年限分布、明薪统计与官网原链。",
             f"""
             <div class="card">
-              <span class="badge">雇主官网与多城一手观测 · {board_count} 个招聘源 · {distinct_employers} 家雇主 · {market_total_jobs:,} 个在招岗</span>
+              <span class="badge">雇主官网与多城一手观测 · {board_count} 个招聘源 · {distinct_employers} 家雇主 · {market_total_jobs:,} 条岗位记录</span>
               <h1>雇主官网与全国招聘板在招岗位追踪总表（{r_date}）</h1>
               {quotable_fn(
-                  f"{board_count} 个真实招聘板 · {distinct_employers} 家去重雇主 · 合计 {market_total_jobs:,} 个在招岗位（{jobs_with_salary:,} 明薪）· 观测日 {r_date}",
+                  f"{board_count} 个真实招聘板 · {distinct_employers} 家去重雇主 · 合计 {market_total_jobs:,} 条岗位记录（{jobs_with_salary:,} 明薪）· 观测日 {r_date}",
                   [
                       "全部岗位均来自雇主官方网站、国家24365、国聘网及公开直招频道，按职位编号去重，拒绝二手中介搬运与虚假挂岗。",
                       f"支持点击 {len(public_boards)} 个公开招聘板专页查看职责短摘、工作地点、明薪区间与官网直投原链，{local_only_count} 个海外研究源保留脱敏计数。",
-                      "使用边界：仅证明观测当刻公开列出了该职位，实时在招状态与薪资请以官方投递页为准。",
+                      "使用边界：仅证明观测当刻公开列出了该职位，当前在招状态与薪资请以官方投递页为准。",
                   ],
               )}
               <div class="action-bar"><a class="btn-pill" href="{site_base}/radar/">← 返回AI职场雷达首页</a><a class="btn-pill is-gold" href="{site_base}/radar/daily/">今日职场日报</a><a class="btn-pill" href="{site_base}/radar/hot/">本期双评热点</a><a class="btn-pill" href="{site_base}/company-check/">查看 15 家大厂入职前核查清单 →</a></div>
             </div>
             {radar_cta}
             <div class="card"><div class="table-wrap"><table>
-              <thead><tr><th>雇主 / 招聘板</th><th>当前在招存量</th><th>年限分布（0-2 / 3-5 / 6-8 / 9+ 年）</th><th>明细入口</th></tr></thead>
+              <thead><tr><th>雇主 / 招聘板</th><th>本期岗位样本</th><th>年限分布（0-2 / 3-5 / 6-8 / 9+ 年）</th><th>明细入口</th></tr></thead>
               <tbody>{board_rows}</tbody>
             </table></div></div>
             {salary_section_html}
@@ -1344,49 +1346,39 @@ uvx jd-resume-match-mcp --self-test</code></pre>
             bid = b["id"]
             bname = b["name"]
             items = b.get("items") or []
-            rows = "".join(
-                f"<tr><td><a href='{_escape(it['url'])}' rel='noopener noreferrer'><strong>{_escape(it['title'])}</strong></a>"
-                + (
-                    f"<br><small class='text-muted'>{_escape(it['employer'])}</small>"
-                    if it.get("employer") and it.get("employer") != bname
-                    else ""
-                )
-                + "</td>"
-                f"<td>{_escape(it.get('location') or '见官网')}</td>"
-                f"<td>{_escape(it.get('salary') or '见官网')}</td>"
-                f"<td>{_escape(it.get('experience') or '见官网')}</td>"
-                f"<td>{_escape(it.get('excerpt') or '点击左侧链接查看雇主官网完整 JD 原文')}</td></tr>"
-                for it in items
-            ) or "<tr><td colspan='5'>当前批次暂无公开岗位明细，请以官网最新页面为准。</td></tr>"
+            rows = "".join(job_row(it) for it in items) or "<tr><td colspan='5'>本批暂无可展示明细。</td></tr>"
+            board_title = ("电鸭远程招聘怎么筛？到场要求、兼职与结算周期" if bid=="eleduck-jobs"
+                           else f"{bname}招聘岗位、工作地点与职责")
             bfaq = [
-                {"q": f"{bname} 这份在招岗位清单是怎么获取的？", "a": f"于 {r_date} 直接观测 {bname} 官方网站招聘列表并去重整理，当前收录 {b.get('stock', len(items))} 个岗位，全部保留官网原链供核验。"},
+                {"q": f"{bname} 这份在招岗位清单是怎么获取的？", "a": f"{r_date} 期整理了 {bname} 的公开信息，排除带有明确警示或截止标记的记录，当前收录 {b.get('stock', len(items))} 个岗位，请点击岗位名到发布页确认用工方和当前状态。"},
                 {"q": f"准备投递 {bname} 前应该怎么做简历匹配和面试练习？", "a": f"建议先复制上方具体岗位的职责要求，使用 {main_site}/tools/resume-jd-check.html 核对简历证据缺口，并在 {interview_site}/ 用真实经历做一轮语音模拟面试。"},
             ]
             _add(
                 f"radar/boards/{bid}",
                 f"radar-board-{bid}",
-                f"{bname} 2026 最新官网在招岗位与招聘要求观测（{b.get('stock', len(items))} 岗）｜AI职场雷达",
-                f"截至 {r_date}，AI职场雷达观测到 {bname} 公开在招 {b.get('stock', len(items))} 个岗位。附职位列表、工作地点、明薪区间、职责短摘、官网直达原链及简历匹配工具。",
+                f"{board_title}（{b.get('stock', len(items))} 岗）｜AI职场雷达",
+                f"{r_date} 期收录 {bname} 的 {b.get('stock', len(items))} 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。",
                 f"""
                 <div class="card">
-                  <span class="badge">招聘源一手观测 · {bname} · {r_date}</span>
-                  <h1>{_escape(bname)} 最新在招岗位与要求分析（{r_date}）</h1>
+                  <span class="badge">招聘来源与样本 · {bname} · {r_date}</span>
+                  <h1>{_escape(board_title)}（{r_date}）</h1>
                   {quotable_fn(
-                      f"招聘源：{bname} · 在招存量 {b.get('stock', len(items))} 岗 · 观测日期 {r_date}",
+                      f"招聘源：{bname} · 样本 {b.get('stock', len(items))} 岗 · 期次 {r_date}",
                       [
-                          f"本次共核验 {bname} {b.get('stock', len(items))} 个公开在招职位，页面展示前 {len(items)} 条核心岗位职责短摘、明薪区间与官网原链。",
-                          "投递前联动：复制任一目标 JD 即可调用 jd-resume-match 进行 0 幻觉行号证据算分，或进入欧八面试陪练免费语音试练。",
-                          "边界说明：仅记录观测时刻公开岗位列表，不代表实时招满情况，也不做内推承诺。",
+                          f"本期展示 {len(items)} 条岗位摘要。点击岗位名核对原始发布页面，未注明的薪资与经验要求需进一步确认。",
+                          "选好岗位后，复制职责和要求，在简历工具中核对自己能给出的证据。",
+                          "日期为期次。来源更新、首次发布和在招状态需分开核对，社区帖不代表官方直招。",
                       ],
                   )}
-                  <div class="action-bar"><a class="btn-pill" href="{site_base}/radar/boards/">← 全部 {board_count} 个招聘板</a><a class="btn-pill" href="{site_base}/radar/">AI职场雷达首页</a><a class="btn-pill" href="{site_base}/radar/daily/">今日职场日报</a><a class="btn-star" href="{interview_site}/">🎙️ 免费练这场面试 →</a></div>
+                  <div class="action-bar"><a class="btn-pill" href="{site_base}/radar/boards/">← 全部 {board_count} 个招聘板</a><a class="btn-pill" href="{site_base}/radar/">AI职场雷达首页</a><a class="btn-pill" href="{site_base}/radar/daily/">今日职场日报</a><a class="btn-star" href="#job-list">查看 {len(items)} 条岗位记录</a></div>
                 </div>
-                {radar_cta}
-                <h2>在招岗位明细与职责短摘（共 {len(items)} 条展示 / 存量 {b.get('stock', len(items))} 岗）</h2>
+{work_filter(b)}
+                <h2 id="job-list" style="scroll-margin-top:110px">岗位与职责摘要（{len(items)} 条）</h2>
                 <div class="card"><div class="table-wrap"><table>
-                  <thead><tr><th>岗位名称（点击核对官网原文）</th><th>地点</th><th>薪资区间</th><th>经验要求</th><th>职责与要求短摘</th></tr></thead>
+                  <thead><tr><th>岗位名称与原始来源</th><th>地点</th><th>薪资区间</th><th>经验要求</th><th>职责与要求短摘</th></tr></thead>
                   <tbody>{rows}</tbody>
                 </table></div></div>
+                {radar_cta}
                 <h2>浏览其他公开招聘板</h2>
                 <div class="card"><div class="sibling-nav">{public_board_links}</div></div>
                 <h2>常见问答（FAQ）</h2>
@@ -1395,7 +1387,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
                 {
                     "@context": "https://schema.org",
                     "@graph": [
-                        {"@type": "CollectionPage", "name": f"{bname} 官网在招岗位观测 ({r_date})", "dateModified": r_date},
+                        {"@type": "CollectionPage", "name": f"{bname} 岗位观测 ({r_date})", "dateModified": r_date},
                         faq_schema_fn(bfaq),
                         {"@type": "BreadcrumbList", "itemListElement": [
                             {"@type": "ListItem", "position": 1, "name": "AI职场雷达", "item": f"{site_base}/radar/"},
@@ -1408,6 +1400,11 @@ uvx jd-resume-match-mcp --self-test</code></pre>
             )
 
         # B4. 全部职场主题频道页（/radar/topics/{slug}/）
+        _add("radar/topics","topic-directory","职场主题频道｜招聘、就业统计、面试与行业变化",
+             f"{r_date} 期的 {len(topics)} 个主题，按来源与累计条目查找岗位趋势、就业统计和求职参考。",
+             topic_hub(topics,r_date,site_base),
+             {"@context":"https://schema.org","@type":"CollectionPage","name":"职场主题频道","dateModified":r_date},
+             og_img="og-radar.png")
         for t in topics:
             tslug = t["slug"]
             tname = t["topic"]
@@ -1544,29 +1541,29 @@ uvx jd-resume-match-mcp --self-test</code></pre>
         _add(
             f"interview-prep/{r['slug']}",
             f"interview-role-{r['slug']}",
-            f"{r['name']}大厂模拟面试题库：3 组深挖追问链与高分重答示范｜欧八面试陪练",
+            ("AI 产品经理面试题｜Agent 成本、RAG 评测与项目追问示例" if r["slug"]=="ai-pm" else f"{r['name']}模拟面试题库｜3 组项目追问与回答示范"),
             f"面向 {r['level']} {r['name']} 的真实项目经历深挖面试题库：含 3 组三层连环追问、踩坑原话与高分重答对比、核心量化指标清单及免费 AI 语音模拟面试入口。",
             f"""
             <div class="card">
               <span class="badge">大厂模拟面试库 · {_escape(r['level'])} · 更新 {build_date}</span>
               <h1>{_escape(r['name'])}：2026 大厂经历深挖面试题与高分重答示范</h1>
               {quotable_fn(
-                  f"岗位：{r['name']} · 3 组三层连环追问 · 4 项必考量化指标 · 免费语音陪练",
+                  f"岗位：{r['name']} · 3 组三层连环追问 · 4 项参考指标 · 免费语音陪练",
                   [
                       f"核心考察维度：{' / '.join(r['core_metrics'])}。",
-                      f"零门槛实战：打开 {interview_site}/?practice={r['practice_param']} 贴上 JD 与真实经历，免费练习 1 场自我介绍 + 3 道经历深挖题（无需 API Key）。",
+                      f"岗位练习：打开 {interview_site}/?practice={r['practice_param']} 贴上 JD 与真实经历，免费练习 1 场自我介绍 + 3 道经历深挖题（无需 API Key）。",
                       "边界说明：示范回答用于展示逻辑与数据口径结构，面试时必须严格基于你本人的真实项目事实作答，切忌生搬硬套。",
                   ],
               )}
               <div class="action-bar">
-                <a class="btn-star" href="{interview_site}/?practice={r['practice_param']}&amp;utm_source=ouba_pages&amp;utm_content={r['slug']}">🎙️ 用自己的经历免费练这场面试</a>
+                <a class="btn-star" href="{interview_site}/?practice={r['practice_param']}&amp;utm_source=ouba_pages&amp;utm_content={r['slug']}">🎙️ 查看教学示例，换成自己的经历再练</a>
                 <a class="btn-pill is-gold" href="{main_site}/tools/resume-jd-check.html?utm_source=ouba_pages">先做简历与 JD 证据自检 →</a>
                 <a class="btn-pill" href="{site_base}/interview-prep/">← 返回 15 岗位总库</a>
               </div>
             </div>
-            <h2>一、面试官必查的 4 项硬核量化指标</h2>
+            <h2>一、可以复核的 4 项指标</h2>
             <div class="card"><ul>{metrics_li}</ul></div>
-            <h2>二、3 组真实三层连环追问链与高分重答对照</h2>
+            <h2>二、3 组教学追问链与高分重答对照</h2>
             {chains_html}
             <h2>三、本地一键安装 AI 面试陪练 Skill</h2>
             <pre><code>npx skills add ouxxyy/ouba-classmate --skill ai-interviewer</code></pre>
@@ -1625,7 +1622,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
           <div class="action-bar">
             <a class="btn-star" href="{main_site}/tools/company-check.html?utm_source=ouba_pages&amp;utm_medium=company_hub">🔍 打开免费在线 Offer 疑点核查器</a>
             <a class="btn-pill is-gold" href="{site_base}/tools/sherlock-company/">查看 sherlock-company Skill →</a>
-            <a class="btn-pill" href="{site_base}/radar/boards/">查看雇主官网实时在招板 →</a>
+            <a class="btn-pill" href="{site_base}/radar/boards/">查看招聘来源及岗位列表 →</a>
           </div>
         </div>
         <div class="grid">{comp_cards}</div>
@@ -1646,7 +1643,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
         _add(
             f"company-check/{slug}",
             f"company-check-{slug}",
-            f"入职前怎么查{short_cn}？2026 {short_cn} Offer 核验与面试反问清单｜sherlock-company",
+            ("米哈游 Offer 怎么看？项目组、试用期与签约主体的 6 个反问" if slug=="mihoyo" else f"入职前怎么查{short_cn}？{short_cn} Offer 核验与面试反问清单｜sherlock-company"),
             f"准备入职{cname}前的客观核查清单：涵盖公开业务线验证、签约主体与薪资结构核对、试用期考核对齐与 6 条高情商面试反问，配合 sherlock-company 开源工具使用。",
             f"""
             <div class="card">
@@ -1876,7 +1873,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
               <span class="badge">简历 JD 自检 · {_escape(role)} · 更新 {build_date}</span>
               <h1>{_escape(title)}</h1>
               {quotable_fn(
-                  f"目标岗位：{role} · 4 项核心 JD 核查维度 · 零幻觉行号证据复算",
+                  f"目标岗位：{role} · 4 项核心 JD 核查维度 · 按原文行号复核证据",
                   [
                       f"核心对齐要求：{' / '.join(reqs)}。",
                       f"免费在线工具：{main_site}/tools/resume-jd-check.html ｜ 本地零上传 MCP：`uvx --from 'git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp' jd-resume-match-mcp --self-test`。",

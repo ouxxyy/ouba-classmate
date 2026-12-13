@@ -10,7 +10,7 @@
   <link rel="canonical" href="https://oubacareer.com/storyboard-prompts/kling-ecommerce-product-hero/">
   <link rel="alternate" type="application/rss+xml" title="AI职场雷达 — 雇主招聘与职场变化" href="https://oubacareer.com/radar/feed.xml">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-  <link rel="stylesheet" href="/assets/site.css?v=20261211b">
+  <link rel="stylesheet" href="/assets/site.css?v=20261213s1">
   <meta property="og:site_name" content="欧八同学 · ouba-classmate">
   <meta property="og:title" content="可灵 Kling 高转化电商产品广告 5 秒镜头提示词｜七要素运镜参数与直接可用 Prompt">
   <meta property="og:description" content="针对 Kling 2.0 / 2.6 优化的「3C / 咖啡 / 美妆产品主图视频」七要素分镜脚本与可直接复制的电影级 Prompt，附运镜参数（微距环绕滑轨（Macro Orbit 45°）+ 升格 60fps 慢动作）与开源 storyboard-scavenger Skill 一键安装命令。">
@@ -24,7 +24,17 @@
   <meta name="twitter:description" content="针对 Kling 2.0 / 2.6 优化的「3C / 咖啡 / 美妆产品主图视频」七要素分镜脚本与可直接复制的电影级 Prompt，附运镜参数（微距环绕滑轨（Macro Orbit 45°）+ 升格 60fps 慢动作）与开源 storyboard-scavenger Skill 一键安装命令。">
   <meta name="twitter:image" content="https://oubacareer.com/assets/og-main.png">
   <meta name="baidu-site-verification" content="codeva-NkSHQYMFtp">
-  <script defer src="https://stats.redboook.cn/script.js" data-website-id="0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708"></script>
+  <script>window.oubaPublicMetric=function(type,payload){
+    if(!payload)return false;
+    const url=new URL(payload.url||location.pathname,location.origin);
+    for (const key of [...url.searchParams.keys()]) {
+      if(!/^utm_(source|medium|campaign|content|term)$/.test(key)||!/^[a-zA-Z0-9_-]{1,80}$/.test(url.searchParams.get(key)))url.searchParams.delete(key);
+    }
+    let origin="";
+    try {if(payload.referrer)origin=new URL(payload.referrer).origin}catch(_e){}
+    return Object.assign({},payload,{url:url.pathname+url.search,referrer:origin});
+  }</script>
+  <script defer src="https://stats.redboook.cn/script.js" data-website-id="0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708" data-do-not-track="true" data-before-send="oubaPublicMetric"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -32,7 +42,7 @@
     {
       "@type": "HowTo",
       "name": "可灵 Kling 高转化电商产品广告 5 秒镜头提示词",
-      "dateModified": "2026-12-11"
+      "dateModified": "2026-12-13"
     },
     {
       "@type": "FAQPage",
@@ -136,8 +146,11 @@
   <main id="main-content" class="container">
     
             <div class="card">
-              <span class="badge">Kling 2.0 / 2.6 · 3C / 咖啡 / 美妆产品主图视频 · 更新 2026-12-11</span>
-              <h1>可灵 Kling 高转化电商产品广告 5 秒镜头提示词</h1>
+              <span class="badge">Kling 2.0 / 2.6 · 3C / 咖啡 / 美妆产品主图视频 · 更新 2026-12-13</span>
+              <h1>可灵 Kling 高转化电商产品广告 5 秒镜头提示词</h1><section class="card"><h2>商品一致性对照 · 教学分镜</h2><p>容易漂移的写法是每个镜头只说“一个漂亮杯子”。把三镜共用的外观先写一次，逐镜只改变动作和尺度。</p><pre><code>固定物件为青蓝釉杯，右侧环形把手，杯口一圈白边，光从左侧进入。
+镜头一，桌面中景，杯子保持静止。
+镜头二，缓慢推近，水面出现一圈波纹。
+镜头三，杯口近景，保留白边和右侧把手的位置。</code></pre><a href="/tools/codex-gif-video/">把循环镜头做成 GIF 或静音片段</a></section>
               <div class="quotable-summary"><div class="quotable-kicker">⚡ 30 秒核心结论 · 适配模型：Kling 2.0 / 2.6 · 场景：3C / 咖啡 / 美妆产品主图视频 · 核心运镜：微距环绕滑轨（Macro Orbit 45°）+ 升格 60fps 慢动作</div><ul><li>遵循七要素电影分镜结构：主体设定 + 单一明确动作 + 环境前景 + 镜头焦段运镜 + 光影对比 + 胶片质感 + 节奏时长。</li><li>支持在 Claude Code / Cursor / Codex 安装 <code>storyboard-scavenger</code> Skill，输入一句话创意自动扩展为 6–12 个连贯镜头。</li><li>效果边界：AI 视频生成存在抽卡随机性，若人物一致性偏移请配合首尾帧参考图或固定种子微调。</li></ul></div>
               <div class="action-bar"><a class="btn-star" href="https://github.com/ouxxyy/storyboard-scavenger">★ 获取完整分镜 Skill 源码</a><a class="btn-pill" href="https://oubacareer.com/storyboard-prompts/">← 返回 15 套模板总库</a></div>
             </div>
@@ -175,6 +188,6 @@
       <p class="footer-meta">横评数据许可：<a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/LICENSE-data">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="https://github.com/ouxxyy/ouba-classmate">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
     </footer>
   </main>
-  <script defer src="/assets/site.js?v=20261211b"></script>
+  <script defer src="/assets/site.js?v=20261213s1"></script>
 </body>
 </html>

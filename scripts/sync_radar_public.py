@@ -30,6 +30,7 @@ import urllib.request
 
 from radar_public_data import (LICENSE, LOCAL_ONLY_BOARDS, cards, clean, creator_topics, issue_record,
                                job_changes, public_url, settled_day, source_link, vet_snapshot)
+from radar_eligibility import annotate, eligible_editions, recount, validate_sample
 from radar_salary import CITY_SLUGS, SECTORS, group_stats, label_job, monthly, salary_observation
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -208,6 +209,7 @@ def export_snapshot(api_base: str = DEFAULT_API_BASE) -> dict:
         old = json.loads(SNAPSHOT_PATH.read_text())
         if old.get("issue_revision") and (briefs["day"],briefs["editionRevision"]) < (old["date"],old["issue_revision"]):
             raise ValueError("期日或版次倒退，线上保留较新版")
+    blocked = eligible_editions(weekly, daily)
     boards_clean = []
     for b in weekly.get("boards") or []:
         bid = b.get("id", "")
@@ -227,16 +229,14 @@ def export_snapshot(api_base: str = DEFAULT_API_BASE) -> dict:
                         "salary": _format_salary(it),
                         "monthly_cny": monthly(it.get("salary")),
                         "excerpt": clean(it.get("excerpt"),160),
-                        "published": (
-                            it.get("published")
-                            or it.get("published_at")
-                            or it.get("updated_at")
-                            or it.get("observed")
-                            or ""
-                        )[:10],
+                        "published": (it.get("published_at") or it.get("published") or "")[:10],
+                        "updated": (it.get("updated_at") or "")[:10],
+                        "observed": (it.get("observed") or b.get("observed") or weekly.get("through") or "")[:10],
                     }
                 )
-        for item in clean_items: label_job(item)
+        for item in clean_items:
+            label_job(item)
+            annotate(item,bid)
         boards_clean.append(
             {
                 "id": bid,
@@ -306,54 +306,13 @@ def export_snapshot(api_base: str = DEFAULT_API_BASE) -> dict:
 
     # 提取 briefs 中的宏观趋势、全国明薪岗位市场与国家重点政策传导（全量脱敏，仅保留统计与摘要原链）
     jm_raw = briefs.get("jobMarket") or {}
-    market_summary = {}
-    if jm_raw:
-        market_summary = {
-            "as_of_day": jm_raw.get("asOfDay") or briefs.get("day") or "",
-            "total_jobs": int(jm_raw.get("totalJobs") or 0),
-            "jobs_with_salary": int(jm_raw.get("jobsWithSalary") or 0),
-            "distinct_employers": int(jm_raw.get("distinctEmployers") or 0),
-            "covered_cities": int(jm_raw.get("coveredCities") or 0),
-            "overall_median_monthly_cny": jm_raw.get("overallMedianMonthlyCny"),
-            "salary_bands": [
-                {"label": sb.get("label") or "", "count": int(sb.get("count") or 0)}
-                for sb in (jm_raw.get("salaryBands") or [])[:8]
-            ],
-            "city_stats": [
-                {
-                    "city": cs.get("city") or "",
-                    "jobs": int(cs.get("jobs") or 0),
-                    "with_salary": int(cs.get("withSalary") or 0),
-                    "median_monthly_cny": cs.get("medianMonthlyCny"),
-                    "p25_monthly_cny": cs.get("p25MonthlyCny"),
-                    "p75_monthly_cny": cs.get("p75MonthlyCny"),
-                    "sample_roles": (cs.get("sampleRoles") or [])[:4],
-                }
-                for cs in (jm_raw.get("cityStats") or [])[:12]
-            ],
-            "sector_stats": [
-                {
-                    "sector": ss.get("sector") or "",
-                    "jobs": int(ss.get("jobs") or 0),
-                    "with_salary": int(ss.get("withSalary") or 0),
-                    "median_monthly_cny": ss.get("medianMonthlyCny"),
-                }
-                for ss in (jm_raw.get("sectorStats") or [])[:10]
-            ],
-        }
-
+    market_summary = {"as_of_day": jm_raw.get("asOfDay") or briefs.get("day") or ""}
+    recount(market_summary,weekly,_format_salary)
     public_jobs = [j for b in boards_clean for j in b["items"]]
     market_summary["city_stats"] = group_stats(public_jobs, "city", CITY_SLUGS)
     market_summary["region_stats"] = group_stats(public_jobs, "region", {})
     market_summary["sector_stats_public"] = group_stats(public_jobs, "sector", {n:s for n,s,_ in SECTORS})
     market_summary["covered_cities"] = len(market_summary["city_stats"])
-    market_summary["salary_bands"] = [b for b in market_summary["salary_bands"] if b["label"] != "日薪、时薪、外币或周期待核"]
-    comparable = sum(b["count"] for b in market_summary["salary_bands"])
-    market_summary["monthly_samples"] = comparable
-    other = market_summary["jobs_with_salary"] - comparable
-    if other < 0: raise ValueError("薪资分档超过披薪数量")
-    market_summary["salary_bands"].append({"label":"日薪、时薪、外币或周期待核","count":other})
-
     syn_raw = briefs.get("synthesis") or {}
     trend_raw = syn_raw.get("overallTrend") or {}
     overall_trend = {}
@@ -471,6 +430,20 @@ def export_snapshot(api_base: str = DEFAULT_API_BASE) -> dict:
         if not permitted(overall_trend.get(k)): overall_trend[k]=""
     overall_trend["risk_signals"] = [v for v in overall_trend.get("risk_signals",[]) if permitted(v) and "差额" not in v]
     if "分档" in overall_trend.get("regional_pay_insight",""): overall_trend["regional_pay_insight"]=""
+    # Generated copy may still cite the unfiltered roll-up. Refresh the numerical lead.
+    m = market_summary
+    pay = m["overall_median_monthly_cny"]
+    pay_line = f"月薪中位数 {pay:,} 元。" if pay is not None else "尚无可比月薪样本。"
+    intro = (f"本期按公开展示口径筛选后有 {m['total_jobs']} 条岗位记录，其中 {m['jobs_with_salary']} 条披露薪资，"
+             f"{m['monthly_samples']} 条可折算为人民币月薪。"+pay_line)
+    prior = overall_trend.get("executive_summary","")
+    context = [v for v in re.split("(?<=。)", prior) if not re.search(r"\d|岗位数|披薪|样本|薪资中位",v)]
+    overall_trend["executive_summary"]=intro+"".join(context)
+    overall_trend["regional_pay_insight"]="城市对照只计单一城市岗位。小时、日薪、外币和周期不明的样本单列，分档左含右不含。"
+    for key in ("risk_signals","audience_actions"):
+        overall_trend[key]=[v for v in overall_trend.get(key,[]) if not re.search(r"\d+\s*(?:个|条|岗|元|家|城)",str(v))]
+    snapshot["topics"]=[{**t,"items":[v for v in t["items"] if v.get("url") not in blocked]} for t in snapshot["topics"]]
+    validate_sample(snapshot,blocked)
     vet_snapshot(snapshot, restricted_items)
     store_editions(daily, weekly, snapshot)
     SNAPSHOT_PATH.parent.mkdir(parents=True, exist_ok=True)

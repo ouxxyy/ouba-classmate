@@ -20,7 +20,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS_DIR = pathlib.Path(os.environ.get("DOCS_OUT_DIR", str(ROOT / "docs"))).resolve()
 SITE_ASSETS_SRC = ROOT / "assets" / "site"
 BENCH_JSON = ROOT / "benchmark" / "repos.json"
-ASSET_VERSION = "20261211b"
+ASSET_VERSION = "20261213s1"
 
 SITE_BASE = os.environ.get("SITE_BASE", "https://oubacareer.com").rstrip("/")
 MAIN_SITE_BASE = os.environ.get("MAIN_SITE_BASE", "https://albertou.redboook.cn").rstrip("/")
@@ -31,8 +31,8 @@ INDEXNOW_KEY = os.environ.get("INDEXNOW_KEY", "ouba20261106indexnowkey8f9a2b4c")
 BAIDU_VERIFY_META = os.environ.get("BAIDU_VERIFY_META", "codeva-NkSHQYMFtp")
 BAIDU_VERIFY_FILE = os.environ.get("BAIDU_VERIFY_FILE", "baidu_verify_codeva-NkSHQYMFtp.html")
 BAIDU_VERIFY_CONTENT = os.environ.get("BAIDU_VERIFY_CONTENT", "72f4b69898e978feff141e8efb9fdc1f")
-BUILD_DATE = "2026-12-11"
-TOOL_PAGE_DATE = "2026-12-06"
+BUILD_DATE = "2026-12-13"
+TOOL_PAGE_DATE = "2026-12-13"
 BENCH_SAMPLE_DATE = "2026-11-06"
 FORBIDDEN_OVERCLAIMS = (
     "100%包过",
@@ -640,10 +640,13 @@ def _render_breadcrumb(canonical_path: str, is_en: bool) -> str:
         start_idx = 0
 
     acc = "en" if (is_en and parts[0] == "en") else ""
+    section_labels.update({"salary": "Salary" if is_en else "明薪行情", "employers": "Employers" if is_en else "雇主观察"})
     for i in range(start_idx, len(parts)):
         seg = parts[i]
         acc = f"{acc}/{seg}" if acc else seg
         label = section_labels.get(seg, seg)
+        if i == len(parts)-1 and re.fullmatch(r"[0-9a-f]{16}|verified-[0-9a-f]{24}",seg):
+            label="Observation" if is_en else "本期详情"
         if i < len(parts) - 1:
             if seg == "tools":
                 crumbs.append(f'<a href="{SITE_BASE}/#core-tools">{html.escape(label)}</a>')
@@ -687,6 +690,10 @@ def layout(
 
     is_en = lang.lower().startswith("en")
     clean_path = canonical_path.strip("/")
+    from search_journeys import practice_notes
+    note = practice_notes(clean_path)
+    if note:
+        body_html = body_html.replace("</h1>", "</h1>"+note, 1)
     top_seg = clean_path.split("/")[0] if clean_path else ""
 
     arrow_svg = (
@@ -814,7 +821,17 @@ def layout(
   <meta name="twitter:description" content="{html.escape(description)}">
   <meta name="twitter:image" content="{og_img}">
   <meta name="baidu-site-verification" content="{html.escape(BAIDU_VERIFY_META)}">
-  <script defer src="https://stats.redboook.cn/script.js" data-website-id="{UMAMI_WEBSITE_ID}"></script>
+  <script>window.oubaPublicMetric=function(type,payload){{
+    if(!payload)return false;
+    const url=new URL(payload.url||location.pathname,location.origin);
+    for (const key of [...url.searchParams.keys()]) {{
+      if(!/^utm_(source|medium|campaign|content|term)$/.test(key)||!/^[a-zA-Z0-9_-]{{1,80}}$/.test(url.searchParams.get(key)))url.searchParams.delete(key);
+    }}
+    let origin="";
+    try {{if(payload.referrer)origin=new URL(payload.referrer).origin}}catch(_e){{}}
+    return Object.assign({{}},payload,{{url:url.pathname+url.search,referrer:origin}});
+  }}</script>
+  <script defer src="https://stats.redboook.cn/script.js" data-website-id="{UMAMI_WEBSITE_ID}" data-do-not-track="true" data-before-send="oubaPublicMetric"></script>
   {ld_script}
 </head>
 <body>
@@ -935,7 +952,6 @@ def main() -> int:
     radar_salary_jobs = int(radar_stats.get("jobs_with_salary") or 0)
     radar_feed_items = int(radar_stats.get("total_feed_items") or 3000)
     radar_topic_count = int(radar_stats.get("topic_count") or 14)
-    est_total_pages = 8 + 2 + 5 + int(radar_stats.get("public_board_count") or 14) + radar_topic_count + 59
 
     discovery = json.loads((ROOT / "content/discovery.json").read_text(encoding="utf-8"))
     # The same task/keyword facts feed README, the catalog and public pages.
@@ -950,7 +966,8 @@ def main() -> int:
         tool["highlights"] = [item["answer"], item["en"], item["boundary"]]
         tool["faqs"] = [{"q": item["question"], "a": item["answer"]},
                         {"q": "开始使用前需要了解哪些限制？", "a": item["boundary"]}]
-    tool_slugs = {t["slug"] for t in TOOLS_DETAIL}
+    from search_journeys import EXTRA, example, worksheet
+    tool_slugs = {t["slug"] for t in TOOLS_DETAIL} | set(EXTRA)
     directory_cards = []
     for name, item in discovery.items():
         if name == "ouba-classmate":
@@ -958,7 +975,7 @@ def main() -> int:
         card_meta = PROJECT_CARDS.get(name, {})
         repo_url = f"https://github.com/ouxxyy/{name}"
         primary_href = f"{SITE_BASE}/tools/{name}/" if name in tool_slugs else repo_url
-        primary_label = "查看详情与安装 →" if name in tool_slugs else "前往 GitHub 主页 →"
+        primary_label = "查看示例与用法 →" if name in tool_slugs else "前往 GitHub 主页 →"
         details_block = (
             f'<details><summary>{html.escape(item["question"])}</summary>'
             f'<p>{_inline_md_escape(item["answer"])}</p>'
@@ -1326,7 +1343,7 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
         <div class="card">
           <span class="badge">自动增量同步 · 截点 {radar_date}</span>
           <h3><a href="{SITE_BASE}/radar/">📡 AI职场雷达（实时雇主招聘、明薪与国家政策）</a></h3>
-          <p>实时追踪国家24365、国聘网、腾讯、美团、电鸭等 {radar_board_count} 个公开招聘源（{radar_employers} 家雇主 {radar_jobs:,} 岗，含 {radar_salary_jobs:,} 明薪）、{radar_feed_items:,} 条动态与国家政策传导。</p>
+          <p>定期观测国家24365、国聘网、腾讯、美团、电鸭等 {radar_board_count} 个公开招聘源（{radar_employers} 家雇主 {radar_jobs:,} 岗，含 {radar_salary_jobs:,} 明薪）、{radar_feed_items:,} 条动态与国家政策传导。</p>
           <p><a href="{SITE_BASE}/radar/">进入AI职场雷达首页 →</a> ｜ <a href="{SITE_BASE}/radar/daily/">今日职场日报</a> ｜ <a href="{SITE_BASE}/radar/weekly/">本周周报</a></p>
         </div>
         <div class="card">
@@ -1626,6 +1643,8 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
         <div class="card">
           <span class="badge">ouba-classmate 套件核心组件 · 更新于 {TOOL_PAGE_DATE}</span>
           <h1>{html.escape(t['title'])}</h1>
+          {example(t["slug"])}
+{worksheet(t["slug"])}
           {t_hero_card}
           {t_quotable}
           <div class="action-bar">
@@ -1639,7 +1658,7 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
         <h2>适用场景</h2>
         <div class="card"><p>{html.escape(t['scenario'])}</p></div>
 
-        <h2>细分岗位与长尾痛点速配矩阵</h2>
+        <h2>按使用场景选择入口</h2>
         <div class="card">
           <div class="table-wrap">
             <table>
@@ -1735,10 +1754,8 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
     urls.extend(ext_urls)
 
     # 4. sitemap.xml, robots.txt, llms.txt, llms-full.txt, IndexNow key, .nojekyll
-    sitemap_items = "\n".join(
-        f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{BUILD_DATE}</lastmod>\n  </url>"
-        for u in urls
-    )
+    # Omit optional lastmod when the renderer has no authoritative per-page edit timestamp.
+    sitemap_items = "\n".join(f"  <url>\n    <loc>{u}</loc>\n  </url>" for u in urls)
     sitemap_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 {sitemap_items}

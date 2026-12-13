@@ -15,6 +15,52 @@
   "use strict";
 
   const isEn = (document.documentElement.lang || "").toLowerCase().startsWith("en");
+  function record(name) {
+    try { window.umami?.track(name)?.catch?.(() => {}); } catch (_) {}
+  }
+  // Carry a coarse referral category to our own tools. No user IDs or search terms.
+  if (navigator.doNotTrack !== "1") {
+    try {
+      const key = "ouba-route-start-v1";
+      const ref = document.referrer ? new URL(document.referrer).hostname : "";
+      const previous = JSON.parse(sessionStorage.getItem(key) || "null");
+      let origin = /(^|\.)(google\.(com|com.hk|co.jp|cn)|bing\.com|baidu\.com|sogou\.com|so\.com)$/.test(ref)
+        ? "search_ref" : (ref === "github.com" ? "github" : null);
+      if (ref === location.hostname && previous && Date.now()-previous.at < 1800000 &&
+          ["github","search_ref"].includes(previous.origin)) origin=previous.origin;
+      sessionStorage.setItem(key,JSON.stringify({origin,at:Date.now()}));
+      if (origin) for (const a of document.querySelectorAll('a[href^="https://interview.redboook.cn/"],a[href^="https://albertou.redboook.cn/"]')) {
+        const u=new URL(a.href);
+        u.searchParams.set("via",origin);
+        a.href=u.href;
+      }
+    } catch (_) { /* Navigation still works when storage is disabled. */ }
+  }
+  // Deliberate interaction after ten visible seconds. No text, coordinates or identifiers.
+  let visibleSince = document.hidden ? null : performance.now();
+  let engaged = false;
+  document.addEventListener("visibilitychange", () => { visibleSince = document.hidden ? null : performance.now(); });
+  const mark = (e) => {
+    if (engaged || !e.isTrusted || visibleSince === null || performance.now()-visibleSince < 10000) return;
+    engaged = true;
+    record("active-10s");
+    for (const type of ["pointerdown","keydown","wheel","touchstart"]) document.removeEventListener(type,mark);
+  };
+  for (const type of ["pointerdown","keydown","wheel","touchstart"]) document.addEventListener(type,mark,{passive:true});
+  const exampleCheck = document.getElementById('one-project');
+  if (exampleCheck) exampleCheck.addEventListener('change', () => {
+    document.getElementById('switch-count').textContent = exampleCheck.checked
+      ? '按窗口切换 3 次，按项目切换 2 次。' : '按窗口切换 3 次，按项目切换 3 次。';
+    record('example-recalculated');
+  });
+  document.addEventListener('click', (e) => {
+    const a=e.target.closest?.('a[href]');
+    if (!a || a.hasAttribute('data-umami-event') || !e.isTrusted) return;
+    const to=new URL(a.href,location.href);
+    if (to.hostname==='interview.redboook.cn' && to.searchParams.has('practice')) record('practice-open');
+    if (to.hostname==='albertou.redboook.cn' && to.pathname.startsWith('/tools/')) record('selfcheck-open');
+    if (to.hostname==='github.com' && to.pathname.startsWith('/ouxxyy/')) record('repository-open');
+  });
   const supportsHover =
     window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
   const reducedMotion =
@@ -37,9 +83,9 @@
         ta.style.opacity = "0";
         document.body.appendChild(ta);
         ta.select();
-        document.execCommand("copy");
+        const copied = document.execCommand("copy");
         document.body.removeChild(ta);
-        resolve();
+        if (copied) resolve(); else reject(new Error("Clipboard unavailable"));
       } catch (err) {
         reject(err);
       }
@@ -173,6 +219,7 @@
     btn.addEventListener("click", () => {
       const text = (pre.innerText || pre.textContent || "").trim();
       copyText(text).then(() => {
+        record(location.pathname.startsWith("/storyboard-prompts/") && !text.startsWith("npx ") ? "storyboard-copied" : "example-copied");
         btn.textContent = isEn ? "Copied ✓" : "已复制 ✓";
         btn.classList.add("is-copied");
         announce(isEn ? "Command copied to clipboard" : "命令已复制到剪贴板");
@@ -197,6 +244,7 @@
       const orig = btn.getAttribute("data-orig-label") || btn.textContent;
       btn.setAttribute("data-orig-label", orig);
       copyText(cmd).then(() => {
+        record("install-copied");
         btn.textContent = isEn ? "Copied ✓" : "已复制命令 ✓";
         btn.classList.add("is-copied");
         announce(isEn ? "Install command copied" : "安装命令已复制");
@@ -242,6 +290,7 @@
   if (quickCopyBtn && quickCmdCode) {
     quickCopyBtn.addEventListener("click", () => {
       copyText((quickCmdCode.textContent || "").trim()).then(() => {
+        record("install-copied");
         const orig = quickCopyBtn.textContent;
         quickCopyBtn.textContent = isEn ? "Copied ✓" : "已复制 ✓";
         announce(isEn ? "Quick install command copied" : "快捷安装命令已复制");
@@ -562,7 +611,7 @@
   if (/^\/radar\/boards\/[^/]+\/?$/.test(path)) {
     const tbody = document.querySelector("main table tbody");
     const rows = tbody ? Array.from(tbody.querySelectorAll("tr")) : [];
-    if (tbody && rows.length >= 6) {
+    if (tbody && (rows.length >= 6 || document.getElementById("arrival-filter"))) {
       const tableWrap = tbody.closest(".table-wrap");
       const bar = document.createElement("div");
       bar.className = "hub-filter-bar";
@@ -574,16 +623,18 @@
         '<span class="hub-filter-meta" aria-live="polite"></span>';
       const input = bar.querySelector("input");
       const meta = bar.querySelector(".hub-filter-meta");
+      const arrival = document.getElementById("arrival-filter");
       const filterRows = () => {
         const q = (input.value || "").trim().toLowerCase();
         let shown = 0;
         rows.forEach((tr) => {
-          const hit = !q || (tr.textContent || "").toLowerCase().includes(q);
+          const hit = (!arrival?.value || tr.dataset.arrival === arrival.value) && (!q || (tr.textContent || "").toLowerCase().includes(q));
           tr.style.display = hit ? "" : "none";
           if (hit) shown++;
         });
         meta.textContent = `命中 ${shown} / ${rows.length} 岗`;
       };
+      arrival?.addEventListener("change", filterRows);
       input.addEventListener("input", filterRows);
       document.addEventListener("keydown", (e) => {
         if (

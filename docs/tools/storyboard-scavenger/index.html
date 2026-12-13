@@ -10,7 +10,7 @@
   <link rel="canonical" href="https://oubacareer.com/tools/storyboard-scavenger/">
   <link rel="alternate" type="application/rss+xml" title="AI职场雷达 — 雇主招聘与职场变化" href="https://oubacareer.com/radar/feed.xml">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-  <link rel="stylesheet" href="/assets/site.css?v=20261211b">
+  <link rel="stylesheet" href="/assets/site.css?v=20261213s1">
   <meta property="og:site_name" content="欧八同学 · ouba-classmate">
   <meta property="og:title" content="AI 视频分镜与可灵、即梦提示词生成｜storyboard-scavenger｜ouba-classmate 套件">
   <meta property="og:description" content="先建立环境与角色锚点，再按风格、影调、景别、构图、运镜等七要素组织逐镜头提示词，按所选平台适配。">
@@ -24,7 +24,17 @@
   <meta name="twitter:description" content="先建立环境与角色锚点，再按风格、影调、景别、构图、运镜等七要素组织逐镜头提示词，按所选平台适配。">
   <meta name="twitter:image" content="https://oubacareer.com/assets/og-main.png">
   <meta name="baidu-site-verification" content="codeva-NkSHQYMFtp">
-  <script defer src="https://stats.redboook.cn/script.js" data-website-id="0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708"></script>
+  <script>window.oubaPublicMetric=function(type,payload){
+    if(!payload)return false;
+    const url=new URL(payload.url||location.pathname,location.origin);
+    for (const key of [...url.searchParams.keys()]) {
+      if(!/^utm_(source|medium|campaign|content|term)$/.test(key)||!/^[a-zA-Z0-9_-]{1,80}$/.test(url.searchParams.get(key)))url.searchParams.delete(key);
+    }
+    let origin="";
+    try {if(payload.referrer)origin=new URL(payload.referrer).origin}catch(_e){}
+    return Object.assign({},payload,{url:url.pathname+url.search,referrer:origin});
+  }</script>
+  <script defer src="https://stats.redboook.cn/script.js" data-website-id="0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708" data-do-not-track="true" data-before-send="oubaPublicMetric"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -37,7 +47,7 @@
       "url": "https://oubacareer.com/tools/storyboard-scavenger/",
       "codeRepository": "https://github.com/ouxxyy/storyboard-scavenger",
       "license": "https://opensource.org/license/mit",
-      "dateModified": "2026-12-06",
+      "dateModified": "2026-12-13",
       "description": "先建立环境与角色锚点，再按风格、影调、景别、构图、运镜等七要素组织逐镜头提示词，按所选平台适配。",
       "author": {
         "@type": "Person",
@@ -141,9 +151,11 @@
   <main id="main-content" class="container">
     
         <div class="card">
-          <span class="badge">ouba-classmate 套件核心组件 · 更新于 2026-12-06</span>
+          <span class="badge">ouba-classmate 套件核心组件 · 更新于 2026-12-13</span>
           <h1>AI 视频分镜与可灵、即梦提示词生成｜storyboard-scavenger</h1>
-          <div class="hero-visual-card"><div class="showcase-stage"><a class="showcase-stage-link" href="https://github.com/ouxxyy/storyboard-scavenger" aria-label="Storyboard Scavenger · storyboard-scavenger"><img class="showcase-svg" src="/assets/cards/card-storyboard.svg?v=20261211b" width="1300" height="360" loading="eager" fetchpriority="high" decoding="async" alt="Storyboard Scavenger 动态卡片：可灵、即梦、Veo、Sora 四模型工作流与 38 种运镜参数库"></a></div><div class="showcase-stage-tools"><button type="button" class="stage-tool-btn" data-preview-card data-preview-src="/assets/cards/card-storyboard.svg?v=20261211b" data-preview-title="Storyboard Scavenger · storyboard-scavenger" data-preview-desc="先建立环境与角色锚点，再按风格、影调、景别、构图、运镜等七要素组织逐镜头提示词，按所选平台适配。" data-preview-href="https://github.com/ouxxyy/storyboard-scavenger">🔍 放大看动效</button><button type="button" class="stage-tool-btn" data-toggle-motion aria-pressed="false">⏸ 暂停动效</button></div><div class="hero-visual-caption"><strong>Storyboard Scavenger · storyboard-scavenger</strong><span>先建立环境与角色锚点，再按风格、影调、景别、构图、运镜等七要素组织逐镜头提示词，按所选平台适配。</span></div></div>
+          <section class="quotable-summary"><h2>三个镜头怎么保持同一件商品？</h2><p>固定杯身颜色、把手朝向和光源，分别描述景别与动作。把变化限制在镜头距离和水面波纹上。先看分镜对照再复制模板。</p><a class="btn-pill is-gold" data-umami-event="example-open" href="/storyboard-prompts/kling-ecommerce-product-hero/">看商品短片分镜</a></section>
+
+          <div class="hero-visual-card"><div class="showcase-stage"><a class="showcase-stage-link" href="https://github.com/ouxxyy/storyboard-scavenger" aria-label="Storyboard Scavenger · storyboard-scavenger"><img class="showcase-svg" src="/assets/cards/card-storyboard.svg?v=20261213s1" width="1300" height="360" loading="eager" fetchpriority="high" decoding="async" alt="Storyboard Scavenger 动态卡片：可灵、即梦、Veo、Sora 四模型工作流与 38 种运镜参数库"></a></div><div class="showcase-stage-tools"><button type="button" class="stage-tool-btn" data-preview-card data-preview-src="/assets/cards/card-storyboard.svg?v=20261213s1" data-preview-title="Storyboard Scavenger · storyboard-scavenger" data-preview-desc="先建立环境与角色锚点，再按风格、影调、景别、构图、运镜等七要素组织逐镜头提示词，按所选平台适配。" data-preview-href="https://github.com/ouxxyy/storyboard-scavenger">🔍 放大看动效</button><button type="button" class="stage-tool-btn" data-toggle-motion aria-pressed="false">⏸ 暂停动效</button></div><div class="hero-visual-caption"><strong>Storyboard Scavenger · storyboard-scavenger</strong><span>先建立环境与角色锚点，再按风格、影调、景别、构图、运镜等七要素组织逐镜头提示词，按所选平台适配。</span></div></div>
           <div class="quotable-summary"><div class="quotable-kicker">⚡ 30 秒核心结论 · 用途与边界</div><ul><li>先建立环境与角色锚点，再按风格、影调、景别、构图、运镜等七要素组织逐镜头提示词，按所选平台适配。</li><li>AI video storyboard and prompts for Kling, Seedance, Veo and Sora</li><li>主要交付分镜与提示词；视频生成平台的可用性、费用和最终画面效果需另行确认。</li></ul></div>
           <div class="action-bar">
             <a class="btn-star" href="https://github.com/ouxxyy/ouba-classmate">★ 查看合集与其他安装方式</a>
@@ -156,7 +168,7 @@
         <h2>适用场景</h2>
         <div class="card"><p>怎样把一个视频创意拆成可灵、即梦或 Veo 可用的分镜提示词？</p></div>
 
-        <h2>细分岗位与长尾痛点速配矩阵</h2>
+        <h2>按使用场景选择入口</h2>
         <div class="card">
           <div class="table-wrap">
             <table>
@@ -202,6 +214,6 @@
       <p class="footer-meta">横评数据许可：<a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/LICENSE-data">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="https://github.com/ouxxyy/ouba-classmate">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
     </footer>
   </main>
-  <script defer src="/assets/site.js?v=20261211b"></script>
+  <script defer src="/assets/site.js?v=20261213s1"></script>
 </body>
 </html>

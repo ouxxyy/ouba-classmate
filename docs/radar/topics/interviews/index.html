@@ -10,7 +10,7 @@
   <link rel="canonical" href="https://oubacareer.com/radar/topics/interviews/">
   <link rel="alternate" type="application/rss+xml" title="AI职场雷达 — 雇主招聘与职场变化" href="https://oubacareer.com/radar/feed.xml">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-  <link rel="stylesheet" href="/assets/site.css?v=20261211b">
+  <link rel="stylesheet" href="/assets/site.css?v=20261213s1">
   <meta property="og:site_name" content="欧八同学 · ouba-classmate">
   <meta property="og:title" content="职场访谈最新职场动态与行业情报（5 条）｜AI职场雷达">
   <meta property="og:description" content="AI职场雷达「职场访谈」专题频道：聚合 1 个独立信源共 5 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。">
@@ -24,7 +24,17 @@
   <meta name="twitter:description" content="AI职场雷达「职场访谈」专题频道：聚合 1 个独立信源共 5 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。">
   <meta name="twitter:image" content="https://oubacareer.com/assets/og-radar.png">
   <meta name="baidu-site-verification" content="codeva-NkSHQYMFtp">
-  <script defer src="https://stats.redboook.cn/script.js" data-website-id="0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708"></script>
+  <script>window.oubaPublicMetric=function(type,payload){
+    if(!payload)return false;
+    const url=new URL(payload.url||location.pathname,location.origin);
+    for (const key of [...url.searchParams.keys()]) {
+      if(!/^utm_(source|medium|campaign|content|term)$/.test(key)||!/^[a-zA-Z0-9_-]{1,80}$/.test(url.searchParams.get(key)))url.searchParams.delete(key);
+    }
+    let origin="";
+    try {if(payload.referrer)origin=new URL(payload.referrer).origin}catch(_e){}
+    return Object.assign({},payload,{url:url.pathname+url.search,referrer:origin});
+  }</script>
+  <script defer src="https://stats.redboook.cn/script.js" data-website-id="0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708" data-do-not-track="true" data-before-send="oubaPublicMetric"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -145,7 +155,7 @@
             <a class="btn-pill" href="https://albertou.redboook.cn/?utm_source=radar&amp;utm_medium=public_site">④ 预约欧八 1v1 转型涨薪咨询</a>
           </div>
         </div>
-        <nav class="radar-shortcuts"><a href="/radar/archive/">历史期刊</a> <a href="/radar/salary/">查明薪</a> <a href="/radar/employers/">查雇主</a> <a href="/radar/creator-topics/">找选题</a> <a href="/radar/policies/">看政策</a> <a href="/radar/feed.xml">订阅 RSS</a> <a href="/radar/agent/">Agent 接入</a></nav>
+        <nav class="radar-shortcuts"><a href="/radar/topics/">主题频道</a> <a href="/radar/archive/">历史期刊</a> <a href="/radar/salary/">查明薪</a> <a href="/radar/employers/">查雇主</a> <a href="/radar/creator-topics/">找选题</a> <a href="/radar/policies/">看政策</a> <a href="/radar/feed.xml">订阅 RSS</a> <a href="/radar/agent/">Agent 接入</a></nav>
                 <h2>最新「职场访谈」动态列表</h2>
                 <div class="card"><ul><li><a href="https://www.xiaoyuzhoufm.com/episode/6b0037d56f7bbb70cd5888d3" rel="noopener noreferrer"><strong>一个绝望文科生的职场自救故事|如何0经验转行去任何行业</strong></a> <small class="text-muted">[dora · 2026-11-23]</small></li><li><a href="https://www.xiaoyuzhoufm.com/episode/6a86c1ee1352af56ff393ae7" rel="noopener noreferrer"><strong>让别人觉得你工作能力很强的技巧｜初入职场如何社会化？【周日的夜晚】</strong></a> <small class="text-muted">[dora · 2026-08-21]</small></li><li><a href="https://www.xiaoyuzhoufm.com/episode/6a464b509d2f57436841842c" rel="noopener noreferrer"><strong>职场新人如何让别人感觉你工作能力很强？ 看完直接有3年工作经验</strong></a> <small class="text-muted">[dora · 2026-07-03]</small></li><li><a href="https://www.xiaoyuzhoufm.com/episode/69ae7221275b0687042ff3b9" rel="noopener noreferrer"><strong>AI时代你不得不适应的新变化丨专访马兆远：对AI的悲观是对人类的乐观【马兆远x姜Dora】</strong></a> <small class="text-muted">[dora · 2026-03-10]</small></li><li><a href="https://www.xiaoyuzhoufm.com/episode/696481d7e235ea65bc64f4f1" rel="noopener noreferrer"><strong>AI时代人类集体失业，学什么才能不被替代？【张笑宇x姜Dora】</strong></a> <small class="text-muted">[dora · 2026-01-13]</small></li></ul></div>
                 <h2>其他职场主题频道</h2>
@@ -168,6 +178,6 @@
       <p class="footer-meta">横评数据许可：<a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/LICENSE-data">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="https://github.com/ouxxyy/ouba-classmate">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
     </footer>
   </main>
-  <script defer src="/assets/site.js?v=20261211b"></script>
+  <script defer src="/assets/site.js?v=20261213s1"></script>
 </body>
 </html>

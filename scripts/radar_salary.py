@@ -28,7 +28,13 @@ def label_job(job):
     # Multi-city openings have one observation. Do not allocate them arbitrarily.
     job["city"]=cities[0] if len(cities)==1 else ""
     job["region"]=next((p for p in PROVINCES if loc in {p,p+"省",p+"自治区"}),"")
-    job["sector"]=next(name for name,_,pattern in SECTORS if re.search(pattern,job["title"],re.I))
+    # Title patterns for non-R&D roles must precede broad tokens such as 数据 and 工程师.
+    if re.search(r"数据录入|资料录入|数据标注|数据采集员",job["title"]):
+        job["sector"]="其他岗位"
+    elif re.search(r"销售工程师|软件销售|商务工程师|售前销售",job["title"]):
+        job["sector"]="产品运营与商业"
+    else:
+        job["sector"]=next(name for name,_,pattern in SECTORS if re.search(pattern,job["title"],re.I))
 
 def slug(text):
     return hashlib.sha256(text.encode()).hexdigest()[:16]

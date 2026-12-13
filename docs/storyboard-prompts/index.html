@@ -10,7 +10,7 @@
   <link rel="canonical" href="https://oubacareer.com/storyboard-prompts/">
   <link rel="alternate" type="application/rss+xml" title="AI职场雷达 — 雇主招聘与职场变化" href="https://oubacareer.com/radar/feed.xml">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-  <link rel="stylesheet" href="/assets/site.css?v=20261211b">
+  <link rel="stylesheet" href="/assets/site.css?v=20261213s1">
   <meta property="og:site_name" content="欧八同学 · ouba-classmate">
   <meta property="og:title" content="2026 可灵 Kling / 即梦 Seedance 2.0 / Veo 3 / Sora 2 视频分镜提示词模板大全（15 套直接可用）">
   <meta property="og:description" content="精选 15 套商业实战 AI 视频分镜与 Prompt 模板，覆盖可灵 Kling、即梦 Seedance 2.0、Google Veo 3、OpenAI Sora 2，含七要素拆解、运镜参数与开源 storyboard-scavenger Skill 一键安装。">
@@ -24,7 +24,17 @@
   <meta name="twitter:description" content="精选 15 套商业实战 AI 视频分镜与 Prompt 模板，覆盖可灵 Kling、即梦 Seedance 2.0、Google Veo 3、OpenAI Sora 2，含七要素拆解、运镜参数与开源 storyboard-scavenger Skill 一键安装。">
   <meta name="twitter:image" content="https://oubacareer.com/assets/og-main.png">
   <meta name="baidu-site-verification" content="codeva-NkSHQYMFtp">
-  <script defer src="https://stats.redboook.cn/script.js" data-website-id="0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708"></script>
+  <script>window.oubaPublicMetric=function(type,payload){
+    if(!payload)return false;
+    const url=new URL(payload.url||location.pathname,location.origin);
+    for (const key of [...url.searchParams.keys()]) {
+      if(!/^utm_(source|medium|campaign|content|term)$/.test(key)||!/^[a-zA-Z0-9_-]{1,80}$/.test(url.searchParams.get(key)))url.searchParams.delete(key);
+    }
+    let origin="";
+    try {if(payload.referrer)origin=new URL(payload.referrer).origin}catch(_e){}
+    return Object.assign({},payload,{url:url.pathname+url.search,referrer:origin});
+  }</script>
+  <script defer src="https://stats.redboook.cn/script.js" data-website-id="0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708" data-do-not-track="true" data-before-send="oubaPublicMetric"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -32,7 +42,7 @@
     {
       "@type": "CollectionPage",
       "name": "可灵/即梦/Veo/Sora AI 视频分镜提示词模板库",
-      "dateModified": "2026-12-11"
+      "dateModified": "2026-12-13"
     },
     {
       "@type": "FAQPage",
@@ -113,10 +123,10 @@
   <main id="main-content" class="container">
     
         <div class="card">
-          <span class="badge">AI 视频分镜 Prompt 库 · 覆盖 Kling / Seedance 2.0 / Veo 3 / Sora 2 · 更新 2026-12-11</span>
+          <span class="badge">AI 视频分镜 Prompt 库 · 覆盖 Kling / Seedance 2.0 / Veo 3 / Sora 2 · 更新 2026-12-13</span>
           <h1>2026 可灵 / 即梦 Seedance 2.0 / Veo 3 / Sora 2 分镜与提示词模板库（15 套）</h1>
-          <div class="hero-visual-card"><div class="showcase-stage"><a class="showcase-stage-link" href="https://github.com/ouxxyy/storyboard-scavenger" aria-label="storyboard-scavenger · AI 视频七要素分镜与 38 种运镜库"><img class="showcase-svg" src="/assets/cards/card-storyboard.svg?v=20261211b" width="1300" height="360" loading="eager" fetchpriority="high" decoding="async" alt="Storyboard Scavenger 动态卡片：可灵、即梦、Veo、Sora 四模型工作流与 38 种运镜参数库"></a></div><div class="showcase-stage-tools"><button type="button" class="stage-tool-btn" data-preview-card data-preview-src="/assets/cards/card-storyboard.svg?v=20261211b" data-preview-title="storyboard-scavenger · AI 视频七要素分镜与 38 种运镜库" data-preview-desc="适配可灵 Kling / 即梦 Seedance 2.0 / Veo 3 / Sora 2 · 15 套实战分镜直接复制" data-preview-href="https://github.com/ouxxyy/storyboard-scavenger">🔍 放大看动效</button><button type="button" class="stage-tool-btn" data-toggle-motion aria-pressed="false">⏸ 暂停动效</button></div><div class="hero-visual-caption"><strong>storyboard-scavenger · AI 视频七要素分镜与 38 种运镜库</strong><span>适配可灵 Kling / 即梦 Seedance 2.0 / Veo 3 / Sora 2 · 15 套实战分镜直接复制</span></div></div>
-          <div class="quotable-summary"><div class="quotable-kicker">⚡ 30 秒核心结论 · 15 套商业实战模板 · 4 大主流视频模型 · 七要素标准分镜结构 · MIT 开源 Skill 驱动 · 更新于 2026-12-11</div><ul><li>全部模板可直接复制：覆盖竖屏短剧、电商产品主图、古风武侠、赛博朋克、人物微表情、音乐 MV、科技发布片、3D 微缩解说与口播 B-Roll。</li><li>一键自动化拆解：运行 <code>npx skills add ouxxyy/ouba-classmate --skill storyboard-scavenger</code>，把任意创意、歌词或参考图秒拆为多镜头分镜。</li><li>诚实边界：不同视频模型版本对中文/英文词序敏感度略有差异，实际出片受平台抽卡随机性与模型配额影响，建议按场景微调主体词。</li></ul></div>
+          <div class="hero-visual-card"><div class="showcase-stage"><a class="showcase-stage-link" href="https://github.com/ouxxyy/storyboard-scavenger" aria-label="storyboard-scavenger · AI 视频七要素分镜与 38 种运镜库"><img class="showcase-svg" src="/assets/cards/card-storyboard.svg?v=20261213s1" width="1300" height="360" loading="eager" fetchpriority="high" decoding="async" alt="Storyboard Scavenger 动态卡片：可灵、即梦、Veo、Sora 四模型工作流与 38 种运镜参数库"></a></div><div class="showcase-stage-tools"><button type="button" class="stage-tool-btn" data-preview-card data-preview-src="/assets/cards/card-storyboard.svg?v=20261213s1" data-preview-title="storyboard-scavenger · AI 视频七要素分镜与 38 种运镜库" data-preview-desc="适配可灵 Kling / 即梦 Seedance 2.0 / Veo 3 / Sora 2 · 15 套实战分镜直接复制" data-preview-href="https://github.com/ouxxyy/storyboard-scavenger">🔍 放大看动效</button><button type="button" class="stage-tool-btn" data-toggle-motion aria-pressed="false">⏸ 暂停动效</button></div><div class="hero-visual-caption"><strong>storyboard-scavenger · AI 视频七要素分镜与 38 种运镜库</strong><span>适配可灵 Kling / 即梦 Seedance 2.0 / Veo 3 / Sora 2 · 15 套实战分镜直接复制</span></div></div>
+          <div class="quotable-summary"><div class="quotable-kicker">⚡ 30 秒核心结论 · 15 套商业实战模板 · 4 大主流视频模型 · 七要素标准分镜结构 · MIT 开源 Skill 驱动 · 更新于 2026-12-13</div><ul><li>全部模板可直接复制：覆盖竖屏短剧、电商产品主图、古风武侠、赛博朋克、人物微表情、音乐 MV、科技发布片、3D 微缩解说与口播 B-Roll。</li><li>一键自动化拆解：运行 <code>npx skills add ouxxyy/ouba-classmate --skill storyboard-scavenger</code>，把任意创意、歌词或参考图秒拆为多镜头分镜。</li><li>诚实边界：不同视频模型版本对中文/英文词序敏感度略有差异，实际出片受平台抽卡随机性与模型配额影响，建议按场景微调主体词。</li></ul></div>
           <div class="action-bar">
             <a class="btn-star" href="https://github.com/ouxxyy/storyboard-scavenger">★ Star storyboard-scavenger 源码仓</a>
             <a class="btn-pill is-gold" href="https://oubacareer.com/tools/storyboard-scavenger/">查看 Skill 安装指南 →</a>
@@ -142,6 +152,6 @@
       <p class="footer-meta">横评数据许可：<a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/LICENSE-data">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="https://github.com/ouxxyy/ouba-classmate">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
     </footer>
   </main>
-  <script defer src="/assets/site.js?v=20261211b"></script>
+  <script defer src="/assets/site.js?v=20261213s1"></script>
 </body>
 </html>

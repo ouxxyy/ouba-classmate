@@ -55,7 +55,7 @@ def home(s, archive):
       <div class="radar-changes"><span class="radar-changes-tag"><span class="status-dot" aria-hidden="true"></span>招聘板异动</span>{a("/radar/jobs-diff/",changes,"radar-open-changes")}</div>
       <nav class="radar-shortcuts" aria-label="雷达工具">{' '.join(a(url,label,"radar-navigation") for url,label in NAV)}</nav><details class="wechat-qr-details"><summary>🎁 关注公众号「欧八同学」· 领《大厂产品 AI 经验编程 200 套》</summary><div class="wechat-qr-panel"><img loading="lazy" src="/assets/wechat-qr.jpg" width="164" height="164" alt="欧八同学微信公众号二维码"><div class="wechat-qr-copy"><strong>微信扫码关注「欧八同学」</strong><p>9 年网易、搜狐大厂产品经理｜跳槽换行 7 次、涨薪 10 倍。关注即可免费领取 AI 案例与开源求职 Skill 合集更新推送。</p></div></div></details></section>'''
 
-NAV=[("/radar/archive/","历史期刊"),("/radar/salary/","查明薪"),("/radar/employers/","查雇主"),("/radar/creator-topics/","找选题"),("/radar/policies/","看政策"),("/radar/feed.xml","订阅 RSS"),("/radar/agent/","Agent 接入")]
+NAV=[("/radar/topics/","主题频道"),("/radar/archive/","历史期刊"),("/radar/salary/","查明薪"),("/radar/employers/","查雇主"),("/radar/creator-topics/","找选题"),("/radar/policies/","看政策"),("/radar/feed.xml","订阅 RSS"),("/radar/agent/","Agent 接入")]
 
 def load_archive(root):
     return [json.loads(p.read_text()) for p in sorted((root/"data/radar_editions").glob("*.json"))]
@@ -90,7 +90,7 @@ def render(add,root,out,s,site,interview,main):
             nav_items=[f'<a class="btn-pill" href="{escape(issue_path(issues[j]), quote=True)}">{escape(issues[j]["date"]+label)}</a>' for j,label in [(n-1," · 上一期"),(n+1," · 下一期")] if 0<=j<len(issues)]
             nav_items.append('<a class="btn-pill is-gold" href="/radar/archive/">所有期号</a>')
             nav='<div class="pager-bar">'+"".join(nav_items)+'</div>'
-            page(f"{kind}/{date}",f"{date} 职场{name}",f'观测截至 {i["through"][:10]}（UTC 日期），收录 {len(i["links"])} 条公开出处，含 {len(i["boards"])} 个可展示明细的招聘板。',cards+"<h2>当期来源</h2>"+sources+"<h2>招聘板样本</h2>"+board+nav,date=date)
+            page(f"{kind}/{date}",f"{date} 职场{name}",f'{date} {name}，观测截至 {i["through"][:10]}（UTC 日期），收录 {len(i["links"])} 条公开出处，含 {len(i["boards"])} 个可展示明细的招聘板。',cards+"<h2>当期来源</h2>"+sources+"<h2>招聘板样本</h2>"+board+nav,date=date)
     archive_links=lambda k: li(a(issue_path(i),i["date"]+" "+("职场日报" if k=="daily" else "职场周报")) for i in reversed(archive) if i["kind"]==k)
     page("archive","职场雷达历史期刊",f"已归档 {len(archive)} 份公开刊物。日报按观测日、周报按周起始日保存。","<h2>日报</h2>"+archive_links("daily")+"<h2>周报</h2>"+archive_links("weekly"))
     jobs=[j for b in s["boards"] for j in b["items"]]
@@ -117,7 +117,7 @@ def render(add,root,out,s,site,interview,main):
                 if previous:
                     comparison = f'<p>同组招聘板在 <a href="/radar/daily/{old_day}/">{old_day}</a> 记录 {previous["n"]} 个可比样本，中位数 {previous["median"]:,} 元。本期差额 {g["median_monthly_cny"]-previous["median"]:+,} 元。两次岗位构成可能不同。</p>'
                     break
-            page(path,name+"岗位明薪行情",summary,comparison+job_list(subset)+a(main+"/tools/resume-jd-check.html","核对岗位与简历","radar-resume-match"),"按岗位薪资上下限中点统计，只纳入周期明确的人民币月薪或年薪。城市页排除多地岗和仅披露省份的岗位。")
+            page(path,name+"岗位明薪行情",summary,comparison+job_list(subset)+a(main+"/tools/resume-jd-check.html","核对岗位与简历","radar-resume-match"),"按岗位薪资上下限中点统计，只纳入周期明确的人民币月薪或年薪。城市页排除多地岗和仅披露省份的岗位。先排除已识别的警示和招满条目，再按标题关键词划分岗位。结果只代表本次观测，分类可能有误，点击名称可核对来源。")
             salary_nav.append(a("/radar/"+path+"/",name+f' · {g["monthly_samples"]} 个可比样本'))
     sector=next((v for v in market["sector_stats"] if v["sector"]=="AI 与算法"),{})
     page("salary","岗位明薪行情",f'全行业观测样本 {market["total_jobs"]} 岗，{market["jobs_with_salary"]} 个披薪，其中 {market["monthly_samples"]} 个进入人民币月薪分档。',f'<p>全样本月薪中位数 {market["overall_median_monthly_cny"] or "待核"} 元。AI 与算法样本中位数 {sector.get("median_monthly_cny") or "待核"} 元。两项均含只公布汇总的招聘源。</p><h2>公开岗位的城市与赛道样本</h2>'+li(salary_nav)+"<h2>只披露省份的样本</h2>"+li(f'{escape(i["region"])} · {i["jobs"]} 岗' for i in market["region_stats"]))
@@ -135,7 +135,7 @@ def render(add,root,out,s,site,interview,main):
             if relevant:
                 timeline.append("<h3>"+a(issue_path(i),i["date"])+"</h3>"+changes_list(relevant))
             if len(timeline)>=5:break
-        page(path,name+"招聘观察",f'本轮记录 {len(rows)} 个公开岗位，其中 {sum(bool(j["salary"]) for j in rows)} 个披露薪资。',job_list(rows)+("<h2>近期岗位异动</h2>"+"".join(timeline) if timeline else "")+"<p>"+a("/company-check/","入职前核查清单")+" ｜ "+a(interview+"/","模拟岗位面试","radar-interview")+"</p>")
+        page(path,name+"招聘观察",f'{day} 观测到 {name} 的 {len(rows)} 个公开岗位，其中 {sum(bool(j["salary"]) for j in rows)} 个披露薪资。',job_list(rows)+("<h2>近期岗位异动</h2>"+"".join(timeline) if timeline else "")+"<p>"+a("/company-check/","入职前核查清单")+" ｜ "+a(interview+"/","模拟岗位面试","radar-interview")+"</p>")
         company_nav.append(a("/radar/"+path+"/",name+f' · {len(rows)} 岗'))
     page("employers","重点雇主招聘观察",f"本期 {len(company_nav)} 家雇主达到至少 3 条公开岗位记录。",li(company_nav))
     page("creator-topics","本期职场创作者选题",f'本期有 {len(s["creator_topics"])} 个可以追溯到公开证据的切入点。',"".join(f'<h2>{escape(t["title"])}</h2><p>{escape(t["thesis"])}</p>{source_links(t["evidence"])}' for t in s["creator_topics"]))
@@ -151,7 +151,7 @@ def render(add,root,out,s,site,interview,main):
     api_dir=out/"radar/api/v1";api_dir.mkdir(parents=True,exist_ok=True)
     data={
       "daily":{"events":s["hot_readings"],"topics":s["creator_topics"],"permalink":f'{PRIMARY}/radar/daily/{day}/'},
-      "jobs-diff":{"through":s["changes_through"],"changes":changes,"jobs":[{k:j[k] for k in ("title","employer","location","url","salary","sector")} for j in jobs]},
+      "jobs-diff":{"through":s["changes_through"],"changes":changes,"jobs":[{k:j[k] for k in ("title","employer","location","url","salary","sector","published","observed","updated","source_kind","work_mode") if k in j} for j in jobs]},
       "salary":{"through":s["weekly_through"],"market":market}}
     paths={}
     for endpoint,payload in data.items():
