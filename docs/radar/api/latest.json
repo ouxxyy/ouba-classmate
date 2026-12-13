@@ -6,10 +6,10 @@
     "attribution": "AI职场雷达 · 欧八同学",
     "source": "https://oubacareer.com/radar/"
   },
-  "weekly_through": "2026-12-13T00:30:03.640Z",
-  "changes_through": "2026-12-13T00:30:03.640Z",
-  "issue_revision": 1,
-  "issue_cutoff": "2026-12-13T00:28:24.457Z",
+  "weekly_through": "2026-12-13T00:49:37.707Z",
+  "changes_through": "2026-12-13T00:49:37.707Z",
+  "issue_revision": 2,
+  "issue_cutoff": "2026-12-13T00:49:27.814Z",
   "creator_topics": [
     {
       "title": "虚拟电厂的机会，先看交易项目再看岗位名称",
@@ -1126,20 +1126,20 @@
       "detail": "两次观测的正文记录不同。具体招聘条件仍需核对。"
     }
   ],
-  "exported_at_utc": "2026-12-13T00:46:25Z",
-  "source_fingerprint": "a8215f2690229c60f7da",
+  "exported_at_utc": "2026-12-13T00:50:32Z",
+  "source_fingerprint": "c06e7dc34ce2940cc7fb",
   "latest_run": {
-    "run_id": "daily-2026-12-12-2300",
+    "run_id": "daily-2026-12-12-2300-retry",
     "trigger_kind": "scheduled",
-    "finished_at": "2026-12-13T00:30:03.640Z",
+    "finished_at": "2026-12-13T00:49:37.707Z",
     "status": "partial"
   },
   "date": "2026-12-12",
   "weekly_range": "2026-12-07 ~ 2026-12-13",
   "stats": {
-    "total_runs": 84,
+    "total_runs": 85,
     "total_feed_items": 7583,
-    "daily_news_count": 1176,
+    "daily_news_count": 1183,
     "weekly_news_count": 5965,
     "hot_candidates": 185,
     "board_count": 18,
@@ -1153,8 +1153,8 @@
     "overall_median_monthly_cny": 7500,
     "national_policies_count": 20,
     "receipts_count": 115,
-    "receipts_ok": 113,
-    "receipts_failed": 2,
+    "receipts_ok": 114,
+    "receipts_failed": 1,
     "receipts_homepage_only": 0
   },
   "market_summary": {
