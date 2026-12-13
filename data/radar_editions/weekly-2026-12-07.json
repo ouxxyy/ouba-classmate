@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
   "kind": "weekly",
-  "through": "2026-12-13T00:49:37.707Z",
+  "through": "2026-12-13T15:03:29.101Z",
   "partial": true,
   "revision": 1,
   "boards": [
@@ -43,7 +43,7 @@
     },
     {
       "name": "电鸭社区 · 互联网与远程带薪岗",
-      "count": 21
+      "count": 23
     },
     {
       "name": "美团 · 全国多城社招",
@@ -79,29 +79,29 @@
       "source": "21世纪经济报道"
     },
     {
-      "title": "Compass Group 招聘「ENTERPRISE AI SOLUTIONS ENGINEER- REMOTE (REMOTE, TX, US, REMOTE)」（United States）",
-      "url": "https://himalayas.app/companies/compass-group-be/jobs/enterprise-ai-solutions-engineer-remote-remote-tx-us-remote",
-      "source": "Compass Group"
+      "title": "auxi Inc. 招聘「Senior Software Engineer, C#.Net」（Lebanon）",
+      "url": "https://himalayas.app/companies/auxi-inc/jobs/senior-software-engineer-c-net",
+      "source": "auxi Inc."
     },
     {
-      "title": "hellofresh 招聘「Senior IT Engineer, MDM Tech (f/m/x)」（Berlin, Berlin）",
-      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-it-engineer-mdm-tech-berlin-berlin-193992",
-      "source": "hellofresh"
+      "title": "Zip 招聘「Senior Solution Engineer (Pre-Sales)」（France）",
+      "url": "https://www.arbeitnow.fr/jobs/companies/zip/senior-solution-engineer-pre-sales-paris-223337",
+      "source": "Zip"
     },
     {
-      "title": "Nebius 招聘远程「Engineering Manager/Network Team Lead」（APAC）",
-      "url": "https://jobicy.com/jobs/168706-engineering-manager-network-team-lead-3",
-      "source": "Nebius"
+      "title": "Legion Intelligence 招聘远程「Staff DevSecOps Engineer」（USA）",
+      "url": "https://jobicy.com/jobs/168811-staff-devsecops-engineer",
+      "source": "Legion Intelligence"
     },
     {
-      "title": "2026-12-13 校招信息精选 · 北工大就业中心",
-      "url": "https://job.bjut.edu.cn/info/1048/4743.htm",
-      "source": "北京工业大学就业创业指导中心"
+      "title": "多项举措推动经济持续向新向优向好 扩内需稳就业促改革惠民生",
+      "url": "https://3g.china.com/act/news/10000169/20261213/50037523.html",
+      "source": "中华网"
     },
     {
-      "title": "创新药加速进入临床与市场，医药企业如何把研发成果转化为长期价值？",
-      "url": "https://www.tmtpost.com/8238512.html",
-      "source": "钛媒体"
+      "title": "[流言板]西部胜率/薪资：湖人、火箭、勇士、森林狼皆高薪高胜率",
+      "url": "https://m.hupu.com/bbs/644621998",
+      "source": "虎扑"
     }
   ]
 }
