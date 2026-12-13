@@ -6,19 +6,19 @@
     "attribution": "AI职场雷达 · 欧八同学",
     "source": "https://oubacareer.com/radar/"
   },
-  "weekly_through": "2026-12-13T15:03:29.101Z",
-  "changes_through": "2026-12-13T15:03:29.101Z",
-  "issue_revision": 1,
-  "issue_cutoff": "2026-12-13T15:02:41.605Z",
+  "weekly_through": "2026-12-13T15:24:43.985Z",
+  "changes_through": "2026-12-13T15:24:43.985Z",
+  "issue_revision": 2,
+  "issue_cutoff": "2026-12-13T15:24:33.985Z",
   "creator_topics": [
     {
-      "title": "虚拟电厂的机会，先看真实项目如何进入交易",
+      "title": "虚拟电厂的机会，先从电力交易和调度能力找",
       "angle": "国家政策红利",
-      "thesis": "政策为新业务提供方向，职业机会仍取决于地方规则、项目落地和岗位职责。",
-      "audience": "电气、能源、软件及工程从业者",
+      "thesis": "政策提供观察产业需求的方向，具体岗位和薪资能否增长仍取决于地方实施与企业项目。",
+      "audience": "电气、能源、软件及产业研究从业者",
       "evidence": [
         {
-          "title": "虚拟电厂交易工作指引",
+          "title": "虚拟电厂参与电力市场交易工作指引",
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261201_1409184.html"
         },
         {
@@ -28,66 +28,50 @@
       ]
     },
     {
-      "title": "上海一万元与重庆七千五：先算岗位和生活账",
-      "angle": "地域与薪资博弈",
-      "thesis": "城市选择应比较同类岗位的可支配收入，城市中位数只能提供筛选线索。",
-      "audience": "跨城求职者、有迁居意愿的在职者",
+      "title": "AI时代的工程价值：把生成结果接进真实业务并验证",
+      "angle": "AI冲击与技能重构",
+      "thesis": "模型生成能力提高后，系统集成、场景理解和人工验证仍是可迁移的职业能力。",
+      "audience": "研发、产品、安全及希望转向AI应用的从业者",
       "evidence": [
         {
-          "title": "上海后端开发工程师",
-          "url": "https://www.ncss.cn/student/jobs/Esos4GxfMnZg3tnDsr2UbR/detail.html"
+          "title": "Mozilla使用AI发现浏览器漏洞",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
         },
         {
-          "title": "重庆高校教师招聘计划",
-          "url": "https://www.ncss.cn/student/jobs/WBVgPpG8qfr4w9bSRF6voi/detail.html"
-        }
-      ]
-    },
-    {
-      "title": "会用AI生成只是起点，能否把结果接进业务才是门槛",
-      "angle": "AI冲击与技能重构",
-      "thesis": "AI岗位正在把模型使用、工程可靠性与业务理解组合起来，既有技术和运营经验都有迁移空间。",
-      "audience": "开发者、产品经理、运营及行业解决方案人员",
-      "evidence": [
-        {
-          "title": "腾讯微信AI应用开发工程师",
+          "title": "腾讯微信人工智能应用开发岗",
           "url": "https://careers.tencent.com/jobdesc.html?postId=2040982131504738304"
         },
         {
           "title": "金山办公前沿部署工程师",
           "url": "https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html"
-        },
-        {
-          "title": "远程AI后端开发工程师",
-          "url": "https://eleduck.com/posts/3EfRWG"
         }
       ]
     },
     {
-      "title": "组织调整时，先保留职责与成果证据，再谈薪酬",
+      "title": "组织调整时，先把职责和绩效证据握在手里",
       "angle": "在职防风险与谈薪筹码",
-      "thesis": "汇报关系和绩效口径变化会改变个人议价条件，书面记录与可量化成果更有用。",
-      "audience": "经历组织调整的员工、准备谈薪的专业人员",
+      "thesis": "面对职能调整与岗位收缩，清晰的职责边界和可验证成果比职位名称更能支撑谈判。",
+      "audience": "面临组织调整的在职员工和管理者",
       "evidence": [
         {
           "title": "字节组织调整",
           "url": "https://www.tmtpost.com/8237823.html"
         },
         {
-          "title": "Spotify人员调整",
+          "title": "Spotify岗位调整",
           "url": "https://www.tikr.com/zh/blog/spotify-cuts-5-of-staff-as-its-co-ceos-face-the-industrys-biggest-shift-since-piracy-margins-should-benefit"
         },
         {
-          "title": "员工自购手机被远程清除",
-          "url": "https://www.ithome.com/1/041/067.htm"
+          "title": "大众自愿离职激励",
+          "url": "https://feng.ifeng.com/c/8ynMBx24ioy"
         }
       ]
     },
     {
-      "title": "应届生找硬科技入口：把大规模招聘信息拆成具体门槛",
-      "angle": "应届生与国央企及硬科技",
-      "thesis": "招聘会规模提供搜索入口，最终竞争仍落在专业、学历和可验证的项目能力。",
-      "audience": "应届毕业生、硕博求职者、希望进入硬科技行业者",
+      "title": "校招别只盯互联网：把研究所、制造业和国聘一起筛",
+      "angle": "应届生、国央企与硬科技",
+      "thesis": "应届生可通过多平台扩大机会集，再用学历、专业和真实招聘状态筛选。",
+      "audience": "应届毕业生、硕博士及硬科技求职者",
       "evidence": [
         {
           "title": "广东秋季招聘会",
@@ -104,38 +88,34 @@
       ]
     },
     {
-      "title": "AI岗位有溢价，服务与交付能力也可能是入口",
+      "title": "AI岗位中位数高，不代表大多数求职者都能拿到",
       "angle": "反常识行业洞察",
-      "thesis": "不必把AI机会等同于训练大模型：售后、生态运营和客户部署同样需要技术与行业经验。",
-      "audience": "售前售后、行业运营及希望转向AI业务者",
+      "thesis": "高薪与广泛可获得是两回事，披薪比例、岗位门槛和招聘状态决定数据能回答什么。",
+      "audience": "考虑进入AI行业的求职者、招聘者和行业观察者",
       "evidence": [
         {
-          "title": "腾讯云模型服务售后技术支持",
-          "url": "https://careers.tencent.com/jobdesc.html?postId=2125444783462858752"
+          "title": "珠海金山办公算法研发工程师",
+          "url": "https://www.ncss.cn/student/jobs/DsQF5LdzUCKRUGLSaxxmH7/detail.html"
         },
         {
-          "title": "腾讯AI行业生态运营",
-          "url": "https://careers.tencent.com/jobdesc.html?postId=2077641738788454400"
+          "title": "远程AI后端开发工程师",
+          "url": "https://eleduck.com/posts/3EfRWG"
         }
       ]
     },
     {
-      "title": "为什么AI能让一人做更多，初级求职者却更难证明自己？",
+      "title": "一篇文章讲透：AI写简历普及后，求职者如何证明自己",
       "angle": "职场内容创作选题",
-      "thesis": "内容可以围绕“生产效率提升”与“招聘信号可信度下降”的张力展开，但不能把个案与研究估计写成确定因果。",
-      "audience": "职场、招聘和AI应用领域内容创作者",
+      "thesis": "有价值的求职内容应把研究估计、招聘要求和可操作的能力证明放在一起。",
+      "audience": "职业内容创作者、应届求职者和招聘人员",
       "evidence": [
         {
           "title": "AI申请材料与初级招聘研究",
           "url": "https://www.fastcompany.com/91657189/the-entry-level-job-market-is-abysmal-this-is-making-it-even-worse?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss"
         },
         {
-          "title": "账号矩阵与AI提效经验",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzU4MTcxODM2MA==&mid=2247754216&idx=3&sn=3b9c757e43c62ffd460e8c7d386f4da1"
-        },
-        {
-          "title": "腾讯微信AI应用开发岗位",
-          "url": "https://careers.tencent.com/jobdesc.html?postId=2040982131504738304"
+          "title": "腾讯企业微信智能体记忆系统算法岗",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=1976128396710797312"
         }
       ]
     }
@@ -556,21 +536,21 @@
       "observed": "2026-12-13T15:01:06.527Z"
     }
   ],
-  "exported_at_utc": "2026-12-13T15:21:47Z",
-  "source_fingerprint": "03c769c5d773f60805f7",
+  "exported_at_utc": "2026-12-13T15:30:47Z",
+  "source_fingerprint": "9ec4c94580e265069537",
   "latest_run": {
-    "run_id": "daily-2026-12-13-2300",
+    "run_id": "daily-2026-12-13-2300-retry",
     "trigger_kind": "scheduled",
-    "finished_at": "2026-12-13T15:03:29.101Z",
+    "finished_at": "2026-12-13T15:24:43.985Z",
     "status": "partial"
   },
   "date": "2026-12-13",
   "weekly_range": "2026-12-07 ~ 2026-12-13",
   "stats": {
-    "total_runs": 86,
-    "total_feed_items": 8070,
-    "daily_news_count": 1263,
-    "weekly_news_count": 6452,
+    "total_runs": 87,
+    "total_feed_items": 8071,
+    "daily_news_count": 1274,
+    "weekly_news_count": 6453,
     "hot_candidates": 528,
     "board_count": 18,
     "public_board_count": 14,
@@ -583,8 +563,8 @@
     "overall_median_monthly_cny": 7500,
     "national_policies_count": 20,
     "receipts_count": 115,
-    "receipts_ok": 112,
-    "receipts_failed": 3,
+    "receipts_ok": 114,
+    "receipts_failed": 1,
     "receipts_homepage_only": 0
   },
   "market_summary": {
@@ -1466,32 +1446,32 @@
     "covered_cities": 31
   },
   "overall_trend": {
-    "headline": "岗位分化加深：AI重落地，择城重样本与成本",
-    "executive_summary": "本期按公开展示口径筛选后有 924 条岗位记录，其中 710 条披露薪资，696 条可折算为人民币月薪。月薪中位数 7,500 元。政策端，基础教育高质量发展与虚拟电厂参与电力市场交易分别指向教育和能源领域的长期需求，具体招聘规模仍待观察。事件端，字节调整大模型组织、金山办公强调进入客户业务的AI部署，腾讯岗位则要求智能体调度和工具调用，说明企业既需要模型能力，也需要交付与业务协作。求职应同时比较岗位职责、固定薪酬和生活成本；在职者应积累可量化的交付成果，避免把单一工具熟练度当作长期筹码。",
+    "headline": "岗位向AI应用与产业现场分化，选城市更要选能力",
+    "executive_summary": "本期按公开展示口径筛选后有 924 条岗位记录，其中 710 条披露薪资，696 条可折算为人民币月薪。月薪中位数 7,500 元。与此同时，字节调整产品、研发与算法归口，腾讯招聘智能体工程人才，金山办公强调深入客户场景，说明AI价值正在向系统建设、业务部署和结果验证延伸。求职者应先核对岗位真实性、薪酬构成及城市成本，再用可验证的项目成果证明业务能力；在职者则应关注组织归口变化和岗位可迁移性。政策到招聘、薪资的影响仍需后续数据验证。",
     "regional_pay_insight": "城市对照只计单一城市岗位。小时、日薪、外币和周期不明的样本单列，分档左含右不含。",
     "risk_signals": [
-      "组织调整不等于全面扩招：字节大模型部门调整归口，产品、工程与算法人员需关注职责、汇报线和项目优先级变化。",
-      "平台规则变化可能间接影响收入：美团否认超时扣总收入，但报道引述骑手称积分可能影响培训或接单资格，应核对实际规则及收入记录。"
+      "组织归口变化可能改变汇报关系与绩效口径：字节调整产品、研发和算法职能线，应及时确认职责、考核及项目交接。",
+      "收入风险可能转为接单机会风险：美团否认超时扣总收入，报道所述积分变化可能影响最大接单量，需持续记录规则与实际收入。"
     ],
     "audience_actions": [
       {
         "group": "求职与跳槽者",
-        "advice": "同时筛选一线与目标新一线城市的同类岗位，记录固定月薪、奖金条件、社保、住房和通勤成本；面试时核实岗位是否仍在招及团队汇报关系。"
+        "advice": "按目标城市和同职级建立岗位表，逐项核对固定月薪、奖金、社保、工时和招聘状态；用一个可演示项目证明业务结果，再比较税后收入与居住成本。"
       },
       {
         "group": "在职稳盘与谈薪者",
-        "advice": "整理近两个项目的业务指标、交付结果和跨团队贡献，结合本城市同职责岗位标薪准备谈薪；组织调整时书面确认职责、绩效口径和汇报线。"
+        "advice": "组织调整后书面确认职责、汇报关系和绩效指标；整理项目结果及跨团队贡献，谈薪时分别核对固定薪酬、浮动部分和考核条件。"
       },
       {
         "group": "应届生与转岗者",
-        "advice": "通过国家24365就业平台、国聘网和区域招聘会筛选专业匹配岗位；针对目标岗位准备一份可演示作品或项目复盘，并逐项核对学历和招聘条件。"
+        "advice": "同时查看国家24365、国聘及广东招聘会岗位，按学历、地点和招聘状态筛选；针对目标岗位准备作品、实习或课程项目证据，避免只提交AI生成简历。"
       },
       {
         "group": "职场内容创作者",
-        "advice": "选取“AI高薪为何未必容易拿”或“重庆与上海如何算择城账”，同时标注样本量、标薪比例与事件来源；个案效率数据须注明为受访者或作者自述。"
+        "advice": "围绕“AI高薪与披薪样本偏差”制作选题，标明岗位数、披薪数和样本日期；将企业回应、研究估计和已确认事实分开呈现。"
       }
     ],
-    "generated_at": "2026-12-13T15:21:18.856Z"
+    "generated_at": "2026-12-13T15:30:12.833Z"
   },
   "national_policies": [
     {
@@ -1499,36 +1479,36 @@
       "issuer": "中国政府网 · 国务院",
       "date": "2026-12-02",
       "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
-      "policy_core": "提出深入推进基础教育高质量发展，加快建设教育强国；输入摘录未提供具体实施措施。",
-      "employment_transmission": "教育质量导向可能促使学校和教育服务机构重视教学与支持能力，进而影响教师和相关岗位需求；科教医疗与生物医药板块有128岗、126岗标薪，中位数7500元，但其中并非全部属于基础教育，无法据此推断政策带来的招聘增量或薪资倾斜。",
-      "strategic_advice": "关注目标地区教师招聘公告，核对教师资格、学科和学历要求；用教学设计与实践成果证明能力，具体政策措施以原文为准。"
+      "policy_core": "提出深入推进基础教育高质量发展、加快建设教育强国；输入摘要未提供具体实施措施。",
+      "employment_transmission": "教育质量导向可能促使地方和学校调整教师及教育服务需求，但输入未披露投入规模或薪酬措施。海口样本含初中政治、地理教师岗位，科教医疗与生物医药板块128岗、126岗披薪，中位数7500元；这些只能作为相关岗位观察，不能归因于该意见。",
+      "strategic_advice": "关注当地教育部门和学校的后续招聘公告，核对学科、资格证及编制要求，并准备教学设计和试讲材料。"
     },
     {
       "title": "关于印发《虚拟电厂参与电力市场交易工作指引》的通知(发改办能源〔2026〕814号)",
       "issuer": "国家发改委",
       "date": "2026-12-01",
       "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261201_1409184.html",
-      "policy_core": "印发虚拟电厂参与电力市场交易工作指引；输入摘录未展示交易规则细则。",
-      "employment_transmission": "交易指引可能推动企业关注电力交易、资源调度与相关系统能力，形成对能源和工程人才的潜在需求。先进制造、能源与工程板块109岗、107岗标薪，中位数7000元，但快照没有单列虚拟电厂岗位，尚不能判断该政策的招聘或薪资效果。",
-      "strategic_advice": "能源、电气和软件从业者可研读指引及所在地市场规则，梳理电力系统、数据分析或调度经验，追踪实际项目岗位。"
-    },
-    {
-      "title": "关于发布对外投资管理办法配套格式文本(2026年版)的通知(发改外资〔2026〕1670号)",
-      "issuer": "国家发改委",
-      "date": "2026-11-26",
-      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202611/t20261126_1409083.html",
-      "policy_core": "发布对外投资管理办法配套格式文本；摘录未展示具体申报要求。",
-      "employment_transmission": "配套文本可能影响企业对外投资材料准备和合规流程，对项目、财务及合规协作能力形成需求。国聘网样本中，中色国际矿业股份有限公司在塔吉克斯坦招聘采矿工程师，月薪3万至3.5万元；这是海外岗位个案，不能归因为该政策或推断普遍薪资上涨。",
-      "strategic_advice": "有海外项目经验的从业者可核对完整文本，补充投资项目材料、跨境协作和专业交付经验；投递海外岗位前确认驻地、轮休及报酬构成。"
+      "policy_core": "围绕虚拟电厂参与电力市场交易发布工作指引；输入未提供具体交易规则。",
+      "employment_transmission": "指引可能推动市场主体关注电力交易与资源调度能力，进而形成电气、软件和运营方面的潜在需求；具体招聘及薪资倾斜尚待验证。样本中先进制造、能源与工程109岗，107岗披薪，中位数7000元；海口有电气技术员岗位，但无法确认其与虚拟电厂相关。",
+      "strategic_advice": "电气及软件从业者可先研读指引原文和当地交易规则，补充电力系统、数据分析或调度相关能力，再筛选明确涉及电力市场的岗位。"
     },
     {
       "title": "跨境赌博防治条例",
       "issuer": "中国政府网 · 国务院",
       "date": "2026-11-30",
       "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
-      "policy_core": "条例旨在防范治理跨境赌博、保护财产安全和维护经济安全与社会稳定，自2027年1月1日起施行。",
-      "employment_transmission": "条例实施可能使相关机构更加关注风险识别和合规管理，进而影响风控、技术和合规岗位职责；海口样本含智慧安防风控管理岗，但输入未说明其与条例有关，也无法判断招聘数量或薪资变化。",
-      "strategic_advice": "风控和合规从业者应先阅读条例全文，结合所在机构业务识别适用要求，再补充风险识别、流程记录和跨部门协作能力。"
+      "policy_core": "条例旨在防范治理跨境赌博、保护公民和组织财产安全，自2027年1月1日起施行。",
+      "employment_transmission": "条例可能促使相关机构审视风险识别和合规流程，带来风控、数据分析与系统建设方面的潜在需求。腾讯广州微信大模型反诈风控岗涉及欺诈识别、知识库和模型评测，但输入没有证据表明该岗位由本条例催生，也没有相应薪资数据。",
+      "strategic_advice": "关注条例全文及所在行业后续落实要求；有风控或工程经验者可积累风险识别、模型评测和处置流程案例。"
+    },
+    {
+      "title": "关于发布对外投资管理办法配套格式文本(2026年版)的通知(发改外资〔2026〕1670号)",
+      "issuer": "国家发改委",
+      "date": "2026-11-26",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202611/t20261126_1409083.html",
+      "policy_core": "发布对外投资管理办法配套格式文本；输入未列出文本具体内容。",
+      "employment_transmission": "格式文本可能影响对外投资项目的申报准备和资料管理，相关企业或需加强投资、财务及合规协作，但目前无法判断岗位数量或薪资变化。样本中中色国际矿业招聘塔吉克斯坦采矿工程师，月薪标注3万—3.5万元；该岗位不能证明由政策直接带动。",
+      "strategic_advice": "有海外项目意向者可研读配套文本，积累项目资料管理及跨境业务经验；投递海外岗位前核实工作地点、轮休、保障和合同币种。"
     },
     {
       "title": "中共中央印发《中国共产党地方委员会工作条例》",
@@ -17408,6 +17388,30 @@
       ]
     },
     {
+      "title": "Mozilla 使用人工智能工具发现146个火狐浏览器漏洞",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI News",
+      "topic": "AI 应用",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "excerpt": "Mozilla 称约三周内发现146个漏洞，其中17个为高严重性；工程师仍负责评估证据、编写补丁和复核。",
+      "score": 79,
+      "score1": 80,
+      "score2": 78,
+      "independent_sources": 1,
+      "roles": [
+        "安全研究员",
+        "浏览器工程师"
+      ],
+      "domestic_relevance": "安全研究员和浏览器工程师可参考漏洞发现、验证与人工审查流程",
+      "evidence": [
+        {
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "source": "OpenAI 客户案例"
+        }
+      ]
+    },
+    {
       "title": "报道称轻舟智航两名高管离职并调整研发人员，公司否认",
       "url": "https://www.tmtpost.com/8237799.html",
       "source": "钛媒体",
@@ -17442,7 +17446,7 @@
       "score": 78,
       "score1": 78,
       "score2": 78,
-      "independent_sources": 1,
+      "independent_sources": 2,
       "roles": [
         "非生产岗位员工",
         "汽车行业员工"
@@ -17450,14 +17454,14 @@
       "domestic_relevance": "汽车行业员工和人力资源从业者可参考自愿离职方案的构成",
       "evidence": [
         {
-          "title": "大众将裁员约15000人，员工主动离职最高补助36万元",
-          "url": "https://m.21jingji.com/article/20261212/herald/071a3d14d2bcaff8518260efecb3b0c8.html",
-          "source": "21财经"
-        },
-        {
           "title": "主动离职奖36万元！知名巨头大裁员",
           "url": "https://feng.ifeng.com/c/8ynMBx24ioy",
           "source": "凤凰网"
+        },
+        {
+          "title": "大众汽车员工自愿离职最高奖36万元",
+          "url": "https://k.sina.com.cn/article_5897944861_15f8b7f1d04001k45x.html",
+          "source": "新浪网"
         }
       ]
     },
@@ -17650,6 +17654,30 @@
       ]
     },
     {
+      "title": "腾讯招聘企业微信智能体记忆系统算法工程师",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=1976128396710797312",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-11",
+      "excerpt": "岗位负责智能体记忆、上下文工程和图谱构建，以及记忆全生命周期管理和从反馈中沉淀技能；标题地点与地点字段存在不一致。",
+      "score": 73,
+      "score1": 73,
+      "score2": 73,
+      "independent_sources": 1,
+      "roles": [
+        "大模型算法工程师",
+        "智能体工程师"
+      ],
+      "domestic_relevance": "大模型算法工程师可参考企业级智能体记忆系统的岗位职责。",
+      "evidence": [
+        {
+          "title": "腾讯招聘「企业微信-大模型算法工程师-Agent记忆系统（北京/成都）」（广州）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=1976128396710797312",
+          "source": "腾讯"
+        }
+      ]
+    },
+    {
       "title": "金山办公介绍前沿部署工程师参与企业人工智能落地",
       "url": "https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html",
       "source": "雷峰网",
@@ -17670,6 +17698,54 @@
           "title": "AI办公进企业，WPS Comate的To B生意怎么做？",
           "url": "https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html",
           "source": "雷峰网"
+        }
+      ]
+    },
+    {
+      "title": "腾讯在广州招聘微信大模型反诈风控算法工程师",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2076490660172705792",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-11",
+      "excerpt": "岗位负责社交欺诈识别、团伙挖掘和自动化研判，并建设风险知识库、模型评测及风控智能体。",
+      "score": 73,
+      "score1": 73,
+      "score2": 73,
+      "independent_sources": 1,
+      "roles": [
+        "风控算法工程师",
+        "大模型算法工程师"
+      ],
+      "domestic_relevance": "风控算法工程师可参考大模型、知识库与智能体的岗位要求",
+      "evidence": [
+        {
+          "title": "腾讯招聘「微信安全-大模型风控算法工程师-社交反诈」（广州）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2076490660172705792",
+          "source": "腾讯"
+        }
+      ]
+    },
+    {
+      "title": "报道关注人工智能生成数学证明与研究验证",
+      "url": "https://www.yicai.com/news/103480142.html",
+      "source": "第一财经",
+      "topic": "AI 应用",
+      "published_at": "2026-12-13T13:31:23.000Z",
+      "excerpt": "报道描述研究者使用人工智能开展数学研究，以及数学家借助Claude Code检查形式化证明；成果仍待数学界进一步审阅。",
+      "score": 72.5,
+      "score1": 76,
+      "score2": 69,
+      "independent_sources": 1,
+      "roles": [
+        "数学研究人员",
+        "人工智能研究员"
+      ],
+      "domestic_relevance": "数学研究人员可参考人工智能生成成果和形式化验证的分工。",
+      "evidence": [
+        {
+          "title": "不到一个月,两家AI巨头相继宣布证明黎曼猜想",
+          "url": "https://www.yicai.com/news/103480142.html",
+          "source": "第一财经"
         }
       ]
     },
@@ -17741,54 +17817,6 @@
           "title": "Capital One 招聘「Site Reliability Engineer 5, Shopping Tech (Remote - Eligible)」（United States）",
           "url": "https://himalayas.app/companies/capital-one/jobs/site-reliability-engineer-5-shopping-tech-remote-eligible",
           "source": "Capital One"
-        }
-      ]
-    },
-    {
-      "title": "腾讯在深圳招聘人工智能行业生态运营",
-      "url": "https://careers.tencent.com/jobdesc.html?postId=2077641738788454400",
-      "source": "腾讯",
-      "topic": "招聘与内推",
-      "published_at": "2026-12-11",
-      "excerpt": "岗位负责行业伙伴拓展、人工智能应用共创，以及用户增长和付费转化。",
-      "score": 72,
-      "score1": 73,
-      "score2": 71,
-      "independent_sources": 1,
-      "roles": [
-        "行业生态运营",
-        "人工智能产品运营"
-      ],
-      "domestic_relevance": "行业运营人员可参考人工智能应用生态岗位职责。",
-      "evidence": [
-        {
-          "title": "腾讯招聘「WorkBuddy-行业生态运营(北上深)」（深圳）",
-          "url": "https://careers.tencent.com/jobdesc.html?postId=2077641738788454400",
-          "source": "腾讯"
-        }
-      ]
-    },
-    {
-      "title": "腾讯云招聘模型服务售后技术支持工程师",
-      "url": "https://careers.tencent.com/jobdesc.html?postId=2125444783462858752",
-      "source": "腾讯",
-      "topic": "招聘与内推",
-      "published_at": "2026-12-11",
-      "excerpt": "岗位要求处理模型效果、性能和稳定性问题，参与智能体、检索增强生成等场景交付，并将共性诉求反馈研发。",
-      "score": 71.5,
-      "score1": 73,
-      "score2": 70,
-      "independent_sources": 1,
-      "roles": [
-        "售后技术支持工程师",
-        "人工智能应用工程师"
-      ],
-      "domestic_relevance": "技术支持工程师可参考模型服务岗位的排障与客户交付职责。",
-      "evidence": [
-        {
-          "title": "腾讯招聘「腾讯云-MaaS产品售后技术支持工程师(成/上/北/深)」（深圳）",
-          "url": "https://careers.tencent.com/jobdesc.html?postId=2125444783462858752",
-          "source": "腾讯"
         }
       ]
     },
@@ -17977,6 +18005,30 @@
       ]
     },
     {
+      "title": "家电运营经理分享私域增长与复购测试经验",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU4MTcxODM2MA==&mid=2247754216&idx=2&sn=181514a0ce6d19761e90fc35d3c30467",
+      "source": "运营研究社 · 公众号",
+      "topic": "其他背景",
+      "published_at": "2026-12-11T08:13:00.000Z",
+      "excerpt": "受访者称其负责的私域年成交额增长超50%、小程序活跃提升约100倍，并介绍按已购状态分层和测试复购触达；文章同时推广12月26日大会。",
+      "score": 68,
+      "score1": 68,
+      "score2": 68,
+      "independent_sources": 1,
+      "roles": [
+        "用户运营经理",
+        "私域运营"
+      ],
+      "domestic_relevance": "用户运营和私域运营人员可参考需求分层、服务入口和复购测试方法",
+      "evidence": [
+        {
+          "title": "他做家电私域，年GMV增长50%+、活跃提升100倍+",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4MTcxODM2MA==&mid=2247754216&idx=2&sn=181514a0ce6d19761e90fc35d3c30467",
+          "source": "运营操盘手俱乐部采访"
+        }
+      ]
+    },
+    {
       "title": "温州上线企鹅微单平台撮合一人公司订单",
       "url": "https://www.66wz.com/wendu/system/2026/12/12/105888526.shtml",
       "source": "温州新闻网",
@@ -18094,110 +18146,6 @@
           "title": "消息称腾讯将取消晋升答辩，官方暂无回应",
           "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcwrei4276877.shtml",
           "source": "新浪科技"
-        }
-      ]
-    },
-    {
-      "title": "发改委提出以以工代赈和实训基地稳就业",
-      "url": "https://3g.china.com/act/news/10000169/20261213/50037523.html",
-      "source": "中华网",
-      "topic": "国家政策",
-      "published_at": "2026-12-13T14:54:14.000Z",
-      "excerpt": "报道援引发改委举措，提出以工代赈、实训基地及综合应对人工智能对就业的影响。",
-      "score": 67,
-      "score1": 68,
-      "score2": 66,
-      "independent_sources": 1,
-      "roles": [
-        "求职者",
-        "职业培训人员"
-      ],
-      "domestic_relevance": "国内求职者和职业培训从业者可关注稳就业与实训安排。",
-      "evidence": [
-        {
-          "title": "多项举措推动经济持续向新向优向好 扩内需稳就业促改革惠民生",
-          "url": "https://3g.china.com/act/news/10000169/20261213/50037523.html",
-          "source": "中华网"
-        }
-      ]
-    },
-    {
-      "title": "数据显示爱彼迎等公司仍向工程师发放全远程录用通知",
-      "url": "https://www.businessinsider.com/remote-work-tech-engineers-airbnb-netflix-pinterest-2026-12",
-      "source": "Business Insider",
-      "topic": "其他背景",
-      "published_at": "2026-12-12T13:28:00.000Z",
-      "excerpt": "美国录用通知数据显示，爱彼迎样本中72%为全远程；其远程录用总薪酬中位数为46.9万美元，薪酬样本较小。",
-      "score": 66,
-      "score1": 66,
-      "score2": 66,
-      "independent_sources": 1,
-      "roles": [
-        "软件工程师"
-      ],
-      "domestic_relevance": "软件工程师可参考美国远程岗位实际录用比例与薪酬样本。",
-      "evidence": [
-        {
-          "title": "Airbnb and Netflix are among 10 companies still making fully remote offers to software engineers.",
-          "url": "https://www.businessinsider.com/remote-work-tech-engineers-airbnb-netflix-pinterest-2026-12",
-          "source": "Business Insider"
-        }
-      ]
-    },
-    {
-      "title": "国家电网致歉并将重组电工类招聘考试",
-      "url": "https://finance.eastmoney.com/a/202612123954234727.html",
-      "source": "东方财富网",
-      "topic": "招聘与内推",
-      "published_at": "2026-12-12T08:33:18.000Z",
-      "excerpt": "提要称国家电网致歉，并将重新组织电工类招聘考试。",
-      "score": 65,
-      "score1": 64,
-      "score2": 66,
-      "independent_sources": 6,
-      "roles": [
-        "电工类考生"
-      ],
-      "domestic_relevance": "国网电工类考生可关注重考安排。",
-      "evidence": [
-        {
-          "title": "校招撞题风波6天后，国家电网决定重考：央企大规模招聘规范制度待优化",
-          "url": "https://hb.dzwww.com/p/p8AWjvhOPGc.html",
-          "source": "海报新闻"
-        },
-        {
-          "title": "国家电网致歉，将重新组织电工类招聘考试",
-          "url": "https://finance.eastmoney.com/a/202612123954234727.html",
-          "source": "东方财富网"
-        },
-        {
-          "title": "国家电网通报“招聘笔试被指泄题”：将重新组织电工类招聘考试",
-          "url": "https://www.nbd.com.cn/articles/2026-12-13/4677057.html",
-          "source": "每日经济新闻"
-        }
-      ]
-    },
-    {
-      "title": "报道梳理美国科技企业裁员及渠道团队调整",
-      "url": "https://www.channelinsider.com/channel-business/news-biggest-tech-layoffs-2026/",
-      "source": "Channel Insider",
-      "topic": "组织变化",
-      "published_at": "2026-12-12T05:24:19.000Z",
-      "excerpt": "报道援引统计称，美国科技雇主截至11月宣布裁员178450人；另称卢门裁员涉及全球合作伙伴解决方案团队。",
-      "score": 65,
-      "score1": 65,
-      "score2": 65,
-      "independent_sources": 1,
-      "roles": [
-        "渠道经理",
-        "客户成功经理"
-      ],
-      "domestic_relevance": "渠道经理和客户成功人员可参考科技企业裁员对合作关系的影响。",
-      "evidence": [
-        {
-          "title": "The Biggest Tech Layoffs of 2026: What Channel Partners Should Check",
-          "url": "https://www.channelinsider.com/channel-business/news-biggest-tech-layoffs-2026/",
-          "source": "Channel Insider"
         }
       ]
     }
@@ -18377,9 +18325,16 @@
     {
       "topic": "职业发展",
       "slug": "career-growth",
-      "count": 339,
+      "count": 340,
       "sources": 37,
       "items": [
+        {
+          "title": "想被老板提拔做管理，先要做到这4点！",
+          "url": "https://www.bilibili.com/video/BV1XPCtzxEjN",
+          "source": "creator-laozeng",
+          "published_at": "2026-12-13T12:00:00.000Z",
+          "excerpt": ""
+        },
         {
           "title": "Java 程序员搞 Agent：8 个核心概念讲透，从面试吹牛到生产落地",
           "url": "https://juejin.cn/post/7718018167831560226",
@@ -18491,13 +18446,6 @@
           "source": "gnews-cn-pay",
           "published_at": "2026-12-11T08:21:49.000Z",
           "excerpt": "刚刚完成对德国物流巨头DB Schenker收购、跃升全球最大货运代理企业之一的丹麦物流巨头DSV,正面临一场不容忽视的内部管理考验。 据壹航运援引丹麦财经媒体《Finans》最新报道称:过去两年,已有超过25名具有DSV资深任职背景的管理人员离开公司,其中多数人转投竞争对手。这些离职管理人员在DSV累计拥有超过400年的从业经验,涉及集"
-        },
-        {
-          "title": "关乎职业发展，老板让我去另外一个业务，要不要去",
-          "url": "https://www.v2ex.com/t/1263937",
-          "source": "v2ex-feeds",
-          "published_at": "2026-12-11T08:13:58.000Z",
-          "excerpt": "背景 先说一个背景。现在我的实线老板,管了两个业务,一个是我们现在的 A 业务,一个是 B 业务。 A 业务、B 业务分别是不同研发、测试、产品、业务。就可以相当于两个部门,但是部门墙没有那么严重,工位坐一起,但是日常工作几乎没有交集。 正文 我实线老板。对 B 业务不满意,感觉整个 B 业务的氛围、斗志、主观能动性、业务目标不太行。 因"
         }
       ]
     },

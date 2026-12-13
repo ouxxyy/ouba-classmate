@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "kind": "daily",
-  "through": "2026-12-13T15:03:29.101Z",
+  "through": "2026-12-13T15:24:43.985Z",
   "partial": true,
   "revision": 1,
   "boards": [
@@ -521,7 +521,7 @@
     }
   ],
   "public_salary": {
-    "through": "2026-12-13T15:03:29.101Z",
+    "through": "2026-12-13T15:24:43.985Z",
     "boards": [
       "adtec",
       "cloudpense",
@@ -641,6 +641,30 @@
       ]
     },
     {
+      "title": "Mozilla 使用人工智能工具发现146个火狐浏览器漏洞",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI News",
+      "topic": "AI 应用",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "excerpt": "Mozilla 称约三周内发现146个漏洞，其中17个为高严重性；工程师仍负责评估证据、编写补丁和复核。",
+      "score": 79,
+      "score1": 80,
+      "score2": 78,
+      "independent_sources": 1,
+      "roles": [
+        "安全研究员",
+        "浏览器工程师"
+      ],
+      "domestic_relevance": "安全研究员和浏览器工程师可参考漏洞发现、验证与人工审查流程",
+      "evidence": [
+        {
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "source": "OpenAI 客户案例"
+        }
+      ]
+    },
+    {
       "title": "报道称轻舟智航两名高管离职并调整研发人员，公司否认",
       "url": "https://www.tmtpost.com/8237799.html",
       "source": "钛媒体",
@@ -675,7 +699,7 @@
       "score": 78,
       "score1": 78,
       "score2": 78,
-      "independent_sources": 1,
+      "independent_sources": 2,
       "roles": [
         "非生产岗位员工",
         "汽车行业员工"
@@ -683,14 +707,14 @@
       "domestic_relevance": "汽车行业员工和人力资源从业者可参考自愿离职方案的构成",
       "evidence": [
         {
-          "title": "大众将裁员约15000人，员工主动离职最高补助36万元",
-          "url": "https://m.21jingji.com/article/20261212/herald/071a3d14d2bcaff8518260efecb3b0c8.html",
-          "source": "21财经"
-        },
-        {
           "title": "主动离职奖36万元！知名巨头大裁员",
           "url": "https://feng.ifeng.com/c/8ynMBx24ioy",
           "source": "凤凰网"
+        },
+        {
+          "title": "大众汽车员工自愿离职最高奖36万元",
+          "url": "https://k.sina.com.cn/article_5897944861_15f8b7f1d04001k45x.html",
+          "source": "新浪网"
         }
       ]
     },
@@ -883,6 +907,30 @@
       ]
     },
     {
+      "title": "腾讯招聘企业微信智能体记忆系统算法工程师",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=1976128396710797312",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-11",
+      "excerpt": "岗位负责智能体记忆、上下文工程和图谱构建，以及记忆全生命周期管理和从反馈中沉淀技能；标题地点与地点字段存在不一致。",
+      "score": 73,
+      "score1": 73,
+      "score2": 73,
+      "independent_sources": 1,
+      "roles": [
+        "大模型算法工程师",
+        "智能体工程师"
+      ],
+      "domestic_relevance": "大模型算法工程师可参考企业级智能体记忆系统的岗位职责。",
+      "evidence": [
+        {
+          "title": "腾讯招聘「企业微信-大模型算法工程师-Agent记忆系统（北京/成都）」（广州）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=1976128396710797312",
+          "source": "腾讯"
+        }
+      ]
+    },
+    {
       "title": "金山办公介绍前沿部署工程师参与企业人工智能落地",
       "url": "https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html",
       "source": "雷峰网",
@@ -903,6 +951,54 @@
           "title": "AI办公进企业，WPS Comate的To B生意怎么做？",
           "url": "https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html",
           "source": "雷峰网"
+        }
+      ]
+    },
+    {
+      "title": "腾讯在广州招聘微信大模型反诈风控算法工程师",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2076490660172705792",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-11",
+      "excerpt": "岗位负责社交欺诈识别、团伙挖掘和自动化研判，并建设风险知识库、模型评测及风控智能体。",
+      "score": 73,
+      "score1": 73,
+      "score2": 73,
+      "independent_sources": 1,
+      "roles": [
+        "风控算法工程师",
+        "大模型算法工程师"
+      ],
+      "domestic_relevance": "风控算法工程师可参考大模型、知识库与智能体的岗位要求",
+      "evidence": [
+        {
+          "title": "腾讯招聘「微信安全-大模型风控算法工程师-社交反诈」（广州）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2076490660172705792",
+          "source": "腾讯"
+        }
+      ]
+    },
+    {
+      "title": "报道关注人工智能生成数学证明与研究验证",
+      "url": "https://www.yicai.com/news/103480142.html",
+      "source": "第一财经",
+      "topic": "AI 应用",
+      "published_at": "2026-12-13T13:31:23.000Z",
+      "excerpt": "报道描述研究者使用人工智能开展数学研究，以及数学家借助Claude Code检查形式化证明；成果仍待数学界进一步审阅。",
+      "score": 72.5,
+      "score1": 76,
+      "score2": 69,
+      "independent_sources": 1,
+      "roles": [
+        "数学研究人员",
+        "人工智能研究员"
+      ],
+      "domestic_relevance": "数学研究人员可参考人工智能生成成果和形式化验证的分工。",
+      "evidence": [
+        {
+          "title": "不到一个月,两家AI巨头相继宣布证明黎曼猜想",
+          "url": "https://www.yicai.com/news/103480142.html",
+          "source": "第一财经"
         }
       ]
     },
@@ -974,54 +1070,6 @@
           "title": "Capital One 招聘「Site Reliability Engineer 5, Shopping Tech (Remote - Eligible)」（United States）",
           "url": "https://himalayas.app/companies/capital-one/jobs/site-reliability-engineer-5-shopping-tech-remote-eligible",
           "source": "Capital One"
-        }
-      ]
-    },
-    {
-      "title": "腾讯在深圳招聘人工智能行业生态运营",
-      "url": "https://careers.tencent.com/jobdesc.html?postId=2077641738788454400",
-      "source": "腾讯",
-      "topic": "招聘与内推",
-      "published_at": "2026-12-11",
-      "excerpt": "岗位负责行业伙伴拓展、人工智能应用共创，以及用户增长和付费转化。",
-      "score": 72,
-      "score1": 73,
-      "score2": 71,
-      "independent_sources": 1,
-      "roles": [
-        "行业生态运营",
-        "人工智能产品运营"
-      ],
-      "domestic_relevance": "行业运营人员可参考人工智能应用生态岗位职责。",
-      "evidence": [
-        {
-          "title": "腾讯招聘「WorkBuddy-行业生态运营(北上深)」（深圳）",
-          "url": "https://careers.tencent.com/jobdesc.html?postId=2077641738788454400",
-          "source": "腾讯"
-        }
-      ]
-    },
-    {
-      "title": "腾讯云招聘模型服务售后技术支持工程师",
-      "url": "https://careers.tencent.com/jobdesc.html?postId=2125444783462858752",
-      "source": "腾讯",
-      "topic": "招聘与内推",
-      "published_at": "2026-12-11",
-      "excerpt": "岗位要求处理模型效果、性能和稳定性问题，参与智能体、检索增强生成等场景交付，并将共性诉求反馈研发。",
-      "score": 71.5,
-      "score1": 73,
-      "score2": 70,
-      "independent_sources": 1,
-      "roles": [
-        "售后技术支持工程师",
-        "人工智能应用工程师"
-      ],
-      "domestic_relevance": "技术支持工程师可参考模型服务岗位的排障与客户交付职责。",
-      "evidence": [
-        {
-          "title": "腾讯招聘「腾讯云-MaaS产品售后技术支持工程师(成/上/北/深)」（深圳）",
-          "url": "https://careers.tencent.com/jobdesc.html?postId=2125444783462858752",
-          "source": "腾讯"
         }
       ]
     },
@@ -1210,6 +1258,30 @@
       ]
     },
     {
+      "title": "家电运营经理分享私域增长与复购测试经验",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU4MTcxODM2MA==&mid=2247754216&idx=2&sn=181514a0ce6d19761e90fc35d3c30467",
+      "source": "运营研究社 · 公众号",
+      "topic": "其他背景",
+      "published_at": "2026-12-11T08:13:00.000Z",
+      "excerpt": "受访者称其负责的私域年成交额增长超50%、小程序活跃提升约100倍，并介绍按已购状态分层和测试复购触达；文章同时推广12月26日大会。",
+      "score": 68,
+      "score1": 68,
+      "score2": 68,
+      "independent_sources": 1,
+      "roles": [
+        "用户运营经理",
+        "私域运营"
+      ],
+      "domestic_relevance": "用户运营和私域运营人员可参考需求分层、服务入口和复购测试方法",
+      "evidence": [
+        {
+          "title": "他做家电私域，年GMV增长50%+、活跃提升100倍+",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4MTcxODM2MA==&mid=2247754216&idx=2&sn=181514a0ce6d19761e90fc35d3c30467",
+          "source": "运营操盘手俱乐部采访"
+        }
+      ]
+    },
+    {
       "title": "温州上线企鹅微单平台撮合一人公司订单",
       "url": "https://www.66wz.com/wendu/system/2026/12/12/105888526.shtml",
       "source": "温州新闻网",
@@ -1329,111 +1401,7 @@
           "source": "新浪科技"
         }
       ]
-    },
-    {
-      "title": "发改委提出以以工代赈和实训基地稳就业",
-      "url": "https://3g.china.com/act/news/10000169/20261213/50037523.html",
-      "source": "中华网",
-      "topic": "国家政策",
-      "published_at": "2026-12-13T14:54:14.000Z",
-      "excerpt": "报道援引发改委举措，提出以工代赈、实训基地及综合应对人工智能对就业的影响。",
-      "score": 67,
-      "score1": 68,
-      "score2": 66,
-      "independent_sources": 1,
-      "roles": [
-        "求职者",
-        "职业培训人员"
-      ],
-      "domestic_relevance": "国内求职者和职业培训从业者可关注稳就业与实训安排。",
-      "evidence": [
-        {
-          "title": "多项举措推动经济持续向新向优向好 扩内需稳就业促改革惠民生",
-          "url": "https://3g.china.com/act/news/10000169/20261213/50037523.html",
-          "source": "中华网"
-        }
-      ]
-    },
-    {
-      "title": "数据显示爱彼迎等公司仍向工程师发放全远程录用通知",
-      "url": "https://www.businessinsider.com/remote-work-tech-engineers-airbnb-netflix-pinterest-2026-12",
-      "source": "Business Insider",
-      "topic": "其他背景",
-      "published_at": "2026-12-12T13:28:00.000Z",
-      "excerpt": "美国录用通知数据显示，爱彼迎样本中72%为全远程；其远程录用总薪酬中位数为46.9万美元，薪酬样本较小。",
-      "score": 66,
-      "score1": 66,
-      "score2": 66,
-      "independent_sources": 1,
-      "roles": [
-        "软件工程师"
-      ],
-      "domestic_relevance": "软件工程师可参考美国远程岗位实际录用比例与薪酬样本。",
-      "evidence": [
-        {
-          "title": "Airbnb and Netflix are among 10 companies still making fully remote offers to software engineers.",
-          "url": "https://www.businessinsider.com/remote-work-tech-engineers-airbnb-netflix-pinterest-2026-12",
-          "source": "Business Insider"
-        }
-      ]
-    },
-    {
-      "title": "国家电网致歉并将重组电工类招聘考试",
-      "url": "https://finance.eastmoney.com/a/202612123954234727.html",
-      "source": "东方财富网",
-      "topic": "招聘与内推",
-      "published_at": "2026-12-12T08:33:18.000Z",
-      "excerpt": "提要称国家电网致歉，并将重新组织电工类招聘考试。",
-      "score": 65,
-      "score1": 64,
-      "score2": 66,
-      "independent_sources": 6,
-      "roles": [
-        "电工类考生"
-      ],
-      "domestic_relevance": "国网电工类考生可关注重考安排。",
-      "evidence": [
-        {
-          "title": "校招撞题风波6天后，国家电网决定重考：央企大规模招聘规范制度待优化",
-          "url": "https://hb.dzwww.com/p/p8AWjvhOPGc.html",
-          "source": "海报新闻"
-        },
-        {
-          "title": "国家电网致歉，将重新组织电工类招聘考试",
-          "url": "https://finance.eastmoney.com/a/202612123954234727.html",
-          "source": "东方财富网"
-        },
-        {
-          "title": "国家电网通报“招聘笔试被指泄题”：将重新组织电工类招聘考试",
-          "url": "https://www.nbd.com.cn/articles/2026-12-13/4677057.html",
-          "source": "每日经济新闻"
-        }
-      ]
-    },
-    {
-      "title": "报道梳理美国科技企业裁员及渠道团队调整",
-      "url": "https://www.channelinsider.com/channel-business/news-biggest-tech-layoffs-2026/",
-      "source": "Channel Insider",
-      "topic": "组织变化",
-      "published_at": "2026-12-12T05:24:19.000Z",
-      "excerpt": "报道援引统计称，美国科技雇主截至11月宣布裁员178450人；另称卢门裁员涉及全球合作伙伴解决方案团队。",
-      "score": 65,
-      "score1": 65,
-      "score2": 65,
-      "independent_sources": 1,
-      "roles": [
-        "渠道经理",
-        "客户成功经理"
-      ],
-      "domestic_relevance": "渠道经理和客户成功人员可参考科技企业裁员对合作关系的影响。",
-      "evidence": [
-        {
-          "title": "The Biggest Tech Layoffs of 2026: What Channel Partners Should Check",
-          "url": "https://www.channelinsider.com/channel-business/news-biggest-tech-layoffs-2026/",
-          "source": "Channel Insider"
-        }
-      ]
     }
   ],
-  "issue_revision": 1
+  "issue_revision": 2
 }
