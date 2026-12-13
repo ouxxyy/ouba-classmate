@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
   "kind": "weekly",
-  "through": "2026-12-11T16:55:57.672Z",
+  "through": "2026-12-13T00:30:03.640Z",
   "partial": true,
   "revision": 1,
   "boards": [
@@ -39,11 +39,11 @@
     },
     {
       "name": "国聘网 · 全国国央企与名企",
-      "count": 126
+      "count": 110
     },
     {
       "name": "电鸭社区 · 互联网与远程带薪岗",
-      "count": 24
+      "count": 23
     },
     {
       "name": "美团 · 全国多城社招",
@@ -64,9 +64,9 @@
   ],
   "links": [
     {
-      "title": "腾讯取消晋升答辩，覆盖所有职级",
-      "url": "https://tech.ifeng.com/c/8ylTwZf2uXC",
-      "source": "凤凰网科技 · 互联网"
+      "title": "腾讯招聘「微信小程序-大模型评测工程师-智能体方向」（广州）",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2089604837229641728",
+      "source": "腾讯"
     },
     {
       "title": "程序员副业新方向：大模型评测的实操指南与避坑经验",
@@ -74,34 +74,34 @@
       "source": "CSDN"
     },
     {
-      "title": "腾讯招聘「混元多模态大模型评测（北京/上海/深圳）」（深圳）",
-      "url": "https://careers.tencent.com/jobdesc.html?postId=1997884330793394176",
-      "source": "腾讯"
-    },
-    {
       "title": "重磅非农数据“假摔”，美联储还要加息几次？",
       "url": "https://finance.sina.com.cn/stock/roll/2026-12-07/doc-inkcimuf3405923.shtml",
       "source": "21世纪经济报道"
     },
     {
-      "title": "Koniag Government Services 招聘「Senior Cloud Engineer」（United States）",
-      "url": "https://himalayas.app/companies/koniag-government-services/jobs/senior-cloud-engineer",
-      "source": "Koniag Government Services"
+      "title": "Compass Group 招聘「ENTERPRISE AI SOLUTIONS ENGINEER- REMOTE (REMOTE, TX, US, REMOTE)」（United States）",
+      "url": "https://himalayas.app/companies/compass-group-be/jobs/enterprise-ai-solutions-engineer-remote-remote-tx-us-remote",
+      "source": "Compass Group"
     },
     {
-      "title": "Axon 招聘「Senior Mechanical Engineer I」（Kassel, Hesse）",
-      "url": "https://www.arbeitnow.com/jobs/companies/axon/senior-mechanical-engineer-i-kassel-hesse-416737",
-      "source": "Axon"
+      "title": "hellofresh 招聘「Senior IT Engineer, MDM Tech (f/m/x)」（Berlin, Berlin）",
+      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-it-engineer-mdm-tech-berlin-berlin-193992",
+      "source": "hellofresh"
     },
     {
-      "title": "织密“快进慢游”路网 黑龙江打造全域全季旅游交通支撑",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747202.shtml",
-      "source": "中国新闻网"
+      "title": "Nebius 招聘远程「Engineering Manager/Network Team Lead」（APAC）",
+      "url": "https://jobicy.com/jobs/168706-engineering-manager-network-team-lead-3",
+      "source": "Nebius"
     },
     {
-      "title": "多部门推动工业和信息化领域非常规水利用",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747200.shtml",
-      "source": "中国新闻网"
+      "title": "2026-12-13 校招信息精选 · 北工大就业中心",
+      "url": "https://job.bjut.edu.cn/info/1048/4743.htm",
+      "source": "北京工业大学就业创业指导中心"
+    },
+    {
+      "title": "创新药加速进入临床与市场，医药企业如何把研发成果转化为长期价值？",
+      "url": "https://www.tmtpost.com/8238512.html",
+      "source": "钛媒体"
     }
   ]
 }
