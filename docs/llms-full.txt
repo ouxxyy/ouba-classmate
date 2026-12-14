@@ -32,7 +32,7 @@
 - [准备接受新岗位，怎样找出判断中的反例？｜Mystery 思维模型与职场沟通框架学习](https://oubacareer.com/tools/mystery-skill/): 从公开文献整理认知模型与决策启发式，并提供面试框架、谈薪和向上管理的学习材料。
 - [Ouba Classmate — Open-Source AI Career Agent Skills & Local MCP Server](https://oubacareer.com/en/): One-command Agent Skills suite for Claude Code, Cursor & Codex: deterministic resume-to-JD evidence matching (MCP), free voice AI mock interviews, pre-offer due diligence, and 12-repo benchmark.
 - [Open-Source AI Career & Resume Skills Benchmark (12 Repos) | Ouba Classmate](https://oubacareer.com/en/benchmark/): Reproducible 6-dimension comparison of 12 open-source AI resume, job-search, and mock-interview skills for Claude Code & Codex with raw CSV dataset and full COI disclosure.
-- [AI职场雷达 — 雇主招聘要求、明薪基准与国家政策职场变化情报（2026-12-14）｜欧八同学](https://oubacareer.com/radar/): 基于 89 批次自动观测，追踪 18 个招聘源 496 家雇主共 1,042 条岗位记录（828 明薪）、8,805 条职场动态、国家重点政策与人社局薪酬基准。
+- [AI职场雷达 — 雇主招聘要求、明薪基准与国家政策职场变化情报（2026-12-14）｜欧八同学](https://oubacareer.com/radar/): 基于 90 批次自动观测，追踪 18 个招聘源 496 家雇主共 1,042 条岗位记录（828 明薪）、8,805 条职场动态、国家重点政策与人社局薪酬基准。
 - [职场周报（2026-12-14 ~ 2026-12-14）｜招聘要求变化、大厂在招与热点汇总 - AI职场雷达](https://oubacareer.com/radar/weekly/): AI职场雷达 2026-12-14 ~ 2026-12-14 职场周报：汇总 1,298 条职场动态、18 个招聘源 496 家雇主共 1,042 岗与官方薪酬基准，附原始链接。
 - [职场日报（2026-12-14）｜今日招聘动向、国家政策、AI 应用与组织变化 - AI职场雷达](https://oubacareer.com/radar/daily/): 2026-12-14 AI职场雷达职场日报：今日共观测 1,298 条公开动态、115 个采集回执与 18 个雇主与区域招聘板（1,042 岗）。
 - [本期双评职场热点榜（2026-12-14）｜就业、组织变化与 AI 招聘焦点 - AI职场雷达](https://oubacareer.com/radar/hot/): 从本期 544 条候选中筛选 28 条高信号职场热点事件，覆盖就业市场、企业组织调整与 AI 落地实践。
