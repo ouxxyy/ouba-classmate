@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-14",
+  "kind": "weekly",
+  "through": "2026-12-14T15:05:39.176Z",
+  "partial": true,
+  "revision": 1,
+  "boards": [
+    {
+      "name": "腾讯",
+      "count": 22
+    },
+    {
+      "name": "合共软件",
+      "count": 12
+    },
+    {
+      "name": "云简业财",
+      "count": 30
+    },
+    {
+      "name": "飞轮科技 SelectDB",
+      "count": 15
+    },
+    {
+      "name": "统信软件",
+      "count": 30
+    },
+    {
+      "name": "明道云",
+      "count": 1
+    },
+    {
+      "name": "先进数通",
+      "count": 14
+    },
+    {
+      "name": "国家24365就业平台 · 全国17城",
+      "count": 577
+    },
+    {
+      "name": "国聘网 · 全国国央企与名企",
+      "count": 222
+    },
+    {
+      "name": "电鸭社区 · 互联网与远程带薪岗",
+      "count": 22
+    },
+    {
+      "name": "美团 · 全国多城社招",
+      "count": 60
+    },
+    {
+      "name": "武汉迈维代谢生物科技股份有限公司",
+      "count": 9
+    },
+    {
+      "name": "通天晓软件",
+      "count": 8
+    },
+    {
+      "name": "合肥海威客科技有限公司",
+      "count": 5
+    }
+  ],
+  "links": [
+    {
+      "title": "美国8月非农今晚揭晓，真正能动摇9月加息预期的是什么？-市场参考",
+      "url": "https://xnews.jin10.com/details/229148",
+      "source": "金十数据"
+    },
+    {
+      "title": "General Dynamics Mission Systems 招聘「Senior Account Manager (Hybrid)」（United States）",
+      "url": "https://himalayas.app/companies/general-dynamics-mission-systems/jobs/senior-account-manager-hybrid",
+      "source": "General Dynamics Mission Systems"
+    },
+    {
+      "title": "Salesforce 招聘远程「Customer Success Manager - Digital- BRASILIA」",
+      "url": "https://weworkremotely.com/remote-jobs/salesforce-customer-success-manager-digital-brasilia",
+      "source": "Salesforce"
+    },
+    {
+      "title": "ANGEHEUERT GmbH 招聘「Senior Category Manager (m/w/d) FMCG」（Berlin, Berlin, Deutschland）",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-category-manager-fmcg-berlin-239109",
+      "source": "ANGEHEUERT GmbH"
+    },
+    {
+      "title": "Binance 招聘远程「Techical Support Engineer」（Singapore）",
+      "url": "https://jobicy.com/jobs/169038-techical-support-engineer",
+      "source": "Binance"
+    },
+    {
+      "title": "腾讯招聘「英雄联盟手游-高级特效设计师-局内特效」（深圳）",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2066415460865454080",
+      "source": "腾讯"
+    },
+    {
+      "title": "Nesto 招聘「Senior Data QA Developer」（Canada）",
+      "url": "https://himalayas.app/companies/nesto-be/jobs/senior-data-qa-developer",
+      "source": "Nesto"
+    },
+    {
+      "title": "近三成美国人遭遇招聘诈骗，Z世代受害率最高",
+      "url": "https://www.donews.com/news/detail/8/6799995.html",
+      "source": "DoNews"
+    }
+  ]
+}

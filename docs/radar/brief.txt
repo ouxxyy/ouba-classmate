@@ -1,14 +1,14 @@
-AI职场雷达 · 2026-12-13
+AI职场雷达 · 2026-12-14
 
-1. 字节调整组织，梁汝波兼任大模型部门负责人
-https://www.tmtpost.com/8237823.html
-2. Mozilla 使用人工智能工具发现146个火狐浏览器漏洞
-https://openai.com/business/customer-stories/mozilla-firefox-security
-3. 报道称轻舟智航两名高管离职并调整研发人员，公司否认
-https://www.tmtpost.com/8237799.html
-4. 大众德国非生产岗位自愿离职最高额外奖5万欧元
-https://feng.ifeng.com/c/8ynMBx24ioy
-5. 报道展示开发者用新模型生成网站和三维场景
-https://www.ifanr.com/1700660?utm_source=rss&utm_medium=rss&utm_campaign
+1. 阿里巴巴整合多个团队成立企业人工智能事业部
+https://www.mrjjxw.com/articles/2026-12-13/4677298.html
+2. 人工智能应用平台Anything关闭构建与托管业务
+https://www.tmtpost.com/8240108.html
+3. 腾讯视频招聘人工智能影视团队美术指导
+https://careers.tencent.com/jobdesc.html?postId=2132313777146871808
+4. 脉脉报告称新经济人工智能岗位同比增长173.1%
+https://finance.sina.com.cn/tech/shenji/2026-12-14/doc-inkeannp3094891.shtml
+5. 阅文推进组织扁平化并成立业务委员会
+https://finance.sina.com.cn/tech/shenji/2026-12-14/doc-inkeahen4105650.shtml
 
-完整日报 https://oubacareer.com/radar/daily/2026-12-13/
+完整日报 https://oubacareer.com/radar/daily/2026-12-14/
