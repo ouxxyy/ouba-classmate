@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
   "kind": "weekly",
-  "through": "2026-12-14T16:38:44.296Z",
+  "through": "2026-12-15T15:06:38.390Z",
   "partial": true,
   "revision": 1,
   "boards": [
@@ -35,11 +35,11 @@
     },
     {
       "name": "国家24365就业平台 · 全国17城",
-      "count": 577
+      "count": 572
     },
     {
       "name": "国聘网 · 全国国央企与名企",
-      "count": 222
+      "count": 123
     },
     {
       "name": "电鸭社区 · 互联网与远程带薪岗",
@@ -64,44 +64,44 @@
   ],
   "links": [
     {
+      "title": "脉脉发布2026年度人才洞察：AI岗位量增长173.1%，Agent开发领跑热招技术岗",
+      "url": "https://news.mydrivers.com/1/1173/1173596.htm",
+      "source": "驱动之家"
+    },
+    {
+      "title": "Anthropic研究院：AI 没有带来大规模裁员，只是不再招聘了，创业和投资公式换了",
+      "url": "https://www.huxiu.com/article/4913735.html?f=rss",
+      "source": "虎嗅 · 原生RSS"
+    },
+    {
+      "title": "脉脉发布2026年度人才洞察：AI岗位量增长173.1%，约3/4职场人自费使用AI",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefhip9592628.shtml",
+      "source": "新浪科技"
+    },
+    {
+      "title": "失业率意外升至4.7%、薪资放缓，英国央行周四利率决议添变数_滚动新闻_财经",
+      "url": "https://wap.stockstar.com/detail/IG2026121500028245",
+      "source": "证券之星"
+    },
+    {
+      "title": "GPT-6.3 Astra 有多「惨绝人寰」，让《黑神话》制作人都「怀疑人生」？",
+      "url": "https://www.ifanr.com/1701500?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿"
+    },
+    {
       "title": "美国8月非农今晚揭晓，真正能动摇9月加息预期的是什么？-市场参考",
       "url": "https://xnews.jin10.com/details/229148",
       "source": "金十数据"
     },
     {
-      "title": "General Dynamics Mission Systems 招聘「Senior Account Manager (Hybrid)」（United States）",
-      "url": "https://himalayas.app/companies/general-dynamics-mission-systems/jobs/senior-account-manager-hybrid",
-      "source": "General Dynamics Mission Systems"
+      "title": "AI 时代下，普通程序员今后转行的出路有哪些呢？",
+      "url": "https://www.v2ex.com/t/1265011",
+      "source": "V2EX 职场话题"
     },
     {
-      "title": "Salesforce 招聘远程「Customer Success Manager - Digital- BRASILIA」",
-      "url": "https://weworkremotely.com/remote-jobs/salesforce-customer-success-manager-digital-brasilia",
-      "source": "Salesforce"
-    },
-    {
-      "title": "ANGEHEUERT GmbH 招聘「Senior Category Manager (m/w/d) FMCG」（Berlin, Berlin, Deutschland）",
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-category-manager-fmcg-berlin-239109",
-      "source": "ANGEHEUERT GmbH"
-    },
-    {
-      "title": "Binance 招聘远程「Techical Support Engineer」（Singapore）",
-      "url": "https://jobicy.com/jobs/169038-techical-support-engineer",
-      "source": "Binance"
-    },
-    {
-      "title": "腾讯招聘「英雄联盟手游-高级特效设计师-局内特效」（深圳）",
-      "url": "https://careers.tencent.com/jobdesc.html?postId=2066415460865454080",
-      "source": "腾讯"
-    },
-    {
-      "title": "Nesto 招聘「Senior Data QA Developer」（Canada）",
-      "url": "https://himalayas.app/companies/nesto-be/jobs/senior-data-qa-developer",
-      "source": "Nesto"
-    },
-    {
-      "title": "近三成美国人遭遇招聘诈骗，Z世代受害率最高",
-      "url": "https://www.donews.com/news/detail/8/6799995.html",
-      "source": "DoNews"
+      "title": "经全球公开招聘，李仲谋将出任香港故宫文化博物馆新一任馆长",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34706234",
+      "source": "ThePaper.cn"
     }
   ]
 }
