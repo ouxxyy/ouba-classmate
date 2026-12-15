@@ -9,6 +9,7 @@ from xml.etree import ElementTree as ET
 
 from radar_public_data import LICENSE, PRIMARY
 from radar_salary import slug
+from career_paths import radar_paths
 
 def a(url,title,event=""):
     tag=f' data-umami-event="{escape(event)}"' if event else ""
@@ -53,7 +54,7 @@ def home(s, archive):
       <div class="action-bar"><a class="btn-pill is-gold" href="/radar/daily/{day}/" data-umami-event="radar-open-edition">阅读本期日报 →</a><a class="btn-pill" href="#core-tools">浏览动态项目卡片 ↓</a></div></article>
       <section aria-label="本期其他精选"><p class="radar-label">同期选读</p><ul>{others}</ul></section></div>
       <div class="radar-changes"><span class="radar-changes-tag"><span class="status-dot" aria-hidden="true"></span>招聘板异动</span>{a("/radar/jobs-diff/",changes,"radar-open-changes")}</div>
-      <nav class="radar-shortcuts" aria-label="雷达工具">{' '.join(a(url,label,"radar-navigation") for url,label in NAV)}</nav><details class="wechat-qr-details"><summary>🎁 关注公众号「欧八同学」· 领《大厂产品 AI 经验编程 200 套》</summary><div class="wechat-qr-panel"><img loading="lazy" src="/assets/wechat-qr.jpg" width="164" height="164" alt="欧八同学微信公众号二维码"><div class="wechat-qr-copy"><strong>微信扫码关注「欧八同学」</strong><p>9 年网易、搜狐大厂产品经理｜跳槽换行 7 次、涨薪 10 倍。关注即可免费领取 AI 案例与开源求职 Skill 合集更新推送。</p></div></div></details></section>'''
+      <nav class="radar-shortcuts" aria-label="雷达工具">{' '.join(a(url,label,"radar-navigation") for url,label in NAV)}</nav>{radar_paths('home')}</section>'''
 
 NAV=[("/radar/topics/","主题频道"),("/radar/archive/","历史期刊"),("/radar/salary/","查明薪"),("/radar/employers/","查雇主"),("/radar/creator-topics/","找选题"),("/radar/policies/","看政策"),("/radar/feed.xml","订阅 RSS"),("/radar/agent/","Agent 接入")]
 
@@ -84,8 +85,11 @@ def render(add,root,out,s,site,interview,main):
                 f'<div class="issue-event-head"><span class="issue-event-num">EVENT {k:02d}</span>'
                 f'<a class="issue-source-link" href="{escape(unescape(str(c["url"])), quote=True)}" data-umami-event="radar-source">{escape(c["source"])} · 原始报道 ↗</a></div>'
                 f'<h2>{escape(c["title"])}</h2><p>{escape(c["excerpt"])}</p>{evidence_list(c)}</section>'
+                + (radar_paths(kind+'_issue') if k == 1 else '')
                 for k,c in enumerate(events,1)
             )
+            if not events:
+                cards = radar_paths(kind+'_issue')
             board=li(f'{escape(b["name"])} · {b["count"]} 条岗位记录' for b in i["boards"])
             nav_items=[f'<a class="btn-pill" href="{escape(issue_path(issues[j]), quote=True)}">{escape(issues[j]["date"]+label)}</a>' for j,label in [(n-1," · 上一期"),(n+1," · 下一期")] if 0<=j<len(issues)]
             nav_items.append('<a class="btn-pill is-gold" href="/radar/archive/">所有期号</a>')

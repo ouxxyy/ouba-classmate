@@ -14,6 +14,7 @@
   <link rel="alternate" type="application/rss+xml" title="Career Radar — Employer Hiring & Job Market Signals" href="https://oubacareer.com/radar/feed.xml">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="stylesheet" href="/assets/site.css?v=20261213s1">
+  <link rel="stylesheet" href="/assets/career-paths.css?v=1215a">
   <meta property="og:site_name" content="Ouba Classmate · Open AI Career Suite">
   <meta property="og:title" content="Ouba Classmate — Open-Source AI Career Agent Skills &amp; Local MCP Server">
   <meta property="og:description" content="One-command Agent Skills suite for Claude Code, Cursor &amp; Codex: deterministic resume-to-JD evidence matching (MCP), free voice AI mock interviews, pre-offer due diligence, and 12-repo benchmark.">
@@ -35,7 +36,8 @@
     }
     let origin="";
     try {if(payload.referrer)origin=new URL(payload.referrer).origin}catch(_e){}
-    return Object.assign({},payload,{url:url.pathname+url.search,referrer:origin});
+    const qa=new URLSearchParams(location.search).get('analytics_test')==='1';
+    return Object.assign({},payload,{url:url.pathname+url.search,referrer:origin},qa?{tag:'validation'}:{});
   }</script>
   <script defer src="https://stats.redboook.cn/script.js" data-website-id="0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708" data-do-not-track="true" data-before-send="oubaPublicMetric"></script>
   <script type="application/ld+json">
@@ -119,8 +121,8 @@
       </nav>
       <div class="nav-actions">
         <a class="lang-pill" href="https://oubacareer.com/">ZH</a>
-        <a class="btn btn-primary btn-sm btn-island nav-cta-desktop" href="https://github.com/ouxxyy/ouba-classmate">
-          <span>★ Star GitHub</span>
+        <a class="btn btn-primary btn-sm btn-island nav-cta-desktop" data-action="star" title="Star to save the JD and interview tools for later" href="https://github.com/ouxxyy/ouba-classmate">
+          <span>★ Save on GitHub</span>
           <span class="btn-icon-circle" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span>
         </a>
         <button type="button" id="nav-burger" class="nav-burger" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle menu">
@@ -136,7 +138,7 @@
   <a href="https://oubacareer.com/en/radar/">Career Radar</a>
   <a href="https://interview.redboook.cn/en/?utm_source=ouba_pages&amp;utm_medium=nav">Voice Interview</a>
   <a href="https://albertou.redboook.cn/en/?utm_source=ouba_pages&amp;utm_medium=nav">Advisory</a>
-  <a class="btn btn-primary drawer-cta" href="https://github.com/ouxxyy/ouba-classmate">★ Star GitHub</a>
+  <a class="btn btn-primary drawer-cta" data-action="star" href="https://github.com/ouxxyy/ouba-classmate">★ Save on GitHub</a>
   </nav>
 
   
@@ -150,7 +152,7 @@
       <div class="quotable-summary"><div class="quotable-kicker">⚡ 30-Second Executive Summary · $0 Open Source (MIT) · 9 Agent Skills · 1 PyPI Local MCP · 12-Repo Benchmark · 8 Free Mock Interviews/Day · Updated 2026-12-13</div><ul><li>One-command install for Claude Code, Cursor &amp; Codex: <code>npx skills add ouxxyy/ouba-classmate</code> and <code>uvx jd-resume-match-mcp --self-test</code> ($0 free, MIT licensed).</li><li>Deterministic Resume-to-JD Matcher (<code>jd-resume-match</code>): scores every JD requirement against exact resume lines (L1..Ln) with 0 cloud upload and 0 fabrication.</li><li>Free Voice &amp; Text AI Mock Interviewer (<code>ai-interviewer</code>): live bilingual practice at interview.redboook.cn/en/ (8 free sessions/day, no API key needed). Honest boundary: no PDF visual typesetting (D3=0/2).</li></ul></div>
       <p><strong>Ouba Classmate</strong> is an open-source career engineering suite built for software engineers, product managers, and AI practitioners. Instead of black-box resume rewriting, it combines multi-platform job discovery, deterministic evidence-based JD matching, voice mock interviews, and pre-offer employer due diligence.</p>
       <div class="action-bar">
-        <a class="btn-star" href="https://github.com/ouxxyy/ouba-classmate">★ Star on GitHub (ouxxyy/ouba-classmate)</a>
+        <a class="btn-star" data-action="star" href="https://github.com/ouxxyy/ouba-classmate">★ Star on GitHub (ouxxyy/ouba-classmate)</a>
         <a class="btn-pill is-gold" href="https://interview.redboook.cn/en/">Try Free Voice Mock Interview →</a>
         <a class="btn-pill" href="https://albertou.redboook.cn/en/">1v1 Career Strategy &amp; Free Web Tools →</a>
         <a class="btn-pill" href="https://oubacareer.com/en/benchmark/">Read Public Benchmark (12 Repos) →</a>
@@ -187,5 +189,6 @@ uvx jd-resume-match-mcp --self-test</code></pre>
     </footer>
   </main>
   <script defer src="/assets/site.js?v=20261213s1"></script>
+  <script src="/assets/career-paths.js?v=1215a"></script>
 </body>
 </html>

@@ -11,6 +11,7 @@
   <link rel="alternate" type="application/rss+xml" title="AI职场雷达 — 雇主招聘与职场变化" href="https://oubacareer.com/radar/feed.xml">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="stylesheet" href="/assets/site.css?v=20261213s1">
+  <link rel="stylesheet" href="/assets/career-paths.css?v=1215a">
   <meta property="og:site_name" content="欧八同学 · ouba-classmate">
   <meta property="og:title" content="即梦 Seedance 2.0 新中式水墨国风流动分镜模板｜七要素运镜参数与直接可用 Prompt">
   <meta property="og:description" content="针对 Seedance 2.0 / 即梦 优化的「文旅宣传 / 国风品牌视觉」七要素分镜脚本与可直接复制的电影级 Prompt，附运镜参数（缓慢航拍拉远（Slow Aerial Pull-Back））与开源 storyboard-scavenger Skill 一键安装命令。">
@@ -32,7 +33,8 @@
     }
     let origin="";
     try {if(payload.referrer)origin=new URL(payload.referrer).origin}catch(_e){}
-    return Object.assign({},payload,{url:url.pathname+url.search,referrer:origin});
+    const qa=new URLSearchParams(location.search).get('analytics_test')==='1';
+    return Object.assign({},payload,{url:url.pathname+url.search,referrer:origin},qa?{tag:'validation'}:{});
   }</script>
   <script defer src="https://stats.redboook.cn/script.js" data-website-id="0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708" data-do-not-track="true" data-before-send="oubaPublicMetric"></script>
   <script type="application/ld+json">
@@ -117,8 +119,8 @@
       </nav>
       <div class="nav-actions">
         <a class="lang-pill" href="https://oubacareer.com/en/">EN</a>
-        <a class="btn btn-primary btn-sm btn-island nav-cta-desktop" href="https://github.com/ouxxyy/ouba-classmate">
-          <span>★ Star 合集</span>
+        <a class="btn btn-primary btn-sm btn-island nav-cta-desktop" data-action="star" title="在 GitHub 收藏 JD 证据核对和面试练习工具" href="https://github.com/ouxxyy/ouba-classmate">
+          <span>★ Star 收藏工具</span>
           <span class="btn-icon-circle" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span>
         </a>
         <button type="button" id="nav-burger" class="nav-burger" aria-expanded="false" aria-controls="mobile-drawer" aria-label="展开导航菜单">
@@ -138,7 +140,7 @@
   <a href="https://oubacareer.com/storyboard-prompts/" class="is-active" aria-current="page">分镜库</a>
   <a href="https://interview.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=nav">免费语音面试</a>
   <a href="https://albertou.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=nav">欧八咨询站</a>
-  <a class="btn btn-primary drawer-cta" href="https://github.com/ouxxyy/ouba-classmate">★ Star 合集</a>
+  <a class="btn btn-primary drawer-cta" data-action="star" href="https://github.com/ouxxyy/ouba-classmate">★ Star 收藏工具</a>
   </nav>
 
   <div class="sub-breadcrumb-wrap"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://oubacareer.com/">套件首页</a><span class="bc-sep" aria-hidden="true">/</span><a href="https://oubacareer.com/storyboard-prompts/">AI 分镜 Prompt 库</a><span class="bc-sep" aria-hidden="true">/</span><span aria-current="page">seedance-chinese-ink-painting</span></nav></div>
@@ -186,5 +188,6 @@
     </footer>
   </main>
   <script defer src="/assets/site.js?v=20261213s1"></script>
+  <script src="/assets/career-paths.js?v=1215a"></script>
 </body>
 </html>

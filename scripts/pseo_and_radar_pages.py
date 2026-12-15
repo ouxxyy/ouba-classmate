@@ -732,7 +732,7 @@ def build_all_extended_pages(
       )}
       <p><strong>Ouba Classmate</strong> is an open-source career engineering suite built for software engineers, product managers, and AI practitioners. Instead of black-box resume rewriting, it combines multi-platform job discovery, deterministic evidence-based JD matching, voice mock interviews, and pre-offer employer due diligence.</p>
       <div class="action-bar">
-        <a class="btn-star" href="{suite_url}">★ Star on GitHub (ouxxyy/ouba-classmate)</a>
+        <a class="btn-star" data-action="star" href="{suite_url}">★ Star on GitHub (ouxxyy/ouba-classmate)</a>
         <a class="btn-pill is-gold" href="{interview_site}/en/">Try Free Voice Mock Interview →</a>
         <a class="btn-pill" href="{main_site}/en/">1v1 Career Strategy &amp; Free Web Tools →</a>
         <a class="btn-pill" href="{site_base}/en/benchmark/">Read Public Benchmark (12 Repos) →</a>
@@ -932,13 +932,13 @@ uvx jd-resume-match-mcp --self-test</code></pre>
 
         radar_cta = f"""
         <div class="card card-gold">
-          <strong>🎯 看到目标公司在招岗位，立刻完成求职闭环：</strong>
+          <strong>已有目标公司？先免费核对一个问题</strong>
           <div class="action-bar">
             <a class="btn-pill is-gold" data-umami-event="radar-resume-match" href="{main_site}/tools/resume-jd-check.html?utm_source=radar&amp;utm_medium=public_site">① 免费测简历与 JD 匹配度</a>
             <a class="btn-pill is-gold" data-umami-event="radar-interview" href="{interview_site}/?utm_source=radar&amp;utm_medium=public_site">② 免费 AI 语音模拟面试（免 Key）</a>
             <a class="btn-pill" href="{main_site}/tools/company-check.html?utm_source=radar&amp;utm_medium=public_site">③ Offer 前四态查公司</a>
-            <a class="btn-pill" href="{main_site}/?utm_source=radar&amp;utm_medium=public_site">④ 预约欧八 1v1 转型涨薪咨询</a>
           </div>
+          <!-- radar-next -->
         </div>
         """
 
@@ -1736,7 +1736,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
               ],
           )}
           <div class="action-bar">
-            <a class="btn-star" href="https://github.com/ouxxyy/storyboard-scavenger">★ Star storyboard-scavenger 源码仓</a>
+            <a class="btn-star" data-action="star" href="https://github.com/ouxxyy/storyboard-scavenger">★ Star storyboard-scavenger 源码仓</a>
             <a class="btn-pill is-gold" href="{site_base}/tools/storyboard-scavenger/">查看 Skill 安装指南 →</a>
             <a class="btn-pill" href="{main_site}/">访问欧八同学主页 →</a>
           </div>

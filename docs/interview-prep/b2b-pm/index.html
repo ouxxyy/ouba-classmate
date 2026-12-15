@@ -11,6 +11,7 @@
   <link rel="alternate" type="application/rss+xml" title="AI职场雷达 — 雇主招聘与职场变化" href="https://oubacareer.com/radar/feed.xml">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="stylesheet" href="/assets/site.css?v=20261213s1">
+  <link rel="stylesheet" href="/assets/career-paths.css?v=1215a">
   <meta property="og:site_name" content="欧八同学 · ouba-classmate">
   <meta property="og:title" content="B 端产品经理（SaaS / 供应链 / 复杂工作流）模拟面试题库｜3 组项目追问与回答示范">
   <meta property="og:description" content="面向 3–8 年 B 端产品经理（SaaS / 供应链 / 复杂工作流） 的真实项目经历深挖面试题库：含 3 组三层连环追问、踩坑原话与高分重答对比、核心量化指标清单及免费 AI 语音模拟面试入口。">
@@ -32,7 +33,8 @@
     }
     let origin="";
     try {if(payload.referrer)origin=new URL(payload.referrer).origin}catch(_e){}
-    return Object.assign({},payload,{url:url.pathname+url.search,referrer:origin});
+    const qa=new URLSearchParams(location.search).get('analytics_test')==='1';
+    return Object.assign({},payload,{url:url.pathname+url.search,referrer:origin},qa?{tag:'validation'}:{});
   }</script>
   <script defer src="https://stats.redboook.cn/script.js" data-website-id="0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708" data-do-not-track="true" data-before-send="oubaPublicMetric"></script>
   <script type="application/ld+json">
@@ -122,8 +124,8 @@
       </nav>
       <div class="nav-actions">
         <a class="lang-pill" href="https://oubacareer.com/en/">EN</a>
-        <a class="btn btn-primary btn-sm btn-island nav-cta-desktop" href="https://github.com/ouxxyy/ouba-classmate">
-          <span>★ Star 合集</span>
+        <a class="btn btn-primary btn-sm btn-island nav-cta-desktop" data-action="star" title="在 GitHub 收藏 JD 证据核对和面试练习工具" href="https://github.com/ouxxyy/ouba-classmate">
+          <span>★ Star 收藏工具</span>
           <span class="btn-icon-circle" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span>
         </a>
         <button type="button" id="nav-burger" class="nav-burger" aria-expanded="false" aria-controls="mobile-drawer" aria-label="展开导航菜单">
@@ -143,7 +145,7 @@
   <a href="https://oubacareer.com/storyboard-prompts/">分镜库</a>
   <a href="https://interview.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=nav">免费语音面试</a>
   <a href="https://albertou.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=nav">欧八咨询站</a>
-  <a class="btn btn-primary drawer-cta" href="https://github.com/ouxxyy/ouba-classmate">★ Star 合集</a>
+  <a class="btn btn-primary drawer-cta" data-action="star" href="https://github.com/ouxxyy/ouba-classmate">★ Star 收藏工具</a>
   </nav>
 
   <div class="sub-breadcrumb-wrap"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://oubacareer.com/">套件首页</a><span class="bc-sep" aria-hidden="true">/</span><a href="https://oubacareer.com/interview-prep/">大厂面试深挖库</a><span class="bc-sep" aria-hidden="true">/</span><span aria-current="page">b2b-pm</span></nav></div>
@@ -158,7 +160,18 @@
                 <a class="btn-star" href="https://interview.redboook.cn/?practice=b2b-pm&amp;utm_source=ouba_pages&amp;utm_content=b2b-pm">🎙️ 查看教学示例，换成自己的经历再练</a>
                 <a class="btn-pill is-gold" href="https://albertou.redboook.cn/tools/resume-jd-check.html?utm_source=ouba_pages">先做简历与 JD 证据自检 →</a>
                 <a class="btn-pill" href="https://oubacareer.com/interview-prep/">← 返回 15 岗位总库</a>
-              </div>
+              </div><aside class="career-paths" data-surface="interview" aria-label="下一步">
+      <div class="cp-reason"><strong>能说清哪一步是你决定的吗？</strong> </div>
+      <div class="cp-options">
+        <details class="cp-account"><summary data-action="official"><span>公众号 · 欧八同学</span>看真实工作怎么拆成面试里能回答的取舍题。</summary>
+          <div class="cp-reveal"><img data-official-qr loading="lazy" width="156" height="156" src="/assets/wechat-qr.jpg" alt="欧八同学微信公众号二维码">
+          <p>微信搜公众号「<b>欧八同学</b>」，也可扫码或长按识别。</p>
+          <button type="button" data-account-copy>复制公众号名称</button><small role="status"></small></div>
+        </details>
+        <div><p>下次投递时，按 JD 逐条核对项目证据，再练面试追问。Star 只做收藏，使用无需点星。</p><a data-action="star" href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">去 GitHub 用 Star 收藏开源合集 ↗</a></div>
+        <div><p>卡在选哪段项目？带上面试追问，找出最值得补的证据。 1 对 1 咨询 399 元/小时。</p><a href="https://albertou.redboook.cn/?utm_source=radar&amp;utm_medium=public_site&amp;utm_content=interview#wechat-advice" data-consult-handoff>看咨询边界和微信号 ↗</a></div>
+      </div>
+    </aside>
             </div>
             <h2>一、可以复核的 4 项指标</h2>
             <div class="card"><ul><li><strong>客户续费率 NDR / 流失率</strong></li><li><strong>交付实施周期缩减天数</strong></li><li><strong>核心流程人效提升比例</strong></li><li><strong>标品复用率 vs 定制人天占比</strong></li></ul></div>
@@ -223,5 +236,6 @@
     </footer>
   </main>
   <script defer src="/assets/site.js?v=20261213s1"></script>
+  <script src="/assets/career-paths.js?v=1215a"></script>
 </body>
 </html>

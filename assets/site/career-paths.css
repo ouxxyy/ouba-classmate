@@ -1,0 +1,31 @@
+.career-paths, .cp-intro {
+  font: inherit; font-size: .94rem; line-height: 1.65; text-align: left;
+  color: var(--ink-2); overflow-wrap: anywhere; margin: 1.15rem 0;
+  scroll-margin-block-start: 7rem;
+}
+.career-paths[hidden] { display: none !important; }
+.career-paths { container-type: inline-size; border-block: 1px solid rgba(216,178,110,.3); padding: 1rem 0; }
+.career-paths .cp-reason strong, .cp-intro strong { color: var(--ink); }
+.career-paths .cp-options { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.4rem; margin-top: .8rem; align-items: start; }
+.career-paths .cp-options p { font: inherit; color: inherit; margin: 0; }
+.career-paths details.cp-account { margin: 0; border: none; background: none; padding: 0; }
+.career-paths details.cp-account summary { display: block; color: inherit; font: inherit; padding: 0; cursor: pointer; list-style: none; }
+.career-paths .cp-account summary::-webkit-details-marker { display: none; }
+.career-paths details.cp-account summary::after { content: '查看二维码与名称 ↓'; position: static; display: block; width: auto; height: auto; transform: none; margin-top: .25rem; background: none; }
+.career-paths details.cp-account[open] summary::after { content: '收起 ↑'; }
+.career-paths .cp-account summary span { color: var(--ink); font-weight: 650; margin-inline-end: .5em; }
+.career-paths .cp-reveal img { display: block; max-width: 100%; width: 156px; height: auto; margin: .75rem 0; border-radius: 8px; }
+.career-paths .cp-reveal small { display: block; color: var(--ink); }
+.career-paths .cp-options button, .cp-intro button { border: 0; font: inherit; padding: 0; background: none; cursor: pointer; text-align: left; }
+.career-paths a, .career-paths .cp-options button, .career-paths details.cp-account summary::after, .cp-intro a, .cp-intro button { color: var(--gold-bright,#e5c282); font-weight: 650; text-decoration: underline; text-underline-offset: .23em; }
+.career-paths .cp-options a, .career-paths .cp-options button, .cp-intro button { display: inline-block; min-height: 36px; padding-block: .25rem; }
+.cp-intro { max-width: 64ch; }
+#wechat-advice:not(:target) { display: none; }
+.cp-intro:target { outline: 1px solid var(--gold-bright); outline-offset: 8px; border-radius: 6px; }
+.cp-intro [role=status] { display: block; }
+.cp-manual { user-select: all; -webkit-user-select: all; }
+@container (max-width: 660px) {
+  .career-paths .cp-options { grid-template-columns: 1fr; gap: .65rem; }
+  .career-paths .cp-options > div { border-top: 1px solid rgba(216,178,110,.2); padding-top: .6rem; }
+}
+@media(max-width:700px) { .career-paths .cp-options { grid-template-columns: 1fr; gap: .6rem; } }

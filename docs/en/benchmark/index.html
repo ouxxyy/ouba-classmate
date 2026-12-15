@@ -14,6 +14,7 @@
   <link rel="alternate" type="application/rss+xml" title="Career Radar — Employer Hiring & Job Market Signals" href="https://oubacareer.com/radar/feed.xml">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="stylesheet" href="/assets/site.css?v=20261213s1">
+  <link rel="stylesheet" href="/assets/career-paths.css?v=1215a">
   <meta property="og:site_name" content="Ouba Classmate · Open AI Career Suite">
   <meta property="og:title" content="Open-Source AI Career &amp; Resume Skills Benchmark (12 Repos) | Ouba Classmate">
   <meta property="og:description" content="Reproducible 6-dimension comparison of 12 open-source AI resume, job-search, and mock-interview skills for Claude Code &amp; Codex with raw CSV dataset and full COI disclosure.">
@@ -35,7 +36,8 @@
     }
     let origin="";
     try {if(payload.referrer)origin=new URL(payload.referrer).origin}catch(_e){}
-    return Object.assign({},payload,{url:url.pathname+url.search,referrer:origin});
+    const qa=new URLSearchParams(location.search).get('analytics_test')==='1';
+    return Object.assign({},payload,{url:url.pathname+url.search,referrer:origin},qa?{tag:'validation'}:{});
   }</script>
   <script defer src="https://stats.redboook.cn/script.js" data-website-id="0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708" data-do-not-track="true" data-before-send="oubaPublicMetric"></script>
   <script type="application/ld+json">
@@ -110,8 +112,8 @@
       </nav>
       <div class="nav-actions">
         <a class="lang-pill" href="https://oubacareer.com/">ZH</a>
-        <a class="btn btn-primary btn-sm btn-island nav-cta-desktop" href="https://github.com/ouxxyy/ouba-classmate">
-          <span>★ Star GitHub</span>
+        <a class="btn btn-primary btn-sm btn-island nav-cta-desktop" data-action="star" title="Star to save the JD and interview tools for later" href="https://github.com/ouxxyy/ouba-classmate">
+          <span>★ Save on GitHub</span>
           <span class="btn-icon-circle" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span>
         </a>
         <button type="button" id="nav-burger" class="nav-burger" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle menu">
@@ -127,7 +129,7 @@
   <a href="https://oubacareer.com/en/radar/">Career Radar</a>
   <a href="https://interview.redboook.cn/en/?utm_source=ouba_pages&amp;utm_medium=nav">Voice Interview</a>
   <a href="https://albertou.redboook.cn/en/?utm_source=ouba_pages&amp;utm_medium=nav">Advisory</a>
-  <a class="btn btn-primary drawer-cta" href="https://github.com/ouxxyy/ouba-classmate">★ Star GitHub</a>
+  <a class="btn btn-primary drawer-cta" data-action="star" href="https://github.com/ouxxyy/ouba-classmate">★ Save on GitHub</a>
   </nav>
 
   <div class="sub-breadcrumb-wrap"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://oubacareer.com/en/">Ouba Classmate</a><span class="bc-sep" aria-hidden="true">/</span><span aria-current="page">Open Benchmark</span></nav></div>
@@ -174,5 +176,6 @@
     </footer>
   </main>
   <script defer src="/assets/site.js?v=20261213s1"></script>
+  <script src="/assets/career-paths.js?v=1215a"></script>
 </body>
 </html>

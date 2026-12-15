@@ -47,7 +47,7 @@ def sync_site_assets() -> None:
     """将统一黑曜石暗金设计系统资源、动态项目卡片 SVG 及 OG 卡片同步到目标输出目录的 assets/。"""
     dst_dir = DOCS_DIR / "assets"
     dst_dir.mkdir(parents=True, exist_ok=True)
-    for name in ("site.css", "site.js", "favicon.svg", "avatar.webp"):
+    for name in ("site.css", "site.js", "career-paths.css", "career-paths.js", "favicon.svg", "avatar.webp"):
         src = SITE_ASSETS_SRC / name
         if not src.is_file():
             raise FileNotFoundError(f"缺少站点设计资源文件：{src}")
@@ -691,9 +691,23 @@ def layout(
     is_en = lang.lower().startswith("en")
     clean_path = canonical_path.strip("/")
     from search_journeys import practice_notes
+    from career_paths import tool_paths, radar_paths
     note = practice_notes(clean_path)
     if note:
         body_html = body_html.replace("</h1>", "</h1>"+note, 1)
+    if not is_en:
+        tools = tool_paths(clean_path)
+        if tools:
+            # Keep the original example and try-it link ahead of any follow-up.
+            first = body_html.find('<div class="action-bar">')
+            end = body_html.find('</div>', first) if first != -1 else -1
+            if end == -1:
+                body_html += tools
+            else:
+                body_html = body_html[:end+6] + tools + body_html[end+6:]
+        if '<!-- radar-next -->' in body_html:
+            surface = {'radar/daily':'daily', 'radar/weekly':'weekly', 'radar':'radar'}.get(clean_path, 'board')
+            body_html = body_html.replace('<!-- radar-next -->', radar_paths(surface))
     top_seg = clean_path.split("/")[0] if clean_path else ""
 
     arrow_svg = (
@@ -717,7 +731,7 @@ def layout(
         drawer_extra: list[tuple[str, str]] = []
         lang_href = f"{SITE_BASE}/"
         lang_label = "ZH"
-        cta_label = "★ Star GitHub"
+        cta_label = "★ Save on GitHub"
         skip_text = "Skip to content"
         nav_aria = "Primary navigation"
         burger_aria = "Toggle menu"
@@ -740,7 +754,7 @@ def layout(
         ]
         lang_href = f"{SITE_BASE}/en/radar/" if top_seg == "radar" else f"{SITE_BASE}/en/"
         lang_label = "EN"
-        cta_label = "★ Star 合集"
+        cta_label = "★ Star 收藏工具"
         skip_text = "跳至正文"
         nav_aria = "主导航"
         burger_aria = "展开导航菜单"
@@ -755,7 +769,7 @@ def layout(
     ]
     for label, href in drawer_extra:
         drawer_links_list.append(f'<a href="{href}">{label}</a>')
-    drawer_links_list.append(f'<a class="btn btn-primary drawer-cta" href="{SUITE_URL}">{cta_label}</a>')
+    drawer_links_list.append(f'<a class="btn btn-primary drawer-cta" data-action="star" href="{SUITE_URL}">{cta_label}</a>')
     drawer_links = "\n  ".join(drawer_links_list)
 
     breadcrumb_html = _render_breadcrumb(canonical_path, is_en)
@@ -808,6 +822,7 @@ def layout(
   <link rel="alternate" type="application/rss+xml" title="{rss_title}" href="{SITE_BASE}/radar/feed.xml">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="stylesheet" href="/assets/site.css?v={ASSET_VERSION}">
+  <link rel="stylesheet" href="/assets/career-paths.css?v=1215a">
   <meta property="og:site_name" content="{og_site}">
   <meta property="og:title" content="{html.escape(title)}">
   <meta property="og:description" content="{html.escape(description)}">
@@ -829,7 +844,8 @@ def layout(
     }}
     let origin="";
     try {{if(payload.referrer)origin=new URL(payload.referrer).origin}}catch(_e){{}}
-    return Object.assign({{}},payload,{{url:url.pathname+url.search,referrer:origin}});
+    const qa=new URLSearchParams(location.search).get('analytics_test')==='1';
+    return Object.assign({{}},payload,{{url:url.pathname+url.search,referrer:origin}},qa?{{tag:'validation'}}:{{}});
   }}</script>
   <script defer src="https://stats.redboook.cn/script.js" data-website-id="{UMAMI_WEBSITE_ID}" data-do-not-track="true" data-before-send="oubaPublicMetric"></script>
   {ld_script}
@@ -853,7 +869,7 @@ def layout(
       </nav>
       <div class="nav-actions">
         <a class="lang-pill" href="{lang_href}">{lang_label}</a>
-        <a class="btn btn-primary btn-sm btn-island nav-cta-desktop" href="{SUITE_URL}">
+        <a class="btn btn-primary btn-sm btn-island nav-cta-desktop" data-action="star" title="{'Star to save the JD and interview tools for later' if is_en else '在 GitHub 收藏 JD 证据核对和面试练习工具'}" href="{SUITE_URL}">
           <span>{cta_label}</span>
           {arrow_svg}
         </a>
@@ -875,6 +891,7 @@ def layout(
 {footer_html}
   </main>
   <script defer src="/assets/site.js?v={ASSET_VERSION}"></script>
+  <script src="/assets/career-paths.js?v=1215a"></script>
 </body>
 </html>
 """
@@ -1122,7 +1139,7 @@ def main() -> int:
               <div class="receipt-actions">
                 <button type="button" class="btn-action" onclick="copyReceiptText()">📋 一键复制战报</button>
                 <button type="button" class="btn-action secondary" onclick="downloadReceiptPng()">🖼️ 导出暗金海报 (PNG)</button>
-                <a class="btn-action ghost" href="{SUITE_URL}">★ 去 GitHub 点 Star</a>
+                <a class="btn-action ghost" href="{SUITE_URL}" data-action="star">★ Star 收藏自检与面试工具</a>
               </div>
               <div id="rc-toast" class="receipt-toast" role="status" aria-live="polite"></div>
             </div>
@@ -1183,10 +1200,8 @@ gh skill install ouxxyy/ouba-classmate jd-resume-match
 npx skills add ouxxyy/ouba-classmate
 
 # 方式 3：使用 uvx 直接启动 PyPI 官方简历 vs JD 可复算评分 MCP Server
-uvx jd-resume-match-mcp --self-test
-
-# 方式 4：觉得有用？在终端 1 秒为开源主仓点亮一颗 Star（无需打开浏览器）
-gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
+uvx jd-resume-match-mcp --self-test</code></pre>
+            <p>安装不需要先点 Star。下次想复用这些命令，可以在 <a href="{SUITE_URL}" data-action="star">GitHub 用 Star 收藏开源合集</a>。</p>
           </div>
         </aside>
     </section>
@@ -1250,7 +1265,7 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
       const showDone = () => {{
         const toast = document.getElementById('rc-toast');
         toast.style.display = 'block';
-        toast.textContent = '✔ 已复制诊断战报！可直接粘贴到 V2EX / 群聊 / 笔记，别忘了给主仓点个 Star ★';
+        toast.textContent = '已复制诊断结果。分享前请先检查是否包含个人信息。';
       }};
       if (navigator.clipboard && navigator.clipboard.writeText) {{
         navigator.clipboard.writeText(text).then(showDone).catch(() => {{
@@ -1318,7 +1333,7 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
       out.innerHTML =
         '<div class="ev-head">' +
           '<strong class="ev-score">原文证据含金量得分：' + score + ' / 100</strong>' +
-          '<span class="ev-star-hint">终端 1 秒点亮开源主仓 Star：<code>gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></span>' +
+          '<span class="ev-star-hint"><a href="{SUITE_URL}" data-action="star" data-surface="receipt">用 Star 收藏，下次对照 JD 复查</a></span>' +
         '</div>' +
         '<div class="ev-row">' + weakTags + ' ' + strongTags + '</div>' +
         '<div class="ev-row">' + metricTag + ' ' + baseTag + '</div>' +
@@ -1482,7 +1497,7 @@ gh api -X PUT /user/starred/ouxxyy/ouba-classmate</code></pre>
       {bench_quotable}
       <p>本页面提供 GitHub 上 12 个主流中英文求职与简历类 Agent Skills 的结构化公开资料对比数据。所有仓库元数据（Star 数、脚本数、模板数、单测状态）均于 <strong>{BENCH_SAMPLE_DATE} 通过 GitHub REST API 实测核验</strong>，三组合成用例记录仅调用自家的确定性评分器，不是 12 个工具逐一运行的对照实验；总分为历史资料的维护者赋分。</p>
       <div class="action-bar">
-        <a class="btn-star" href="{SUITE_URL}">★ Star ouba-classmate 合集仓库</a>
+        <a class="btn-star" data-action="star" href="{SUITE_URL}">★ Star 收藏横评样例和开源工具</a>
         <a class="btn-pill is-gold" href="{SUITE_URL}/blob/main/benchmark/results.csv">下载原始 CSV</a>
         <a class="btn-pill" href="{SUITE_URL}/blob/main/benchmark/METHOD.md">完整评分标准 (METHOD.md)</a>
         <a class="btn-pill" href="{SUITE_URL}/tree/main/benchmark/cases">3 组合成测试简历与 JD</a>

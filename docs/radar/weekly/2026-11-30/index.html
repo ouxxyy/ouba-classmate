@@ -11,6 +11,7 @@
   <link rel="alternate" type="application/rss+xml" title="AI职场雷达 — 雇主招聘与职场变化" href="https://oubacareer.com/radar/feed.xml">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="stylesheet" href="/assets/site.css?v=20261213s1">
+  <link rel="stylesheet" href="/assets/career-paths.css?v=1215a">
   <meta property="og:site_name" content="欧八同学 · ouba-classmate">
   <meta property="og:title" content="2026-11-30 职场周报｜AI职场雷达">
   <meta property="og:description" content="2026-11-30 周报，观测截至 2026-12-06（UTC 日期），收录 8 条公开出处，含 10 个可展示明细的招聘板。">
@@ -32,7 +33,8 @@
     }
     let origin="";
     try {if(payload.referrer)origin=new URL(payload.referrer).origin}catch(_e){}
-    return Object.assign({},payload,{url:url.pathname+url.search,referrer:origin});
+    const qa=new URLSearchParams(location.search).get('analytics_test')==='1';
+    return Object.assign({},payload,{url:url.pathname+url.search,referrer:origin},qa?{tag:'validation'}:{});
   }</script>
   <script defer src="https://stats.redboook.cn/script.js" data-website-id="0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708" data-do-not-track="true" data-before-send="oubaPublicMetric"></script>
   <script type="application/ld+json">
@@ -70,8 +72,8 @@
       </nav>
       <div class="nav-actions">
         <a class="lang-pill" href="https://oubacareer.com/en/radar/">EN</a>
-        <a class="btn btn-primary btn-sm btn-island nav-cta-desktop" href="https://github.com/ouxxyy/ouba-classmate">
-          <span>★ Star 合集</span>
+        <a class="btn btn-primary btn-sm btn-island nav-cta-desktop" data-action="star" title="在 GitHub 收藏 JD 证据核对和面试练习工具" href="https://github.com/ouxxyy/ouba-classmate">
+          <span>★ Star 收藏工具</span>
           <span class="btn-icon-circle" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span>
         </a>
         <button type="button" id="nav-burger" class="nav-burger" aria-expanded="false" aria-controls="mobile-drawer" aria-label="展开导航菜单">
@@ -91,13 +93,24 @@
   <a href="https://oubacareer.com/storyboard-prompts/">分镜库</a>
   <a href="https://interview.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=nav">免费语音面试</a>
   <a href="https://albertou.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=nav">欧八咨询站</a>
-  <a class="btn btn-primary drawer-cta" href="https://github.com/ouxxyy/ouba-classmate">★ Star 合集</a>
+  <a class="btn btn-primary drawer-cta" data-action="star" href="https://github.com/ouxxyy/ouba-classmate">★ Star 收藏工具</a>
   </nav>
 
   <div class="sub-breadcrumb-wrap"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://oubacareer.com/">套件首页</a><span class="bc-sep" aria-hidden="true">/</span><a href="https://oubacareer.com/radar/">AI职场雷达</a><span class="bc-sep" aria-hidden="true">/</span><a href="https://oubacareer.com/radar/weekly/">本周周报</a><span class="bc-sep" aria-hidden="true">/</span><span aria-current="page">2026-11-30</span></nav></div>
 
   <main id="main-content" class="container">
-    <article class="card"><h1>2026-11-30 职场周报</h1><div class="quotable-summary"><strong>2026-11-30</strong><p>2026-11-30 周报，观测截至 2026-12-06（UTC 日期），收录 8 条公开出处，含 10 个可展示明细的招聘板。</p></div><h2>当期来源</h2><ul><li><a href="https://www.mk.co.kr/cn/it/12227024" data-umami-event="radar-source">44%的AI应用企业预计将减少青年和新人的招聘</a> · 매일경제</li><li><a href="https://finance.sina.com.cn/roll/2026-12-05/doc-inkcanzh4936559.shtml" data-umami-event="radar-source">美联储加息路径突变：12月加息25个基点的概率高达96.9%，显著下调对2027年继续加息的押注</a> · 市场资讯</li><li><a href="https://www.v2ex.com/t/1262177" data-umami-event="radar-source">[远程/兼职] 招代码评测合作者，能读仓库、会做 Code Review；按项目周结，时间自由</a> · V2EX 多节点 · 职场招聘与程序员</li><li><a href="https://mp.weixin.qq.com/s?__biz=MzU4MTcxODM2MA==&amp;mid=2247753493&amp;idx=1&amp;sn=909ba086f8078e8cc6d6c4f43e971d61" data-umami-event="radar-source">🎬️用WorkBuddy剪辑视频，20分钟一条</a> · 运营研究社 · 公众号</li><li><a href="https://mp.weixin.qq.com/s?__biz=MzIzMTIzMTUwOQ==&amp;mid=2650115640&amp;idx=1&amp;sn=a39cc8e438ef29a6742b34d00aad4ee1&amp;chksm=f15b0a463396da632f0e3541a635a8afe41f9e1a34f85453c7d6d727f82bac69a6ea0164818f&amp;scene=126&amp;sessionid=1796518755" data-umami-event="radar-source">一篇笔记看懂字节绩效与激励校招岗位！</a> · 字节跳动招聘 · 公众号</li><li><a href="https://www.v2ex.com/t/1262579" data-umami-event="radar-source">招聘： 高级服务端开发工程师，链上数据开发工程师，EVM 交易路由工程师</a> · V2EX 酷工作</li><li><a href="https://weworkremotely.com/remote-jobs/veriforce-software-developer-netcore-and-react" data-umami-event="radar-source">Veriforce 招聘远程「Software Developer (.NETCore and React)」</a> · Veriforce</li><li><a href="https://news.cnblogs.com/n/847354/" data-umami-event="radar-source">顶尖工程师闪辞，痛批A\又当又立！满嘴AI安全，满脑子却不能输</a> · 博客园 · IT 职场新闻</li></ul><h2>招聘板样本</h2><ul><li>腾讯 · 20 条岗位记录</li><li>合共软件 · 12 条岗位记录</li><li>云简业财 · 30 条岗位记录</li><li>飞轮科技 SelectDB · 15 条岗位记录</li><li>统信软件 · 30 条岗位记录</li><li>明道云 · 1 条岗位记录</li><li>先进数通 · 14 条岗位记录</li><li>武汉迈维代谢生物科技股份有限公司 · 9 条岗位记录</li><li>通天晓软件 · 8 条岗位记录</li><li>合肥海威客科技有限公司 · 5 条岗位记录</li></ul><div class="pager-bar"><a class="btn-pill" href="/radar/weekly/2026-11-23/">2026-11-23 · 上一期</a><a class="btn-pill" href="/radar/weekly/2026-12-07/">2026-12-07 · 下一期</a><a class="btn-pill is-gold" href="/radar/archive/">所有期号</a></div><details><summary>数据口径与使用边界</summary><p>数据来自该期可公开的观测。招聘状态、工作地点和薪酬请以原发布方为准。</p></details></article>
+    <article class="card"><h1>2026-11-30 职场周报</h1><div class="quotable-summary"><strong>2026-11-30</strong><p>2026-11-30 周报，观测截至 2026-12-06（UTC 日期），收录 8 条公开出处，含 10 个可展示明细的招聘板。</p></div><aside class="career-paths" data-surface="weekly_issue" aria-label="下一步">
+      <div class="cp-reason"><strong>这条消息值得你换工作吗？</strong> 先核实岗位是否在招，再看<a href="/resume-check/ai-pm-transition/">一条 JD 怎样对应一段经历</a>。</div>
+      <div class="cp-options">
+        <details class="cp-account"><summary data-action="official"><span>公众号 · 欧八同学</span>看招聘原文怎么读，哪些要求值得为转岗补项目。</summary>
+          <div class="cp-reveal"><img data-official-qr loading="lazy" width="156" height="156" src="/assets/wechat-qr.jpg" alt="欧八同学微信公众号二维码">
+          <p>微信搜公众号「<b>欧八同学</b>」，也可扫码或长按识别。</p>
+          <button type="button" data-account-copy>复制公众号名称</button><small role="status"></small></div>
+        </details>
+        <div><p>下次投递时，按 JD 逐条核对项目证据，再练面试追问。Star 只做收藏，使用无需点星。</p><a data-action="star" href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">去 GitHub 用 Star 收藏开源合集 ↗</a></div>
+        <div><p>两个岗位只能选一个？带上岗位要求，和欧八梳理各自的准备成本。 1 对 1 咨询 399 元/小时。</p><a href="https://albertou.redboook.cn/?utm_source=radar&amp;utm_medium=public_site&amp;utm_content=weekly_issue#wechat-advice" data-consult-handoff>看咨询边界和微信号 ↗</a></div>
+      </div>
+    </aside><h2>当期来源</h2><ul><li><a href="https://www.mk.co.kr/cn/it/12227024" data-umami-event="radar-source">44%的AI应用企业预计将减少青年和新人的招聘</a> · 매일경제</li><li><a href="https://finance.sina.com.cn/roll/2026-12-05/doc-inkcanzh4936559.shtml" data-umami-event="radar-source">美联储加息路径突变：12月加息25个基点的概率高达96.9%，显著下调对2027年继续加息的押注</a> · 市场资讯</li><li><a href="https://www.v2ex.com/t/1262177" data-umami-event="radar-source">[远程/兼职] 招代码评测合作者，能读仓库、会做 Code Review；按项目周结，时间自由</a> · V2EX 多节点 · 职场招聘与程序员</li><li><a href="https://mp.weixin.qq.com/s?__biz=MzU4MTcxODM2MA==&amp;mid=2247753493&amp;idx=1&amp;sn=909ba086f8078e8cc6d6c4f43e971d61" data-umami-event="radar-source">🎬️用WorkBuddy剪辑视频，20分钟一条</a> · 运营研究社 · 公众号</li><li><a href="https://mp.weixin.qq.com/s?__biz=MzIzMTIzMTUwOQ==&amp;mid=2650115640&amp;idx=1&amp;sn=a39cc8e438ef29a6742b34d00aad4ee1&amp;chksm=f15b0a463396da632f0e3541a635a8afe41f9e1a34f85453c7d6d727f82bac69a6ea0164818f&amp;scene=126&amp;sessionid=1796518755" data-umami-event="radar-source">一篇笔记看懂字节绩效与激励校招岗位！</a> · 字节跳动招聘 · 公众号</li><li><a href="https://www.v2ex.com/t/1262579" data-umami-event="radar-source">招聘： 高级服务端开发工程师，链上数据开发工程师，EVM 交易路由工程师</a> · V2EX 酷工作</li><li><a href="https://weworkremotely.com/remote-jobs/veriforce-software-developer-netcore-and-react" data-umami-event="radar-source">Veriforce 招聘远程「Software Developer (.NETCore and React)」</a> · Veriforce</li><li><a href="https://news.cnblogs.com/n/847354/" data-umami-event="radar-source">顶尖工程师闪辞，痛批A\又当又立！满嘴AI安全，满脑子却不能输</a> · 博客园 · IT 职场新闻</li></ul><h2>招聘板样本</h2><ul><li>腾讯 · 20 条岗位记录</li><li>合共软件 · 12 条岗位记录</li><li>云简业财 · 30 条岗位记录</li><li>飞轮科技 SelectDB · 15 条岗位记录</li><li>统信软件 · 30 条岗位记录</li><li>明道云 · 1 条岗位记录</li><li>先进数通 · 14 条岗位记录</li><li>武汉迈维代谢生物科技股份有限公司 · 9 条岗位记录</li><li>通天晓软件 · 8 条岗位记录</li><li>合肥海威客科技有限公司 · 5 条岗位记录</li></ul><div class="pager-bar"><a class="btn-pill" href="/radar/weekly/2026-11-23/">2026-11-23 · 上一期</a><a class="btn-pill" href="/radar/weekly/2026-12-07/">2026-12-07 · 下一期</a><a class="btn-pill is-gold" href="/radar/archive/">所有期号</a></div><details><summary>数据口径与使用边界</summary><p>数据来自该期可公开的观测。招聘状态、工作地点和薪酬请以原发布方为准。</p></details></article>
     <footer class="site-footer">
       <div class="footer-links">
         <a href="https://albertou.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=footer">AI 转型与跳槽涨薪咨询站</a>
@@ -113,5 +126,6 @@
     </footer>
   </main>
   <script defer src="/assets/site.js?v=20261213s1"></script>
+  <script src="/assets/career-paths.js?v=1215a"></script>
 </body>
 </html>
