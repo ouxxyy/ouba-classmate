@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "kind": "daily",
-  "through": "2026-12-15T15:06:38.390Z",
+  "through": "2026-12-15T15:35:48.059Z",
   "partial": true,
   "revision": 1,
   "boards": [
@@ -1216,7 +1216,7 @@
     }
   ],
   "public_salary": {
-    "through": "2026-12-15T15:06:38.390Z",
+    "through": "2026-12-15T15:35:48.059Z",
     "boards": [
       "adtec",
       "cloudpense",
@@ -1299,7 +1299,7 @@
       "score": 82,
       "score1": 82,
       "score2": 82,
-      "independent_sources": 1,
+      "independent_sources": 2,
       "roles": [
         "高校毕业生",
         "灵活就业人员",
@@ -1308,9 +1308,74 @@
       "domestic_relevance": "应届生、灵活就业人员及人力资源岗位可关注稳就业部署。",
       "evidence": [
         {
+          "title": "聚焦中央经济工作会议｜宏观政策取向中首次单独强调“就业优先”",
+          "url": "https://finance.sina.cn/2026-12-13/detail-inkcycfi2322271.d.html?vt",
+          "source": "新浪财经_金融信息服务商"
+        },
+        {
+          "title": "中央部署做好新就业群体权益保障，专家展望专门立法",
+          "url": "https://m.sohu.com/a/1114727975_114986?scm",
+          "source": "Sohu"
+        },
+        {
           "title": "中央财办详解中央经济工作会议精神 首次单独强调就业优先政策",
           "url": "https://m.sohu.com/a/1114970207_655634?scm",
           "source": "Sohu"
+        }
+      ]
+    },
+    {
+      "title": "脉脉报告称前十个月人工智能岗位同比增长173.1%",
+      "url": "https://www.yzwb.net/news/ch/202612/t20261215_422650.html",
+      "source": "紫牛新闻",
+      "topic": "就业与工作",
+      "published_at": "2026-12-15T12:13:00.000Z",
+      "excerpt": "报告称2026年1月至10月新发人工智能岗位同比增长173.1%，其中应用开发占63.1%；数据来自脉脉报告。",
+      "score": 80,
+      "score1": 79,
+      "score2": 81,
+      "independent_sources": 5,
+      "roles": [
+        "人工智能开发工程师",
+        "产品经理",
+        "运营人员"
+      ],
+      "domestic_relevance": "人工智能开发者及产品、运营人员可参考平台岗位增长与技能需求。",
+      "evidence": [
+        {
+          "title": "脉脉林凡：迈向组织智能的首场硬仗，是抢到能用AI改流程、拿结果的人",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefnrm9571437.shtml",
+          "source": "新浪科技"
+        },
+        {
+          "title": "脉脉发布2026年度人才洞察：AI岗位量增长173.1%，Agent开发领跑热招技术岗",
+          "url": "https://news.mydrivers.com/1/1173/1173596.htm",
+          "source": "驱动之家"
+        },
+        {
+          "title": "机构：1-10月新经济行业AI岗位量同比增长173.1%",
+          "url": "https://news.futunn.com/en/post/1007270995",
+          "source": "富途牛牛"
+        },
+        {
+          "title": "脉脉：北京新发AI岗位占比过半，深圳、上海AI招聘增幅双双超250%",
+          "url": "https://www.jiemian.com/article/15446042.html",
+          "source": "界面新闻 · 科技职场与快讯"
+        },
+        {
+          "title": "2026年度人才洞察：AI岗位量增长173.1%，Agent开发领跑热招技术岗",
+          "url": "https://www.yzwb.net/news/ch/202612/t20261215_422650.html",
+          "source": "紫牛新闻"
+        },
+        {
+          "title": "脉脉林凡：企业AI落地的症结在CEO的-1、-2层",
+          "url": "https://finance.sina.com.cn/tech/roll/2026-12-15/doc-inkefnri2086657.shtml",
+          "source": "TechWeb"
+        },
+        {
+          "title": "脉脉发布2026年度人才洞察：AI岗位量增长173.1%，约3/4职场人自费使用AI",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefhip9592628.shtml",
+          "source": "新浪科技"
         }
       ]
     },
@@ -1394,52 +1459,62 @@
       ]
     },
     {
-      "title": "脉脉报告称前十个月人工智能岗位同比增长",
-      "url": "https://news.mydrivers.com/1/1173/1173596.htm",
-      "source": "驱动之家",
-      "topic": "就业与工作",
-      "published_at": "2026-12-15T11:27:00.000Z",
-      "excerpt": "报告称2026年1至10月平台新发人工智能岗位同比增长173.1%，智能体开发位居热招技术岗榜首。",
+      "title": "腾讯游戏调整国内发行架构并任免干部",
+      "url": "https://finance.sina.com.cn/roll/2026-12-15/doc-inkeevtm2578004.shtml",
+      "source": "新浪科技",
+      "topic": "工程与技能",
+      "published_at": "2026-12-15T05:23:04.000Z",
+      "excerpt": "腾讯互娱公布发行线调整：撤销V7产品部，部分业务和团队整合至V6，并调整多名干部职务。",
       "score": 78,
-      "score1": 77,
-      "score2": 79,
-      "independent_sources": 4,
+      "score1": 78,
+      "score2": 78,
+      "independent_sources": 6,
       "roles": [
-        "人工智能开发工程师",
-        "产品经理",
-        "运营人员"
+        "游戏发行人员",
+        "游戏产品经理",
+        "部门负责人"
       ],
-      "domestic_relevance": "人工智能开发者及产品、运营人员可参考平台岗位趋势与技能要求。",
+      "domestic_relevance": "游戏发行和产品人员可参考部门整合及职责变化。",
       "evidence": [
         {
-          "title": "脉脉林凡：迈向组织智能的首场硬仗，是抢到能用AI改流程、拿结果的人",
-          "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefnrm9571437.shtml",
+          "title": "腾讯游戏发行线组织架构更新：V7 撤销、V6 职责扩充，K3 合作部聚焦 DNF IP 长青运营",
+          "url": "https://www.ithome.com/1/042/194.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "腾讯游戏发行线架构调整 撤销V7产品部",
+          "url": "https://t.cj.sina.cn/articles/view/1642634100/61e89b7404001ubpm",
+          "source": "手机新浪网"
+        },
+        {
+          "title": "腾讯互娱发行线调整：多位游戏负责人换岗",
+          "url": "https://www.donews.com/news/detail/3/6800769.html",
+          "source": "DoNews · 互联网商业"
+        },
+        {
+          "title": "腾讯游戏最新发文：国内发行线组织架构调整，涉及干部任免",
+          "url": "https://www.bianews.com/news/details?id=250933",
+          "source": "鞭牛士 · 职场与组织"
+        },
+        {
+          "title": "腾讯游戏最新发文：国内发行线组织架构大调整，涉及多干部任免",
+          "url": "https://finance.sina.com.cn/roll/2026-12-15/doc-inkeevtm2578004.shtml",
           "source": "新浪科技"
         },
         {
-          "title": "脉脉发布2026年度人才洞察：AI岗位量增长173.1%，Agent开发领跑热招技术岗",
-          "url": "https://news.mydrivers.com/1/1173/1173596.htm",
-          "source": "驱动之家"
+          "title": "腾讯IEG国内发行线再调整：AI转型背后，得靠游戏扛起增长",
+          "url": "https://m.36kr.com/p/4113309167879683",
+          "source": "36氪"
         },
         {
-          "title": "机构：1-10月新经济行业AI岗位量同比增长173.1%",
-          "url": "https://news.futunn.com/en/post/1007270995",
-          "source": "富途牛牛"
+          "title": "腾讯IEG国内发行线再调整：AI转型背后，得靠游戏扛起增长",
+          "url": "https://www.36kr.com/p/4113309167879683?f=rss",
+          "source": "36氪 · 国内大厂文章"
         },
         {
-          "title": "脉脉：北京新发AI岗位占比过半，深圳、上海AI招聘增幅双双超250%",
-          "url": "https://www.jiemian.com/article/15446042.html",
-          "source": "界面新闻 · 科技职场与快讯"
-        },
-        {
-          "title": "脉脉林凡：企业AI落地的症结在CEO的-1、-2层",
-          "url": "https://finance.sina.com.cn/tech/roll/2026-12-15/doc-inkefnri2086657.shtml",
-          "source": "TechWeb"
-        },
-        {
-          "title": "脉脉发布2026年度人才洞察：AI岗位量增长173.1%，约3/4职场人自费使用AI",
-          "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefhip9592628.shtml",
-          "source": "新浪科技"
+          "title": "腾讯游戏发行线架构调整 V7撤销 V6扩权 K3聚焦DNF",
+          "url": "https://t.cj.sina.cn/articles/view/1826017320/6cd6d028040020iyb",
+          "source": "手机新浪网"
         }
       ]
     },
@@ -1513,66 +1588,6 @@
           "title": "AI use is accelerating. So is the gap between companies.",
           "url": "https://openai.com/index/enterprise-ai-in-2027",
           "source": "OpenAI"
-        }
-      ]
-    },
-    {
-      "title": "腾讯互动娱乐事业群调整国内游戏发行线",
-      "url": "https://www.36kr.com/p/4113309167879683?f=rss",
-      "source": "36氪 · 国内大厂文章",
-      "topic": "AI 应用",
-      "published_at": "2026-12-15T11:02:30.000Z",
-      "excerpt": "原第三产品部更名，另一产品部扩围，第七产品部撤销，修仙产品中心转为发行线直属，并调整负责人职责。",
-      "score": 76,
-      "score1": 76,
-      "score2": 76,
-      "independent_sources": 6,
-      "roles": [
-        "游戏发行人员",
-        "游戏产品人员",
-        "业务负责人"
-      ],
-      "domestic_relevance": "游戏发行和产品人员可关注业务线调整及负责人分工。",
-      "evidence": [
-        {
-          "title": "腾讯游戏发行线组织架构更新：V7 撤销、V6 职责扩充，K3 合作部聚焦 DNF IP 长青运营",
-          "url": "https://www.ithome.com/1/042/194.htm",
-          "source": "IT之家"
-        },
-        {
-          "title": "腾讯游戏发行线架构调整 撤销V7产品部",
-          "url": "https://t.cj.sina.cn/articles/view/1642634100/61e89b7404001ubpm",
-          "source": "手机新浪网"
-        },
-        {
-          "title": "腾讯互娱发行线调整：多位游戏负责人换岗",
-          "url": "https://www.donews.com/news/detail/3/6800769.html",
-          "source": "DoNews · 互联网商业"
-        },
-        {
-          "title": "腾讯游戏最新发文：国内发行线组织架构调整，涉及干部任免",
-          "url": "https://www.bianews.com/news/details?id=250933",
-          "source": "鞭牛士 · 职场与组织"
-        },
-        {
-          "title": "腾讯游戏最新发文：国内发行线组织架构大调整，涉及多干部任免",
-          "url": "https://finance.sina.com.cn/roll/2026-12-15/doc-inkeevtm2578004.shtml",
-          "source": "新浪科技"
-        },
-        {
-          "title": "腾讯IEG国内发行线再调整：AI转型背后，得靠游戏扛起增长",
-          "url": "https://m.36kr.com/p/4113309167879683",
-          "source": "36氪"
-        },
-        {
-          "title": "腾讯IEG国内发行线再调整：AI转型背后，得靠游戏扛起增长",
-          "url": "https://www.36kr.com/p/4113309167879683?f=rss",
-          "source": "36氪 · 国内大厂文章"
-        },
-        {
-          "title": "腾讯游戏发行线架构调整 V7撤销 V6扩权 K3聚焦DNF",
-          "url": "https://t.cj.sina.cn/articles/view/1826017320/6cd6d028040020iyb",
-          "source": "手机新浪网"
         }
       ]
     },
@@ -1890,6 +1905,30 @@
       ]
     },
     {
+      "title": "虎嗅报道年轻人寻找“大厂幼年体”求职",
+      "url": "https://www.huxiu.com/article/4913551.html?f=rss",
+      "source": "虎嗅 · 原生RSS",
+      "topic": "其他背景",
+      "published_at": "2026-12-15T01:52:36.000Z",
+      "excerpt": "报道访谈年轻求职者寻找成长型公司的经历，一名受访者称终面才得知企业仅被国企收购一半股份且试用期薪资为两三千元。",
+      "score": 72.5,
+      "score1": 74,
+      "score2": 71,
+      "independent_sources": 1,
+      "roles": [
+        "年轻求职者",
+        "初创公司员工"
+      ],
+      "domestic_relevance": "年轻求职者可参考初创公司背调、薪资和成长预期。",
+      "evidence": [
+        {
+          "title": "抢着降薪入职“大厂幼年体”的00后，爽到了吗？",
+          "url": "https://www.huxiu.com/article/4913551.html?f=rss",
+          "source": "虎嗅 · 原生RSS"
+        }
+      ]
+    },
+    {
       "title": "百度招聘人工智能广告创意算法实习生",
       "url": "https://talent.baidu.com/jobs/detail/INTERN/5c1d6dae-18cf-40ae-9e78-6af2faa0d95b",
       "source": "百度",
@@ -1963,6 +2002,53 @@
       ]
     },
     {
+      "title": "圣莫尼卡市近九十名员工接受带薪离职安排",
+      "url": "https://smmirror.com/nearly-90-santa-monica-workers-take-buyouts-over-office-mandate/",
+      "source": "Santa Monica Mirror",
+      "topic": "就业与工作",
+      "published_at": "2026-12-15T14:01:24.000Z",
+      "excerpt": "89名员工接受最长六个月的带薪过渡安排；政策计划自2027年1月起要求每周至少到岗三天。",
+      "score": 70.5,
+      "score1": 71,
+      "score2": 70,
+      "independent_sources": 1,
+      "roles": [
+        "市政员工",
+        "人力资源管理人员"
+      ],
+      "domestic_relevance": "国内人力资源管理者和远程岗位求职者可参考返岗政策及离职过渡安排。",
+      "evidence": [
+        {
+          "title": "Nearly 90 Santa Monica workers quit with six-month paid buyouts ahead of return-to-office rule",
+          "url": "https://smmirror.com/nearly-90-santa-monica-workers-take-buyouts-over-office-mandate/",
+          "source": "Santa Monica Mirror"
+        }
+      ]
+    },
+    {
+      "title": "中央经济工作会议提出提高劳动报酬和居民收入比重",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749279.shtml",
+      "source": "中国新闻网",
+      "topic": "国家政策",
+      "published_at": "2026-12-15T12:50:41.000Z",
+      "excerpt": "报道援引中央经济工作会议部署，提出提高劳动报酬和居民收入两个比重。",
+      "score": 70,
+      "score1": 70,
+      "score2": 70,
+      "independent_sources": 1,
+      "roles": [
+        "劳动者"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "“技术惠民、科技向善”，标注创新大国的民生温度",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749279.shtml",
+          "source": "中国新闻网"
+        }
+      ]
+    },
+    {
       "title": "景烁科技霍达讲述从研究院到数据基础设施创业经历",
       "url": "https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html",
       "source": "雷峰网",
@@ -1984,34 +2070,6 @@
           "title": "景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人",
           "url": "https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html",
           "source": "雷峰网"
-        }
-      ]
-    },
-    {
-      "title": "中央经济工作会议提出提高劳动报酬和居民收入比重",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749279.shtml",
-      "source": "中国新闻网",
-      "topic": "国家政策",
-      "published_at": "2026-12-15T12:50:41.000Z",
-      "excerpt": "报道援引中央经济工作会议部署，提出提高劳动报酬和居民收入两个比重。",
-      "score": 70,
-      "score1": 70,
-      "score2": 70,
-      "independent_sources": 2,
-      "roles": [
-        "劳动者"
-      ],
-      "domestic_relevance": "",
-      "evidence": [
-        {
-          "title": "聚焦中央经济工作会议｜宏观政策取向中首次单独强调“就业优先”",
-          "url": "https://finance.sina.cn/2026-12-13/detail-inkcycfi2322271.d.html?vt",
-          "source": "新浪财经_金融信息服务商"
-        },
-        {
-          "title": "“技术惠民、科技向善”，标注创新大国的民生温度",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749279.shtml",
-          "source": "中国新闻网"
         }
       ]
     },
@@ -2038,56 +2096,7 @@
           "source": "雷峰网"
         }
       ]
-    },
-    {
-      "title": "雷峰网报道人工智能工作平台取代企业软件之辩",
-      "url": "https://www.leiphone.com/category/industrynews/VKWRpQcTRayyRU2K.html",
-      "source": "雷峰网",
-      "topic": "AI 应用",
-      "published_at": "2026-12-15T05:24:00.000Z",
-      "excerpt": "报道记录企业人工智能大会辩论：一方认为工作入口可能转向人工智能平台，另一方强调企业软件承载业务规则、权限和审计。",
-      "score": 69,
-      "score1": 69,
-      "score2": 69,
-      "independent_sources": 1,
-      "roles": [
-        "企业软件产品经理",
-        "企业软件工程师",
-        "办公人员"
-      ],
-      "domestic_relevance": "",
-      "evidence": [
-        {
-          "title": "2026 To B观察：AI工作平台会取代企业软件吗？",
-          "url": "https://www.leiphone.com/category/industrynews/VKWRpQcTRayyRU2K.html",
-          "source": "雷峰网"
-        }
-      ]
-    },
-    {
-      "title": "报道披露申通部分长途干线由双驾转为单驾",
-      "url": "https://www.leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html",
-      "source": "雷峰网",
-      "topic": "其他背景",
-      "published_at": "2026-12-15T10:45:00.000Z",
-      "excerpt": "报道援引申通公告称，智能辅助驾驶车辆从2024年的368辆增至2025年的547辆，部分长途干线由双驾转为单驾。",
-      "score": 69,
-      "score1": 69,
-      "score2": 69,
-      "independent_sources": 1,
-      "roles": [
-        "长途货车司机",
-        "自动驾驶研发人员"
-      ],
-      "domestic_relevance": "",
-      "evidence": [
-        {
-          "title": "智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？",
-          "url": "https://www.leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html",
-          "source": "雷峰网"
-        }
-      ]
     }
   ],
-  "issue_revision": 1
+  "issue_revision": 2
 }
