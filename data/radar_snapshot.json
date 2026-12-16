@@ -6,55 +6,55 @@
     "attribution": "AI职场雷达 · 欧八同学",
     "source": "https://oubacareer.com/radar/"
   },
-  "weekly_through": "2026-12-16T15:05:03.136Z",
-  "changes_through": "2026-12-16T15:05:03.136Z",
-  "issue_revision": 1,
-  "issue_cutoff": "2026-12-16T15:04:36.020Z",
+  "weekly_through": "2026-12-16T15:35:36.821Z",
+  "changes_through": "2026-12-16T15:35:36.821Z",
+  "issue_revision": 2,
+  "issue_cutoff": "2026-12-16T15:35:32.221Z",
   "creator_topics": [
     {
-      "title": "虚拟电厂机会在哪里：先找交易与工程的交叉岗位",
+      "title": "政策机会先看落地链条：安全治理与虚拟电厂需要什么人",
       "angle": "国家政策红利",
-      "thesis": "政策明确市场建设方向，个人机会要通过具体项目和岗位验证。",
-      "audience": "能源、电气、自动化和数据从业者",
+      "thesis": "政策能指明能力准备方向，但招聘和薪资机会须等待地方规则、项目和企业岗位共同验证。",
+      "audience": "制造、能源、自动化及工程求职者",
       "evidence": [
+        {
+          "title": "生产安全事故隐患排查治理条例",
+          "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm"
+        },
         {
           "title": "虚拟电厂参与电力市场交易工作指引",
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261201_1409184.html"
-        },
-        {
-          "title": "指引答记者问",
-          "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261201_1409188.html"
         }
       ]
     },
     {
-      "title": "跨城选择先看岗位结构，再算到手结余",
+      "title": "北京岗位多、深圳中位数高：先看样本再选城",
       "angle": "地域与薪资博弈",
-      "thesis": "城市中位数能提示调查方向，不能替代同岗位、同成本比较。",
-      "audience": "考虑跨城跳槽或返乡的求职者",
+      "thesis": "城市选择应比较同类岗位的可得收入和生活成本，不能只按少量样本的中位数排序。",
+      "audience": "跨城求职者、考虑返乡或异地就业者",
       "evidence": [
         {
-          "title": "北京国际专利代理师助理",
-          "url": "https://www.iguopin.com/job/detail?id=218457173968027829"
+          "title": "武汉数字IC设计工程师",
+          "url": "https://www.ncss.cn/student/jobs/PcBvKhvAzQkeBnJrmEt7yJ/detail.html"
         },
         {
-          "title": "重庆应用技术职业学院教师招聘",
-          "url": "https://www.ncss.cn/student/jobs/WBVgPpG8qfr4w9bSRF6voi/detail.html"
+          "title": "上海后端开发工程师",
+          "url": "https://www.ncss.cn/student/jobs/Esos4GxfMnZg3tnDsr2UbR/detail.html"
         }
       ]
     },
     {
-      "title": "从会用AI到能验收AI：测试和安全能力正在靠近",
+      "title": "从会调用AI到能验收AI：工程师的新分工",
       "angle": "AI冲击与技能重构",
-      "thesis": "更可迁移的能力是把AI接入具体流程，并对结果、风险和质量负责。",
-      "audience": "测试、研发、安全及计划转岗AI的从业者",
+      "thesis": "AI参与执行后，任务设计、评测、安全和人工审查成为可迁移的关键能力。",
+      "audience": "软件工程师、测试人员和希望转向AI应用的从业者",
       "evidence": [
         {
-          "title": "腾讯云音视频测试工程师",
+          "title": "腾讯音视频测试工程师招聘",
           "url": "https://careers.tencent.com/jobdesc.html?postId=2100396691214745600"
         },
         {
-          "title": "Anthropic智能体代码维护案例",
+          "title": "Anthropic智能体参与代码维护",
           "url": "https://www.ithome.com/1/042/572.htm"
         },
         {
@@ -64,17 +64,17 @@
       ]
     },
     {
-      "title": "组织压层之后，交付证据比头衔更能支撑谈薪",
+      "title": "部门重组时，先确认职责和考核再谈薪",
       "angle": "在职防风险与谈薪筹码",
-      "thesis": "职责变化时，应先确认责任与考核，再用可核验成果讨论薪酬。",
-      "audience": "组织调整中的项目负责人、运营及研发人员",
+      "thesis": "组织压层可能改变职责与评价方式，员工应把新增责任和可验证成果转化为谈判依据。",
+      "audience": "经历组织调整的产品、运营、研发和管理人员",
       "evidence": [
         {
           "title": "腾讯游戏发行线调整",
           "url": "https://m.21jingji.com/article/20261216/herald/6002de252ff924430469cd255b8b0643.html"
         },
         {
-          "title": "阅文压缩汇报层级",
+          "title": "阅文组织调整",
           "url": "https://www.tmtpost.com/8241891.html"
         },
         {
@@ -84,13 +84,13 @@
       ]
     },
     {
-      "title": "校招别只盯算法：专利、芯片与机器人都有交叉入口",
-      "angle": "应届生与国央企及硬科技",
-      "thesis": "应届生应按学历、专业和实际技能筛选平台岗位，避免把高薪个案当作普遍起点。",
-      "audience": "应届生、硕博毕业生及硬科技转岗者",
+      "title": "校招不只盯互联网：从真实门槛寻找硬科技入口",
+      "angle": "应届生、国聘与硬科技",
+      "thesis": "公开招聘平台提供了知识产权、芯片和机器人等入口，学历与技能匹配比岗位热度更重要。",
+      "audience": "应届毕业生、硕博求职者及硬科技转岗者",
       "evidence": [
         {
-          "title": "国聘网国际专利代理师助理",
+          "title": "专利代理师助理校招",
           "url": "https://www.iguopin.com/job/detail?id=218457173968027829"
         },
         {
@@ -98,47 +98,47 @@
           "url": "https://www.ncss.cn/student/jobs/PcBvKhvAzQkeBnJrmEt7yJ/detail.html"
         },
         {
-          "title": "山东大学工程机器人系",
-          "url": "https://www.ithome.com/1/043/145.htm"
+          "title": "具身操作算法工程师",
+          "url": "https://www.ncss.cn/student/jobs/ATJ8gpaCRVvMxv4KFYskmL/detail.html"
         }
       ]
     },
     {
-      "title": "AI招聘增长，不等于所有人都要转算法",
+      "title": "AI岗位增速很快，普通人的薪资分布仍值得看清",
       "angle": "反常识行业洞察",
-      "thesis": "AI需求既创造专业岗位，也改变销售、测试与内容等原有工作。",
-      "audience": "担心被AI替代的非算法从业者",
+      "thesis": "热门赛道扩张与多数岗位薪资处于较低区间可以同时成立，不能用高薪个案代表整体。",
+      "audience": "关注AI转岗、担心行业变化的职场人",
       "evidence": [
         {
           "title": "脉脉AI岗位增长报告",
           "url": "https://www.ithome.com/1/043/035.htm"
         },
         {
-          "title": "百度汽车AI解决方案售前",
-          "url": "https://talent.baidu.com/jobs/detail/SOCIAL/76832d81-b6b7-4e99-a3e3-f8f6d4b03bd3"
+          "title": "远程AI视频工程师招聘",
+          "url": "https://www.v2ex.com/t/1265242"
         },
         {
-          "title": "远程AI视频工程师",
-          "url": "https://www.v2ex.com/t/1265242"
+          "title": "AI辅助广告素材生产",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4MTcxODM2MA==&mid=2247754362&idx=1&sn=a10c4a7356abf40b05c50276fa8fbcbf"
         }
       ]
     },
     {
-      "title": "选题：AI让团队日产60条素材，编导的价值转移到哪里？",
+      "title": "可直接开写：AI帮公司提效，员工凭什么获得回报？",
       "angle": "职场内容创作选题",
-      "thesis": "可从产量、质量验收和薪酬分配三个环节解释AI改造内容生产的真实边界。",
-      "audience": "职场、AI应用及内容行业创作者",
+      "thesis": "用实际岗位要求、组织变化和薪酬研究搭建证据链，比笼统讨论AI替代更能帮助读者行动。",
+      "audience": "职业发展、科技及管理领域内容创作者",
       "evidence": [
         {
-          "title": "教培团队AI制作素材案例",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzU4MTcxODM2MA==&mid=2247754362&idx=1&sn=a10c4a7356abf40b05c50276fa8fbcbf"
+          "title": "腾讯测试岗位",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2100396691214745600"
         },
         {
-          "title": "AI视频工程师招聘",
-          "url": "https://www.v2ex.com/t/1265242"
+          "title": "阅文压缩汇报层级",
+          "url": "https://www.tmtpost.com/8241891.html"
         },
         {
-          "title": "AI行业提效与薪酬报道",
+          "title": "美国AI提效与薪酬研究报道",
           "url": "https://www.fastcompany.com/91658550/ai-is-making-workers-more-productive-without-leading-to-higher-pay?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss"
         }
       ]
@@ -1244,21 +1244,21 @@
       "observed": "2026-12-16T15:01:55.216Z"
     }
   ],
-  "exported_at_utc": "2026-12-16T15:31:30Z",
-  "source_fingerprint": "2112fb00c85ede3739d7",
+  "exported_at_utc": "2026-12-16T15:41:29Z",
+  "source_fingerprint": "28797f69bbabe1b6525b",
   "latest_run": {
-    "run_id": "daily-2026-12-16-2300",
+    "run_id": "daily-2026-12-16-2300-retry",
     "trigger_kind": "scheduled",
-    "finished_at": "2026-12-16T15:05:03.136Z",
+    "finished_at": "2026-12-16T15:35:36.821Z",
     "status": "partial"
   },
   "date": "2026-12-16",
   "weekly_range": "2026-12-14 ~ 2026-12-16",
   "stats": {
-    "total_runs": 98,
+    "total_runs": 99,
     "total_feed_items": 10419,
-    "daily_news_count": 1467,
-    "weekly_news_count": 2975,
+    "daily_news_count": 1468,
+    "weekly_news_count": 2976,
     "hot_candidates": 529,
     "board_count": 18,
     "public_board_count": 14,
@@ -1271,9 +1271,9 @@
     "overall_median_monthly_cny": 7500,
     "national_policies_count": 20,
     "receipts_count": 118,
-    "receipts_ok": 115,
-    "receipts_failed": 3,
-    "receipts_homepage_only": 0
+    "receipts_ok": 116,
+    "receipts_failed": 2,
+    "receipts_homepage_only": 1
   },
   "market_summary": {
     "as_of_day": "2026-12-16",
@@ -2120,34 +2120,34 @@
     "covered_cities": 29
   },
   "overall_trend": {
-    "headline": "AI重塑岗位分工，产业合规与工程能力打开新机会",
-    "executive_summary": "本期按公开展示口径筛选后有 995 条岗位记录，其中 781 条披露薪资，762 条可折算为人民币月薪。月薪中位数 7,500 元。政策方面，虚拟电厂交易指引和安全隐患治理条例分别指向能源市场建设与事前预防；企业端，腾讯测试岗位已要求用智能体构建工作流，阅文则压缩管理层级。报道援引会议部署关注AI就业影响，提示效率提升与岗位调整需同时观察。求职者宜把AI能力嵌入工程、测试或业务场景，并核算固定薪酬、项目稳定性和迁城成本；政策相关岗位需求及薪资变化仍需后续招聘数据验证。",
+    "headline": "AI重塑岗位分工，合规与工程需求值得提前布局",
+    "executive_summary": "本期按公开展示口径筛选后有 995 条岗位记录，其中 781 条披露薪资，762 条可折算为人民币月薪。月薪中位数 7,500 元。中央经济工作会议相关报道将AI就业影响纳入监测；腾讯的测试智能体岗位要求构建工作流和评测体系，Anthropic案例则显示代码补丁仍需人工审批，岗位价值正向场景设计、结果验证与责任承担延伸。与此同时，腾讯游戏和阅文组织调整提示，业务边界与汇报关系可能先于岗位名称改变。政策到新增招聘存在时滞，建议以真实项目、招聘条件及薪酬结构验证机会，避免将政策方向直接当作涨薪承诺。",
     "regional_pay_insight": "城市对照只计单一城市岗位。小时、日薪、外币和周期不明的样本单列，分档左含右不含。",
     "risk_signals": [
-      "腾讯游戏撤销V7产品部并调整职责，阅文压缩汇报层级；部门撤销不等同已证实裁员，但岗位边界和汇报关系可能变化。",
-      "东南亚智算中心部分项目据报道延期，出海工程人员应核实工期、驻外补贴及合同变更条款。",
-      "海外研究称AI暴露较高行业的生产率增长未伴随相应薪酬分化；效率提升不必然转化为个人加薪。",
-      "薪资样本中存在日薪、时薪及周期待核记录；另有四个月项目被标为月薪且已招满，比较报价前须核对实际周期、在招状态和社保。"
+      "腾讯游戏撤销V7产品部、阅文压缩汇报层级，提示部门合并、管理跨度扩大和职责迁移风险；现有事件未提供可核实的裁员人数。",
+      "AI工具提效未必自动转化为涨薪：美国相关行业研究观察到生产率增长与薪酬增长未同步分化，不能直接外推中国，但可作为谈薪提醒。",
+      "东南亚智算中心部分项目据从业者反映可能延期，出海工程人员应核实项目资金、工期变更和待岗安排。",
+      "部分高薪样本为远程岗位，周期、税社保和奖金口径可能不同；一条Web3样本已标注招满，且四个月总报酬与月薪字段存在冲突，不宜用于判断在招月薪。"
     ],
     "audience_actions": [
       {
         "group": "求职与跳槽者",
-        "advice": "筛选目标城市与岗位的同类标薪信息，核对固定薪资、绩效、社保及项目周期；用税后收入减住房和通勤成本比较机会。"
+        "advice": "按城市和同类岗位建立清单，分别核对固定月薪、奖金、社保、工作地点与招聘状态；对远程高薪岗要求书面确认结算周期和合同主体。"
       },
       {
         "group": "在职稳盘与谈薪者",
-        "advice": "记录项目交付、效率提升和业务结果，明确组织调整后的职责归属；谈薪时提交可核验成果及同岗位报价，并确认绩效规则。"
+        "advice": "整理近一季度可量化成果、跨团队职责和AI工具使用前后的质量与效率，组织调整时书面确认新职责、汇报对象及绩效口径，再据此谈薪。"
       },
       {
         "group": "应届生与转岗者",
-        "advice": "在国家24365和国聘网筛选学历及专业匹配岗位，制作一个含业务问题、AI使用边界和人工验收结果的作品，再投递目标岗位。"
+        "advice": "从国家24365和国聘的真实岗位倒推学历、专业及作品要求；选择一个方向制作可复现项目，并记录人工审核、错误处理和业务结果。"
       },
       {
         "group": "职场内容创作者",
-        "advice": "选取AI岗位薪酬、组织调整或跨城求职切口，逐条附原始链接，标注样本量、薪资口径和报道性质，避免把单例写成全国趋势。"
+        "advice": "用“岗位要求＋薪资样本量＋事件原文”组成选题证据卡，标明招聘平台和样本局限；将政策就业影响写成待验证的传导假设。"
       }
     ],
-    "generated_at": "2026-12-16T15:31:01.939Z"
+    "generated_at": "2026-12-16T15:40:33.534Z"
   },
   "national_policies": [
     {
@@ -2155,36 +2155,36 @@
       "issuer": "中国政府网 · 国务院",
       "date": "2026-12-15",
       "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-      "policy_core": "条例自2027年1月1日起施行，推动安全生产治理向事前预防转型，提高隐患排查治理质量。",
-      "employment_transmission": "条例实施可能促使企业完善隐患排查与治理流程，带动工程、安全和现场管理相关能力需求；本期先进制造、能源与工程有105岗，标薪103岗、中位数8500元。具体增聘和薪资倾斜尚待验证。",
-      "strategic_advice": "工程从业者可梳理现场风险识别、整改闭环和跨部门协作经历，结合目标行业核实岗位要求及适用资质。"
+      "policy_core": "条例自2027年1月1日起施行，强调深入排查治理事故隐患，推动安全生产治理向事前预防转型。",
+      "employment_transmission": "事前预防导向可能促使企业加强隐患识别、整改和过程记录，从而增加对安全管理、设备维护及工程人员相关能力的要求。先进制造、能源与工程样本有105条岗位、103条披露薪资，中位数8500元；这只能作为相关市场背景，不能证明条例已带来新增招聘或薪资上涨。",
+      "strategic_advice": "工程和制造从业者可梳理设备巡检、隐患闭环及整改记录经验，对照目标岗位补齐安全管理能力，并跟踪企业具体招聘要求。"
     },
     {
       "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
       "issuer": "中国政府网 · 国务院",
       "date": "2026-12-15",
       "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
-      "policy_core": "国务院原则同意太湖流域防洪规划，批复涉及上海、江苏、浙江和安徽等地。",
-      "employment_transmission": "规划后续落实可能形成水利工程、监测和项目管理需求；样本覆盖上海及江苏、浙江、安徽岗位，但现有岗位不能证明由该规划直接产生，也无法据此判断薪资变化。",
-      "strategic_advice": "相关专业人员可关注沿线地区后续项目和招聘公告，整理工程设计、施工管理或监测方面的可验证经历。"
+      "policy_core": "国务院原则同意太湖流域防洪规划；批复涉及上海、江苏、浙江、安徽及相关部门。",
+      "employment_transmission": "规划实施若形成具体项目，可能带动流域工程规划、建设和运维需求。上海样本有123条岗位，先进制造、能源与工程样本有105条，但输入未提供防洪项目投资、招聘数量或工资，无法判断落地规模与薪资倾斜。",
+      "strategic_advice": "有土木、水利、机电背景者可关注涉及地区的项目公告和企业招聘，提前整理施工、运维或工程协调经历，核实项目周期与工作地点。"
     },
     {
       "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
       "issuer": "中国政府网 · 国务院",
       "date": "2026-12-02",
       "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
-      "policy_core": "意见提出深入推进基础教育高质量发展，加快建设教育强国；输入摘录未提供具体措施。",
-      "employment_transmission": "政策可能影响地方教育资源配置和教师能力建设，进而影响教师及教学支持岗位；本期天津样本含数学、物理教师，但没有证据表明这些招聘由该意见直接带动，薪资倾斜亦无法判断。",
-      "strategic_advice": "教育求职者可先核对目标地区招聘公告、学段学科和资格要求，避免仅凭政策标题推断编制或薪酬。"
+      "policy_core": "意见聚焦深入推进基础教育高质量发展、加快建设教育强国；输入摘录未提供具体措施。",
+      "employment_transmission": "教育质量导向可能影响地方学校对教师教学能力和专业发展的要求，但具体编制、招聘与薪酬取决于地方实施安排。样本中天津出现数学、物理教师岗位，上海出现音乐相关教师岗位；后者教育阶段未明确，不能据此认定属于基础教育政策直接带动。",
+      "strategic_advice": "有意进入基础教育者应查看目标地区学校招聘公告，核对学段、学科、教师资格和用工性质，并准备教学设计与试讲材料。"
     },
     {
       "title": "关于印发《虚拟电厂参与电力市场交易工作指引》的通知(发改办能源〔2026〕814号)",
       "issuer": "国家发改委",
       "date": "2026-12-01",
       "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261201_1409184.html",
-      "policy_core": "国家发展改革委办公厅、国家能源局综合司印发虚拟电厂参与电力市场交易工作指引；输入摘录未列出具体交易规则。",
-      "employment_transmission": "交易机制推进可能增加企业对电力市场、能源数据和工程协同能力的需求；西安样本含电气、机械技术工程师，先进制造、能源与工程整体中位数8500元，但不能认定上述岗位直接服务虚拟电厂或获得政策溢价。",
-      "strategic_advice": "电气、自动化及数据从业者可学习当地电力市场规则，关注企业实际业务和招聘要求，并以项目案例展示跨专业能力。"
+      "policy_core": "国家发展改革委办公厅、国家能源局综合司联合印发虚拟电厂参与电力市场交易工作指引；输入摘录未展示具体交易规则。",
+      "employment_transmission": "交易指引为虚拟电厂参与市场提供政策方向，若地方规则和项目推进，可能带动电力交易、负荷管理及软件系统相关能力需求。先进制造、能源与工程样本中位数8500元，软件与硬科技研发中位数9000元；两者均非虚拟电厂专属薪资。",
+      "strategic_advice": "电力、自动化及软件从业者可学习目标地区电力市场规则，梳理负荷预测、调度或数据系统经验，关注具体项目和岗位的职责边界。"
     },
     {
       "title": "跨境赌博防治条例",
@@ -19448,6 +19448,30 @@
       ]
     },
     {
+      "title": "银河通用计划培养一万名具身智能开发者",
+      "url": "https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html",
+      "source": "雷峰网",
+      "topic": "AI 应用",
+      "published_at": "2026-12-16T09:52:00.000Z",
+      "excerpt": "报道指出银河通用在生态大会发布机器人本体，并计划投入十亿元建设开发者生态、培养一万名开发者。",
+      "score": 75,
+      "score1": 76,
+      "score2": 74,
+      "independent_sources": 1,
+      "roles": [
+        "机器人开发者",
+        "具身智能研究员"
+      ],
+      "domestic_relevance": "机器人开发者可关注人才培养计划和具身智能招聘方向。",
+      "evidence": [
+        {
+          "title": "具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能",
+          "url": "https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html",
+          "source": "雷峰网"
+        }
+      ]
+    },
+    {
       "title": "阅文启动组织调整并压缩汇报层级",
       "url": "https://www.tmtpost.com/8241891.html",
       "source": "钛媒体 · 大公司",
@@ -19513,11 +19537,6 @@
       ],
       "domestic_relevance": "国内科技和金融从业者可参考人工智能提效与薪酬增长的比较。",
       "evidence": [
-        {
-          "title": "Anthropic报告：AI未对失业率或工资有明显影响",
-          "url": "https://www.eeo.com.cn/2026/1216/1128433.shtml",
-          "source": "经济观察报 · 科技与互联网"
-        },
         {
           "title": "AI is making workers more productive—without leading to higher pay",
           "url": "https://www.fastcompany.com/91658550/ai-is-making-workers-more-productive-without-leading-to-higher-pay?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
@@ -19600,6 +19619,29 @@
           "title": "The AI skill that employers want the most might surprise you",
           "url": "https://www.fastcompany.com/91658521/the-ai-skill-that-employers-want-the-most-might-surprise-you?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
           "source": "FastCompany"
+        }
+      ]
+    },
+    {
+      "title": "腾讯招聘企业微信智能体评测算法工程师",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2064239874424352768",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-16",
+      "excerpt": "岗位负责办公场景评测体系、数据集和自动评分；材料中的工作地点标注存在冲突。",
+      "score": 73,
+      "score1": 73,
+      "score2": 73,
+      "independent_sources": 1,
+      "roles": [
+        "评测算法工程师"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "腾讯招聘「企业微信-评测算法工程师-Agent方向（北京/成都）」（广州）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2064239874424352768",
+          "source": "腾讯"
         }
       ]
     },
@@ -19746,29 +19788,6 @@
       ]
     },
     {
-      "title": "腾讯在深圳招聘边缘安全加速测试工程师",
-      "url": "https://careers.tencent.com/jobdesc.html?postId=2100399124452130816",
-      "source": "腾讯",
-      "topic": "招聘与内推",
-      "published_at": "2026-12-16",
-      "excerpt": "岗位负责边缘云测试与安全评测，并要求探索用人工智能智能体提升测试效率。",
-      "score": 72,
-      "score1": 71,
-      "score2": 73,
-      "independent_sources": 1,
-      "roles": [
-        "测试工程师"
-      ],
-      "domestic_relevance": "",
-      "evidence": [
-        {
-          "title": "腾讯招聘「腾讯云-边缘安全加速测试工程师（测试agent开发方向）」（深圳）",
-          "url": "https://careers.tencent.com/jobdesc.html?postId=2100399124452130816",
-          "source": "腾讯"
-        }
-      ]
-    },
-    {
       "title": "山东大学工程机器人系揭牌并已招收首届实验班",
       "url": "https://www.ithome.com/1/043/145.htm",
       "source": "IT之家 · 职场相关报道",
@@ -19789,6 +19808,29 @@
           "title": "山东大学成立全国首个工程机器人系，首届新工科实验班已招收 30 人",
           "url": "https://www.ithome.com/1/043/145.htm",
           "source": "IT之家"
+        }
+      ]
+    },
+    {
+      "title": "武汉锂钠氪锶招聘全程使用人工智能编程的工程师",
+      "url": "https://www.v2ex.com/t/1265202",
+      "source": "V2EX 多节点 · 职场招聘与程序员",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-16T07:54:45.000Z",
+      "excerpt": "武汉岗位要求三年以上编程经验、完整项目经历和独立交付能力，工作需全程使用人工智能编程。",
+      "score": 70.5,
+      "score1": 70,
+      "score2": 71,
+      "independent_sources": 1,
+      "roles": [
+        "应用交付工程师"
+      ],
+      "domestic_relevance": "应用交付工程师可参考人工智能编程岗位的经验与作品要求。",
+      "evidence": [
+        {
+          "title": "武汉招聘｜我们团队 100% AI Coding，寻找真正懂产品、能独立交付的工程师",
+          "url": "https://www.v2ex.com/t/1265202",
+          "source": "武汉锂钠氪锶科技有限公司"
         }
       ]
     },
@@ -19899,6 +19941,29 @@
       ]
     },
     {
+      "title": "大众批准奥迪在美国建厂并计划创造约4500个岗位",
+      "url": "https://www.ithome.com/1/043/135.htm",
+      "source": "IT之家 · 职场相关报道",
+      "topic": "其他背景",
+      "published_at": "2026-12-16T12:31:19.000Z",
+      "excerpt": "奥迪计划投资约四十亿美元建设佐治亚州工厂，预计创造约四千五百个就业岗位。",
+      "score": 66.5,
+      "score1": 66,
+      "score2": 67,
+      "independent_sources": 1,
+      "roles": [
+        "汽车制造业员工"
+      ],
+      "domestic_relevance": "汽车制造业求职者可参考海外新厂创造岗位的规模。",
+      "evidence": [
+        {
+          "title": "大众批准奥迪投资 40 亿美元在美国建厂，年产能预计约 20 万辆",
+          "url": "https://www.ithome.com/1/043/135.htm",
+          "source": "IT之家"
+        }
+      ]
+    },
+    {
       "title": "泰菲协助被高薪招聘诱赴俄罗斯参军的公民",
       "url": "https://www.zaobao.com.sg/news/sea/story20261216-10165220",
       "source": "联合早报",
@@ -19948,30 +20013,6 @@
       ]
     },
     {
-      "title": "惠科将30亿元显示技术项目由长沙迁至绵阳",
-      "url": "https://www.ithome.com/1/043/128.htm",
-      "source": "IT之家 · 职场相关报道",
-      "topic": "工程与技能",
-      "published_at": "2026-12-16T12:19:56.000Z",
-      "excerpt": "惠科公告称项目改由绵阳实施，并由自建厂房调整为租赁厂房，拟依托当地产业和人才资源。",
-      "score": 66,
-      "score1": 66,
-      "score2": 66,
-      "independent_sources": 1,
-      "roles": [
-        "显示技术研发人员",
-        "项目建设人员"
-      ],
-      "domestic_relevance": "显示技术研发人员可关注产业项目及人才资源布局。",
-      "evidence": [
-        {
-          "title": "惠科 30 亿元氧化物显示技术研发及产业化项目由长沙迁至绵阳",
-          "url": "https://www.ithome.com/1/043/128.htm",
-          "source": "IT之家"
-        }
-      ]
-    },
-    {
       "title": "劲牌称用人工智能提效并承诺不减员不降薪",
       "url": "https://m.mydrivers.com/newsview/1173748.html",
       "source": "快科技",
@@ -19999,82 +20040,16 @@
           "source": "快科技"
         }
       ]
-    },
-    {
-      "title": "于东来称胖东来保洁月薪达到八九千元",
-      "url": "https://m.sohu.com/a/1115476058_116062?scm",
-      "source": "Sohu",
-      "topic": "就业与工作",
-      "published_at": "2026-12-16T02:44:42.000Z",
-      "excerpt": "于东来称保洁月薪达到八九千元，员工最低工资可能为6000元；提要未说明统计范围。",
-      "score": 66,
-      "score1": 67,
-      "score2": 65,
-      "independent_sources": 4,
-      "roles": [
-        "保洁员",
-        "零售员工"
-      ],
-      "domestic_relevance": "零售和后勤人员可参考企业披露的岗位薪酬。",
-      "evidence": [
-        {
-          "title": "于东来：胖东来保洁薪资已达到八、九千元",
-          "url": "https://www.thepaper.cn/newsDetail_forward_34712013",
-          "source": "ThePaper.cn"
-        },
-        {
-          "title": "于东来谈胖东来薪资：保洁月薪八九千保底6000 老板挣百万应分团队50万",
-          "url": "https://news.mydrivers.com/1/1173/1173633.htm",
-          "source": "驱动之家"
-        },
-        {
-          "title": "保洁月薪八九千，胖东来的高薪不是神话是闭环_公司新闻",
-          "url": "https://finance.stockstar.com/IG2026121600029424.shtml",
-          "source": "证券之星"
-        },
-        {
-          "title": "于东来：胖东来保洁月薪八九千， 12月15日，于东来分享胖东来薪资现状。于东来透露，胖东来保洁薪资已经达到八、九千元。于东来表示，企业能力大的给员工多分点，能力小的少分点，但最起码要让员工生活说得过去，在胖东来，员工的最低工资可能有6000元。同时，",
-          "url": "https://m.sohu.com/a/1115476058_116062?scm",
-          "source": "Sohu"
-        },
-        {
-          "title": "于东来：胖东来的人贵，保洁薪资至少八九千元",
-          "url": "https://m.sohu.com/a/1115585518_121443915?scm",
-          "source": "Sohu"
-        },
-        {
-          "title": "于东来：胖东来保洁员薪资已达到八九千元",
-          "url": "https://news.ifeng.com/c/8ytkjbS57Js",
-          "source": "凤凰网"
-        }
-      ]
-    },
-    {
-      "title": "人社部等七部门整治技能评价包过代考",
-      "url": "https://feng.ifeng.com/c/8ys0S451KKn",
-      "source": "凤凰网",
-      "topic": "国家政策",
-      "published_at": "2026-12-15T01:17:24.000Z",
-      "excerpt": "人社部等七部门联合发布通知，整治职业技能评价中的包过、代考等乱象。",
-      "score": 64,
-      "score1": 64,
-      "score2": 64,
-      "independent_sources": 1,
-      "roles": [
-        "技能人才",
-        "职业技能评价人员"
-      ],
-      "domestic_relevance": "",
-      "evidence": [
-        {
-          "title": "人社部、中央网信办、中央编办、工信部、公安部、民政部、市场监管总局联合发布通知，整治职业技能评价“包过”“代考”等乱象",
-          "url": "https://feng.ifeng.com/c/8ys0S451KKn",
-          "source": "凤凰网"
-        }
-      ]
     }
   ],
   "benchmarks": [
+    {
+      "title": "基于市场招聘大数据的薪酬信息发布",
+      "source": "中国劳动和社会保障科学研究院",
+      "topic": "薪酬研究",
+      "url": "https://www.calss.net.cn/p1/kybgList/20261109/46255.html",
+      "excerpt": ""
+    },
     {
       "title": "10月份国民经济运行总体平稳、向新向优",
       "source": "国家统计局",

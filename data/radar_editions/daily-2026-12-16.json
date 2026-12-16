@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "kind": "daily",
-  "through": "2026-12-16T15:05:03.136Z",
+  "through": "2026-12-16T15:35:36.821Z",
   "partial": true,
   "revision": 1,
   "boards": [
@@ -1205,7 +1205,7 @@
     }
   ],
   "public_salary": {
-    "through": "2026-12-16T15:05:03.136Z",
+    "through": "2026-12-16T15:35:36.821Z",
     "boards": [
       "adtec",
       "cloudpense",
@@ -1513,6 +1513,30 @@
       ]
     },
     {
+      "title": "银河通用计划培养一万名具身智能开发者",
+      "url": "https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html",
+      "source": "雷峰网",
+      "topic": "AI 应用",
+      "published_at": "2026-12-16T09:52:00.000Z",
+      "excerpt": "报道指出银河通用在生态大会发布机器人本体，并计划投入十亿元建设开发者生态、培养一万名开发者。",
+      "score": 75,
+      "score1": 76,
+      "score2": 74,
+      "independent_sources": 1,
+      "roles": [
+        "机器人开发者",
+        "具身智能研究员"
+      ],
+      "domestic_relevance": "机器人开发者可关注人才培养计划和具身智能招聘方向。",
+      "evidence": [
+        {
+          "title": "具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能",
+          "url": "https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html",
+          "source": "雷峰网"
+        }
+      ]
+    },
+    {
       "title": "阅文启动组织调整并压缩汇报层级",
       "url": "https://www.tmtpost.com/8241891.html",
       "source": "钛媒体 · 大公司",
@@ -1578,11 +1602,6 @@
       ],
       "domestic_relevance": "国内科技和金融从业者可参考人工智能提效与薪酬增长的比较。",
       "evidence": [
-        {
-          "title": "Anthropic报告：AI未对失业率或工资有明显影响",
-          "url": "https://www.eeo.com.cn/2026/1216/1128433.shtml",
-          "source": "经济观察报 · 科技与互联网"
-        },
         {
           "title": "AI is making workers more productive—without leading to higher pay",
           "url": "https://www.fastcompany.com/91658550/ai-is-making-workers-more-productive-without-leading-to-higher-pay?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
@@ -1665,6 +1684,29 @@
           "title": "The AI skill that employers want the most might surprise you",
           "url": "https://www.fastcompany.com/91658521/the-ai-skill-that-employers-want-the-most-might-surprise-you?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
           "source": "FastCompany"
+        }
+      ]
+    },
+    {
+      "title": "腾讯招聘企业微信智能体评测算法工程师",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2064239874424352768",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-16",
+      "excerpt": "岗位负责办公场景评测体系、数据集和自动评分；材料中的工作地点标注存在冲突。",
+      "score": 73,
+      "score1": 73,
+      "score2": 73,
+      "independent_sources": 1,
+      "roles": [
+        "评测算法工程师"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "腾讯招聘「企业微信-评测算法工程师-Agent方向（北京/成都）」（广州）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2064239874424352768",
+          "source": "腾讯"
         }
       ]
     },
@@ -1811,29 +1853,6 @@
       ]
     },
     {
-      "title": "腾讯在深圳招聘边缘安全加速测试工程师",
-      "url": "https://careers.tencent.com/jobdesc.html?postId=2100399124452130816",
-      "source": "腾讯",
-      "topic": "招聘与内推",
-      "published_at": "2026-12-16",
-      "excerpt": "岗位负责边缘云测试与安全评测，并要求探索用人工智能智能体提升测试效率。",
-      "score": 72,
-      "score1": 71,
-      "score2": 73,
-      "independent_sources": 1,
-      "roles": [
-        "测试工程师"
-      ],
-      "domestic_relevance": "",
-      "evidence": [
-        {
-          "title": "腾讯招聘「腾讯云-边缘安全加速测试工程师（测试agent开发方向）」（深圳）",
-          "url": "https://careers.tencent.com/jobdesc.html?postId=2100399124452130816",
-          "source": "腾讯"
-        }
-      ]
-    },
-    {
       "title": "山东大学工程机器人系揭牌并已招收首届实验班",
       "url": "https://www.ithome.com/1/043/145.htm",
       "source": "IT之家 · 职场相关报道",
@@ -1854,6 +1873,29 @@
           "title": "山东大学成立全国首个工程机器人系，首届新工科实验班已招收 30 人",
           "url": "https://www.ithome.com/1/043/145.htm",
           "source": "IT之家"
+        }
+      ]
+    },
+    {
+      "title": "武汉锂钠氪锶招聘全程使用人工智能编程的工程师",
+      "url": "https://www.v2ex.com/t/1265202",
+      "source": "V2EX 多节点 · 职场招聘与程序员",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-16T07:54:45.000Z",
+      "excerpt": "武汉岗位要求三年以上编程经验、完整项目经历和独立交付能力，工作需全程使用人工智能编程。",
+      "score": 70.5,
+      "score1": 70,
+      "score2": 71,
+      "independent_sources": 1,
+      "roles": [
+        "应用交付工程师"
+      ],
+      "domestic_relevance": "应用交付工程师可参考人工智能编程岗位的经验与作品要求。",
+      "evidence": [
+        {
+          "title": "武汉招聘｜我们团队 100% AI Coding，寻找真正懂产品、能独立交付的工程师",
+          "url": "https://www.v2ex.com/t/1265202",
+          "source": "武汉锂钠氪锶科技有限公司"
         }
       ]
     },
@@ -1964,6 +2006,29 @@
       ]
     },
     {
+      "title": "大众批准奥迪在美国建厂并计划创造约4500个岗位",
+      "url": "https://www.ithome.com/1/043/135.htm",
+      "source": "IT之家 · 职场相关报道",
+      "topic": "其他背景",
+      "published_at": "2026-12-16T12:31:19.000Z",
+      "excerpt": "奥迪计划投资约四十亿美元建设佐治亚州工厂，预计创造约四千五百个就业岗位。",
+      "score": 66.5,
+      "score1": 66,
+      "score2": 67,
+      "independent_sources": 1,
+      "roles": [
+        "汽车制造业员工"
+      ],
+      "domestic_relevance": "汽车制造业求职者可参考海外新厂创造岗位的规模。",
+      "evidence": [
+        {
+          "title": "大众批准奥迪投资 40 亿美元在美国建厂，年产能预计约 20 万辆",
+          "url": "https://www.ithome.com/1/043/135.htm",
+          "source": "IT之家"
+        }
+      ]
+    },
+    {
       "title": "泰菲协助被高薪招聘诱赴俄罗斯参军的公民",
       "url": "https://www.zaobao.com.sg/news/sea/story20261216-10165220",
       "source": "联合早报",
@@ -2013,30 +2078,6 @@
       ]
     },
     {
-      "title": "惠科将30亿元显示技术项目由长沙迁至绵阳",
-      "url": "https://www.ithome.com/1/043/128.htm",
-      "source": "IT之家 · 职场相关报道",
-      "topic": "工程与技能",
-      "published_at": "2026-12-16T12:19:56.000Z",
-      "excerpt": "惠科公告称项目改由绵阳实施，并由自建厂房调整为租赁厂房，拟依托当地产业和人才资源。",
-      "score": 66,
-      "score1": 66,
-      "score2": 66,
-      "independent_sources": 1,
-      "roles": [
-        "显示技术研发人员",
-        "项目建设人员"
-      ],
-      "domestic_relevance": "显示技术研发人员可关注产业项目及人才资源布局。",
-      "evidence": [
-        {
-          "title": "惠科 30 亿元氧化物显示技术研发及产业化项目由长沙迁至绵阳",
-          "url": "https://www.ithome.com/1/043/128.htm",
-          "source": "IT之家"
-        }
-      ]
-    },
-    {
       "title": "劲牌称用人工智能提效并承诺不减员不降薪",
       "url": "https://m.mydrivers.com/newsview/1173748.html",
       "source": "快科技",
@@ -2064,80 +2105,7 @@
           "source": "快科技"
         }
       ]
-    },
-    {
-      "title": "于东来称胖东来保洁月薪达到八九千元",
-      "url": "https://m.sohu.com/a/1115476058_116062?scm",
-      "source": "Sohu",
-      "topic": "就业与工作",
-      "published_at": "2026-12-16T02:44:42.000Z",
-      "excerpt": "于东来称保洁月薪达到八九千元，员工最低工资可能为6000元；提要未说明统计范围。",
-      "score": 66,
-      "score1": 67,
-      "score2": 65,
-      "independent_sources": 4,
-      "roles": [
-        "保洁员",
-        "零售员工"
-      ],
-      "domestic_relevance": "零售和后勤人员可参考企业披露的岗位薪酬。",
-      "evidence": [
-        {
-          "title": "于东来：胖东来保洁薪资已达到八、九千元",
-          "url": "https://www.thepaper.cn/newsDetail_forward_34712013",
-          "source": "ThePaper.cn"
-        },
-        {
-          "title": "于东来谈胖东来薪资：保洁月薪八九千保底6000 老板挣百万应分团队50万",
-          "url": "https://news.mydrivers.com/1/1173/1173633.htm",
-          "source": "驱动之家"
-        },
-        {
-          "title": "保洁月薪八九千，胖东来的高薪不是神话是闭环_公司新闻",
-          "url": "https://finance.stockstar.com/IG2026121600029424.shtml",
-          "source": "证券之星"
-        },
-        {
-          "title": "于东来：胖东来保洁月薪八九千， 12月15日，于东来分享胖东来薪资现状。于东来透露，胖东来保洁薪资已经达到八、九千元。于东来表示，企业能力大的给员工多分点，能力小的少分点，但最起码要让员工生活说得过去，在胖东来，员工的最低工资可能有6000元。同时，",
-          "url": "https://m.sohu.com/a/1115476058_116062?scm",
-          "source": "Sohu"
-        },
-        {
-          "title": "于东来：胖东来的人贵，保洁薪资至少八九千元",
-          "url": "https://m.sohu.com/a/1115585518_121443915?scm",
-          "source": "Sohu"
-        },
-        {
-          "title": "于东来：胖东来保洁员薪资已达到八九千元",
-          "url": "https://news.ifeng.com/c/8ytkjbS57Js",
-          "source": "凤凰网"
-        }
-      ]
-    },
-    {
-      "title": "人社部等七部门整治技能评价包过代考",
-      "url": "https://feng.ifeng.com/c/8ys0S451KKn",
-      "source": "凤凰网",
-      "topic": "国家政策",
-      "published_at": "2026-12-15T01:17:24.000Z",
-      "excerpt": "人社部等七部门联合发布通知，整治职业技能评价中的包过、代考等乱象。",
-      "score": 64,
-      "score1": 64,
-      "score2": 64,
-      "independent_sources": 1,
-      "roles": [
-        "技能人才",
-        "职业技能评价人员"
-      ],
-      "domestic_relevance": "",
-      "evidence": [
-        {
-          "title": "人社部、中央网信办、中央编办、工信部、公安部、民政部、市场监管总局联合发布通知，整治职业技能评价“包过”“代考”等乱象",
-          "url": "https://feng.ifeng.com/c/8ys0S451KKn",
-          "source": "凤凰网"
-        }
-      ]
     }
   ],
-  "issue_revision": 1
+  "issue_revision": 2
 }
