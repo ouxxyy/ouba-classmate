@@ -211,6 +211,9 @@
     <loc>https://oubacareer.com/radar/daily/2026-12-15/</loc>
   </url>
   <url>
+    <loc>https://oubacareer.com/radar/daily/2026-12-16/</loc>
+  </url>
+  <url>
     <loc>https://oubacareer.com/radar/weekly/2026-11-23/</loc>
   </url>
   <url>
@@ -238,13 +241,34 @@
     <loc>https://oubacareer.com/radar/salary/chongqing/</loc>
   </url>
   <url>
+    <loc>https://oubacareer.com/radar/salary/wuhan/</loc>
+  </url>
+  <url>
     <loc>https://oubacareer.com/radar/salary/tianjin/</loc>
+  </url>
+  <url>
+    <loc>https://oubacareer.com/radar/salary/guangzhou/</loc>
+  </url>
+  <url>
+    <loc>https://oubacareer.com/radar/salary/shenzhen/</loc>
   </url>
   <url>
     <loc>https://oubacareer.com/radar/salary/chenzhou/</loc>
   </url>
   <url>
-    <loc>https://oubacareer.com/radar/salary/qingdao/</loc>
+    <loc>https://oubacareer.com/radar/salary/haikou/</loc>
+  </url>
+  <url>
+    <loc>https://oubacareer.com/radar/salary/xian/</loc>
+  </url>
+  <url>
+    <loc>https://oubacareer.com/radar/salary/nanjing/</loc>
+  </url>
+  <url>
+    <loc>https://oubacareer.com/radar/salary/chengdu/</loc>
+  </url>
+  <url>
+    <loc>https://oubacareer.com/radar/salary/harbin/</loc>
   </url>
   <url>
     <loc>https://oubacareer.com/radar/salary/other/</loc>
@@ -256,10 +280,10 @@
     <loc>https://oubacareer.com/radar/salary/product/</loc>
   </url>
   <url>
-    <loc>https://oubacareer.com/radar/salary/education-health/</loc>
+    <loc>https://oubacareer.com/radar/salary/business/</loc>
   </url>
   <url>
-    <loc>https://oubacareer.com/radar/salary/business/</loc>
+    <loc>https://oubacareer.com/radar/salary/education-health/</loc>
   </url>
   <url>
     <loc>https://oubacareer.com/radar/salary/ai-algorithm/</loc>
@@ -274,9 +298,6 @@
     <loc>https://oubacareer.com/radar/employers/cd6362472aea60ef/</loc>
   </url>
   <url>
-    <loc>https://oubacareer.com/radar/employers/55370cb7f7ab8585/</loc>
-  </url>
-  <url>
     <loc>https://oubacareer.com/radar/employers/db2009caa8d767fa/</loc>
   </url>
   <url>
@@ -286,10 +307,16 @@
     <loc>https://oubacareer.com/radar/employers/53874092e000069b/</loc>
   </url>
   <url>
+    <loc>https://oubacareer.com/radar/employers/5137e82eebb5997c/</loc>
+  </url>
+  <url>
     <loc>https://oubacareer.com/radar/employers/7b80b6ea075b938c/</loc>
   </url>
   <url>
     <loc>https://oubacareer.com/radar/employers/9f4da2a8394d7c2d/</loc>
+  </url>
+  <url>
+    <loc>https://oubacareer.com/radar/employers/01403bea4a399449/</loc>
   </url>
   <url>
     <loc>https://oubacareer.com/radar/employers/dd83c9eb7b2f9cd4/</loc>
@@ -301,10 +328,13 @@
     <loc>https://oubacareer.com/radar/employers/2542d67cc4d7370d/</loc>
   </url>
   <url>
+    <loc>https://oubacareer.com/radar/employers/55e8f665585782d5/</loc>
+  </url>
+  <url>
     <loc>https://oubacareer.com/radar/employers/2d8b1b5aecf25930/</loc>
   </url>
   <url>
-    <loc>https://oubacareer.com/radar/employers/55e8f665585782d5/</loc>
+    <loc>https://oubacareer.com/radar/employers/c12a70fed478bec1/</loc>
   </url>
   <url>
     <loc>https://oubacareer.com/radar/employers/a0cbd9185832199d/</loc>
@@ -328,16 +358,7 @@
     <loc>https://oubacareer.com/radar/employers/be2d12b48d932b0c/</loc>
   </url>
   <url>
-    <loc>https://oubacareer.com/radar/employers/9925f3882b0634d6/</loc>
-  </url>
-  <url>
     <loc>https://oubacareer.com/radar/employers/bca0fec14103ea0f/</loc>
-  </url>
-  <url>
-    <loc>https://oubacareer.com/radar/employers/c8698665ac510d5f/</loc>
-  </url>
-  <url>
-    <loc>https://oubacareer.com/radar/employers/6d65613cdbedc2aa/</loc>
   </url>
   <url>
     <loc>https://oubacareer.com/radar/employers/1b7ebbd36fd32082/</loc>
@@ -346,7 +367,7 @@
     <loc>https://oubacareer.com/radar/employers/a4a00c44c5438574/</loc>
   </url>
   <url>
-    <loc>https://oubacareer.com/radar/employers/cef0734e53b711c1/</loc>
+    <loc>https://oubacareer.com/radar/employers/98a76299ea395d89/</loc>
   </url>
   <url>
     <loc>https://oubacareer.com/radar/employers/e244d02b5aaf425b/</loc>
@@ -361,10 +382,22 @@
     <loc>https://oubacareer.com/radar/employers/cb6de4da7e0b63a6/</loc>
   </url>
   <url>
+    <loc>https://oubacareer.com/radar/employers/61e9cc86f2cefe7a/</loc>
+  </url>
+  <url>
     <loc>https://oubacareer.com/radar/employers/43122c6935368994/</loc>
   </url>
   <url>
     <loc>https://oubacareer.com/radar/employers/3cdd55092adb88a8/</loc>
+  </url>
+  <url>
+    <loc>https://oubacareer.com/radar/employers/cef0734e53b711c1/</loc>
+  </url>
+  <url>
+    <loc>https://oubacareer.com/radar/employers/9925f3882b0634d6/</loc>
+  </url>
+  <url>
+    <loc>https://oubacareer.com/radar/employers/6d65613cdbedc2aa/</loc>
   </url>
   <url>
     <loc>https://oubacareer.com/radar/employers/6571f299b4ba9e97/</loc>
@@ -382,22 +415,31 @@
     <loc>https://oubacareer.com/radar/employers/ccf81b4792479b49/</loc>
   </url>
   <url>
+    <loc>https://oubacareer.com/radar/employers/1e13ef2a56e3bf18/</loc>
+  </url>
+  <url>
     <loc>https://oubacareer.com/radar/employers/caa21c23598ef221/</loc>
   </url>
   <url>
-    <loc>https://oubacareer.com/radar/employers/d5189f2df8d5c869/</loc>
+    <loc>https://oubacareer.com/radar/employers/d4961e6671c77b50/</loc>
   </url>
   <url>
-    <loc>https://oubacareer.com/radar/employers/ce54c1089902a8c1/</loc>
+    <loc>https://oubacareer.com/radar/employers/62d2128467232348/</loc>
   </url>
   <url>
     <loc>https://oubacareer.com/radar/employers/e7ac1005f1e747a8/</loc>
   </url>
   <url>
-    <loc>https://oubacareer.com/radar/employers/38764c93914ae6f7/</loc>
+    <loc>https://oubacareer.com/radar/employers/91409682ac7c38a8/</loc>
   </url>
   <url>
     <loc>https://oubacareer.com/radar/employers/53681b06dc4c992d/</loc>
+  </url>
+  <url>
+    <loc>https://oubacareer.com/radar/employers/4ab83908ba24b779/</loc>
+  </url>
+  <url>
+    <loc>https://oubacareer.com/radar/employers/d25b63ac2a197627/</loc>
   </url>
   <url>
     <loc>https://oubacareer.com/radar/employers/34937588ef23d3a1/</loc>
@@ -415,13 +457,13 @@
     <loc>https://oubacareer.com/radar/employers/9450ad8adb43b3d3/</loc>
   </url>
   <url>
-    <loc>https://oubacareer.com/radar/employers/7b8a4dd6c3fd1164/</loc>
+    <loc>https://oubacareer.com/radar/employers/821775a5d45e288c/</loc>
+  </url>
+  <url>
+    <loc>https://oubacareer.com/radar/employers/bc593ebdc010e100/</loc>
   </url>
   <url>
     <loc>https://oubacareer.com/radar/employers/49323076fd0353fa/</loc>
-  </url>
-  <url>
-    <loc>https://oubacareer.com/radar/employers/1a43f9aacd71cb41/</loc>
   </url>
   <url>
     <loc>https://oubacareer.com/radar/employers/36a02a89dd35e2b5/</loc>

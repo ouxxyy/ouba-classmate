@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
   "kind": "weekly",
-  "through": "2026-12-15T16:44:08.670Z",
+  "through": "2026-12-16T15:05:03.136Z",
   "partial": true,
   "revision": 1,
   "boards": [
@@ -35,15 +35,15 @@
     },
     {
       "name": "国家24365就业平台 · 全国17城",
-      "count": 572
+      "count": 573
     },
     {
       "name": "国聘网 · 全国国央企与名企",
-      "count": 123
+      "count": 177
     },
     {
       "name": "电鸭社区 · 互联网与远程带薪岗",
-      "count": 22
+      "count": 24
     },
     {
       "name": "美团 · 全国多城社招",
@@ -64,19 +64,19 @@
   ],
   "links": [
     {
+      "title": "Anthropic报告：AI未对失业率或工资有明显影响",
+      "url": "https://www.eeo.com.cn/2026/1216/1128433.shtml",
+      "source": "经济观察报 · 科技与互联网"
+    },
+    {
+      "title": "Anthropic研究：AI推高美国生产率，但尚未带动薪资上涨",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeimhm1830445.shtml",
+      "source": "环球市场播报"
+    },
+    {
       "title": "脉脉发布2026年度人才洞察：AI岗位量增长173.1%，Agent开发领跑热招技术岗",
       "url": "https://news.mydrivers.com/1/1173/1173596.htm",
       "source": "驱动之家"
-    },
-    {
-      "title": "Anthropic研究院：AI 没有带来大规模裁员，只是不再招聘了，创业和投资公式换了",
-      "url": "https://www.huxiu.com/article/4913735.html?f=rss",
-      "source": "虎嗅 · 原生RSS"
-    },
-    {
-      "title": "脉脉发布2026年度人才洞察：AI岗位量增长173.1%，约3/4职场人自费使用AI",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefhip9592628.shtml",
-      "source": "新浪科技"
     },
     {
       "title": "失业率意外升至4.7%、薪资放缓，英国央行周四利率决议添变数_滚动新闻_财经",
@@ -84,24 +84,24 @@
       "source": "证券之星"
     },
     {
+      "title": "就业形势总体稳定！11月份城镇调查失业率为5.1％",
+      "url": "https://m.sohu.com/a/1115040219_116062?scm",
+      "source": "Sohu"
+    },
+    {
       "title": "GPT-6.3 Astra 有多「惨绝人寰」，让《黑神话》制作人都「怀疑人生」？",
       "url": "https://www.ifanr.com/1701500?utm_source=rss&utm_medium=rss&utm_campaign",
       "source": "爱范儿"
     },
     {
-      "title": "美国8月非农今晚揭晓，真正能动摇9月加息预期的是什么？-市场参考",
-      "url": "https://xnews.jin10.com/details/229148",
-      "source": "金十数据"
+      "title": "Syneos Health 招聘远程「Central Risk Manager (Risk based Central Monitoring)」",
+      "url": "https://weworkremotely.com/remote-jobs/syneos-health-central-risk-manager-risk-based-central-monitoring",
+      "source": "Syneos Health"
     },
     {
-      "title": "AI 时代下，普通程序员今后转行的出路有哪些呢？",
-      "url": "https://www.v2ex.com/t/1265011",
-      "source": "V2EX 职场话题"
-    },
-    {
-      "title": "经全球公开招聘，李仲谋将出任香港故宫文化博物馆新一任馆长",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34706234",
-      "source": "ThePaper.cn"
+      "title": "美联储鲍曼称遏制通胀仍是首要任务 警告就业市场比数据所示疲弱",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaee6800827.shtml",
+      "source": "环球市场播报"
     }
   ]
 }
