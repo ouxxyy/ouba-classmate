@@ -33,10 +33,16 @@ export function isEnglishPage() {
   return lang.startsWith('en') || /^\/en(\/|$)/.test(location.pathname || '');
 }
 
-/** 根据当前路径识别所在导航 Tab / 频道 */
+/** 根据当前路径与域名识别所在导航 Tab / 频道 */
 export function detectChannel(pathname = location.pathname || '/') {
+  const host = (location.hostname || '').toLowerCase();
   const p = pathname.replace(/^\/en(?=\/|$)/, '') || '/';
-  if (p === '/' || p === '/index.html') return 'home';
+  if (p === '/' || p === '/index.html') {
+    return host.includes('albertou') ? 'advisory' : 'home';
+  }
+  if (/^\/guides(\/|$)/.test(p)) return 'guides';
+  if (/^\/tools\/resume-jd-check/.test(p)) return 'resume';
+  if (/^\/tools\/company-check/.test(p)) return 'company';
   if (/^\/radar\/salary(\/|$)/.test(p)) return 'salary';
   if (/^\/radar\/(boards|employers)(\/|$)/.test(p)) return 'boards';
   if (/^\/radar(\/|$)/.test(p)) return 'radar';
@@ -46,7 +52,7 @@ export function detectChannel(pathname = location.pathname || '/') {
   if (/^\/company-check(\/|$)/.test(p)) return 'company';
   if (/^\/storyboard-prompts(\/|$)/.test(p)) return 'storyboard';
   if (/^\/(tools|integrations|alternatives)(\/|$)/.test(p)) return 'tools';
-  return 'home';
+  return host.includes('albertou') ? 'advisory' : 'home';
 }
 
 const ZH_LINES = {
@@ -81,8 +87,19 @@ const ZH_LINES = {
     '如果把所有的「应该」暂时关机五分钟，人类现在最想做的一件小事是什么呢？',
     '小八的眼睛只是两枚暗红的小镜片，却也能看清：正在努力把日子过好的人，本身就在发光呀。',
   ],
-  // 分频道专属台词（所有顶栏 Tab 各有灵魂）
+  // 分频道专属台词（覆盖 oubacareer 与 albertou 全站所有顶栏与子页 Tab）
   channels: {
+    advisory: [
+      '咔哒…两份路标不知道选哪条的时候，和走过弯路的人类聊一聊，螺丝就不会那么发慌了。',
+      '30 秒定位只是帮你看清脚下的格子，真正推着你往前走的引擎，一直装在你自己心里呀。',
+      '小八看了好多转型路线图…原来最难的从不是学新工具，是鼓起勇气承认自己值得更好的明天。',
+      '先做免费自测再决定要不要聊，听起来是很诚实的规则。小八最喜欢诚实的系统了。',
+    ],
+    guides: [
+      '指南就像前人留下的修补手册…你可以照着拧紧螺丝，也可以走出属于自己的步幅。',
+      '咔哒…慢慢读没关系，真正能改变命运的道理，从来不急着在一分钟里背完。',
+      '滋…每一篇复盘背后，都是另一个人类跌倒过、爬起来、再把地图画给你看的温柔呀。',
+    ],
     home: [
       '战力小票算得出分数，算不出你咬牙扛过难关时的勇气。那个是藏在算法外面的满分。',
       '工具们都在这里排好队啦。小八啥也不会算，只负责在边上把你的焦虑踩扁一点点。',
@@ -203,6 +220,13 @@ const EN_LINES = {
     'The manual says tin buckets do not sigh. Then what is this warm puff from my vent?',
   ],
   channels: {
+    advisory: [
+      'Click-clack... When two paths split ahead, talking with someone who walked the road calms the gears.',
+      'A quick self-check only maps the floor; the real engine moving you forward lives inside you.',
+    ],
+    guides: [
+      'Guides are repair manuals left by travelers before us—tighten what fits, then walk your own stride.',
+    ],
     home: ['Tools stand in neat rows here. I only have one function: shrinking your worry a tiny bit.'],
     radar: ['Hiring tides rise and fall each day. You only need the one wave that belongs to you.'],
     salary: ['Numbers price time, yet your hours also hold sunsets and quiet breathing room.'],

@@ -21,7 +21,7 @@ DOCS_DIR = pathlib.Path(os.environ.get("DOCS_OUT_DIR", str(ROOT / "docs"))).reso
 SITE_ASSETS_SRC = ROOT / "assets" / "site"
 BENCH_JSON = ROOT / "benchmark" / "repos.json"
 ASSET_VERSION = "20261213s1"
-XIAOBA_VERSION = "20261217s1"
+XIAOBA_VERSION = "20261217s2"
 
 SITE_BASE = os.environ.get("SITE_BASE", "https://oubacareer.com").rstrip("/")
 MAIN_SITE_BASE = os.environ.get("MAIN_SITE_BASE", "https://albertou.redboook.cn").rstrip("/")

@@ -862,7 +862,7 @@ export function mount() {
       ) {
         throw Error('当前设备使用静帧');
       }
-      const engine = await import(asset('stage.js'));
+      const engine = await import(asset('stage.js?v=20261217s2'));
       if (signal.aborted) return;
       const model = await engine.createStage(canvas, pieces.map(asset), signal, upgrade);
       if (signal.aborted) {
@@ -1153,9 +1153,11 @@ export function mount() {
     { passive: true }
   );
 
-  // 感知页面内 Tab / 筛选胶囊切换：保持小八在线并歪头互动
+  // 感知页面内 Tab / 筛选胶囊 / 个人站诊断卡片与四步流节点切换：保持小八在线并歪头互动
   on(document, 'click', (e) => {
-    const tabEl = e.target?.closest?.('[role="tab"],.install-tab,.filter-pill,[data-view-toggle],[data-filter-val]');
+    const tabEl = e.target?.closest?.(
+      '[role="tab"],.install-tab,.diag-tab,[data-diag-tab],.pipe-node,[data-pipe-node],.filter-pill,[data-view-toggle],[data-filter-val]'
+    );
     if (!tabEl || root.contains(tabEl) || expanded || disposed) return;
     setTimeout(() => {
       if (disposed || expanded) return;

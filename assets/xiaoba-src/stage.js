@@ -231,17 +231,44 @@ function enamelFilter(material) {
   material.customProgramCacheKey = () => 'enamel-filter';
 }
 
+/**
+ * 双源智能拉取：在 *.redboook.cn 站点优先走 Fastly CDN（oubacareer.com，开启了 CORS *），
+ * 若超限时或网络不可达则无缝回退至同源路径，解决低带宽服务器首次下载偏慢的问题。
+ */
+async function fetchAssetBuffer(sameOriginUrl, signal) {
+  const host = (location.hostname || '').toLowerCase();
+  const useCdnFirst = host.endsWith('.redboook.cn');
+  if (useCdnFirst) {
+    const file = sameOriginUrl.split('?')[0].split('/').pop();
+    const cdnUrl = `https://oubacareer.com/assets/xiaoba-v2/${file}`;
+    const timerCtrl = new AbortController();
+    const onOuterAbort = () => timerCtrl.abort();
+    signal?.addEventListener('abort', onOuterAbort, { once: true });
+    const tid = setTimeout(() => timerCtrl.abort(), 8000);
+    try {
+      const res = await fetch(cdnUrl, { mode: 'cors', credentials: 'omit', signal: timerCtrl.signal });
+      if (res.ok) {
+        const buf = await res.arrayBuffer();
+        if (buf.byteLength > 0) return buf;
+      }
+    } catch {
+      // CDN 不可达或超时时自动静默降级至同源服务器
+      if (signal?.aborted) throw new DOMException('Aborted', 'AbortError');
+    } finally {
+      clearTimeout(tid);
+      signal?.removeEventListener('abort', onOuterAbort);
+    }
+  }
+  const response = await fetch(sameOriginUrl, { signal, credentials: 'omit' });
+  if (!response.ok) throw Error(`GLB ${response.status}`);
+  return response.arrayBuffer();
+}
+
 export async function createStage(canvas, url, signal, upgrade = []) {
   const start = performance.now();
   const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
   // 去掉 priority: 'low'，允许浏览器以常规优先级并行拉取模型分包，缩短首动等待时间
-  const chunks = await Promise.all(
-    [url].flat().map(async (item) => {
-      const response = await fetch(item, { signal, credentials: 'omit' });
-      if (!response.ok) throw Error(`GLB ${response.status}`);
-      return response.arrayBuffer();
-    })
-  );
+  const chunks = await Promise.all([url].flat().map((item) => fetchAssetBuffer(item, signal)));
   const data = chunks.length === 1 ? chunks[0] : await new Blob(chunks).arrayBuffer();
   const download = performance.now();
   const gltf = await loader.parseAsync(data, '');
@@ -401,12 +428,8 @@ export async function createStage(canvas, url, signal, upgrade = []) {
         pending.set(
           name,
           (async () => {
-            const res = await fetch(new URL(name + '.webp', import.meta.url), {
-              signal,
-              credentials: 'omit',
-            });
-            if (!res.ok) throw Error('原图暂不可用');
-            const image = await createImageBitmap(await res.blob(), {
+            const buf = await fetchAssetBuffer(new URL(name + '.webp', import.meta.url).href, signal);
+            const image = await createImageBitmap(new Blob([buf], { type: 'image/webp' }), {
               colorSpaceConversion: 'none',
             });
             if (signal?.aborted) {
