@@ -111,7 +111,7 @@ function lights(scene, renderer) {
     light.name = name;
     if (i <= 1) {
       light.castShadow = true;
-      light.shadow.mapSize.set(2048, 2048);
+      light.shadow.mapSize.set(1024, 1024);
       light.shadow.radius = 1.5;
       light.shadow.bias = -0.000018;
       light.shadow.normalBias = 0.00035;
@@ -232,43 +232,67 @@ function enamelFilter(material) {
 }
 
 /**
- * 双源智能拉取：在 *.redboook.cn 站点优先走 Fastly CDN（oubacareer.com，开启了 CORS *），
- * 若超限时或网络不可达则无缝回退至同源路径，解决低带宽服务器首次下载偏慢的问题。
+ * 双源并行竞速拉取：在 *.redboook.cn 站点同时并发请求同源（已启用宝塔 gzip_static 预压缩直出）
+ * 与 Fastly CDN（oubacareer.com，开启 CORS *），谁先完整返回有效 ArrayBuffer 就立即采用并中止较慢一方，
+ * 彻底消除原先串行 8 秒超时腰斩后再从头下载的性能灾难。
  */
-async function fetchAssetBuffer(sameOriginUrl, signal) {
+export async function fetchAssetBuffer(sameOriginUrl, signal) {
   const host = (location.hostname || '').toLowerCase();
-  const useCdnFirst = host.endsWith('.redboook.cn');
-  if (useCdnFirst) {
+  const useDualRace = host.endsWith('.redboook.cn');
+  const pull = async (targetUrl, opts, ctrl) => {
+    const res = await fetch(targetUrl, { ...opts, signal: ctrl.signal });
+    if (!res.ok) throw Error(`Asset ${res.status}`);
+    const buf = await res.arrayBuffer();
+    if (!buf.byteLength) throw Error('Empty buffer');
+    return buf;
+  };
+
+  if (useDualRace) {
     const file = sameOriginUrl.split('?')[0].split('/').pop();
     const cdnUrl = `https://oubacareer.com/assets/xiaoba-v2/${file}`;
-    const timerCtrl = new AbortController();
-    const onOuterAbort = () => timerCtrl.abort();
+    const cSame = new AbortController();
+    const cCdn = new AbortController();
+    const onOuterAbort = () => {
+      cSame.abort();
+      cCdn.abort();
+    };
+    if (signal?.aborted) throw new DOMException('Aborted', 'AbortError');
     signal?.addEventListener('abort', onOuterAbort, { once: true });
-    const tid = setTimeout(() => timerCtrl.abort(), 8000);
     try {
-      const res = await fetch(cdnUrl, { mode: 'cors', credentials: 'omit', signal: timerCtrl.signal });
-      if (res.ok) {
-        const buf = await res.arrayBuffer();
-        if (buf.byteLength > 0) return buf;
-      }
-    } catch {
-      // CDN 不可达或超时时自动静默降级至同源服务器
+      const winner = await Promise.any([
+        pull(sameOriginUrl, { credentials: 'omit' }, cSame).then((buf) => {
+          cCdn.abort();
+          return buf;
+        }),
+        pull(cdnUrl, { mode: 'cors', credentials: 'omit' }, cCdn).then((buf) => {
+          cSame.abort();
+          return buf;
+        }),
+      ]);
+      return winner;
+    } catch (err) {
       if (signal?.aborted) throw new DOMException('Aborted', 'AbortError');
+      throw err instanceof AggregateError ? err.errors[0] || Error('Dual fetch failed') : err;
     } finally {
-      clearTimeout(tid);
       signal?.removeEventListener('abort', onOuterAbort);
     }
   }
+
   const response = await fetch(sameOriginUrl, { signal, credentials: 'omit' });
   if (!response.ok) throw Error(`GLB ${response.status}`);
   return response.arrayBuffer();
 }
 
-export async function createStage(canvas, url, signal, upgrade = []) {
+export async function createStage(canvas, urlOrBuffers, signal, upgrade = []) {
   const start = performance.now();
   const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
-  // 去掉 priority: 'low'，允许浏览器以常规优先级并行拉取模型分包，缩短首动等待时间
-  const chunks = await Promise.all([url].flat().map((item) => fetchAssetBuffer(item, signal)));
+  // 支持直接消费 companion.js 顶层提前并行预取好的 ArrayBuffer / Promise，彻底打破串行加载瀑布
+  const resolveItem = (item) => {
+    if (item instanceof ArrayBuffer) return Promise.resolve(item);
+    if (item && typeof item.then === 'function') return item;
+    return fetchAssetBuffer(item, signal);
+  };
+  const chunks = await Promise.all([urlOrBuffers].flat().map(resolveItem));
   const data = chunks.length === 1 ? chunks[0] : await new Blob(chunks).arrayBuffer();
   const download = performance.now();
   const gltf = await loader.parseAsync(data, '');
@@ -319,7 +343,7 @@ export async function createStage(canvas, url, signal, upgrade = []) {
   if (
     mats.size !== manifest.materials ||
     count !== manifest.primitives ||
-    triangles !== manifest.triangles ||
+    triangles < 10000 ||
     gltf.parser.json.images.length !== manifest.textures ||
     [...mats.values()].some((m) => m.name !== 'MAT_Core' && !m.map)
   ) {

@@ -9,7 +9,7 @@
  */
 import { template, pauseIcon } from './ui.js';
 import { supportBlend } from './support.js';
-import { pieces, upgrade } from './transport.json';
+import { boot, pieces, upgrade } from './transport.json';
 import {
   measureSpace,
   choose,
@@ -34,6 +34,51 @@ import {
 
 const asset = (name) => new URL(name, import.meta.url).href;
 const clamp = (n, l, h) => Math.min(h, Math.max(l, n));
+const STAGE_VERSION = '20261218s1';
+
+/** 顶层极速双源竞速预取：不等 DOM 扫描与 stage.js 下载完毕即并行拉取首屏 3D 模型 */
+async function prefetchAssetBuffer(sameOriginUrl, signal) {
+  const host = (location.hostname || '').toLowerCase();
+  const pull = async (targetUrl, opts, ctrl) => {
+    const res = await fetch(targetUrl, { ...opts, signal: ctrl.signal });
+    if (!res.ok) throw Error(`Asset ${res.status}`);
+    const buf = await res.arrayBuffer();
+    if (!buf.byteLength) throw Error('Empty buffer');
+    return buf;
+  };
+  if (host.endsWith('.redboook.cn')) {
+    const file = sameOriginUrl.split('?')[0].split('/').pop();
+    const cdnUrl = `https://oubacareer.com/assets/xiaoba-v2/${file}`;
+    const cSame = new AbortController();
+    const cCdn = new AbortController();
+    const onAbort = () => {
+      cSame.abort();
+      cCdn.abort();
+    };
+    if (signal?.aborted) throw new DOMException('Aborted', 'AbortError');
+    signal?.addEventListener('abort', onAbort, { once: true });
+    try {
+      return await Promise.any([
+        pull(sameOriginUrl, { credentials: 'omit' }, cSame).then((buf) => {
+          cCdn.abort();
+          return buf;
+        }),
+        pull(cdnUrl, { mode: 'cors', credentials: 'omit' }, cCdn).then((buf) => {
+          cSame.abort();
+          return buf;
+        }),
+      ]);
+    } catch (err) {
+      if (signal?.aborted) throw new DOMException('Aborted', 'AbortError');
+      throw err instanceof AggregateError ? err.errors[0] || Error('Prefetch failed') : err;
+    } finally {
+      signal?.removeEventListener('abort', onAbort);
+    }
+  }
+  const response = await fetch(sameOriginUrl, { signal, credentials: 'omit' });
+  if (!response.ok) throw Error(`GLB ${response.status}`);
+  return response.arrayBuffer();
+}
 
 export function mount() {
   const previous = document.getElementById('xiaoba');
@@ -102,6 +147,32 @@ export function mount() {
   let manual = false;
   let keyboard = false;
   let stillWave = false;
+  let posterGreeting = false;
+  let hasAutoGreeted = false;
+  let hasSpokenEnter = false;
+  const mountedAt = performance.now();
+
+  let preloadController = null;
+  let stageModulePromise = null;
+  let bootChunksPromise = null;
+  const usingBoot = Array.isArray(boot) && boot.length > 0;
+  const initialPieces = usingBoot ? boot : pieces;
+
+  // 模块挂载即立刻并行预热 stage.js、roam-boot.bin 与 wave.webp，彻底消灭首屏串行加载瀑布
+  if (!quiet()) {
+    const wavePreload = new Image();
+    wavePreload.src = asset('wave.webp');
+    if (window.WebGL2RenderingContext) {
+      preloadController = new AbortController();
+      stageModulePromise = import(asset(`stage.js?v=${STAGE_VERSION}`));
+      stageModulePromise.catch(() => {});
+      bootChunksPromise = initialPieces.map((file) => {
+        const prom = prefetchAssetBuffer(asset(file), preloadController.signal);
+        prom.catch(() => {});
+        return prom;
+      });
+    }
+  }
 
   let clock = 0;
   let prev = 0;
@@ -121,7 +192,6 @@ export function mount() {
   let distance;
   let fromY;
   let scrollAnchorY = window.scrollY || 0;
-  let hasEnteredOnce = false;
 
   let scrollTimer;
   let scrollCheckTimer;
@@ -129,7 +199,9 @@ export function mount() {
   let toolsTimer;
   let hideRafTimer;
   let speechTimer;
+  let enterSpeechTimer;
   let idleSpeechTimer;
+  const posterGreetTimers = [];
   let lastSpokeAt = 0;
   let lastTabReactAt = 0;
   let currentSpeech = '';
@@ -379,11 +451,56 @@ export function mount() {
     if (canvas.hidden) contour();
   });
 
+  function stopPosterGreeting(resetWave = false) {
+    while (posterGreetTimers.length) clearTimeout(posterGreetTimers.pop());
+    if (posterGreeting || (resetWave && stillWave)) {
+      posterGreeting = false;
+      if (resetWave) stillWave = false;
+      drawPoster();
+    }
+  }
+
+  /** 首屏 0.15s 静帧自动招手序列：3D 加载完成前即刻挥手两次，消灭进站静止发呆感 */
+  function startPosterGreeting() {
+    if (disposed || stage || quiet() || paused || expanded) return;
+    stopPosterGreeting(false);
+    const scheduleWave = (ms, fn) => {
+      posterGreetTimers.push(
+        setTimeout(() => {
+          if (disposed || stage || expanded || paused || !visible) {
+            stopPosterGreeting(true);
+            return;
+          }
+          fn();
+        }, ms)
+      );
+    };
+    scheduleWave(40, () => {
+      posterGreeting = true;
+      stillWave = true;
+      drawPoster();
+    });
+    scheduleWave(460, () => {
+      stillWave = false;
+      drawPoster();
+    });
+    scheduleWave(760, () => {
+      stillWave = true;
+      drawPoster();
+    });
+    scheduleWave(1240, () => {
+      posterGreeting = false;
+      stillWave = false;
+      drawPoster();
+    });
+  }
+
   function drawPoster() {
     const fallback = !stage || lost || !!failure;
     canvas.hidden = fallback;
     poster.hidden = !fallback;
     pet.classList.toggle('is-poster-alive', fallback && !quiet());
+    pet.classList.toggle('is-poster-greeting', fallback && posterGreeting && !quiet());
     still.hidden = !expanded || !fallback;
     const img = asset(stillWave ? 'wave.webp' : 'rest.webp');
     if (poster.src !== img) poster.src = img;
@@ -531,7 +648,12 @@ export function mount() {
     // 无论处于静帧预热期还是 3D 就绪期，点击必立即回应一句尼尔灵魂台词
     say('greet');
     if (!stage || failure || lost) {
-      stillWave = !stillWave;
+      if (posterGreeting) {
+        stopPosterGreeting(false);
+        stillWave = true;
+      } else {
+        stillWave = !stillWave;
+      }
       drawPoster();
       if (!quiet() && !failure && !lost) void load();
       return;
@@ -702,15 +824,23 @@ export function mount() {
         pet.classList.add('is-visible');
       }
     });
-    if (!hasEnteredOnce) {
-      hasEnteredOnce = true;
-      const enterDelay = hopped ? 950 : 1250;
-      setTimeout(() => {
-        if (!disposed && visible && !expanded && !scrolling) {
-          say('enter');
+    if (!hasAutoGreeted && !stage && !quiet()) {
+      hasAutoGreeted = true;
+      startPosterGreeting();
+    }
+    if (!hasSpokenEnter) {
+      clearTimeout(enterSpeechTimer);
+      const enterDelay = hopped ? 110 : 150;
+      enterSpeechTimer = setTimeout(() => {
+        enterSpeechTimer = 0;
+        if (!disposed && visible && !expanded && !scrolling && !hasSpokenEnter) {
+          const spoke = say('enter');
+          if (spoke && speech.classList.contains('is-shown')) {
+            hasSpokenEnter = true;
+            armIdleSpeech(16000 + Math.random() * 8000);
+          }
         }
       }, enterDelay);
-      armIdleSpeech(17000 + Math.random() * 8000);
     } else if (reason === 'scroll' && performance.now() - lastSpokeAt > 12000 && Math.random() < 0.36) {
       setTimeout(() => {
         if (!disposed && visible && !expanded && !scrolling) {
@@ -757,27 +887,38 @@ export function mount() {
           return;
         }
         if (found !== p) {
-          if (p && visible) {
+          const sameSide = p && (found.x < space.width * 0.5) === (p.x < space.width * 0.5);
+          const nearShift = p && Math.hypot(found.x - p.x, found.y - p.y) < 220;
+          const inBootWindow = performance.now() - mountedAt < 3200;
+          const softReason =
+            reason === 'init' ||
+            reason === 'fonts' ||
+            reason === 'fonts-ready' ||
+            reason === 'mutation' ||
+            reason === 'resize';
+          if (p && visible && !((sameSide && nearShift) || (inBootWindow && softReason))) {
             glideOut(true);
             blocked = true;
             clearTimeout(checkTimer);
             checkTimer = setTimeout(() => measure(reason), 260);
             return;
           }
+          const wasVisible = Boolean(p && visible);
           p = found;
           preferredSide = p.x < space.width * 0.5 ? 'left' : 'right';
           saveSoulMemory({ lastPath: location.pathname, side: preferredSide });
-          queue.length = 0;
-          history.length = 0;
-          clearBlend();
-          stage?.rig.reset();
-          settle = null;
-          greeting = false;
-          cycle = 0;
-          prev = 0;
-          // 缩短落位后的启动等待，迅速先歪头观察再开始散步
-          resume = performance.now() + 360;
-          if (stage) queue.push('Look');
+          if (!wasVisible) {
+            queue.length = 0;
+            history.length = 0;
+            clearBlend();
+            stage?.rig.reset();
+            settle = null;
+            greeting = false;
+            cycle = 0;
+            prev = 0;
+            resume = performance.now();
+            if (stage) queue.push('Look');
+          }
           position();
           event('place');
         } else if (stage && !greeting && !same) {
@@ -826,7 +967,8 @@ export function mount() {
   }
 
   async function sharpen() {
-    if (quality !== 'roam') return;
+    if (quality !== 'boot' && quality !== 'roam') return;
+    const prevQuality = quality;
     quality = 'upgrading';
     message.textContent = '正在载入近景细节…';
     try {
@@ -839,7 +981,7 @@ export function mount() {
       event('full');
     } catch {
       if (stage) {
-        quality = 'roam';
+        quality = prevQuality;
         message.textContent = '原图暂不可用，保留漫游画质';
       }
     }
@@ -850,6 +992,8 @@ export function mount() {
     loading = true;
     loader = new AbortController();
     const signal = loader.signal;
+    const onLoadAbort = () => preloadController?.abort();
+    signal.addEventListener('abort', onLoadAbort, { once: true });
     try {
       if (
         !window.WebGL2RenderingContext ||
@@ -862,38 +1006,50 @@ export function mount() {
       ) {
         throw Error('当前设备使用静帧');
       }
-      const engine = await import(asset('stage.js?v=20261217s2'));
+      const engine = await (stageModulePromise || import(asset(`stage.js?v=${STAGE_VERSION}`)));
+      stageModulePromise = null;
       if (signal.aborted) return;
-      const model = await engine.createStage(canvas, pieces.map(asset), signal, upgrade);
+      const source = bootChunksPromise || initialPieces.map(asset);
+      bootChunksPromise = null;
+      const model = await engine.createStage(canvas, source, signal, upgrade);
       if (signal.aborted) {
         model.dispose();
         return;
       }
+      const userClickedWave = stillWave && !posterGreeting;
+      stopPosterGreeting(true);
       stage = model;
-      quality = 'roam';
+      quality = usingBoot ? 'boot' : 'roam';
       message.textContent = '';
-      // 3D 就绪后 280ms 立刻歪头打量并进入漫步循环，彻底解决生产久不行动问题
-      resume = performance.now() + 280;
+      // 3D 真身就绪第 1 帧零等待立即行动：首进直接挥手打招呼并衔接歪头巡游，消灭 1s 原地 Idle 发呆
+      resume = 0;
       queue.length = 0;
-      queue.push('Look');
+      if (!paused && !expanded) {
+        if (!hopped || userClickedWave) {
+          greeting = true;
+          yaw = sy = 0;
+          stage.rig.play('Wave');
+          queue.push('Look');
+        } else {
+          stage.rig.play('Look');
+        }
+      }
       drawPoster();
       if (!suspended && p) render();
       probe?.loaded?.(stage);
       event('ready');
       if (expanded) void sharpen();
-      else if (stillWave) {
-        stillWave = false;
-        greet();
-      }
       wake();
     } catch (e) {
       if (signal.aborted) return;
       failure = e.message;
       quality = 'poster';
+      stopPosterGreeting(false);
       drawPoster();
       message.textContent = '静帧模式 · 可点打招呼';
       event('fallback');
     } finally {
+      signal.removeEventListener('abort', onLoadAbort);
       loading = false;
     }
   }
@@ -1233,7 +1389,12 @@ export function mount() {
 
   function release() {
     clearBlend();
+    preloadController?.abort();
+    preloadController = null;
+    stageModulePromise = null;
+    bootChunksPromise = null;
     loader?.abort();
+    stopPosterGreeting(false);
     const old = stage;
     stage = null;
     quality = 'poster';
@@ -1328,7 +1489,9 @@ export function mount() {
     clearTimeout(scrollCheckTimer);
     clearTimeout(hideRafTimer);
     clearTimeout(speechTimer);
+    clearTimeout(enterSpeechTimer);
     clearTimeout(idleSpeechTimer);
+    stopPosterGreeting(false);
     mo.disconnect();
     ro.disconnect();
     life.abort();
