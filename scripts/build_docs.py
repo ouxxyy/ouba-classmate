@@ -21,6 +21,7 @@ DOCS_DIR = pathlib.Path(os.environ.get("DOCS_OUT_DIR", str(ROOT / "docs"))).reso
 SITE_ASSETS_SRC = ROOT / "assets" / "site"
 BENCH_JSON = ROOT / "benchmark" / "repos.json"
 ASSET_VERSION = "20261213s1"
+XIAOBA_VERSION = "20261217s1"
 
 SITE_BASE = os.environ.get("SITE_BASE", "https://oubacareer.com").rstrip("/")
 MAIN_SITE_BASE = os.environ.get("MAIN_SITE_BASE", "https://albertou.redboook.cn").rstrip("/")
@@ -60,13 +61,29 @@ def sync_site_assets() -> None:
         for svg in sorted(cards_src.glob("*.svg")):
             shutil.copy2(svg, cards_dst / svg.name)
     shutil.copy2(ROOT / "assets/wechat-qr.jpg", dst_dir / "wechat-qr.jpg")
-    # 若输出到非默认 docs/ 目录（如国内宝塔镜像站），顺手补齐 4 张 OG 卡片
+    # 若输出到非默认 docs/ 目录（如国内宝塔镜像站），顺手补齐 4 张 OG 卡片与小八桌宠资产
     default_assets = ROOT / "docs" / "assets"
     if dst_dir.resolve() != default_assets.resolve():
         for og in ("og-main.png", "og-radar.png", "og-benchmark.png", "og-en.png"):
             src_og = default_assets / og
             if src_og.is_file():
                 shutil.copy2(src_og, dst_dir / og)
+        xb_src = default_assets / "xiaoba-v2"
+        xb_dst = dst_dir / "xiaoba-v2"
+        if xb_src.is_dir():
+            xb_dst.mkdir(parents=True, exist_ok=True)
+            for item in sorted(xb_src.iterdir()):
+                if not item.is_file():
+                    continue
+                target = xb_dst / item.name
+                src_st = item.stat()
+                if (
+                    target.is_file()
+                    and target.stat().st_size == src_st.st_size
+                    and int(target.stat().st_mtime) == int(src_st.st_mtime)
+                ):
+                    continue
+                shutil.copy2(item, target)
 
 
 # 全部 12 个原创项目/套件与 GitHub 主页动态卡片 SVG 的完整映射
@@ -896,6 +913,7 @@ def layout(
   </main>
   <script defer src="/assets/site.js?v={ASSET_VERSION}"></script>
   <script src="/assets/career-paths.js?v=1215a"></script>
+  <script type="module" src="/assets/xiaoba-v2/companion.js?v={XIAOBA_VERSION}"></script>
 </body>
 </html>
 """

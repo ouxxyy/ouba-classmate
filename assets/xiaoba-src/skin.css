@@ -1,0 +1,249 @@
+/* 小八灵魂版样式：固定视口纯浮层（零文档流空白）+ 丝滑侧边进出场 + 静帧呼吸律动 + 黑曜石暗金哲学气泡 */
+:host{
+  display:block;
+  isolation:isolate;
+  font:14px/1.45 var(--font-sans,system-ui,-apple-system,"PingFang SC",sans-serif);
+  color:var(--ink,#f4efe6);
+  --metal:var(--gold,#d8b26e);
+  --accent-warm:var(--accent,#e26d47);
+  --soft:var(--ink-2,#beb6a9);
+  --line:rgba(216,178,110,.26);
+  --plane:#171411;
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+  overflow:clip;
+  z-index:42;
+}
+*{box-sizing:border-box}
+button,canvas{outline-offset:2px;-webkit-tap-highlight-color:transparent}
+button{
+  font:inherit;color:inherit;cursor:pointer;border:0;border-radius:99px;
+  min-width:44px;min-height:44px;background:none;padding:0 14px;
+  display:inline-flex;gap:6px;align-items:center;justify-content:center;
+  white-space:nowrap;touch-action:manipulation;
+  transition:background-color .2s,color .2s;
+}
+button:hover,button:focus-visible{color:var(--metal);background:#d8b26e16}
+button:focus-visible,canvas:focus-visible{outline:2px solid var(--metal)}
+svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+[hidden]{display:none!important}
+
+/* 全屏近看模态舞台 */
+.viewer{
+  position:fixed;inset:0;border:0;width:100vw;height:100dvh;max-width:none;max-height:none;
+  padding:0;margin:0;
+  background:radial-gradient(ellipse at 51% 76%,#45372b 0%,#231e19 33%,#12110f 66%,#0d0c0b 100%);
+  color:inherit;overscroll-behavior:none;isolation:isolate;overflow:hidden;
+  pointer-events:auto;
+}
+.viewer::backdrop{background:#0c0b0a}
+.viewer:before{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(90deg,#fce1be06 1px,transparent 1px),linear-gradient(#fce1be06 1px,transparent 1px);
+  background-size:64px 64px;mask-image:radial-gradient(ellipse,transparent 23%,black);pointer-events:none;
+}
+.viewer canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab;outline-offset:-4px}
+.bar,.tools,.hint,.levels,.floor,.viewer img,.viewer-quote{position:absolute}
+.bar{
+  left:5vw;right:5vw;top:max(24px,env(safe-area-inset-top));
+  display:flex;gap:16px;justify-content:space-between;align-items:center;pointer-events:none;
+}
+.bar strong{font-size:22px;font-weight:560;letter-spacing:.07em}
+.bar small{color:var(--metal);font:12px/1.4 var(--font-mono,monospace);margin-left:14px;letter-spacing:.08em}
+.close,.tools,.levels{
+  pointer-events:auto;background:#181512e8;box-shadow:inset 0 0 0 1px var(--line);border-radius:32px;
+}
+.close{gap:10px}
+.tools{
+  display:flex;align-items:center;left:50%;bottom:max(34px,env(safe-area-inset-bottom));
+  transform:translateX(-50%);padding:5px;gap:4px;
+}
+.hi{background:var(--metal);color:#1e1714;font-weight:600}
+.hi:hover,.hi:focus-visible{background:#ecc882;color:#141210}
+.tools button{min-width:44px}
+.hint{
+  pointer-events:none;left:5vw;bottom:42px;color:#f4efe6;background:#181512f5;
+  border:1px solid #d8b26e42;border-radius:24px;padding:9px 15px;font-size:14px;
+}
+.bar>div,.tools .message:not(:empty){background:#181512f5;color:#f4efe6;border-radius:24px;padding:6px 14px}
+.bar>div{white-space:nowrap}
+.viewer-quote{
+  left:50%;top:calc(max(24px,env(safe-area-inset-top)) + 56px);transform:translateX(-50%);
+  max-width:min(460px,84vw);padding:8px 16px;border-radius:16px;
+  background:rgba(20,17,14,.86);border:1px solid rgba(216,178,110,.3);
+  color:#f4efe6;font-size:13px;line-height:1.55;text-align:center;pointer-events:none;
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  opacity:0;transition:opacity .35s ease,transform .35s cubic-bezier(.22,1,.36,1);
+}
+.viewer-quote.is-shown{opacity:1;transform:translateX(-50%) translateY(0)}
+.levels{right:5vw;top:50%;display:flex;flex-direction:column;transform:translateY(-50%);padding:4px}
+.levels button{padding:0}
+.levels .ratio{font:12px/28px var(--font-mono,monospace);text-align:center;color:var(--metal)}
+.floor{bottom:12%;left:18%;right:18%;height:20%;background:radial-gradient(ellipse,#ffe3b824,transparent 68%);pointer-events:none}
+.viewer img{top:50%;left:50%;width:min(98vw,78dvh);transform:translate(-50%,-50%);pointer-events:none}
+.viewer .message{
+  position:absolute;bottom:calc(100% + 8px);color:var(--soft);text-align:center;
+  left:50%;transform:translateX(-50%);min-width:220px;font-size:12px;pointer-events:none;
+}
+.tools button:disabled,.levels button:disabled{opacity:.45;pointer-events:none}
+.stage{width:100%;height:100%}
+.viewer .close{pointer-events:auto}
+
+/* 外层定位节点：严格零 transition，60fps 贴合骨骼步进坐标 */
+.pet{
+  position:fixed;left:0;top:0;pointer-events:none;will-change:transform;isolation:isolate;
+}
+
+/* 内层视觉与进出场动效层：与外层坐标解耦，支持侧边探入渐显与滚动柔和退避 */
+.pet-body{
+  position:absolute;inset:0;pointer-events:none;
+  opacity:0;
+  transform:translate3d(var(--enter-x,-18px),10px,0) scale(.86);
+  filter:blur(1.8px);
+  transition:
+    opacity .42s cubic-bezier(.22,1,.36,1),
+    transform .46s cubic-bezier(.22,1,.36,1),
+    filter .36s ease-out;
+  will-change:transform,opacity;
+}
+.pet.is-visible .pet-body{
+  opacity:1;
+  transform:translate3d(0,0,0) scale(1);
+  filter:blur(0);
+}
+.pet.is-gliding-out .pet-body{
+  opacity:0;
+  transform:translate3d(var(--enter-x,-14px),-8px,0) scale(.91);
+  filter:blur(1.2px);
+  transition:
+    opacity .24s ease-out,
+    transform .26s ease-out,
+    filter .22s ease-out;
+}
+.pet.is-hidden .pet-body{
+  opacity:0;
+  transform:translate3d(var(--enter-x,-18px),10px,0) scale(.86);
+  filter:blur(1.8px);
+}
+
+.poster,.pet canvas,.hit{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);user-select:none;
+}
+.poster{
+  height:73%;width:73%;object-fit:contain;
+  filter:drop-shadow(0 8px 12px rgba(0,0,0,.42));
+  transition:opacity .32s ease;
+}
+.pet canvas{
+  width:100%;height:100%;
+  transition:opacity .32s ease;
+}
+
+/* 模型后台下载期间：赋予静帧机械生命体呼吸起伏与呆萌歪头，0.3秒即刻有灵魂 */
+@keyframes xb-breathe{
+  0%,100%{transform:translate(-50%,-50%) translateY(0) rotate(0deg) scale(1)}
+  30%{transform:translate(-50%,-50%) translateY(-2.5px) rotate(-1.9deg) scale(1.012)}
+  68%{transform:translate(-50%,-50%) translateY(-1.2px) rotate(1.7deg) scale(1.007)}
+}
+.pet.is-poster-alive.is-visible .poster{
+  animation:xb-breathe 3.4s ease-in-out infinite;
+}
+
+/* 点击剪影命中层：仅覆盖实体像素，周围完全穿透页面操作 */
+.hit{
+  pointer-events:auto;cursor:grab;touch-action:none;
+  border-radius:45%;padding:0;
+  clip-path:inset(50%);transition:none;
+  user-select:none;-webkit-touch-callout:none;
+}
+.pet.is-hidden .hit,.pet.is-gliding-out .hit{pointer-events:none}
+.hit:hover,.hit:focus-visible{background:none}
+.hit:active{cursor:grabbing}
+.pet:has(.hit:focus-visible) :is(canvas,.poster){filter:drop-shadow(0 0 4px var(--metal))}
+
+/* 悬浮工具按钮 */
+.quick{
+  position:fixed;pointer-events:none;display:flex;align-items:center;gap:4px;z-index:2;
+}
+.quick button{
+  pointer-events:auto;padding:0;background:#191612ed;color:var(--metal);
+  box-shadow:inset 0 0 0 1px var(--line);width:44px;height:44px;
+}
+.quick button:hover{background:#3b3021}
+
+/* 尼尔机械生命体风格黑曜石暗金哲学气泡 */
+.speech{
+  position:fixed;left:0;top:0;z-index:3;
+  max-width:min(216px,66vw);
+  padding:8px 12px 9px;
+  border-radius:13px;
+  background:rgba(19,17,14,.92);
+  border:1px solid rgba(216,178,110,.36);
+  box-shadow:0 10px 28px rgba(0,0,0,.46),inset 0 1px 0 rgba(255,244,224,.06);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  color:#f4efe6;
+  font-size:12px;line-height:1.54;letter-spacing:.01em;
+  pointer-events:none;
+  opacity:0;
+  transform:translate3d(0,6px,0) scale(.95);
+  transition:opacity .32s cubic-bezier(.22,1,.36,1),transform .34s cubic-bezier(.22,1,.36,1);
+  cursor:pointer;
+}
+.speech.is-shown{
+  opacity:1;
+  transform:translate3d(0,0,0) scale(1);
+  pointer-events:auto;
+}
+.speech-head{
+  display:flex;align-items:center;gap:6px;margin-bottom:3px;
+  font:10px/1 var(--font-mono,monospace);letter-spacing:.1em;color:var(--metal);opacity:.88;
+}
+.speech-dot{
+  width:6px;height:6px;border-radius:50%;background:var(--accent-warm);
+  box-shadow:0 0 8px rgba(226,109,71,.78);
+  animation:xb-pulse 2.2s ease-in-out infinite;
+}
+@keyframes xb-pulse{
+  0%,100%{opacity:.55;transform:scale(.9)}
+  50%{opacity:1;transform:scale(1.15)}
+}
+.speech-text{margin:0;word-break:break-word}
+.speech:after{
+  content:'';position:absolute;width:8px;height:8px;
+  background:rgba(19,17,14,.92);
+  border-right:1px solid rgba(216,178,110,.36);
+  border-bottom:1px solid rgba(216,178,110,.36);
+  bottom:-5px;left:var(--tail-x,24px);transform:rotate(45deg);
+}
+.speech.is-below:after{
+  bottom:auto;top:-5px;transform:rotate(225deg);
+}
+
+@media(max-width:980px){
+  .viewer{--safe-bottom:max(21px,env(safe-area-inset-bottom));--zoom-offset:76px;--zoom-height:52px}
+  .hint{display:none}
+  .tools{bottom:var(--safe-bottom);gap:0}
+  .bar{top:max(15px,env(safe-area-inset-top))}
+  .bar strong{font-size:18px}
+  .bar small{font-size:10px;margin-left:9px}
+  .levels{right:12px;top:auto;bottom:calc(var(--safe-bottom) + var(--zoom-offset));transform:none;flex-direction:row;align-items:center;height:var(--zoom-height)}
+  .viewer .message{bottom:calc(var(--zoom-offset) + var(--zoom-height) + 12px);max-width:calc(100vw - 24px)}
+  .tools button{padding:0 11px}
+  .close{padding:0 12px}
+  .speech{max-width:min(228px,76vw);font-size:12px;padding:8px 11px}
+}
+@media(max-width:420px){
+  .bar>div{padding:5px 8px}
+  .bar small{display:none}
+}
+@media(max-height:540px){
+  .levels{right:8px;bottom:50%;height:auto;transform:translateY(50%);flex-direction:column}
+  .bar{top:7px}.bar strong{font-size:15px}.bar small{display:none}
+  .tools{bottom:7px;padding:2px}.hint{display:none}.tools .message{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{transition:none!important;animation:none!important}
+}

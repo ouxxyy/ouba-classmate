@@ -1,0 +1,858 @@
+{
+ "source": "a34bb536fdabcd3a2ec369724221f2d5b3974177afa343354d2ef278aab3dd20",
+ "sha256": "a644f260d649ffd00ffabcdcc1848320ebf68e13bb1446a77c2ac0dc4d3196b0",
+ "byteLength": 40059088,
+ "byteBreakdown": {
+  "images": 10462928,
+  "POSITION": 5288016,
+  "NORMAL": 5288016,
+  "TEXCOORD_0": 3525344,
+  "COLOR_0": 1762672,
+  "_PARTCOLOR": 1762672,
+  "TANGENT": 7037760,
+  "indices": 4469910,
+  "animation": 376496
+ },
+ "triangles": 624713,
+ "vertices": 440668,
+ "meshNodes": 26,
+ "nodes": 46,
+ "primitives": 38,
+ "materials": 7,
+ "textures": 17,
+ "bounds": [
+  [
+   -0.2329999953508377,
+   0.0,
+   -0.17189088463783264
+  ],
+  [
+   0.2329999953508377,
+   0.6430734395980835,
+   0.17000000178813934
+  ]
+ ],
+ "units": "metres",
+ "up": "+Y",
+ "front": "+Z",
+ "right": "-X",
+ "ground": 0,
+ "root": "XIAOBA",
+ "travel": "CTRL.Body",
+ "sections_in_order": [
+  "10_body",
+  "20_head",
+  "21_repair",
+  "22_ports",
+  "30_upper_R",
+  "31_upper_L",
+  "40_lower_R",
+  "41_lower_L",
+  "50_hand_R",
+  "51_hand_L",
+  "60_leg_R",
+  "61_leg_L",
+  "70_shoe_R",
+  "71_shoe_L"
+ ],
+ "sections": {
+  "10_body": {
+   "order": 1,
+   "triangles": 177152,
+   "parts": 78,
+   "batches": [
+    0,
+    1,
+    2
+   ],
+   "parents": [
+    "CTRL.Body",
+    "CTRL.HipSlide"
+   ],
+   "min": [
+    -0.1720000058412552,
+    0.07800000160932541,
+    -0.15800000727176666
+   ],
+   "max": [
+    0.1720000058412552,
+    0.36500002443790436,
+    0.15800000727176666
+   ],
+   "center": [
+    0.0,
+    0.22150001302361488,
+    0.0
+   ]
+  },
+  "20_head": {
+   "order": 2,
+   "triangles": 176577,
+   "parts": 57,
+   "batches": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "parents": [
+    "CTRL.Body",
+    "CTRL.Head"
+   ],
+   "min": [
+    -0.17271675169467926,
+    0.2849999964237213,
+    -0.17189088463783264
+   ],
+   "max": [
+    0.16999997198581696,
+    0.6430734395980835,
+    0.17000000178813934
+   ],
+   "center": [
+    -0.0013583898544311523,
+    0.4640367180109024,
+    -0.0009454414248466492
+   ]
+  },
+  "21_repair": {
+   "order": 3,
+   "triangles": 25968,
+   "parts": 3,
+   "batches": [
+    10
+   ],
+   "parents": [
+    "CTRL.Head"
+   ],
+   "min": [
+    -0.15160225331783295,
+    0.44780030846595764,
+    0.08037503063678741
+   ],
+   "max": [
+    -0.10054004192352295,
+    0.4892701506614685,
+    0.13886818289756775
+   ],
+   "center": [
+    -0.12607114762067795,
+    0.4685352295637131,
+    0.10962160676717758
+   ]
+  },
+  "22_ports": {
+   "order": 4,
+   "triangles": 14336,
+   "parts": 6,
+   "batches": [
+    11
+   ],
+   "parents": [
+    "CTRL.Body"
+   ],
+   "min": [
+    -0.013000000268220901,
+    0.2460000067949295,
+    0.14760001003742218
+   ],
+   "max": [
+    0.013000000268220901,
+    0.2980000078678131,
+    0.16030001640319824
+   ],
+   "center": [
+    0.0,
+    0.2720000073313713,
+    0.1539500132203102
+   ]
+  },
+  "30_upper_R": {
+   "order": 5,
+   "triangles": 26598,
+   "parts": 30,
+   "batches": [
+    12,
+    13,
+    14
+   ],
+   "parents": [
+    "CTRL.Body",
+    "CTRL.Upper.R"
+   ],
+   "min": [
+    -0.21974711120128632,
+    0.2136249989271164,
+    -0.018724802881479263
+   ],
+   "max": [
+    -0.16300000250339508,
+    0.3586066663265228,
+    0.02572712115943432
+   ],
+   "center": [
+    -0.1913735568523407,
+    0.2861158326268196,
+    0.0035011591389775276
+   ]
+  },
+  "31_upper_L": {
+   "order": 6,
+   "triangles": 26598,
+   "parts": 30,
+   "batches": [
+    15,
+    16,
+    17
+   ],
+   "parents": [
+    "CTRL.Body",
+    "CTRL.Upper.L"
+   ],
+   "min": [
+    0.16300000250339508,
+    0.2136249989271164,
+    -0.018724802881479263
+   ],
+   "max": [
+    0.21974711120128632,
+    0.3586066663265228,
+    0.02572712115943432
+   ],
+   "center": [
+    0.1913735568523407,
+    0.2861158326268196,
+    0.0035011591389775276
+   ]
+  },
+  "40_lower_R": {
+   "order": 7,
+   "triangles": 12376,
+   "parts": 22,
+   "batches": [
+    18
+   ],
+   "parents": [
+    "CTRL.Lower.R"
+   ],
+   "min": [
+    -0.2323894053697586,
+    0.11362499743700027,
+    -0.003909999970346689
+   ],
+   "max": [
+    -0.19090482592582703,
+    0.23749999701976776,
+    0.036823400761932135
+   ],
+   "center": [
+    -0.21164711564779282,
+    0.17556249722838402,
+    0.016456700395792723
+   ]
+  },
+  "41_lower_L": {
+   "order": 8,
+   "triangles": 12376,
+   "parts": 22,
+   "batches": [
+    19
+   ],
+   "parents": [
+    "CTRL.Lower.L"
+   ],
+   "min": [
+    0.19090482592582703,
+    0.11362499743700027,
+    -0.003909999970346689
+   ],
+   "max": [
+    0.2323894053697586,
+    0.23749999701976776,
+    0.036823400761932135
+   ],
+   "center": [
+    0.21164711564779282,
+    0.17556249722838402,
+    0.016456700395792723
+   ]
+  },
+  "50_hand_R": {
+   "order": 9,
+   "triangles": 33196,
+   "parts": 61,
+   "batches": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+   ],
+   "parents": [
+    "CTRL.Grip.R.0",
+    "CTRL.Grip.R.1",
+    "CTRL.Grip.R.2",
+    "CTRL.Hand.R",
+    "CTRL.Palm.R"
+   ],
+   "min": [
+    -0.2329999953508377,
+    0.012655362486839294,
+    0.003527199849486351
+   ],
+   "max": [
+    -0.182252898812294,
+    0.13750000298023224,
+    0.03447280079126358
+   ],
+   "center": [
+    -0.20762644708156586,
+    0.07507768273353577,
+    0.019000000320374966
+   ]
+  },
+  "51_hand_L": {
+   "order": 10,
+   "triangles": 25788,
+   "parts": 53,
+   "batches": [
+    26,
+    27
+   ],
+   "parents": [
+    "CTRL.Hand.L"
+   ],
+   "min": [
+    0.182252898812294,
+    0.014683499932289124,
+    0.0040000006556510925
+   ],
+   "max": [
+    0.2329999953508377,
+    0.13750000298023224,
+    0.035218480974435806
+   ],
+   "center": [
+    0.20762644708156586,
+    0.07609175145626068,
+    0.01960924081504345
+   ]
+  },
+  "60_leg_R": {
+   "order": 11,
+   "triangles": 14340,
+   "parts": 26,
+   "batches": [
+    28,
+    29,
+    30
+   ],
+   "parents": [
+    "CTRL.Foot.R",
+    "CTRL.Shin.R",
+    "CTRL.Thigh.R"
+   ],
+   "min": [
+    -0.11078320443630219,
+    0.023889999836683273,
+    -0.011110001243650913
+   ],
+   "max": [
+    -0.059216804802417755,
+    0.09993000328540802,
+    0.02839069999754429
+   ],
+   "center": [
+    -0.08500000461935997,
+    0.06191000156104565,
+    0.008640349376946688
+   ]
+  },
+  "61_leg_L": {
+   "order": 12,
+   "triangles": 14340,
+   "parts": 26,
+   "batches": [
+    31,
+    32,
+    33
+   ],
+   "parents": [
+    "CTRL.Foot.L",
+    "CTRL.Shin.L",
+    "CTRL.Thigh.L"
+   ],
+   "min": [
+    0.059216804802417755,
+    0.023889999836683273,
+    -0.011110001243650913
+   ],
+   "max": [
+    0.11078320443630219,
+    0.09993000328540802,
+    0.02839069999754429
+   ],
+   "center": [
+    0.08500000461935997,
+    0.06191000156104565,
+    0.008640349376946688
+   ]
+  },
+  "70_shoe_R": {
+   "order": 13,
+   "triangles": 32534,
+   "parts": 26,
+   "batches": [
+    34,
+    35
+   ],
+   "parents": [
+    "CTRL.Foot.R"
+   ],
+   "min": [
+    -0.16044819355010986,
+    0.0,
+    -0.06682739406824112
+   ],
+   "max": [
+    -0.009551800787448883,
+    0.05485999956727028,
+    0.10537073016166687
+   ],
+   "center": [
+    -0.08499999716877937,
+    0.02742999978363514,
+    0.019271668046712875
+   ]
+  },
+  "71_shoe_L": {
+   "order": 14,
+   "triangles": 32534,
+   "parts": 26,
+   "batches": [
+    36,
+    37
+   ],
+   "parents": [
+    "CTRL.Foot.L"
+   ],
+   "min": [
+    0.009551800787448883,
+    0.0,
+    -0.06682738661766052
+   ],
+   "max": [
+    0.16044819355010986,
+    0.05485999956727028,
+    0.10537073016166687
+   ],
+   "center": [
+    0.08499999716877937,
+    0.02742999978363514,
+    0.019271671772003174
+   ]
+  }
+ },
+ "bindings": [
+  {
+   "batch": 0,
+   "node": 20,
+   "mesh": 0,
+   "primitive": 0,
+   "name": "10_body",
+   "section": "10_body",
+   "joint": "CTRL.Body"
+  },
+  {
+   "batch": 1,
+   "node": 20,
+   "mesh": 0,
+   "primitive": 1,
+   "name": "10_body",
+   "section": "10_body",
+   "joint": "CTRL.Body"
+  },
+  {
+   "batch": 2,
+   "node": 21,
+   "mesh": 1,
+   "primitive": 0,
+   "name": "10_body__HipSlide",
+   "section": "10_body",
+   "joint": "CTRL.HipSlide"
+  },
+  {
+   "batch": 3,
+   "node": 22,
+   "mesh": 2,
+   "primitive": 0,
+   "name": "20_head__Body",
+   "section": "20_head",
+   "joint": "CTRL.Body"
+  },
+  {
+   "batch": 4,
+   "node": 23,
+   "mesh": 3,
+   "primitive": 0,
+   "name": "20_head",
+   "section": "20_head",
+   "joint": "CTRL.Head"
+  },
+  {
+   "batch": 5,
+   "node": 23,
+   "mesh": 3,
+   "primitive": 1,
+   "name": "20_head",
+   "section": "20_head",
+   "joint": "CTRL.Head"
+  },
+  {
+   "batch": 6,
+   "node": 23,
+   "mesh": 3,
+   "primitive": 2,
+   "name": "20_head",
+   "section": "20_head",
+   "joint": "CTRL.Head"
+  },
+  {
+   "batch": 7,
+   "node": 23,
+   "mesh": 3,
+   "primitive": 3,
+   "name": "20_head",
+   "section": "20_head",
+   "joint": "CTRL.Head"
+  },
+  {
+   "batch": 8,
+   "node": 23,
+   "mesh": 3,
+   "primitive": 4,
+   "name": "20_head",
+   "section": "20_head",
+   "joint": "CTRL.Head"
+  },
+  {
+   "batch": 9,
+   "node": 23,
+   "mesh": 3,
+   "primitive": 5,
+   "name": "20_head",
+   "section": "20_head",
+   "joint": "CTRL.Head"
+  },
+  {
+   "batch": 10,
+   "node": 24,
+   "mesh": 4,
+   "primitive": 0,
+   "name": "21_repair",
+   "section": "21_repair",
+   "joint": "CTRL.Head"
+  },
+  {
+   "batch": 11,
+   "node": 25,
+   "mesh": 5,
+   "primitive": 0,
+   "name": "22_ports",
+   "section": "22_ports",
+   "joint": "CTRL.Body"
+  },
+  {
+   "batch": 12,
+   "node": 26,
+   "mesh": 6,
+   "primitive": 0,
+   "name": "30_upper_R__Body",
+   "section": "30_upper_R",
+   "joint": "CTRL.Body"
+  },
+  {
+   "batch": 13,
+   "node": 27,
+   "mesh": 7,
+   "primitive": 0,
+   "name": "30_upper_R",
+   "section": "30_upper_R",
+   "joint": "CTRL.Upper.R"
+  },
+  {
+   "batch": 14,
+   "node": 27,
+   "mesh": 7,
+   "primitive": 1,
+   "name": "30_upper_R",
+   "section": "30_upper_R",
+   "joint": "CTRL.Upper.R"
+  },
+  {
+   "batch": 15,
+   "node": 28,
+   "mesh": 8,
+   "primitive": 0,
+   "name": "31_upper_L__Body",
+   "section": "31_upper_L",
+   "joint": "CTRL.Body"
+  },
+  {
+   "batch": 16,
+   "node": 29,
+   "mesh": 9,
+   "primitive": 0,
+   "name": "31_upper_L",
+   "section": "31_upper_L",
+   "joint": "CTRL.Upper.L"
+  },
+  {
+   "batch": 17,
+   "node": 29,
+   "mesh": 9,
+   "primitive": 1,
+   "name": "31_upper_L",
+   "section": "31_upper_L",
+   "joint": "CTRL.Upper.L"
+  },
+  {
+   "batch": 18,
+   "node": 30,
+   "mesh": 10,
+   "primitive": 0,
+   "name": "40_lower_R",
+   "section": "40_lower_R",
+   "joint": "CTRL.Lower.R"
+  },
+  {
+   "batch": 19,
+   "node": 31,
+   "mesh": 11,
+   "primitive": 0,
+   "name": "41_lower_L",
+   "section": "41_lower_L",
+   "joint": "CTRL.Lower.L"
+  },
+  {
+   "batch": 20,
+   "node": 32,
+   "mesh": 12,
+   "primitive": 0,
+   "name": "50_hand_R__Grip_R_0",
+   "section": "50_hand_R",
+   "joint": "CTRL.Grip.R.0"
+  },
+  {
+   "batch": 21,
+   "node": 33,
+   "mesh": 13,
+   "primitive": 0,
+   "name": "50_hand_R__Grip_R_1",
+   "section": "50_hand_R",
+   "joint": "CTRL.Grip.R.1"
+  },
+  {
+   "batch": 22,
+   "node": 34,
+   "mesh": 14,
+   "primitive": 0,
+   "name": "50_hand_R__Grip_R_2",
+   "section": "50_hand_R",
+   "joint": "CTRL.Grip.R.2"
+  },
+  {
+   "batch": 23,
+   "node": 35,
+   "mesh": 15,
+   "primitive": 0,
+   "name": "50_hand_R__Hand_R",
+   "section": "50_hand_R",
+   "joint": "CTRL.Hand.R"
+  },
+  {
+   "batch": 24,
+   "node": 36,
+   "mesh": 16,
+   "primitive": 0,
+   "name": "50_hand_R",
+   "section": "50_hand_R",
+   "joint": "CTRL.Palm.R"
+  },
+  {
+   "batch": 25,
+   "node": 36,
+   "mesh": 16,
+   "primitive": 1,
+   "name": "50_hand_R",
+   "section": "50_hand_R",
+   "joint": "CTRL.Palm.R"
+  },
+  {
+   "batch": 26,
+   "node": 37,
+   "mesh": 17,
+   "primitive": 0,
+   "name": "51_hand_L",
+   "section": "51_hand_L",
+   "joint": "CTRL.Hand.L"
+  },
+  {
+   "batch": 27,
+   "node": 37,
+   "mesh": 17,
+   "primitive": 1,
+   "name": "51_hand_L",
+   "section": "51_hand_L",
+   "joint": "CTRL.Hand.L"
+  },
+  {
+   "batch": 28,
+   "node": 38,
+   "mesh": 18,
+   "primitive": 0,
+   "name": "60_leg_R__Foot_R",
+   "section": "60_leg_R",
+   "joint": "CTRL.Foot.R"
+  },
+  {
+   "batch": 29,
+   "node": 39,
+   "mesh": 19,
+   "primitive": 0,
+   "name": "60_leg_R__Shin_R",
+   "section": "60_leg_R",
+   "joint": "CTRL.Shin.R"
+  },
+  {
+   "batch": 30,
+   "node": 40,
+   "mesh": 20,
+   "primitive": 0,
+   "name": "60_leg_R",
+   "section": "60_leg_R",
+   "joint": "CTRL.Thigh.R"
+  },
+  {
+   "batch": 31,
+   "node": 41,
+   "mesh": 21,
+   "primitive": 0,
+   "name": "61_leg_L__Foot_L",
+   "section": "61_leg_L",
+   "joint": "CTRL.Foot.L"
+  },
+  {
+   "batch": 32,
+   "node": 42,
+   "mesh": 22,
+   "primitive": 0,
+   "name": "61_leg_L__Shin_L",
+   "section": "61_leg_L",
+   "joint": "CTRL.Shin.L"
+  },
+  {
+   "batch": 33,
+   "node": 43,
+   "mesh": 23,
+   "primitive": 0,
+   "name": "61_leg_L",
+   "section": "61_leg_L",
+   "joint": "CTRL.Thigh.L"
+  },
+  {
+   "batch": 34,
+   "node": 44,
+   "mesh": 24,
+   "primitive": 0,
+   "name": "70_shoe_R",
+   "section": "70_shoe_R",
+   "joint": "CTRL.Foot.R"
+  },
+  {
+   "batch": 35,
+   "node": 44,
+   "mesh": 24,
+   "primitive": 1,
+   "name": "70_shoe_R",
+   "section": "70_shoe_R",
+   "joint": "CTRL.Foot.R"
+  },
+  {
+   "batch": 36,
+   "node": 45,
+   "mesh": 25,
+   "primitive": 0,
+   "name": "71_shoe_L",
+   "section": "71_shoe_L",
+   "joint": "CTRL.Foot.L"
+  },
+  {
+   "batch": 37,
+   "node": 45,
+   "mesh": 25,
+   "primitive": 1,
+   "name": "71_shoe_L",
+   "section": "71_shoe_L",
+   "joint": "CTRL.Foot.L"
+  }
+ ],
+ "animations": [
+  {
+   "name": "Idle",
+   "start": 10,
+   "end": 130,
+   "duration": 1.0,
+   "tracks": 3
+  },
+  {
+   "name": "Walk",
+   "start": 150,
+   "end": 258,
+   "duration": 0.9,
+   "tracks": 11
+  },
+  {
+   "name": "TurnL",
+   "start": 280,
+   "end": 370,
+   "duration": 0.75,
+   "tracks": 12
+  },
+  {
+   "name": "TurnR",
+   "start": 390,
+   "end": 480,
+   "duration": 0.75,
+   "tracks": 12
+  },
+  {
+   "name": "Look",
+   "start": 500,
+   "end": 680,
+   "duration": 1.5,
+   "tracks": 1
+  },
+  {
+   "name": "Wave",
+   "start": 700,
+   "end": 940,
+   "duration": 2.0,
+   "tracks": 8
+  }
+ ],
+ "extensionsUsed": [
+  "EXT_texture_webp",
+  "KHR_materials_emissive_strength",
+  "KHR_materials_ior",
+  "KHR_materials_specular"
+ ],
+ "extensionsRequired": [
+  "EXT_texture_webp"
+ ],
+ "detail": "See checks/preflight.json for each source part and exact ranges. No shadow catcher, stage, lights or cameras included."
+}
