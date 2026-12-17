@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
   "kind": "weekly",
-  "through": "2026-12-16T15:35:36.821Z",
+  "through": "2026-12-17T15:05:34.489Z",
   "partial": true,
   "revision": 1,
   "boards": [
@@ -35,15 +35,15 @@
     },
     {
       "name": "国家24365就业平台 · 全国17城",
-      "count": 573
+      "count": 574
     },
     {
       "name": "国聘网 · 全国国央企与名企",
-      "count": 177
+      "count": 217
     },
     {
       "name": "电鸭社区 · 互联网与远程带薪岗",
-      "count": 24
+      "count": 23
     },
     {
       "name": "美团 · 全国多城社招",
@@ -94,14 +94,14 @@
       "source": "爱范儿"
     },
     {
-      "title": "Syneos Health 招聘远程「Central Risk Manager (Risk based Central Monitoring)」",
-      "url": "https://weworkremotely.com/remote-jobs/syneos-health-central-risk-manager-risk-based-central-monitoring",
-      "source": "Syneos Health"
+      "title": "甲骨文全球裁员3 万人，多为AI 可替代职位；雷军将在今晚直播拆车；OpenAI 股票被曝转售市场滞销",
+      "url": "https://www.geekpark.net/news/362045",
+      "source": "极客公园"
     },
     {
-      "title": "美联储鲍曼称遏制通胀仍是首要任务 警告就业市场比数据所示疲弱",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaee6800827.shtml",
-      "source": "环球市场播报"
+      "title": "机构报告：新发AI岗位同比增长173.1% AI人才需求加速扩散",
+      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-17/doc-inkenfck0901945.shtml",
+      "source": "证券时报网"
     }
   ]
 }
