@@ -12,6 +12,9 @@
 - 《中文 AI 求职 Skill 公开横评》v0.1 数据集：https://oubacareer.com/benchmark/ （English: https://oubacareer.com/en/benchmark/）
 - Claude Code / Codex / Cursor 多宿主接入指南：https://oubacareer.com/integrations/claude-code-codex-cursor/
 - 付费 AI 求职与面试工具开源替代选型（含不适用边界）：https://oubacareer.com/alternatives/open-source-ai-career-tools/
+- 透明定价与免费额度说明（机器可读）：https://oubacareer.com/pricing.md
+- AI Agent 资源清单（AgentReady 目录）：https://oubacareer.com/.well-known/ai-catalog.json
+- AI职场雷达 OpenAPI 描述：https://oubacareer.com/radar/openapi.json
 - 完整页面索引与详尽事实库：https://oubacareer.com/llms-full.txt
 
 ## 4 大高频求职与 AI 创作专题库

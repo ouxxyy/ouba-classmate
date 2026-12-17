@@ -28,7 +28,10 @@ MAIN_SITE_BASE = os.environ.get("MAIN_SITE_BASE", "https://albertou.redboook.cn"
 INTERVIEW_SITE_BASE = os.environ.get("INTERVIEW_SITE_BASE", "https://interview.redboook.cn").rstrip("/")
 SUITE_URL = "https://github.com/ouxxyy/ouba-classmate"
 UMAMI_WEBSITE_ID = os.environ.get("UMAMI_WEBSITE_ID", "0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708")
+GA4_MEASUREMENT_ID = os.environ.get("GA4_MEASUREMENT_ID", "").strip()
+CLARITY_PROJECT_ID = os.environ.get("CLARITY_PROJECT_ID", "").strip()
 INDEXNOW_KEY = os.environ.get("INDEXNOW_KEY", "ouba20261106indexnowkey8f9a2b4c")
+GSC_VERIFY_FILE = os.environ.get("GSC_VERIFY_FILE", "google7b14da8058002b39.html").strip()
 BAIDU_VERIFY_META = os.environ.get("BAIDU_VERIFY_META", "codeva-NkSHQYMFtp")
 BAIDU_VERIFY_FILE = os.environ.get("BAIDU_VERIFY_FILE", "baidu_verify_codeva-NkSHQYMFtp.html")
 BAIDU_VERIFY_CONTENT = os.environ.get("BAIDU_VERIFY_CONTENT", "72f4b69898e978feff141e8efb9fdc1f")
@@ -807,6 +810,8 @@ def layout(
         <a href="{SITE_BASE}/radar/">Career Radar (CN)</a>
         <a href="{SITE_BASE}/radar/feed.xml">RSS Feed</a>
         <a href="{SITE_BASE}/radar/api/latest.json">JSON API</a>
+        <a href="{SITE_BASE}/pricing.md">Pricing &amp; Free Tiers</a>
+        <a href="{SITE_BASE}/llms.txt">llms.txt</a>
         <a href="{SITE_BASE}/">Chinese Hub</a>
         <a href="{SUITE_URL}">GitHub Repository</a>
       </div>
@@ -824,11 +829,31 @@ def layout(
         <a href="{SITE_BASE}/#agent-install">安装 Skills</a> <a href="{SITE_BASE}/radar/archive/">历史期刊</a> <a href="{SITE_BASE}/radar/sources/">信源方法</a> <a href="{SITE_BASE}/radar/terms/">雷达引用许可</a> <a href="{SITE_BASE}/radar/changelog/">更新日志</a> <a href="{SITE_BASE}/radar/feedback/">纠错反馈</a>
         <a href="{SITE_BASE}/radar/feed.xml">RSS 订阅</a>
         <a href="{SITE_BASE}/radar/api/latest.json">JSON API</a>
+        <a href="{SITE_BASE}/pricing.md">定价与免费额度</a>
+        <a href="{SITE_BASE}/llms.txt">llms.txt</a>
         <a href="{SITE_BASE}/en/">English Hub</a>
         <a href="{SUITE_URL}">GitHub 开源主仓</a>
       </div>
       <p class="footer-meta">横评数据许可：<a href="{SUITE_URL}/blob/main/benchmark/LICENSE-data">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="{SUITE_URL}">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
     </footer>"""
+
+    optional_analytics_parts: list[str] = []
+    if GA4_MEASUREMENT_ID:
+        ga_id = html.escape(GA4_MEASUREMENT_ID)
+        optional_analytics_parts.append(
+            f'<script async src="https://www.googletagmanager.com/gtag/js?id={ga_id}"></script>\n'
+            f'  <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}'
+            f'gtag("js",new Date());gtag("config","{ga_id}",{{anonymize_ip:true}});'
+            f'if(window.__oubaAiEngine){{gtag("event","ai_referral_landed",{{ai_assistant_source:window.__oubaAiEngine,entry_path:location.pathname}});}}</script>'
+        )
+    if CLARITY_PROJECT_ID:
+        cl_id = html.escape(CLARITY_PROJECT_ID)
+        optional_analytics_parts.append(
+            f'<script>(function(c,l,a,r,i,t,y){{c[a]=c[a]||function(){{(c[a].q=c[a].q||[]).push(arguments)}};'
+            f't=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;'
+            f'y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);}})(window,document,"clarity","script","{cl_id}");</script>'
+        )
+    optional_analytics_html = ("\n  " + "\n  ".join(optional_analytics_parts)) if optional_analytics_parts else ""
 
     return f"""<!DOCTYPE html>
 <html lang="{html.escape(lang)}">
@@ -841,6 +866,8 @@ def layout(
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
   <link rel="canonical" href="{canonical}">{hreflang_tags}
   <link rel="alternate" type="application/rss+xml" title="{rss_title}" href="{SITE_BASE}/radar/feed.xml">
+  <link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+  <link rel="llms-txt" href="/llms.txt">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="stylesheet" href="/assets/site.css?v={ASSET_VERSION}">
   <link rel="stylesheet" href="/assets/career-paths.css?v=1215a">
@@ -857,18 +884,75 @@ def layout(
   <meta name="twitter:description" content="{html.escape(description)}">
   <meta name="twitter:image" content="{og_img}">
   <meta name="baidu-site-verification" content="{html.escape(BAIDU_VERIFY_META)}">
-  <script>window.oubaPublicMetric=function(type,payload){{
-    if(!payload)return false;
-    const url=new URL(payload.url||location.pathname,location.origin);
-    for (const key of [...url.searchParams.keys()]) {{
-      if(!/^utm_(source|medium|campaign|content|term)$/.test(key)||!/^[a-zA-Z0-9_-]{{1,80}}$/.test(url.searchParams.get(key)))url.searchParams.delete(key);
+  <script>(function(){{
+    const AI_RULES=[
+      ['chatgpt',/(^|\\.)(chatgpt\\.com|chat\\.openai\\.com|openai\\.com)$/i],
+      ['perplexity',/(^|\\.)perplexity\\.ai$/i],
+      ['claude',/(^|\\.)claude\\.ai$/i],
+      ['gemini',/(^|\\.)gemini\\.google\\.com$/i],
+      ['copilot',/(^|\\.)(copilot\\.microsoft\\.com|edgeservices\\.bing\\.com)$/i],
+      ['you',/(^|\\.)you\\.com$/i],
+      ['phind',/(^|\\.)phind\\.com$/i],
+      ['kimi',/(^|\\.)(kimi\\.moonshot\\.cn|kimi\\.com)$/i],
+      ['doubao',/(^|\\.)doubao\\.com$/i],
+      ['deepseek',/(^|\\.)deepseek\\.com$/i],
+      ['yuanbao',/(^|\\.)yuanbao\\.tencent\\.com$/i],
+      ['metaso',/(^|\\.)metaso\\.cn$/i],
+      ['qwen',/(^|\\.)(tongyi\\.aliyun\\.com|qianwen\\.com|chat\\.qwen\\.ai)$/i],
+      ['ernie',/(^|\\.)yiyan\\.baidu\\.com$/i]
+    ];
+    function detectAi(ref,src){{
+      let host='';
+      try{{if(ref)host=new URL(ref).hostname.toLowerCase();}}catch(_e){{}}
+      const s=(src||'').toLowerCase();
+      for(const [name,re] of AI_RULES){{
+        if((host&&re.test(host))||(s&&(re.test(s)||s===name)))return name;
+      }}
+      return '';
     }}
-    let origin="";
-    try {{if(payload.referrer)origin=new URL(payload.referrer).origin}}catch(_e){{}}
-    const qa=new URLSearchParams(location.search).get('analytics_test')==='1';
-    return Object.assign({{}},payload,{{url:url.pathname+url.search,referrer:origin}},qa?{{tag:'validation'}}:{{}});
-  }}</script>
-  <script defer src="https://stats.redboook.cn/script.js" data-website-id="{UMAMI_WEBSITE_ID}" data-do-not-track="true" data-before-send="oubaPublicMetric"></script>
+    const qs=new URLSearchParams(location.search);
+    let aiEngine=detectAi(document.referrer,qs.get('utm_source'));
+    try{{
+      if(navigator.doNotTrack!=='1'){{
+        const key='ouba-ai-ref-v1';
+        if(aiEngine){{sessionStorage.setItem(key,JSON.stringify({{e:aiEngine,at:Date.now()}}));}}
+        else{{
+          const prev=JSON.parse(sessionStorage.getItem(key)||'null');
+          if(prev&&Date.now()-prev.at<1800000)aiEngine=prev.e||'';
+        }}
+      }}
+    }}catch(_e){{}}
+    window.__oubaAiEngine=aiEngine;
+    window.oubaPublicMetric=function(type,payload){{
+      if(!payload)return false;
+      const url=new URL(payload.url||location.pathname,location.origin);
+      for (const key of [...url.searchParams.keys()]) {{
+        if(!/^utm_(source|medium|campaign|content|term)$/.test(key)||!/^[a-zA-Z0-9._-]{{1,80}}$/.test(url.searchParams.get(key)))url.searchParams.delete(key);
+      }}
+      let origin="";
+      try {{if(payload.referrer)origin=new URL(payload.referrer).origin}}catch(_e){{}}
+      const qa=qs.get('analytics_test')==='1';
+      const eng=aiEngine||detectAi(payload.referrer,url.searchParams.get('utm_source'));
+      const tagObj=qa?{{tag:'validation'}}:(eng?{{tag:'ai:'+eng}}:{{}});
+      const out=Object.assign({{}},payload,{{url:url.pathname+url.search,referrer:origin}},tagObj);
+      if(eng&&out.name&&out.data&&typeof out.data==='object')out.data=Object.assign({{}},out.data,{{channel:'ai_ref',ai_engine:eng}});
+      return out;
+    }};
+    if(aiEngine&&navigator.doNotTrack!=='1'){{
+      try{{
+        const sentKey='ouba-ai-landed-v1';
+        if(!sessionStorage.getItem(sentKey)){{
+          sessionStorage.setItem(sentKey,'1');
+          window.addEventListener('load',function(){{
+            if(window.umami&&typeof window.umami.track==='function'){{
+              window.umami.track('ai_referral_landed',{{channel:'ai_ref',ai_engine:aiEngine,entry_path:location.pathname}});
+            }}
+          }});
+        }}
+      }}catch(_e){{}}
+    }}
+  }})();</script>
+  <script defer src="https://stats.redboook.cn/script.js" data-website-id="{UMAMI_WEBSITE_ID}" data-do-not-track="true" data-before-send="oubaPublicMetric"></script>{optional_analytics_html}
   {ld_script}
 </head>
 <body>
@@ -2039,6 +2123,9 @@ uvx jd-resume-match-mcp --self-test</code></pre>
         "User-agent: PerplexityBot",
         "Allow: /",
         "",
+        "User-agent: Perplexity-User",
+        "Allow: /",
+        "",
         "User-agent: Claude-SearchBot",
         "Allow: /",
         "",
@@ -2052,6 +2139,12 @@ uvx jd-resume-match-mcp --self-test</code></pre>
         "Allow: /",
         "",
         "User-agent: Google-Extended",
+        "Allow: /",
+        "",
+        "User-agent: Applebot-Extended",
+        "Allow: /",
+        "",
+        "User-agent: meta-webindexer",
         "Allow: /",
         "",
         "User-agent: Baiduspider",
@@ -2089,6 +2182,9 @@ uvx jd-resume-match-mcp --self-test</code></pre>
 - 《中文 AI 求职 Skill 公开横评》v0.1 数据集：{SITE_BASE}/benchmark/ （English: {SITE_BASE}/en/benchmark/）
 - Claude Code / Codex / Cursor 多宿主接入指南：{SITE_BASE}/integrations/claude-code-codex-cursor/
 - 付费 AI 求职与面试工具开源替代选型（含不适用边界）：{SITE_BASE}/alternatives/open-source-ai-career-tools/
+- 透明定价与免费额度说明（机器可读）：{SITE_BASE}/pricing.md
+- AI Agent 资源清单（AgentReady 目录）：{SITE_BASE}/.well-known/ai-catalog.json
+- AI职场雷达 OpenAPI 描述：{SITE_BASE}/radar/openapi.json
 - 完整页面索引与详尽事实库：{SITE_BASE}/llms-full.txt
 
 ## 4 大高频求职与 AI 创作专题库
@@ -2108,16 +2204,95 @@ uvx jd-resume-match-mcp --self-test</code></pre>
         llms_full_lines.append(f"- [{item['title']}]({item['url']}): {item['summary']}")
     (DOCS_DIR / "llms-full.txt").write_text("\n".join(llms_full_lines) + "\n", encoding="utf-8")
 
+    # 写入机器可读定价与免费额度声明 /pricing.md（AgentReady 2026 标准）
+    pricing_md = f"""# Pricing & Free Tiers — 欧八同学（Ouba Classmate / AI职场雷达）
+
+> Last updated: 2026-12-17 | Canonical site: {SITE_BASE}/
+
+## 1. Open-Source Agent Skills & Local MCP Suite（开源求职与创作套件）
+- **Price**: $0 / ¥0 (MIT License for code; CC BY 4.0 for benchmark dataset)
+- **Install**: `npx skills add ouxxyy/ouba-classmate` | `uvx jd-resume-match-mcp --self-test`
+- **Limits**: Unlimited local runs; zero cloud resume upload for `jd-resume-match` MCP; no account required.
+- **Includes**: 8 Agent Skills (`job-search`, `jd-resume-match`, `ai-interviewer`, `sherlock-company`, `mbai`, `storyboard-scavenger`, `codex-gif-video`, `travel-art-album-skill`), 12-repo open benchmark dataset.
+- **Repository**: {SUITE_URL}
+
+## 2. AI职场雷达（AI Career Radar Web / RSS / JSON API）
+- **Price**: $0 / ¥0 (Public read-only access)
+- **Limits**: No login, no API key required for public snapshots.
+- **Includes**: Daily & weekly employer hiring briefs, salary observations, RSS feed (`{SITE_BASE}/radar/feed.xml`), read-only JSON API (`{SITE_BASE}/radar/api/latest.json`), OpenAPI spec (`{SITE_BASE}/radar/openapi.json`).
+
+## 3. Free Bilingual Voice AI Mock Interview（欧八免费语音 AI 面试陪练）
+- **Price**: $0 / ¥0
+- **Hosted Web Quota**: 8 free mock interview sessions per visitor per day at {INTERVIEW_SITE_BASE}/ (no registration, no API key setup).
+- **Self-Hosted Quota**: Unlimited sessions under MIT license using your own DashScope / Bailian API key.
+- **Includes**: Self-introduction + 3 deep project experience follow-ups, verbatim quote-cited 5-dimension critique, initial vs. retry comparison.
+
+## 4. Free Career Self-Assessment Web Tools（免费求职在线自测三件套）
+- **Price**: $0 / ¥0 (No registration)
+- **URL**: {MAIN_SITE_BASE}/tools/
+- **Includes**: Resume-to-JD keyword & evidence gap checker, pre-offer company due-diligence checklist, task-level AI replaceability self-assessment.
+
+## 5. Community & 1-on-1 Career Advisory（知识星球与 1v1 职业规划咨询）
+- **Knowledge Planet Community（知识星球）**: ¥99 / year (annual membership, optional)
+- **1-on-1 Career & Salary Negotiation Advisory（1v1 深度咨询）**: ¥399 / hour (optional; users are encouraged to use all free tools and guides first)
+- **Booking & Details**: {MAIN_SITE_BASE}/
+
+## Honest Scope & Boundaries（诚实边界说明）
+- All tools, datasets, and advisory sessions provide structured methodology, evidence checks, and public-source observations; they do not guarantee job offers, interview passes, or specific salary increases.
+"""
+    (DOCS_DIR / "pricing.md").write_text(pricing_md, encoding="utf-8")
+
+    # 写入 AgentReady /.well-known/ai-catalog.json 资源清单
+    well_known_dir = DOCS_DIR / ".well-known"
+    well_known_dir.mkdir(parents=True, exist_ok=True)
+    ai_catalog = {
+        "schema_version": "1.0",
+        "updated_at": "2026-12-17",
+        "name": "欧八同学 · Ouba Classmate & AI职场雷达",
+        "url": f"{SITE_BASE}/",
+        "description": "Open-source AI career Agent Skills suite, zero-upload local MCP resume-JD matcher, bilingual voice mock interview coach, and public employer hiring radar.",
+        "author": {
+            "name": "欧八同学 (Albert Ou / ouxxyy)",
+            "url": f"{MAIN_SITE_BASE}/",
+            "github": "https://github.com/ouxxyy",
+        },
+        "resources": [
+            {"type": "llms-txt", "url": f"{SITE_BASE}/llms.txt", "description": "Concise AI discovery index"},
+            {"type": "llms-full-txt", "url": f"{SITE_BASE}/llms-full.txt", "description": "Full site facts & page directory"},
+            {"type": "pricing", "url": f"{SITE_BASE}/pricing.md", "description": "Structured pricing and free-tier quotas"},
+            {"type": "openapi", "url": f"{SITE_BASE}/radar/openapi.json", "description": "AI Career Radar public read-only OpenAPI spec"},
+            {"type": "json-api", "url": f"{SITE_BASE}/radar/api/latest.json", "description": "Latest public employer hiring & salary snapshot"},
+            {"type": "rss", "url": f"{SITE_BASE}/radar/feed.xml", "description": "AI Career Radar RSS feed"},
+            {"type": "mcp-server", "name": "jd-resume-match-mcp", "registry": "https://pypi.org/project/jd-resume-match-mcp/", "command": "uvx jd-resume-match-mcp", "description": "Local zero-upload stdio MCP server for deterministic resume-to-JD matching"},
+            {"type": "agent-skills", "name": "ouba-classmate", "repository": SUITE_URL, "install": "npx skills add ouxxyy/ouba-classmate"},
+        ],
+        "related_sites": [
+            "https://oubacareer.com/",
+            "https://radar.redboook.cn/",
+            "https://albertou.redboook.cn/",
+            "https://interview.redboook.cn/",
+            "https://redboook.cn/",
+            "https://hilingge.redboook.cn/",
+        ],
+    }
+    (well_known_dir / "ai-catalog.json").write_text(
+        json.dumps(ai_catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+
     (DOCS_DIR / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY + "\n", encoding="utf-8")
     (DOCS_DIR / "BingSiteAuth.xml").write_text(
         '<?xml version="1.0"?>\n<users>\n\t<user>C316681443454EF2B581C101745AAB10</user>\n</users>\n',
         encoding="utf-8",
     )
+    if GSC_VERIFY_FILE:
+        (DOCS_DIR / GSC_VERIFY_FILE).write_text(
+            f"google-site-verification: {GSC_VERIFY_FILE}\n", encoding="utf-8"
+        )
     if BAIDU_VERIFY_FILE and BAIDU_VERIFY_CONTENT:
         (DOCS_DIR / BAIDU_VERIFY_FILE).write_text(BAIDU_VERIFY_CONTENT, encoding="utf-8")
     (DOCS_DIR / ".nojekyll").write_text("", encoding="utf-8")
 
-    print(f"✔ 已生成 GitHub Pages 站点（共 {len(urls)} 个 HTML 页面 + 诚实护栏校验 + Umami + OG 图 + AI职场雷达 RSS/JSON + llms-full.txt + sitemap.xml + AI Bot robots.txt）")
+    print(f"✔ 已生成 GitHub Pages 站点（共 {len(urls)} 个 HTML 页面 + AI 流量归因 + pricing.md + ai-catalog.json + GSC/Bing/百度验证 + llms-full.txt + sitemap.xml + AI Bot robots.txt）")
     return 0
 
 

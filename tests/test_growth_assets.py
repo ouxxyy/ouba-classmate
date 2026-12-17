@@ -99,7 +99,7 @@ class GrowthAssetsTests(unittest.TestCase):
         # 1. 全站 80+ HTML 页面均包含可引用头、<details> 折叠、JSON-LD、Umami 统计与 OG 分享图
         html_files = [
             p for p in sorted((ROOT / "docs").rglob("*.html"))
-            if not p.name.startswith("baidu_verify_")
+            if not p.name.startswith(("baidu_verify_", "google7b14da8058002b39"))
         ]
         self.assertGreaterEqual(len(html_files), 80, "Must generate 80+ high-intent SEO/GEO pages")
         for p in html_files:
@@ -112,9 +112,26 @@ class GrowthAssetsTests(unittest.TestCase):
             self.assertIn("stats.redboook.cn/script.js", text, f"Missing Umami analytics in {p}")
             build_docs.check_guardrails(str(p), text)
 
-        # 1.5 验证英文独立站、llms-full.txt 与职势雷达 RSS/JSON API 存在
-        for rel in ("docs/en/index.html", "docs/en/benchmark/index.html", "docs/llms-full.txt", "docs/radar/index.html", "docs/radar/feed.xml", "docs/radar/api/latest.json"):
+        # 1.5 验证英文独立站、llms-full.txt、AgentReady 机器发现文件与职势雷达 RSS/JSON API 存在
+        for rel in (
+            "docs/en/index.html",
+            "docs/en/benchmark/index.html",
+            "docs/llms-full.txt",
+            "docs/pricing.md",
+            "docs/.well-known/ai-catalog.json",
+            "docs/BingSiteAuth.xml",
+            "docs/google7b14da8058002b39.html",
+            "docs/radar/index.html",
+            "docs/radar/feed.xml",
+            "docs/radar/api/latest.json",
+        ):
             self.assertTrue((ROOT / rel).is_file(), f"Missing upgraded asset: {rel}")
+
+        catalog_data = json.loads((ROOT / "docs" / ".well-known" / "ai-catalog.json").read_text(encoding="utf-8"))
+        self.assertIn("resources", catalog_data)
+        self.assertIn("ai_referral_landed", (ROOT / "docs" / "index.html").read_text(encoding="utf-8"))
+        self.assertIn('rel="ai-catalog"', (ROOT / "docs" / "index.html").read_text(encoding="utf-8"))
+        self.assertIn('rel="llms-txt"', (ROOT / "docs" / "index.html").read_text(encoding="utf-8"))
 
         # 2. robots.txt 显式放行 AI 搜索/实时阅读 Bot 与 Bingbot，并同步部署 docs/llms.txt
         robots = (ROOT / "docs" / "robots.txt").read_text(encoding="utf-8")

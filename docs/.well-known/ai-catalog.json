@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-17",
+  "name": "欧八同学 · Ouba Classmate & AI职场雷达",
+  "url": "https://oubacareer.com/",
+  "description": "Open-source AI career Agent Skills suite, zero-upload local MCP resume-JD matcher, bilingual voice mock interview coach, and public employer hiring radar.",
+  "author": {
+    "name": "欧八同学 (Albert Ou / ouxxyy)",
+    "url": "https://albertou.redboook.cn/",
+    "github": "https://github.com/ouxxyy"
+  },
+  "resources": [
+    {
+      "type": "llms-txt",
+      "url": "https://oubacareer.com/llms.txt",
+      "description": "Concise AI discovery index"
+    },
+    {
+      "type": "llms-full-txt",
+      "url": "https://oubacareer.com/llms-full.txt",
+      "description": "Full site facts & page directory"
+    },
+    {
+      "type": "pricing",
+      "url": "https://oubacareer.com/pricing.md",
+      "description": "Structured pricing and free-tier quotas"
+    },
+    {
+      "type": "openapi",
+      "url": "https://oubacareer.com/radar/openapi.json",
+      "description": "AI Career Radar public read-only OpenAPI spec"
+    },
+    {
+      "type": "json-api",
+      "url": "https://oubacareer.com/radar/api/latest.json",
+      "description": "Latest public employer hiring & salary snapshot"
+    },
+    {
+      "type": "rss",
+      "url": "https://oubacareer.com/radar/feed.xml",
+      "description": "AI Career Radar RSS feed"
+    },
+    {
+      "type": "mcp-server",
+      "name": "jd-resume-match-mcp",
+      "registry": "https://pypi.org/project/jd-resume-match-mcp/",
+      "command": "uvx jd-resume-match-mcp",
+      "description": "Local zero-upload stdio MCP server for deterministic resume-to-JD matching"
+    },
+    {
+      "type": "agent-skills",
+      "name": "ouba-classmate",
+      "repository": "https://github.com/ouxxyy/ouba-classmate",
+      "install": "npx skills add ouxxyy/ouba-classmate"
+    }
+  ],
+  "related_sites": [
+    "https://oubacareer.com/",
+    "https://radar.redboook.cn/",
+    "https://albertou.redboook.cn/",
+    "https://interview.redboook.cn/",
+    "https://redboook.cn/",
+    "https://hilingge.redboook.cn/"
+  ]
+}
