@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0C0B0A">
+  <title>Claude Code / Codex / Cursor 接入中文求职 Agent Skills 指南｜ouba-classmate</title>
+  <meta name="description" content="一条命令将 MIT 开源中文求职与创作 Agent Skills（简历核验/模拟面试/公司背调/MCP）接入 Claude Code、Codex 与 Cursor，附数据流向与能力边界。">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+  <link rel="canonical" href="https://oubacareer.com/integrations/claude-code-codex-cursor/">
+  <link rel="alternate" type="application/rss+xml" title="AI职场雷达 — 雇主招聘与职场变化" href="https://oubacareer.com/radar/feed.xml">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/site.css?v=20261213s1">
+  <link rel="stylesheet" href="/assets/career-paths.css?v=1215a">
+  <meta property="og:site_name" content="欧八同学 · ouba-classmate">
+  <meta property="og:title" content="Claude Code / Codex / Cursor 接入中文求职 Agent Skills 指南｜ouba-classmate">
+  <meta property="og:description" content="一条命令将 MIT 开源中文求职与创作 Agent Skills（简历核验/模拟面试/公司背调/MCP）接入 Claude Code、Codex 与 Cursor，附数据流向与能力边界。">
+  <meta property="og:url" content="https://oubacareer.com/integrations/claude-code-codex-cursor/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://oubacareer.com/assets/og-main.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Claude Code / Codex / Cursor 接入中文求职 Agent Skills 指南｜ouba-classmate">
+  <meta name="twitter:description" content="一条命令将 MIT 开源中文求职与创作 Agent Skills（简历核验/模拟面试/公司背调/MCP）接入 Claude Code、Codex 与 Cursor，附数据流向与能力边界。">
+  <meta name="twitter:image" content="https://oubacareer.com/assets/og-main.png">
+  <meta name="baidu-site-verification" content="codeva-NkSHQYMFtp">
+  <script>window.oubaPublicMetric=function(type,payload){
+    if(!payload)return false;
+    const url=new URL(payload.url||location.pathname,location.origin);
+    for (const key of [...url.searchParams.keys()]) {
+      if(!/^utm_(source|medium|campaign|content|term)$/.test(key)||!/^[a-zA-Z0-9_-]{1,80}$/.test(url.searchParams.get(key)))url.searchParams.delete(key);
+    }
+    let origin="";
+    try {if(payload.referrer)origin=new URL(payload.referrer).origin}catch(_e){}
+    const qa=new URLSearchParams(location.search).get('analytics_test')==='1';
+    return Object.assign({},payload,{url:url.pathname+url.search,referrer:origin},qa?{tag:'validation'}:{});
+  }</script>
+  <script defer src="https://stats.redboook.cn/script.js" data-website-id="0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708" data-do-not-track="true" data-before-send="oubaPublicMetric"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Claude Code / Codex / Cursor 接入中文求职与创作 Agent Skills 完整指南",
+      "url": "https://oubacareer.com/integrations/claude-code-codex-cursor/",
+      "dateModified": "2026-12-13",
+      "author": {
+        "@type": "Person",
+        "name": "欧八同学 (ouxxyy)",
+        "url": "https://github.com/ouxxyy"
+      },
+      "description": "一条命令将中文求职、简历匹配、模拟面试与公司核查 Agent Skills 及 MCP 接入 Claude Code、Codex 与 Cursor，含数据流向、隐私与不适用边界。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Claude Code、Codex、Cursor 分别用哪条命令安装 ouba-classmate？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "三者均支持统一 CLI 一键安装：`npx skills add ouxxyy/ouba-classmate`（或按需安装单个子技能，如 `--skill jd-resume-match`）。若需在支持 MCP 的客户端直接调用确定性简历匹配评分，可运行 `uvx --from \"git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp\" jd-resume-match-mcp`。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "接入这些 Agent Skills 需要额外交会员费或配置 API Key 吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "所有 Skill 代码均为 MIT 开源（0 元）。本地运行复用你当前宿主（Claude Code / Codex / Cursor）的模型额度；无需安装时也可直接使用在线站：interview.redboook.cn 默认免注册免 Key 每天免费 8 场（支持免麦克风文字作答），albertou.redboook.cn 三个自测工具纯浏览器本地计算。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "接入后我的个人简历和聊天记录会被上传到第三方吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "本地安装的 Skill 与 `jd-resume-match-mcp` 仅在你的本地工作区读取你主动指定的文件，数据发往你所选的宿主模型接口，不经过作者服务器；使用在线托管面试站时，必要材料与回答仅发送给当前推理模型（默认站方免费通道或可选自备百炼 Key），可随时按场次删除历史。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "哪些场景不适合使用这套多宿主 Skills？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不适合希望一键自动批量海投招聘平台、需要直接导出精美视觉排版 PDF 简历（自家工具 D3 排版维得 0 分），或希望获得“包过/必拿 Offer”承诺的用户。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "套件首页",
+          "item": "https://oubacareer.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "多宿主集成指南",
+          "item": "https://oubacareer.com/integrations/claude-code-codex-cursor/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="hero-grid-bg" aria-hidden="true"></div>
+  <a href="#main-content" class="skip-link">跳至正文</a>
+
+  <div class="nav-dock-wrap">
+    <header class="nav-island">
+      <a class="brand-link" href="https://oubacareer.com/">
+        <div class="brand-logo" aria-hidden="true">8</div>
+        <div class="brand-text">
+          <span class="brand-name">欧八同学</span>
+          <span class="brand-sub">OUBA CAREER · OPEN SUITE</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="https://oubacareer.com/">首页</a>
+        <a href="https://oubacareer.com/radar/">AI职场雷达</a>
+        <a href="https://oubacareer.com/benchmark/">公开横评</a>
+        <a href="https://oubacareer.com/interview-prep/">面试深挖</a>
+        <a href="https://oubacareer.com/resume-check/">简历自检</a>
+        <a href="https://oubacareer.com/company-check/">查公司</a>
+        <a href="https://oubacareer.com/storyboard-prompts/">分镜库</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="lang-pill" href="https://oubacareer.com/en/">EN</a>
+        <a class="btn btn-primary btn-sm btn-island nav-cta-desktop" data-action="star" title="在 GitHub 收藏 JD 证据核对和面试练习工具" href="https://github.com/ouxxyy/ouba-classmate">
+          <span>★ Star 收藏工具</span>
+          <span class="btn-icon-circle" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span>
+        </a>
+        <button type="button" id="nav-burger" class="nav-burger" aria-expanded="false" aria-controls="mobile-drawer" aria-label="展开导航菜单">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <nav id="mobile-drawer" class="mobile-drawer" aria-hidden="true" aria-label="移动端菜单">
+    <a href="https://oubacareer.com/">首页</a>
+  <a href="https://oubacareer.com/radar/">AI职场雷达</a>
+  <a href="https://oubacareer.com/benchmark/">公开横评</a>
+  <a href="https://oubacareer.com/interview-prep/">面试深挖</a>
+  <a href="https://oubacareer.com/resume-check/">简历自检</a>
+  <a href="https://oubacareer.com/company-check/">查公司</a>
+  <a href="https://oubacareer.com/storyboard-prompts/">分镜库</a>
+  <a href="https://interview.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=nav">免费语音面试</a>
+  <a href="https://albertou.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=nav">欧八咨询站</a>
+  <a class="btn btn-primary drawer-cta" data-action="star" href="https://github.com/ouxxyy/ouba-classmate">★ Star 收藏工具</a>
+  </nav>
+
+  <div class="sub-breadcrumb-wrap"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://oubacareer.com/">套件首页</a><span class="bc-sep" aria-hidden="true">/</span><a href="https://oubacareer.com/#core-tools">多宿主集成</a><span class="bc-sep" aria-hidden="true">/</span><span aria-current="page">claude-code-codex-cursor</span></nav></div>
+
+  <main id="main-content" class="container">
+    
+    <div class="card">
+      <span class="badge">多宿主集成指南（Integration） · 核查与更新日期：2026-12-13</span>
+      <h1>Claude Code / Codex / Cursor 接入中文求职与创作 Agent Skills 完整指南</h1>
+      <div class="quotable-summary"><div class="quotable-kicker">⚡ 30 秒核心结论 · 核查日期：2026-12-13 · MIT 开源（0 元） · 覆盖 Claude Code / Codex / Cursor / MCP · 在线站免 Key 每日 8 场</div><ul><li>直接结论：通过一条 <code>npx skills add ouxxyy/ouba-classmate</code> 命令即可把中文岗位筛选、JD 简历行号核验、经历模拟面试与 Offer 前公司背调 4 步流接入 Claude Code、Codex 与 Cursor，无需额外订阅费；不愿配置命令行时可直接用免费在线版。</li><li>数据流向清晰：本地 Skill 与 <code>jd-resume-match-mcp</code> 仅处理本地文本且不经过作者服务器；在线面试站提供免 Key 与免麦克风文字降级。</li><li>诚实边界：不支持全自动代投，不做视觉 PDF 简历排版，任何输出均不构成录用或薪资保证。</li></ul></div>
+      <div class="action-bar">
+        <button type="button" class="btn-pill is-gold" data-copy-cmd="npx skills add ouxxyy/ouba-classmate">📋 复制一键全套安装命令</button>
+        <a class="btn-pill" href="https://oubacareer.com/alternatives/open-source-ai-career-tools/">查看付费工具开源替代对比</a>
+        <a class="btn-pill" href="https://oubacareer.com/benchmark/">查看中文 12 仓横评</a>
+        <a class="btn-pill" href="https://oubacareer.com/en/benchmark/">Read English Benchmark</a>
+      </div>
+    </div>
+
+    <h2>一、接入后可自动化的 4 类核心任务</h2>
+    <div class="card">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>宿主 / 生态工具</th><th>接入方式</th><th>可自动完成的任务</th><th>权限与数据流向</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Claude Code / Codex / Cursor</strong></td><td><code>npx skills add ouxxyy/ouba-classmate</code></td><td>岗位筛选短名单、简历 vs JD 行号证据核验、文字深挖模拟面试、Offer 前公司三类预警</td><td>仅读取当前工作区指定文本，经宿主模型接口推理，不经作者中转</td></tr>
+            <tr><td><strong>MCP 客户端（Claude Desktop / Cursor 等）</strong></td><td><code>uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-resume-match-mcp</code></td><td>本地确定性复算简历与 JD 匹配分，逐行标注 L1..Ln 证据与缺口</td><td>纯本地 Python 进程计算，无外部上传</td></tr>
+            <tr><td><strong>免安装在线语音/文字面试站</strong></td><td>打开 <a href="https://interview.redboook.cn/?utm_source=oubacareer&amp;utm_medium=integration">interview.redboook.cn</a></td><td>免费中英文语音模拟面试（每访客每日 8 场、免 Key、支持免麦克风文字降级）</td><td>材料与回答仅用于当次推理，按访客隔离，支持手动删除</td></tr>
+            <tr><td><strong>创作与专注生态（Kling / Seedance / ActivityWatch）</strong></td><td>对应子仓 <a href="https://oubacareer.com/tools/storyboard-scavenger/">分镜</a> · <a href="https://oubacareer.com/tools/codex-gif-video/">69 风格 GIF/MP4</a> · <a href="https://oubacareer.com/tools/Attention/">ActivityWatch 看板</a></td><td>逐镜头连续提示词、循环 GIF/静音 MP4、本地专注与任务切换统计</td><td>均遵循 MIT 许可与本地优先原则，详见各子仓说明</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <h2>二、3 步完成接入与首次验收</h2>
+    <div class="card">
+      <ol>
+        <li><strong>安装技能套件</strong>：在终端执行 <code>npx skills add ouxxyy/ouba-classmate</code>，或执行 <code>npx skills add ouxxyy/ouba-classmate --list</code> 先查看各子技能真实安装名。</li>
+        <li><strong>准备最小输入材料</strong>：将目标岗位 JD 原文与本人脱敏简历文本放入工作目录（建议先去掉手机号、身份证号等敏感信息）。</li>
+        <li><strong>按步骤触发并核对边界</strong>：先做证据缺口体检（<code>jd-resume-match</code>），再用原话引用模式做深挖追问（<code>ai-interviewer</code> 或 <a href="https://interview.redboook.cn/">在线面试站</a>），最后在接 Offer 前走公司核查清单（<a href="https://albertou.redboook.cn/tools/company-check.html">在线核查器</a>）。</li>
+      </ol>
+    </div>
+
+    <h2>三、明确边界：不支持什么、何时不要用</h2>
+    <div class="card">
+      <ul>
+        <li><strong>不做自动代投</strong>：<code>job-search</code> 只整理带原始来源链接的筛选清单，不绕过招聘网站反爬、不代填表单或自动群投。</li>
+        <li><strong>不做视觉 PDF 简历排版</strong>：在 <a href="https://oubacareer.com/benchmark/">12 仓公开横评</a> 中自家工具 D3 排版维得 0 分；需要排版请搭配专业模板仓库。</li>
+        <li><strong>不保证面试通过或涨薪幅度</strong>：所有评分、追问与预警仅作证据复盘参考。</li>
+      </ul>
+    </div>
+
+    <h2>四、多宿主集成常见问题（FAQ）</h2>
+    <details class="faq-item"><summary>Claude Code、Codex、Cursor 分别用哪条命令安装 ouba-classmate？</summary><p>三者均支持统一 CLI 一键安装：<code>npx skills add ouxxyy/ouba-classmate</code>（或按需安装单个子技能，如 <code>--skill jd-resume-match</code>）。若需在支持 MCP 的客户端直接调用确定性简历匹配评分，可运行 <code>uvx --from &quot;git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp&quot; jd-resume-match-mcp</code>。</p></details>
+<details class="faq-item"><summary>接入这些 Agent Skills 需要额外交会员费或配置 API Key 吗？</summary><p>所有 Skill 代码均为 MIT 开源（0 元）。本地运行复用你当前宿主（Claude Code / Codex / Cursor）的模型额度；无需安装时也可直接使用在线站：interview.redboook.cn 默认免注册免 Key 每天免费 8 场（支持免麦克风文字作答），albertou.redboook.cn 三个自测工具纯浏览器本地计算。</p></details>
+<details class="faq-item"><summary>接入后我的个人简历和聊天记录会被上传到第三方吗？</summary><p>本地安装的 Skill 与 <code>jd-resume-match-mcp</code> 仅在你的本地工作区读取你主动指定的文件，数据发往你所选的宿主模型接口，不经过作者服务器；使用在线托管面试站时，必要材料与回答仅发送给当前推理模型（默认站方免费通道或可选自备百炼 Key），可随时按场次删除历史。</p></details>
+<details class="faq-item"><summary>哪些场景不适合使用这套多宿主 Skills？</summary><p>不适合希望一键自动批量海投招聘平台、需要直接导出精美视觉排版 PDF 简历（自家工具 D3 排版维得 0 分），或希望获得“包过/必拿 Offer”承诺的用户。</p></details>
+    
+    <footer class="site-footer">
+      <div class="footer-links">
+        <a href="https://albertou.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=footer">AI 转型与跳槽涨薪咨询站</a>
+        <a href="https://interview.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=footer">免费中英文语音 AI 面试陪练</a>
+        <a href="https://oubacareer.com/radar/">AI职场雷达实时招聘情报</a>
+        <a href="https://oubacareer.com/#agent-install">安装 Skills</a> <a href="https://oubacareer.com/radar/archive/">历史期刊</a> <a href="https://oubacareer.com/radar/sources/">信源方法</a> <a href="https://oubacareer.com/radar/terms/">雷达引用许可</a> <a href="https://oubacareer.com/radar/changelog/">更新日志</a> <a href="https://oubacareer.com/radar/feedback/">纠错反馈</a>
+        <a href="https://oubacareer.com/radar/feed.xml">RSS 订阅</a>
+        <a href="https://oubacareer.com/radar/api/latest.json">JSON API</a>
+        <a href="https://oubacareer.com/en/">English Hub</a>
+        <a href="https://github.com/ouxxyy/ouba-classmate">GitHub 开源主仓</a>
+      </div>
+      <p class="footer-meta">横评数据许可：<a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/LICENSE-data">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="https://github.com/ouxxyy/ouba-classmate">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
+    </footer>
+  </main>
+  <script defer src="/assets/site.js?v=20261213s1"></script>
+  <script src="/assets/career-paths.js?v=1215a"></script>
+</body>
+</html>

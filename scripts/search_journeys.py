@@ -48,19 +48,32 @@ def practice_notes(path):
     return ""
 
 
+EXTRA_META = {
+    'mbai': ('2026-12-17', '与泛用 AI 职业焦虑测试相比', '按工作任务拆解而非笼统打标签；不做心理或职业保证'),
+    'codex-gif-video': ('2026-12-17', '与手动剪辑/通用文生图相比', '内置 69 种视觉风格并原生交付循环 GIF 与静音 MP4；不带配音'),
+    'Attention': ('2026-12-17', '与云端时间追踪 SaaS 相比', '基于 ActivityWatch 全本地运行、数据不出本机；行为分数不是医学诊断'),
+    'postapp': ('2026-12-17', '与云端姿态监测或硬件提醒相比', '摄像头画面仅本地检测不上传；需自行构建加载且不替代医学诊断'),
+    'mystery-skill': ('2026-12-17', '与碎片化话术模板相比', '聚焦反例核查与沟通边界学习；仅供个人非商业学习且严禁操控用途'),
+}
+
+
 def extra_pages(add,discovery,site):
     for key in EXTRA:
         item=discovery[key]
         title,desc,repo=EXAMPLES[key][0],item['answer'],'https://github.com/ouxxyy/'+key
+        updated, cmp_label, cmp_diff = EXTRA_META[key]
 
         title=title+'｜'+item['zh']
-        body=f'''<article class="card"><span class="badge">{key}</span><h1>{escape(item['zh'])}</h1>
+        body=f'''<article class="card"><span class="badge">{key} · 更新于 {updated}</span><h1>{escape(item['zh'])}</h1>
         <p>{escape(desc)}</p>{example(key)}{worksheet(key)}
+        <section class="card"><h2>对比与适用边界（核查日期：{updated}）</h2>
+        <div class="table-wrap"><table><thead><tr><th>对比维度</th><th>{escape(item['zh'])}</th><th>不适合的场景（边界）</th></tr></thead>
+        <tbody><tr><td>{escape(cmp_label)}</td><td>{escape(cmp_diff)}</td><td>{escape(item['boundary'])}</td></tr></tbody></table></div></section>
         <details open><summary>开始前先确认这 2 件事</summary><p>{escape(item["boundary"])}</p>
         <p>先在示例上核对输出，再按项目说明决定是否使用个人材料。不同项目有单独的运行条件和许可。</p></details>
-        <div class="action-bar"><a class="btn-star" data-umami-event="tool-repo" href="{repo}">查看 {key} 项目说明</a><a class="btn-pill" href="/#core-tools">其他工具</a></div>
-        <small>使用边界以项目说明与实际运行环境为准。</small></article>'''
-        add('tools/'+key,'tools-'+key,title,desc,body,{'@context':'https://schema.org','@type':'WebPage','name':title,'description':desc,'url':'https://oubacareer.com/tools/'+key+'/','about':{'@type':'SoftwareSourceCode','name':key,'codeRepository':repo}})
+        <div class="action-bar"><a class="btn-star" data-umami-event="tool-repo" href="{repo}">查看 {key} 项目说明</a><a class="btn-pill" href="{site}/integrations/claude-code-codex-cursor/">多宿主集成指南</a><a class="btn-pill" href="/#core-tools">其他工具</a></div>
+        <small>核查与更新日期：{updated} · 使用边界以项目说明与实际运行环境为准。</small></article>'''
+        add('tools/'+key,'tools-'+key,title,desc,body,{'@context':'https://schema.org','@type':'WebPage','name':title,'description':desc,'dateModified':updated,'url':'https://oubacareer.com/tools/'+key+'/','about':{'@type':'SoftwareSourceCode','name':key,'codeRepository':repo}})
 
 
 def topic_hub(topics,day,site):

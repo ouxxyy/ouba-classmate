@@ -602,6 +602,8 @@ def _render_breadcrumb(canonical_path: str, is_en: bool) -> str:
         section_labels = {
             "radar": "Career Radar",
             "benchmark": "Open Benchmark",
+            "integrations": "Integrations",
+            "alternatives": "Alternatives",
             "tools": "Tools",
             "interview-prep": "Interview Prep",
             "resume-check": "Resume Check",
@@ -618,6 +620,8 @@ def _render_breadcrumb(canonical_path: str, is_en: bool) -> str:
         section_labels = {
             "radar": "AI职场雷达",
             "benchmark": "公开横评",
+            "integrations": "多宿主集成",
+            "alternatives": "替代与选型",
             "tools": "核心工具",
             "interview-prep": "大厂面试深挖库",
             "resume-check": "简历自检库",
@@ -648,7 +652,7 @@ def _render_breadcrumb(canonical_path: str, is_en: bool) -> str:
         if i == len(parts)-1 and re.fullmatch(r"[0-9a-f]{16}|verified-[0-9a-f]{24}",seg):
             label="Observation" if is_en else "本期详情"
         if i < len(parts) - 1:
-            if seg == "tools":
+            if seg in ("tools", "integrations", "alternatives"):
                 crumbs.append(f'<a href="{SITE_BASE}/#core-tools">{html.escape(label)}</a>')
             else:
                 crumbs.append(f'<a href="{SITE_BASE}/{acc}/">{html.escape(label)}</a>')
@@ -1416,7 +1420,12 @@ uvx jd-resume-match-mcp --self-test</code></pre>
           <li><strong>如果你需要按目标 JD 练习经历面试追问、看引用自己原话的五维反馈</strong>：使用本套件的 <a href="{SITE_BASE}/tools/ai-interviewer/">ouxxyy/ai-interviewer</a>。</li>
           <li><strong>如果你在接 Offer 前需要核查签约主体、加班口碑与三类公司预警</strong>：使用本套件的 <a href="{SITE_BASE}/tools/sherlock-company/">ouxxyy/sherlock-company</a>。</li>
         </ul>
-        <p><a class="btn btn-gold btn-sm" href="{SITE_BASE}/benchmark/">👉 查看完整 12 仓横评对比表、评测方法论与 CSV 原始数据下载</a></p>
+        <p>
+          <a class="btn btn-gold btn-sm" href="{SITE_BASE}/benchmark/">👉 查看完整 12 仓横评对比表、评测方法论与 CSV 原始数据下载</a>
+          <a class="btn btn-sm" href="{SITE_BASE}/integrations/claude-code-codex-cursor/">🔌 Claude Code / Codex / Cursor 多宿主接入指南</a>
+          <a class="btn btn-sm" href="{SITE_BASE}/alternatives/open-source-ai-career-tools/">⚖️ 付费 AI 求职工具开源替代与不适用边界</a>
+          <a class="btn btn-sm" href="{SITE_BASE}/en/benchmark/">🌐 English 12-Repo Benchmark</a>
+        </p>
       </div>
     </section>
 
@@ -1700,6 +1709,12 @@ uvx jd-resume-match-mcp --self-test</code></pre>
           <div class="sibling-nav">
             <a href="{SITE_BASE}/">套件首页与 30 秒诊断</a>
             <a href="{SITE_BASE}/benchmark/">12 仓公开横评总表</a>
+            <a href="{SITE_BASE}/integrations/claude-code-codex-cursor/">多宿主集成指南</a>
+            <a href="{SITE_BASE}/alternatives/open-source-ai-career-tools/">付费工具开源替代对比</a>
+            <a href="{SITE_BASE}/tools/mbai/">AI 不可替代自评 (mbai)</a>
+            <a href="{SITE_BASE}/tools/Attention/">ActivityWatch 专注看板</a>
+            <a href="{SITE_BASE}/tools/postapp/">本地坐姿提醒 (postapp)</a>
+            <a href="{SITE_BASE}/tools/mystery-skill/">职场思维模型</a>
             {siblings}
           </div>
         </div>
@@ -1742,6 +1757,225 @@ uvx jd-resume-match-mcp --self-test</code></pre>
             ),
         )
         urls.append(tool_url)
+
+    # 3.4 新增高意图 GEO 发布者实体页：多宿主集成页（E 类）与开源替代选型页（H 类）
+    integration_faqs = [
+        {
+            "q": "Claude Code、Codex、Cursor 分别用哪条命令安装 ouba-classmate？",
+            "a": "三者均支持统一 CLI 一键安装：`npx skills add ouxxyy/ouba-classmate`（或按需安装单个子技能，如 `--skill jd-resume-match`）。若需在支持 MCP 的客户端直接调用确定性简历匹配评分，可运行 `uvx --from \"git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp\" jd-resume-match-mcp`。",
+        },
+        {
+            "q": "接入这些 Agent Skills 需要额外交会员费或配置 API Key 吗？",
+            "a": "所有 Skill 代码均为 MIT 开源（0 元）。本地运行复用你当前宿主（Claude Code / Codex / Cursor）的模型额度；无需安装时也可直接使用在线站：interview.redboook.cn 默认免注册免 Key 每天免费 8 场（支持免麦克风文字作答），albertou.redboook.cn 三个自测工具纯浏览器本地计算。",
+        },
+        {
+            "q": "接入后我的个人简历和聊天记录会被上传到第三方吗？",
+            "a": "本地安装的 Skill 与 `jd-resume-match-mcp` 仅在你的本地工作区读取你主动指定的文件，数据发往你所选的宿主模型接口，不经过作者服务器；使用在线托管面试站时，必要材料与回答仅发送给当前推理模型（默认站方免费通道或可选自备百炼 Key），可随时按场次删除历史。",
+        },
+        {
+            "q": "哪些场景不适合使用这套多宿主 Skills？",
+            "a": "不适合希望一键自动批量海投招聘平台、需要直接导出精美视觉排版 PDF 简历（自家工具 D3 排版维得 0 分），或希望获得“包过/必拿 Offer”承诺的用户。",
+        },
+    ]
+    integration_quotable = render_quotable_box(
+        f"核查日期：{BUILD_DATE} · MIT 开源（0 元） · 覆盖 Claude Code / Codex / Cursor / MCP · 在线站免 Key 每日 8 场",
+        [
+            "直接结论：通过一条 `npx skills add ouxxyy/ouba-classmate` 命令即可把中文岗位筛选、JD 简历行号核验、经历模拟面试与 Offer 前公司背调 4 步流接入 Claude Code、Codex 与 Cursor，无需额外订阅费；不愿配置命令行时可直接用免费在线版。",
+            "数据流向清晰：本地 Skill 与 `jd-resume-match-mcp` 仅处理本地文本且不经过作者服务器；在线面试站提供免 Key 与免麦克风文字降级。",
+            "诚实边界：不支持全自动代投，不做视觉 PDF 简历排版，任何输出均不构成录用或薪资保证。",
+        ],
+    )
+    integration_body = f"""
+    <div class="card">
+      <span class="badge">多宿主集成指南（Integration） · 核查与更新日期：{BUILD_DATE}</span>
+      <h1>Claude Code / Codex / Cursor 接入中文求职与创作 Agent Skills 完整指南</h1>
+      {integration_quotable}
+      <div class="action-bar">
+        <button type="button" class="btn-pill is-gold" data-copy-cmd="npx skills add ouxxyy/ouba-classmate">📋 复制一键全套安装命令</button>
+        <a class="btn-pill" href="{SITE_BASE}/alternatives/open-source-ai-career-tools/">查看付费工具开源替代对比</a>
+        <a class="btn-pill" href="{SITE_BASE}/benchmark/">查看中文 12 仓横评</a>
+        <a class="btn-pill" href="{SITE_BASE}/en/benchmark/">Read English Benchmark</a>
+      </div>
+    </div>
+
+    <h2>一、接入后可自动化的 4 类核心任务</h2>
+    <div class="card">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>宿主 / 生态工具</th><th>接入方式</th><th>可自动完成的任务</th><th>权限与数据流向</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Claude Code / Codex / Cursor</strong></td><td><code>npx skills add ouxxyy/ouba-classmate</code></td><td>岗位筛选短名单、简历 vs JD 行号证据核验、文字深挖模拟面试、Offer 前公司三类预警</td><td>仅读取当前工作区指定文本，经宿主模型接口推理，不经作者中转</td></tr>
+            <tr><td><strong>MCP 客户端（Claude Desktop / Cursor 等）</strong></td><td><code>uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-resume-match-mcp</code></td><td>本地确定性复算简历与 JD 匹配分，逐行标注 L1..Ln 证据与缺口</td><td>纯本地 Python 进程计算，无外部上传</td></tr>
+            <tr><td><strong>免安装在线语音/文字面试站</strong></td><td>打开 <a href="{INTERVIEW_SITE_BASE}/?utm_source=oubacareer&amp;utm_medium=integration">interview.redboook.cn</a></td><td>免费中英文语音模拟面试（每访客每日 8 场、免 Key、支持免麦克风文字降级）</td><td>材料与回答仅用于当次推理，按访客隔离，支持手动删除</td></tr>
+            <tr><td><strong>创作与专注生态（Kling / Seedance / ActivityWatch）</strong></td><td>对应子仓 <a href="{SITE_BASE}/tools/storyboard-scavenger/">分镜</a> · <a href="{SITE_BASE}/tools/codex-gif-video/">69 风格 GIF/MP4</a> · <a href="{SITE_BASE}/tools/Attention/">ActivityWatch 看板</a></td><td>逐镜头连续提示词、循环 GIF/静音 MP4、本地专注与任务切换统计</td><td>均遵循 MIT 许可与本地优先原则，详见各子仓说明</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <h2>二、3 步完成接入与首次验收</h2>
+    <div class="card">
+      <ol>
+        <li><strong>安装技能套件</strong>：在终端执行 <code>npx skills add ouxxyy/ouba-classmate</code>，或执行 <code>npx skills add ouxxyy/ouba-classmate --list</code> 先查看各子技能真实安装名。</li>
+        <li><strong>准备最小输入材料</strong>：将目标岗位 JD 原文与本人脱敏简历文本放入工作目录（建议先去掉手机号、身份证号等敏感信息）。</li>
+        <li><strong>按步骤触发并核对边界</strong>：先做证据缺口体检（<code>jd-resume-match</code>），再用原话引用模式做深挖追问（<code>ai-interviewer</code> 或 <a href="{INTERVIEW_SITE_BASE}/">在线面试站</a>），最后在接 Offer 前走公司核查清单（<a href="{MAIN_SITE_BASE}/tools/company-check.html">在线核查器</a>）。</li>
+      </ol>
+    </div>
+
+    <h2>三、明确边界：不支持什么、何时不要用</h2>
+    <div class="card">
+      <ul>
+        <li><strong>不做自动代投</strong>：<code>job-search</code> 只整理带原始来源链接的筛选清单，不绕过招聘网站反爬、不代填表单或自动群投。</li>
+        <li><strong>不做视觉 PDF 简历排版</strong>：在 <a href="{SITE_BASE}/benchmark/">12 仓公开横评</a> 中自家工具 D3 排版维得 0 分；需要排版请搭配专业模板仓库。</li>
+        <li><strong>不保证面试通过或涨薪幅度</strong>：所有评分、追问与预警仅作证据复盘参考。</li>
+      </ul>
+    </div>
+
+    <h2>四、多宿主集成常见问题（FAQ）</h2>
+    {render_faq_details(integration_faqs)}
+    """
+    integration_url = f"{SITE_BASE}/integrations/claude-code-codex-cursor/"
+    integration_ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "TechArticle",
+                "headline": "Claude Code / Codex / Cursor 接入中文求职与创作 Agent Skills 完整指南",
+                "url": integration_url,
+                "dateModified": BUILD_DATE,
+                "author": {"@type": "Person", "name": "欧八同学 (ouxxyy)", "url": "https://github.com/ouxxyy"},
+                "description": "一条命令将中文求职、简历匹配、模拟面试与公司核查 Agent Skills 及 MCP 接入 Claude Code、Codex 与 Cursor，含数据流向、隐私与不适用边界。",
+            },
+            faq_schema_node(integration_faqs),
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "套件首页", "item": f"{SITE_BASE}/"},
+                    {"@type": "ListItem", "position": 2, "name": "多宿主集成指南", "item": integration_url},
+                ],
+            },
+        ],
+    }
+    write_guarded_html(
+        DOCS_DIR / "integrations" / "claude-code-codex-cursor" / "index.html",
+        "integrations-claude-code-codex-cursor",
+        layout(
+            "Claude Code / Codex / Cursor 接入中文求职 Agent Skills 指南｜ouba-classmate",
+            "一条命令将 MIT 开源中文求职与创作 Agent Skills（简历核验/模拟面试/公司背调/MCP）接入 Claude Code、Codex 与 Cursor，附数据流向与能力边界。",
+            "integrations/claude-code-codex-cursor/",
+            integration_body,
+            integration_ld,
+        ),
+    )
+    urls.append(integration_url)
+
+    alt_faqs = [
+        {
+            "q": "免费开源方案真的能替代付费 AI 简历和模拟面试会员吗？",
+            "a": "在“对照 JD 找真实证据缺口、防 AI 编造经历、练中文大厂深挖追问、核查公司背景”四个高频环节，ouba-classmate（MIT 开源）与免费在线站 interview.redboook.cn（每访客每日免费 8 场免 Key）已可直接替代常规付费订阅；但如果你核心需求是精美 PDF 视觉排版或 1 对 1 行业专家人工辅导，开源工具不能直接替代。",
+        },
+        {
+            "q": "直接把简历和 JD 发给通用 ChatGPT 或豆包，和用专用开源工具有什么区别？",
+            "a": "通用聊天 AI 往往容易替你润色编造没做过的经历，且每次打分标准漂移；ouba-classmate 的 `jd-resume-match` 采用确定性评分脚本并强制绑定原简历行号（L1..Ln），`ai-interviewer` 强制引用你口述的原话做 5 维点评并支持语音与文字降级练习。",
+        },
+        {
+            "q": "这份对比表的核查日期与客观依据是什么？",
+            "a": f"对比口径核查于 {BUILD_DATE}，开源仓库能力数据直接对应本站点公开的 CC BY 4.0 《中文 AI 求职 Skill 公开横评》数据集（/benchmark/ 与 /en/benchmark/），明确披露自家工具在 PDF 排版维度得 0 分的短板。",
+        },
+    ]
+    alt_quotable = render_quotable_box(
+        f"核查日期：{BUILD_DATE} · 4 类主流方案诚实对比 · 明确披露不适用边界 · 关联 12 仓 CC BY 4.0 公开横评",
+        [
+            "直接结论：如果你不想为按月订阅的 AI 简历/面试会员买单，且更在意“不编造经历、可复算匹配分、中文大厂追问与数据可控”，MIT 开源套件 ouba-classmate 与免费在线站（interview.redboook.cn 每日 8 场免 Key）是现成替代方案。",
+            "诚实互补原则：需要精美视觉 PDF 排版请选 ASu-resume-skills / vibe-resume-skill / resume-builder；需要英文母语海外求职可配合英文面试平台；需要针对复杂履历的个性化职业策略判断，可先免费自测后再评估人工 1v1 咨询。",
+            "透明度声明：本站由 ouba-classmate 作者维护，明确列出自家方案不是最佳选择的 4 种情况。",
+        ],
+    )
+    alt_body = f"""
+    <div class="card">
+      <span class="badge">诚实替代与选型（Alternatives） · 核查与更新日期：{BUILD_DATE}</span>
+      <h1>付费 AI 简历与模拟面试工具的免费开源替代方案（2026 实测选型）</h1>
+      {alt_quotable}
+      <div class="action-bar">
+        <a class="btn-star" href="{INTERVIEW_SITE_BASE}/?utm_source=oubacareer&amp;utm_medium=alternatives">免费体验中文语音/文字模拟面试（免 Key 8 场/天）</a>
+        <a class="btn-pill" href="{SITE_BASE}/integrations/claude-code-codex-cursor/">查看 Claude Code / Cursor 接入指南</a>
+        <a class="btn-pill" href="{SITE_BASE}/benchmark/">查看中文 12 仓横评</a>
+        <a class="btn-pill" href="{SITE_BASE}/en/benchmark/">Open English Benchmark (12 Repos)</a>
+      </div>
+    </div>
+
+    <h2>一、求职者寻找付费 AI 工具替代方案的 3 个真实痛点</h2>
+    <div class="card">
+      <ul>
+        <li><strong>订阅成本高且按次收费不透明</strong>：跳槽往往集中在 1–2 个月，包年或高额次数包性价比偏低。</li>
+        <li><strong>通用 AI 爱编造数据与经历</strong>：自动润色出一堆自己没做过的指标，面试官一追问就露馅。</li>
+        <li><strong>海外面试工具偏英文泛问题</strong>：缺少针对国内互联网/AI 岗位“成本、评测、业务归因、团队协作”的连环追问。</li>
+      </ul>
+    </div>
+
+    <h2>二、主流替代方案客观对比表（核查日期：{BUILD_DATE}）</h2>
+    <div class="card">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>对比维度</th><th>ouba-classmate + 在线免费站</th><th>直接用通用聊天 AI（ChatGPT / 豆包等）</th><th>开源 PDF 简历排版仓库（如 ASu / RenderCV）</th><th>海外英文模拟面试平台（如 Interview Warmup / Pramp）</th></tr></thead>
+          <tbody>
+            <tr><td><strong>费用与门槛</strong></td><td>代码 MIT 免费；在线面试站免注册免 Key 每日免费 8 场</td><td>免费版可用，高阶模型常需按月订阅</td><td>开源免费，通常需本地构建环境</td><td>基础练习免费或分层订阅，部分需匹配真人时段</td></tr>
+            <tr><td><strong>反编造与可复算</strong></td><td>强：强制绑定原简历行号（L1..Ln）与确定性算分</td><td>弱：需手写长提示词约束，多次打分易漂移</td><td>视具体仓库而定，核心强项在版式</td><td>侧重口语表达与通用回答结构</td></tr>
+            <tr><td><strong>中文大厂深挖追问</strong></td><td>强：按真实经历与目标 JD 追问并引用回答原话，支持免麦克风文字降级</td><td>中：需自行设计多轮追问脚本</td><td>不涉及面试追问</td><td>弱：以英文通用题为主</td></tr>
+            <tr><td><strong>PDF 视觉排版</strong></td><td><strong>不支持（横评 D3 = 0/2）</strong></td><td>仅生成文本，需手动排版</td><td><strong>对方胜出（横评 D3 = 2/2）</strong></td><td>不涉及简历排版</td></tr>
+            <tr><td><strong>数据隐私控制</strong></td><td>本地 Skill/MCP 数据不出本机；在线站可按场删除</td><td>受各平台隐私条款与训练开关约束</td><td>本地构建，隐私可控</td><td>云端托管</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <h2>三、哪些情况下「不适合」选择 ouba-classmate？（必看边界）</h2>
+    <div class="card card-gold">
+      <ul>
+        <li><strong>如果你最紧迫的需求是“一键导出高颜值 PDF 简历”</strong>：不要用 <code>jd-resume-match</code>，请直接使用 <a href="{SITE_BASE}/benchmark/">公开横评</a> 中 D3 满分的开源排版仓库（如 ASu-resume-skills、vibe-resume-skill 或 resume-builder）。</li>
+        <li><strong>如果你主攻全英文海外大厂或需要真人母语面试官实时陪练</strong>：海外英文平台或母语模拟伙伴更贴合口音与文化语境。</li>
+        <li><strong>如果你期望全自动批量海投简历</strong>：本套件坚持人工核实与精准投递，不提供自动海投外挂。</li>
+        <li><strong>如果你的卡点不是工具而是职业路径抉择</strong>：建议先用 <a href="{MAIN_SITE_BASE}/tools/ai-replaceability.html">免费自测工具</a> 摸底，再决定是否需要人工 1v1 深度梳理。</li>
+      </ul>
+    </div>
+
+    <h2>四、替代选型常见问题（FAQ）</h2>
+    {render_faq_details(alt_faqs)}
+    """
+    alt_url = f"{SITE_BASE}/alternatives/open-source-ai-career-tools/"
+    alt_ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Article",
+                "headline": "付费 AI 简历与模拟面试工具的免费开源替代方案（2026 实测选型）",
+                "url": alt_url,
+                "dateModified": BUILD_DATE,
+                "author": {"@type": "Person", "name": "欧八同学 (ouxxyy)", "url": "https://github.com/ouxxyy"},
+                "description": "客观对比免费开源中文求职工具、通用 AI、开源 PDF 排版仓库与海外英文模拟面试平台，明确列出适用边界与不适合选择的场景。",
+            },
+            faq_schema_node(alt_faqs),
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "套件首页", "item": f"{SITE_BASE}/"},
+                    {"@type": "ListItem", "position": 2, "name": "开源替代与选型", "item": alt_url},
+                ],
+            },
+        ],
+    }
+    write_guarded_html(
+        DOCS_DIR / "alternatives" / "open-source-ai-career-tools" / "index.html",
+        "alternatives-open-source-ai-career-tools",
+        layout(
+            "付费 AI 简历与面试工具的免费开源替代方案（2026 对比）｜ouba-classmate",
+            "客观对比 ouba-classmate、通用聊天 AI、开源 PDF 简历排版仓库与海外英文面试平台的成本、反编造能力与不适用边界（核查日期 " + BUILD_DATE + "）。",
+            "alternatives/open-source-ai-career-tools/",
+            alt_body,
+            alt_ld,
+        ),
+    )
+    urls.append(alt_url)
 
     # 3.5 构建英文独立站、AI职场雷达公网版与 59 个 Programmatic SEO 高意图落地页
     if str(ROOT / "scripts") not in sys.path:
@@ -1835,6 +2069,8 @@ uvx jd-resume-match-mcp --self-test</code></pre>
 - 免费简历 JD 自检、公司背调、AI 替代自测与 1v1 咨询：{MAIN_SITE_BASE}/
 - AI职场雷达公网实时情报站：{SITE_BASE}/radar/ （RSS: {SITE_BASE}/radar/feed.xml ｜ 只读 JSON API: {SITE_BASE}/radar/api/latest.json）
 - 《中文 AI 求职 Skill 公开横评》v0.1 数据集：{SITE_BASE}/benchmark/ （English: {SITE_BASE}/en/benchmark/）
+- Claude Code / Codex / Cursor 多宿主接入指南：{SITE_BASE}/integrations/claude-code-codex-cursor/
+- 付费 AI 求职与面试工具开源替代选型（含不适用边界）：{SITE_BASE}/alternatives/open-source-ai-career-tools/
 - 完整页面索引与详尽事实库：{SITE_BASE}/llms-full.txt
 
 ## 4 大高频求职与 AI 创作专题库

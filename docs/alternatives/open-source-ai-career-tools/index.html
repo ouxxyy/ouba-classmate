@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0C0B0A">
+  <title>付费 AI 简历与面试工具的免费开源替代方案（2026 对比）｜ouba-classmate</title>
+  <meta name="description" content="客观对比 ouba-classmate、通用聊天 AI、开源 PDF 简历排版仓库与海外英文面试平台的成本、反编造能力与不适用边界（核查日期 2026-12-13）。">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+  <link rel="canonical" href="https://oubacareer.com/alternatives/open-source-ai-career-tools/">
+  <link rel="alternate" type="application/rss+xml" title="AI职场雷达 — 雇主招聘与职场变化" href="https://oubacareer.com/radar/feed.xml">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/site.css?v=20261213s1">
+  <link rel="stylesheet" href="/assets/career-paths.css?v=1215a">
+  <meta property="og:site_name" content="欧八同学 · ouba-classmate">
+  <meta property="og:title" content="付费 AI 简历与面试工具的免费开源替代方案（2026 对比）｜ouba-classmate">
+  <meta property="og:description" content="客观对比 ouba-classmate、通用聊天 AI、开源 PDF 简历排版仓库与海外英文面试平台的成本、反编造能力与不适用边界（核查日期 2026-12-13）。">
+  <meta property="og:url" content="https://oubacareer.com/alternatives/open-source-ai-career-tools/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://oubacareer.com/assets/og-main.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="付费 AI 简历与面试工具的免费开源替代方案（2026 对比）｜ouba-classmate">
+  <meta name="twitter:description" content="客观对比 ouba-classmate、通用聊天 AI、开源 PDF 简历排版仓库与海外英文面试平台的成本、反编造能力与不适用边界（核查日期 2026-12-13）。">
+  <meta name="twitter:image" content="https://oubacareer.com/assets/og-main.png">
+  <meta name="baidu-site-verification" content="codeva-NkSHQYMFtp">
+  <script>window.oubaPublicMetric=function(type,payload){
+    if(!payload)return false;
+    const url=new URL(payload.url||location.pathname,location.origin);
+    for (const key of [...url.searchParams.keys()]) {
+      if(!/^utm_(source|medium|campaign|content|term)$/.test(key)||!/^[a-zA-Z0-9_-]{1,80}$/.test(url.searchParams.get(key)))url.searchParams.delete(key);
+    }
+    let origin="";
+    try {if(payload.referrer)origin=new URL(payload.referrer).origin}catch(_e){}
+    const qa=new URLSearchParams(location.search).get('analytics_test')==='1';
+    return Object.assign({},payload,{url:url.pathname+url.search,referrer:origin},qa?{tag:'validation'}:{});
+  }</script>
+  <script defer src="https://stats.redboook.cn/script.js" data-website-id="0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708" data-do-not-track="true" data-before-send="oubaPublicMetric"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "付费 AI 简历与模拟面试工具的免费开源替代方案（2026 实测选型）",
+      "url": "https://oubacareer.com/alternatives/open-source-ai-career-tools/",
+      "dateModified": "2026-12-13",
+      "author": {
+        "@type": "Person",
+        "name": "欧八同学 (ouxxyy)",
+        "url": "https://github.com/ouxxyy"
+      },
+      "description": "客观对比免费开源中文求职工具、通用 AI、开源 PDF 排版仓库与海外英文模拟面试平台，明确列出适用边界与不适合选择的场景。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "免费开源方案真的能替代付费 AI 简历和模拟面试会员吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在“对照 JD 找真实证据缺口、防 AI 编造经历、练中文大厂深挖追问、核查公司背景”四个高频环节，ouba-classmate（MIT 开源）与免费在线站 interview.redboook.cn（每访客每日免费 8 场免 Key）已可直接替代常规付费订阅；但如果你核心需求是精美 PDF 视觉排版或 1 对 1 行业专家人工辅导，开源工具不能直接替代。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "直接把简历和 JD 发给通用 ChatGPT 或豆包，和用专用开源工具有什么区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "通用聊天 AI 往往容易替你润色编造没做过的经历，且每次打分标准漂移；ouba-classmate 的 `jd-resume-match` 采用确定性评分脚本并强制绑定原简历行号（L1..Ln），`ai-interviewer` 强制引用你口述的原话做 5 维点评并支持语音与文字降级练习。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "这份对比表的核查日期与客观依据是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "对比口径核查于 2026-12-13，开源仓库能力数据直接对应本站点公开的 CC BY 4.0 《中文 AI 求职 Skill 公开横评》数据集（/benchmark/ 与 /en/benchmark/），明确披露自家工具在 PDF 排版维度得 0 分的短板。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "套件首页",
+          "item": "https://oubacareer.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "开源替代与选型",
+          "item": "https://oubacareer.com/alternatives/open-source-ai-career-tools/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="hero-grid-bg" aria-hidden="true"></div>
+  <a href="#main-content" class="skip-link">跳至正文</a>
+
+  <div class="nav-dock-wrap">
+    <header class="nav-island">
+      <a class="brand-link" href="https://oubacareer.com/">
+        <div class="brand-logo" aria-hidden="true">8</div>
+        <div class="brand-text">
+          <span class="brand-name">欧八同学</span>
+          <span class="brand-sub">OUBA CAREER · OPEN SUITE</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="https://oubacareer.com/">首页</a>
+        <a href="https://oubacareer.com/radar/">AI职场雷达</a>
+        <a href="https://oubacareer.com/benchmark/">公开横评</a>
+        <a href="https://oubacareer.com/interview-prep/">面试深挖</a>
+        <a href="https://oubacareer.com/resume-check/">简历自检</a>
+        <a href="https://oubacareer.com/company-check/">查公司</a>
+        <a href="https://oubacareer.com/storyboard-prompts/">分镜库</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="lang-pill" href="https://oubacareer.com/en/">EN</a>
+        <a class="btn btn-primary btn-sm btn-island nav-cta-desktop" data-action="star" title="在 GitHub 收藏 JD 证据核对和面试练习工具" href="https://github.com/ouxxyy/ouba-classmate">
+          <span>★ Star 收藏工具</span>
+          <span class="btn-icon-circle" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span>
+        </a>
+        <button type="button" id="nav-burger" class="nav-burger" aria-expanded="false" aria-controls="mobile-drawer" aria-label="展开导航菜单">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <nav id="mobile-drawer" class="mobile-drawer" aria-hidden="true" aria-label="移动端菜单">
+    <a href="https://oubacareer.com/">首页</a>
+  <a href="https://oubacareer.com/radar/">AI职场雷达</a>
+  <a href="https://oubacareer.com/benchmark/">公开横评</a>
+  <a href="https://oubacareer.com/interview-prep/">面试深挖</a>
+  <a href="https://oubacareer.com/resume-check/">简历自检</a>
+  <a href="https://oubacareer.com/company-check/">查公司</a>
+  <a href="https://oubacareer.com/storyboard-prompts/">分镜库</a>
+  <a href="https://interview.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=nav">免费语音面试</a>
+  <a href="https://albertou.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=nav">欧八咨询站</a>
+  <a class="btn btn-primary drawer-cta" data-action="star" href="https://github.com/ouxxyy/ouba-classmate">★ Star 收藏工具</a>
+  </nav>
+
+  <div class="sub-breadcrumb-wrap"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://oubacareer.com/">套件首页</a><span class="bc-sep" aria-hidden="true">/</span><a href="https://oubacareer.com/#core-tools">替代与选型</a><span class="bc-sep" aria-hidden="true">/</span><span aria-current="page">open-source-ai-career-tools</span></nav></div>
+
+  <main id="main-content" class="container">
+    
+    <div class="card">
+      <span class="badge">诚实替代与选型（Alternatives） · 核查与更新日期：2026-12-13</span>
+      <h1>付费 AI 简历与模拟面试工具的免费开源替代方案（2026 实测选型）</h1>
+      <div class="quotable-summary"><div class="quotable-kicker">⚡ 30 秒核心结论 · 核查日期：2026-12-13 · 4 类主流方案诚实对比 · 明确披露不适用边界 · 关联 12 仓 CC BY 4.0 公开横评</div><ul><li>直接结论：如果你不想为按月订阅的 AI 简历/面试会员买单，且更在意“不编造经历、可复算匹配分、中文大厂追问与数据可控”，MIT 开源套件 ouba-classmate 与免费在线站（interview.redboook.cn 每日 8 场免 Key）是现成替代方案。</li><li>诚实互补原则：需要精美视觉 PDF 排版请选 ASu-resume-skills / vibe-resume-skill / resume-builder；需要英文母语海外求职可配合英文面试平台；需要针对复杂履历的个性化职业策略判断，可先免费自测后再评估人工 1v1 咨询。</li><li>透明度声明：本站由 ouba-classmate 作者维护，明确列出自家方案不是最佳选择的 4 种情况。</li></ul></div>
+      <div class="action-bar">
+        <a class="btn-star" href="https://interview.redboook.cn/?utm_source=oubacareer&amp;utm_medium=alternatives">免费体验中文语音/文字模拟面试（免 Key 8 场/天）</a>
+        <a class="btn-pill" href="https://oubacareer.com/integrations/claude-code-codex-cursor/">查看 Claude Code / Cursor 接入指南</a>
+        <a class="btn-pill" href="https://oubacareer.com/benchmark/">查看中文 12 仓横评</a>
+        <a class="btn-pill" href="https://oubacareer.com/en/benchmark/">Open English Benchmark (12 Repos)</a>
+      </div>
+    </div>
+
+    <h2>一、求职者寻找付费 AI 工具替代方案的 3 个真实痛点</h2>
+    <div class="card">
+      <ul>
+        <li><strong>订阅成本高且按次收费不透明</strong>：跳槽往往集中在 1–2 个月，包年或高额次数包性价比偏低。</li>
+        <li><strong>通用 AI 爱编造数据与经历</strong>：自动润色出一堆自己没做过的指标，面试官一追问就露馅。</li>
+        <li><strong>海外面试工具偏英文泛问题</strong>：缺少针对国内互联网/AI 岗位“成本、评测、业务归因、团队协作”的连环追问。</li>
+      </ul>
+    </div>
+
+    <h2>二、主流替代方案客观对比表（核查日期：2026-12-13）</h2>
+    <div class="card">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>对比维度</th><th>ouba-classmate + 在线免费站</th><th>直接用通用聊天 AI（ChatGPT / 豆包等）</th><th>开源 PDF 简历排版仓库（如 ASu / RenderCV）</th><th>海外英文模拟面试平台（如 Interview Warmup / Pramp）</th></tr></thead>
+          <tbody>
+            <tr><td><strong>费用与门槛</strong></td><td>代码 MIT 免费；在线面试站免注册免 Key 每日免费 8 场</td><td>免费版可用，高阶模型常需按月订阅</td><td>开源免费，通常需本地构建环境</td><td>基础练习免费或分层订阅，部分需匹配真人时段</td></tr>
+            <tr><td><strong>反编造与可复算</strong></td><td>强：强制绑定原简历行号（L1..Ln）与确定性算分</td><td>弱：需手写长提示词约束，多次打分易漂移</td><td>视具体仓库而定，核心强项在版式</td><td>侧重口语表达与通用回答结构</td></tr>
+            <tr><td><strong>中文大厂深挖追问</strong></td><td>强：按真实经历与目标 JD 追问并引用回答原话，支持免麦克风文字降级</td><td>中：需自行设计多轮追问脚本</td><td>不涉及面试追问</td><td>弱：以英文通用题为主</td></tr>
+            <tr><td><strong>PDF 视觉排版</strong></td><td><strong>不支持（横评 D3 = 0/2）</strong></td><td>仅生成文本，需手动排版</td><td><strong>对方胜出（横评 D3 = 2/2）</strong></td><td>不涉及简历排版</td></tr>
+            <tr><td><strong>数据隐私控制</strong></td><td>本地 Skill/MCP 数据不出本机；在线站可按场删除</td><td>受各平台隐私条款与训练开关约束</td><td>本地构建，隐私可控</td><td>云端托管</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <h2>三、哪些情况下「不适合」选择 ouba-classmate？（必看边界）</h2>
+    <div class="card card-gold">
+      <ul>
+        <li><strong>如果你最紧迫的需求是“一键导出高颜值 PDF 简历”</strong>：不要用 <code>jd-resume-match</code>，请直接使用 <a href="https://oubacareer.com/benchmark/">公开横评</a> 中 D3 满分的开源排版仓库（如 ASu-resume-skills、vibe-resume-skill 或 resume-builder）。</li>
+        <li><strong>如果你主攻全英文海外大厂或需要真人母语面试官实时陪练</strong>：海外英文平台或母语模拟伙伴更贴合口音与文化语境。</li>
+        <li><strong>如果你期望全自动批量海投简历</strong>：本套件坚持人工核实与精准投递，不提供自动海投外挂。</li>
+        <li><strong>如果你的卡点不是工具而是职业路径抉择</strong>：建议先用 <a href="https://albertou.redboook.cn/tools/ai-replaceability.html">免费自测工具</a> 摸底，再决定是否需要人工 1v1 深度梳理。</li>
+      </ul>
+    </div>
+
+    <h2>四、替代选型常见问题（FAQ）</h2>
+    <details class="faq-item"><summary>免费开源方案真的能替代付费 AI 简历和模拟面试会员吗？</summary><p>在“对照 JD 找真实证据缺口、防 AI 编造经历、练中文大厂深挖追问、核查公司背景”四个高频环节，ouba-classmate（MIT 开源）与免费在线站 interview.redboook.cn（每访客每日免费 8 场免 Key）已可直接替代常规付费订阅；但如果你核心需求是精美 PDF 视觉排版或 1 对 1 行业专家人工辅导，开源工具不能直接替代。</p></details>
+<details class="faq-item"><summary>直接把简历和 JD 发给通用 ChatGPT 或豆包，和用专用开源工具有什么区别？</summary><p>通用聊天 AI 往往容易替你润色编造没做过的经历，且每次打分标准漂移；ouba-classmate 的 <code>jd-resume-match</code> 采用确定性评分脚本并强制绑定原简历行号（L1..Ln），<code>ai-interviewer</code> 强制引用你口述的原话做 5 维点评并支持语音与文字降级练习。</p></details>
+<details class="faq-item"><summary>这份对比表的核查日期与客观依据是什么？</summary><p>对比口径核查于 2026-12-13，开源仓库能力数据直接对应本站点公开的 CC BY 4.0 《中文 AI 求职 Skill 公开横评》数据集（/benchmark/ 与 /en/benchmark/），明确披露自家工具在 PDF 排版维度得 0 分的短板。</p></details>
+    
+    <footer class="site-footer">
+      <div class="footer-links">
+        <a href="https://albertou.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=footer">AI 转型与跳槽涨薪咨询站</a>
+        <a href="https://interview.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=footer">免费中英文语音 AI 面试陪练</a>
+        <a href="https://oubacareer.com/radar/">AI职场雷达实时招聘情报</a>
+        <a href="https://oubacareer.com/#agent-install">安装 Skills</a> <a href="https://oubacareer.com/radar/archive/">历史期刊</a> <a href="https://oubacareer.com/radar/sources/">信源方法</a> <a href="https://oubacareer.com/radar/terms/">雷达引用许可</a> <a href="https://oubacareer.com/radar/changelog/">更新日志</a> <a href="https://oubacareer.com/radar/feedback/">纠错反馈</a>
+        <a href="https://oubacareer.com/radar/feed.xml">RSS 订阅</a>
+        <a href="https://oubacareer.com/radar/api/latest.json">JSON API</a>
+        <a href="https://oubacareer.com/en/">English Hub</a>
+        <a href="https://github.com/ouxxyy/ouba-classmate">GitHub 开源主仓</a>
+      </div>
+      <p class="footer-meta">横评数据许可：<a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/LICENSE-data">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="https://github.com/ouxxyy/ouba-classmate">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
+    </footer>
+  </main>
+  <script defer src="/assets/site.js?v=20261213s1"></script>
+  <script src="/assets/career-paths.js?v=1215a"></script>
+</body>
+</html>
