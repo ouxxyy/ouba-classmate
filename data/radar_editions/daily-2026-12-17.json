@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "kind": "daily",
-  "through": "2026-12-17T15:05:34.489Z",
+  "through": "2026-12-17T15:32:08.724Z",
   "partial": true,
   "revision": 1,
   "boards": [
@@ -1262,7 +1262,7 @@
     }
   ],
   "public_salary": {
-    "through": "2026-12-17T15:05:34.489Z",
+    "through": "2026-12-17T15:32:08.724Z",
     "boards": [
       "adtec",
       "cloudpense",
