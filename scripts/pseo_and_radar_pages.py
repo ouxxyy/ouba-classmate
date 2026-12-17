@@ -749,6 +749,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
     <h2>Honest Boundaries &amp; FAQ</h2>
     <div class="card">
       <p><strong>Capability Boundaries &amp; Pricing ($0 Open Source):</strong> <code>jd-resume-match</code> focuses strictly on deterministic line-number evidence verification rather than visual PDF typesetting (scored 0/2 on D3 in our public benchmark). Hosted interview demos offer 8 free sessions per visitor per day (30/IP) with zero API key required; self-hosting uses your own LLM API key.</p>
+      <p><strong>Explore Live Market Signals &amp; Pricing:</strong> Browse the <a href="{site_base}/en/radar/">English AI Career Radar</a> for verified employer hiring snapshots, inspect our <a href="{site_base}/en/benchmark/">12-repo open benchmark methodology</a>, or review <a href="{site_base}/pricing.md">transparent pricing &amp; free quotas</a>.</p>
     </div>
     {faq_details_fn(en_faqs)}
     """
@@ -1101,7 +1102,10 @@ uvx jd-resume-match-mcp --self-test</code></pre>
         <div class="card"><ul>{hot_preview}</ul><p><a href="{site_base}/radar/hot/"><strong>查看全部 {len(hot_readings)} 条热点选读与原链 →</strong></a> ｜ <a href="{site_base}/radar/daily/">进入今日职场日报 →</a></p></div>
 
         <h2>四、按职场主题频道浏览（{topic_count} 大细分情报库）</h2>
-        <div class="card"><div class="sibling-nav">{topic_links}</div></div>
+        <div class="card">
+          <div class="sibling-nav">{topic_links}</div>
+          <p class="muted" style="margin-top:12px;">更多雷达数据频道：<a href="{site_base}/radar/topics/">全部职场主题总览</a> ｜ <a href="{site_base}/radar/employers/">雇主在招目录与追踪榜</a> ｜ <a href="{site_base}/radar/policies/">国家重点政策与岗位传导</a> ｜ <a href="{site_base}/radar/creator-topics/">职场内容与创作者选题库</a> ｜ <a href="{site_base}/radar/agent/">Agent 与只读 JSON API 接入</a> ｜ <a href="{site_base}/radar/sources/">公开信源与采集方法</a> ｜ <a href="{site_base}/radar/changelog/">雷达更新日志</a> ｜ <a href="{site_base}/radar/feedback/">数据纠错与反馈</a> ｜ <a href="{site_base}/en/radar/">English Career Radar</a></p>
+        </div>
 
         <h2>五、官方薪酬与就业宏观参照基准</h2>
         <div class="card"><ul>{bm_items}</ul></div>
@@ -1112,7 +1116,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
         _add(
             "radar",
             "radar-home",
-            f"AI职场雷达 — 雇主招聘要求、明薪基准与国家政策职场变化情报（{r_date}）｜欧八同学",
+            f"AI职场雷达｜雇主招聘要求、明薪基准与政策情报（{r_date}）",
             f"基于 {total_runs} 批次自动观测，追踪 {board_count} 个招聘源 {distinct_employers} 家雇主共 {market_total_jobs:,} 条岗位记录（{jobs_with_salary:,} 明薪）、{total_feed_items:,} 条职场动态、国家重点政策与人社局薪酬基准。",
             radar_home_body,
             {
@@ -1159,7 +1163,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
         _add(
             "radar/weekly",
             "radar-weekly",
-            f"职场周报（{snap.get('weekly_range', r_date)}）｜招聘要求变化、大厂在招与热点汇总 - AI职场雷达",
+            f"职场周报（{snap.get('weekly_range', r_date)}）｜招聘要求与热点｜AI职场雷达",
             f"AI职场雷达 {snap.get('weekly_range', r_date)} 职场周报：汇总 {weekly_news_count:,} 条职场动态、{board_count} 个招聘源 {distinct_employers} 家雇主共 {market_total_jobs:,} 岗与官方薪酬基准，附原始链接。",
             f"""
             <div class="card">
@@ -1295,7 +1299,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
         _add(
             "radar/boards",
             "radar-boards",
-            f"{board_count} 个真实雇主与全国招聘板在招岗位追踪榜（{r_date}）｜国家24365/国聘/腾讯/美团等 - AI职场雷达",
+            f"{board_count} 个雇主与全国招聘板岗位追踪（{r_date}）｜AI职场雷达",
             f"追踪 {top_boards_summary} 等 {board_count} 个真实招聘源（收录 {distinct_employers} 家雇主 {market_total_jobs:,} 岗，含 {jobs_with_salary:,} 条明薪），附年限分布、明薪统计与官网原链。",
             f"""
             <div class="card">
@@ -1538,10 +1542,17 @@ uvx jd-resume-match-mcp --self-test</code></pre>
             f'<a href="{site_base}/interview-prep/{o["slug"]}/">{_escape(o["name"].split("（")[0])}</a>'
             for o in INTERVIEW_ROLES if o["slug"] != r["slug"]
         )
+        short_role = r["name"].split("（")[0].split(" (")[0].strip()
+        if r["slug"] == "ai-pm":
+            role_title = "AI 产品经理面试题｜Agent 成本、RAG 评测与项目追问示例"
+        elif r["slug"] == "software-engineer-en":
+            role_title = "外企与出海英文软件工程师面试题｜Behavioral 与系统追问示范"
+        else:
+            role_title = f"{short_role}模拟面试题库｜3 组项目追问与回答示范"
         _add(
             f"interview-prep/{r['slug']}",
             f"interview-role-{r['slug']}",
-            ("AI 产品经理面试题｜Agent 成本、RAG 评测与项目追问示例" if r["slug"]=="ai-pm" else f"{r['name']}模拟面试题库｜3 组项目追问与回答示范"),
+            role_title,
             f"面向 {r['level']} {r['name']} 的真实项目经历深挖面试题库：含 3 组三层连环追问、踩坑原话与高分重答对比、核心量化指标清单及免费 AI 语音模拟面试入口。",
             f"""
             <div class="card">
@@ -1604,7 +1615,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
     _add(
         "company-check",
         "company-check-hub",
-        "2026 入职前查公司与 Offer 核验指南（15 家热门互联网与 AI 公司客观核查清单）｜欧八同学",
+        "2026 入职前查公司与 Offer 核验指南（15 家企业清单）｜欧八同学",
         "面向准备接 Offer 的互联网与 AI 求职者：覆盖字节、腾讯、阿里、美团、拼多多、小红书、快手、华为、米哈游、Kimi、智谱、MiniMax 等 15 家企业的四态客观核查框架与面试反问清单。",
         f"""
         <div class="card">
@@ -1720,7 +1731,7 @@ uvx jd-resume-match-mcp --self-test</code></pre>
     _add(
         "storyboard-prompts",
         "storyboard-prompts-hub",
-        "2026 可灵 Kling / 即梦 Seedance 2.0 / Veo 3 / Sora 2 视频分镜提示词模板大全（15 套直接可用）",
+        "2026 可灵/即梦/Veo/Sora 分镜提示词模板（15 套）｜欧八同学",
         "精选 15 套商业实战 AI 视频分镜与 Prompt 模板，覆盖可灵 Kling、即梦 Seedance 2.0、Google Veo 3、OpenAI Sora 2，含七要素拆解、运镜参数与开源 storyboard-scavenger Skill 一键安装。",
         f"""
         <div class="card">
@@ -1755,10 +1766,11 @@ uvx jd-resume-match-mcp --self-test</code></pre>
             {"q": "怎样用 AI 自动批量生成同风格多镜头分镜脚本？", "a": "在 Claude Code 或 Codex 中运行 `npx skills add ouxxyy/ouba-classmate --skill storyboard-scavenger`，输入你的故事梗概即可自动输出全套七要素分镜表。"},
         ]
         sibs = "".join(f'<a href="{site_base}/storyboard-prompts/{s}/">{_escape(t[:18])}</a>' for s, t, _, _, _, _ in STORYBOARD_TEMPLATES if s != slug)
+        short_sb = title.split("（")[0].strip()
         _add(
             f"storyboard-prompts/{slug}",
             f"storyboard-{slug}",
-            f"{title}｜七要素运镜参数与直接可用 Prompt",
+            f"{short_sb}｜七要素分镜与运镜 Prompt",
             f"针对 {model} 优化的「{scene}」七要素分镜脚本与可直接复制的电影级 Prompt，附运镜参数（{cam}）与开源 storyboard-scavenger Skill 一键安装命令。",
             f"""
             <div class="card">

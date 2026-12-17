@@ -1545,6 +1545,9 @@ uvx jd-resume-match-mcp --self-test</code></pre>
         <h2>四、高频细分问答与选型速查（FAQ · 与页面 Schema 同源）</h2>
       </div>
       {render_faq_details(INDEX_FAQS)}
+      <div class="card" style="margin-top:16px;">
+        <p><strong>全球开发者与完整情报入口：</strong>阅读英文套件文档与公开横评请访问 <a href="{SITE_BASE}/en/">Ouba Classmate English Hub</a> 与 <a href="{SITE_BASE}/en/radar/">English Career Radar</a>；浏览雷达全部二级频道可前往 <a href="{SITE_BASE}/radar/employers/">雇主在招目录</a>、<a href="{SITE_BASE}/radar/topics/">14 大职场主题</a>、<a href="{SITE_BASE}/radar/policies/">国家重点政策传导</a>、<a href="{SITE_BASE}/radar/agent/">Agent 开放接口</a> 与 <a href="{SITE_BASE}/pricing.md">透明定价说明</a>。</p>
+      </div>
     </section>
     """
 
@@ -2290,6 +2293,38 @@ uvx jd-resume-match-mcp --self-test</code></pre>
         )
     if BAIDU_VERIFY_FILE and BAIDU_VERIFY_CONTENT:
         (DOCS_DIR / BAIDU_VERIFY_FILE).write_text(BAIDU_VERIFY_CONTENT, encoding="utf-8")
+
+    # 生成真实 404 战略导流页（noindex，提供 6 个核心转化/工具直达入口）
+    page_404 = f"""<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <title>页面未找到（404）｜欧八同学 · AI职场雷达</title>
+  <link rel="stylesheet" href="/assets/site.css?v={ASSET_VERSION}">
+</head>
+<body>
+  <main class="container" style="padding:64px 20px;max-width:760px;">
+    <div class="card">
+      <span class="badge">404 · PAGE NOT FOUND</span>
+      <h1>你要找的页面不存在或已迁移</h1>
+      <p>请直接前往以下核心入口继续浏览，或切换英文版（English Hub）：</p>
+      <ul>
+        <li><a href="{SITE_BASE}/">AI职场雷达与开源求职套件首页</a></li>
+        <li><a href="{SITE_BASE}/radar/">AI职场雷达实时雇主招聘与明薪行情</a></li>
+        <li><a href="{SITE_BASE}/benchmark/">12 仓开源中文 AI 求职工具公开横评</a></li>
+        <li><a href="{SITE_BASE}/interview-prep/">15 大热门岗位经历深挖模拟面试题库</a></li>
+        <li><a href="{INTERVIEW_SITE_BASE}/">免费中英文语音 AI 面试陪练（每天 8 场免 Key）</a></li>
+        <li><a href="{MAIN_SITE_BASE}/">欧八同学 AI 转型咨询与免费求职自测工具</a></li>
+        <li><a href="{SITE_BASE}/en/">Ouba Classmate English Hub (Global Developers)</a></li>
+      </ul>
+    </div>
+  </main>
+</body>
+</html>
+"""
+    (DOCS_DIR / "404.html").write_text(page_404, encoding="utf-8")
     (DOCS_DIR / ".nojekyll").write_text("", encoding="utf-8")
 
     print(f"✔ 已生成 GitHub Pages 站点（共 {len(urls)} 个 HTML 页面 + AI 流量归因 + pricing.md + ai-catalog.json + GSC/Bing/百度验证 + llms-full.txt + sitemap.xml + AI Bot robots.txt）")
