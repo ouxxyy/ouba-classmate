@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "kind": "daily",
-  "through": "2026-12-18T15:05:13.680Z",
+  "through": "2026-12-18T15:32:28.827Z",
   "partial": true,
   "revision": 1,
   "boards": [
@@ -1242,7 +1242,7 @@
     }
   ],
   "public_salary": {
-    "through": "2026-12-18T15:05:13.680Z",
+    "through": "2026-12-18T15:32:28.827Z",
     "boards": [
       "adtec",
       "cloudpense",
@@ -1389,6 +1389,11 @@
           "title": "全员年涨薪6000元，每周工作4.5天，劲酒母公司放大招",
           "url": "https://www.thepaper.cn/newsDetail_forward_34722847",
           "source": "ThePaper.cn"
+        },
+        {
+          "title": "特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报",
+          "url": "https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html",
+          "source": "雷峰网"
         },
         {
           "title": "湖北劲牌公司宣布：明年全员涨薪6000元 12月17日，劲牌有限公司发布决定：从2027年1月1日起，公司全员每周工作4.5天，每天工作8小时；全员年薪涨6000元（含退休员工）；人员总量只增不减，不因人工智能发展而减员；缩短工作时间后，鼓励员工多点时间陪伴家人，",
@@ -1906,6 +1911,61 @@
       ]
     },
     {
+      "title": "报道称亚马逊云科技大中华区调整高管分工和团队",
+      "url": "https://www.leiphone.com/category/industrynews/oVxlLW7fes39Pa0e.html",
+      "source": "雷峰网",
+      "topic": "其他背景",
+      "published_at": "2026-12-18T06:10:00.000Z",
+      "excerpt": "报道指大中华区调整多位高管分工、整合多个团队，并将迁移业务拓展人员转入销售条线，2027年1月1日生效。",
+      "score": 69,
+      "score1": 68,
+      "score2": 70,
+      "independent_sources": 2,
+      "roles": [
+        "云计算销售",
+        "解决方案架构师",
+        "客户成功经理",
+        "业务负责人"
+      ],
+      "domestic_relevance": "云计算销售、解决方案架构师和客户成功经理可关注团队归属变化。",
+      "evidence": [
+        {
+          "title": "亚马逊云科技AWS大中华区组织架构与L8高管调整",
+          "url": "https://www.bianews.com/news/details?id=251170",
+          "source": "鞭牛士 · 职场与组织"
+        },
+        {
+          "title": "独家丨AWS 大中华区多位 L8 高管分工大调整",
+          "url": "https://www.leiphone.com/category/industrynews/oVxlLW7fes39Pa0e.html",
+          "source": "雷峰网"
+        }
+      ]
+    },
+    {
+      "title": "报道称Anthropic实验让千个智能体自主协作",
+      "url": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
+      "source": "雷峰网",
+      "topic": "AI 应用",
+      "published_at": "2026-12-17T15:57:00.000Z",
+      "excerpt": "报道介绍，千个智能体自建协作表；另据报道，代码工具移除超过八成系统提示词规则后，代码评测未出现可测量的性能损失。",
+      "score": 69,
+      "score1": 69,
+      "score2": 69,
+      "independent_sources": 1,
+      "roles": [
+        "人工智能工程师",
+        "软件工程师"
+      ],
+      "domestic_relevance": "人工智能工程师可参考智能体协作设计与结果验收思路。",
+      "evidence": [
+        {
+          "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
+          "url": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
+          "source": "雷峰网"
+        }
+      ]
+    },
+    {
       "title": "报道称美国员工用人工智能完成强制培训",
       "url": "https://www.fastcompany.com/91659171/workers-are-finding-ways-to-cheat-through-onboarding-and-ai-is-making-it-easier?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
       "source": "FastCompany",
@@ -2103,55 +2163,7 @@
           "source": "证券之星"
         }
       ]
-    },
-    {
-      "title": "美特斯邦威收缩部分岗位并调整留任员工薪酬",
-      "url": "https://www.bjnews.com.cn/detail/1797556160129948.html",
-      "source": "新京报",
-      "topic": "就业与工作",
-      "published_at": "2026-12-17T15:41:00.000Z",
-      "excerpt": "报道称公司收缩部分岗位、逐步兑现工资，留任员工薪酬将调整。",
-      "score": 64,
-      "score1": 64,
-      "score2": 64,
-      "independent_sources": 2,
-      "roles": [
-        "美特斯邦威员工"
-      ],
-      "domestic_relevance": "服装及零售业员工可关注岗位收缩和薪酬调整。",
-      "evidence": [
-        {
-          "title": "美邦服饰官宣转型：业务收缩、裁员，供应商账期或延长",
-          "url": "https://www.bjnews.com.cn/detail/1797556160129948.html",
-          "source": "新京报"
-        }
-      ]
-    },
-    {
-      "title": "中汽摩联通报赛车事故并提出加强救援培训",
-      "url": "https://www.ithome.com/1/044/330.htm",
-      "source": "IT之家 · 职场相关报道",
-      "topic": "就业与工作",
-      "published_at": "2026-12-18T14:14:47.000Z",
-      "excerpt": "事故造成两名车手受伤；协会承认核心救援岗位应急响应失效，并表示将加强裁判员和救援人员培训。",
-      "score": 64,
-      "score1": 64,
-      "score2": 64,
-      "independent_sources": 1,
-      "roles": [
-        "赛事救援人员",
-        "赛事裁判员",
-        "安全管理人员"
-      ],
-      "domestic_relevance": "赛事救援和安全管理岗位可参考岗位培训与应急协同问题。",
-      "evidence": [
-        {
-          "title": "中汽摩联发布“关于 China GT 上海站 9·5 事故的情况说明”：救援时间线公布，“保安每天 60 元工资”不实",
-          "url": "https://www.ithome.com/1/044/330.htm",
-          "source": "IT之家"
-        }
-      ]
     }
   ],
-  "issue_revision": 1
+  "issue_revision": 2
 }

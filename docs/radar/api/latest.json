@@ -6,16 +6,16 @@
     "attribution": "AI职场雷达 · 欧八同学",
     "source": "https://oubacareer.com/radar/"
   },
-  "weekly_through": "2026-12-18T15:05:13.680Z",
-  "changes_through": "2026-12-18T15:05:13.680Z",
-  "issue_revision": 1,
-  "issue_cutoff": "2026-12-18T15:04:32.134Z",
+  "weekly_through": "2026-12-18T15:32:28.827Z",
+  "changes_through": "2026-12-18T15:32:28.827Z",
+  "issue_revision": 2,
+  "issue_cutoff": "2026-12-18T15:32:24.601Z",
   "creator_topics": [
     {
-      "title": "安全治理前移，哪些工程能力可能更值钱？",
+      "title": "安全治理与零碳电力：政策机会先看企业如何落地",
       "angle": "国家政策红利",
-      "thesis": "隐患治理与核电证书制度可能催生更细分的工程和数据工作，但政策机会要通过项目和招聘验证。",
-      "audience": "制造、工程、安全管理及能源数据从业者",
+      "thesis": "政策可能创造安全和能源管理需求，但招聘增长与薪资溢价仍需项目和岗位验证。",
+      "audience": "制造、工程、能源及企业合规从业者",
       "evidence": [
         {
           "title": "生产安全事故隐患排查治理条例",
@@ -28,13 +28,13 @@
       ]
     },
     {
-      "title": "城市中位数之外，先比较同岗和生活成本",
+      "title": "杭州样本中位数17500元，值得搬家吗？",
       "angle": "地域与薪资博弈",
-      "thesis": "岗位密度、样本结构和实际支出共同决定城市选择，少量高薪岗位不能代表当地普遍行情。",
-      "audience": "跨城求职者、远程工作求职者",
+      "thesis": "城市中位数受样本量和岗位构成影响，搬迁决策应回到同岗位到手收入与生活成本。",
+      "audience": "考虑跨城跳槽或远程工作的求职者",
       "evidence": [
         {
-          "title": "上海AI后端远程岗位",
+          "title": "上海远程AI后端开发工程师",
           "url": "https://eleduck.com/posts/3EfRWG"
         },
         {
@@ -44,10 +44,10 @@
       ]
     },
     {
-      "title": "会调用模型之后，评测与交付才是下一道门槛",
+      "title": "AI会写代码之后，工程师的价值如何证明？",
       "angle": "AI冲击与技能重构",
-      "thesis": "AI正在改变开发和制造流程，工程师的竞争力延伸到结果审查、评测闭环与业务交付。",
-      "audience": "软件工程师、测试人员、制造工程师及AI转岗者",
+      "thesis": "工具执行更多步骤后，定义任务、评测结果和对交付负责的能力更值得积累。",
+      "audience": "软件工程师、测试人员及希望转向AI应用的从业者",
       "evidence": [
         {
           "title": "GitHub智能体开发流程",
@@ -58,19 +58,19 @@
           "url": "https://careers.tencent.com/jobdesc.html?postId=2133761239074136064"
         },
         {
-          "title": "TCL披露AI应用",
+          "title": "TCL显示研发与制造流程",
           "url": "https://www.ithome.com/1/044/322.htm"
         }
       ]
     },
     {
-      "title": "业务越热门，越要看清考核和薪酬结构",
+      "title": "组织调整时，先保留证据再谈个人价值",
       "angle": "在职防风险与谈薪筹码",
-      "thesis": "组织调整与高薪宣传并存时，可核验的业绩、固定薪酬和劳动记录比赛道标签更有用。",
-      "audience": "组织调整中的员工、准备谈薪或跳槽者",
+      "thesis": "组织变化会重排职责与考核，在职者应同时保存劳动凭证和可核验的业绩记录。",
+      "audience": "经历组织调整的员工、管理者及准备谈薪者",
       "evidence": [
         {
-          "title": "字节与阿里AI业务组织调整报道",
+          "title": "字节与阿里AI业务调整报道",
           "url": "https://www.huxiu.com/article/4914481.html?f=rss"
         },
         {
@@ -80,66 +80,66 @@
         {
           "title": "江苏劳动法律监督案例",
           "url": "https://www.workercn.cn/papers/grrb/2026/12/18/2/news-4.html"
-        },
-        {
-          "title": "英国AI公司员工成本报道",
-          "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year"
         }
       ]
     },
     {
-      "title": "校招别只盯算法：从工程、专利和行业软件切入",
-      "angle": "应届生与国央企及硬科技切入",
-      "thesis": "应届生可以同时利用全国招聘平台和招聘会，按学历、专业与真实岗位要求寻找多条入口。",
-      "audience": "应届毕业生、研究生及硬科技转岗者",
+      "title": "校招别只盯算法：从研发、工程和数字化入口切入",
+      "angle": "应届生与国央企及硬科技",
+      "thesis": "应届生可同时比较平台招聘、工程应用和数字化岗位，以学历门槛与实际交付匹配机会。",
+      "audience": "应届毕业生、理工科学生及考虑转入硬科技的人",
       "evidence": [
         {
           "title": "广东秋招会",
           "url": "http://www.banyuetan.org/xszg/detail/20261218/1000200033137251797576593619882052_1.html"
         },
         {
-          "title": "嵌入式驱动高级工程师（博士）",
-          "url": "https://www.ncss.cn/student/jobs/6ks4Y4SGSj4iNY5gMyVM5Z/detail.html"
+          "title": "金山办公精英算法研发工程师",
+          "url": "https://www.ncss.cn/student/jobs/DsQF5LdzUCKRUGLSaxxmH7/detail.html"
         },
         {
-          "title": "德语专利代理师（助理）",
-          "url": "https://www.iguopin.com/job/detail?id=218460406753001658"
+          "title": "神舟航天软件Java开发",
+          "url": "https://www.iguopin.com/job/detail?id=231853958497306643"
         }
       ]
     },
     {
-      "title": "AI高薪是真的，但普通岗位不会自动跟涨",
+      "title": "AI高薪背后，也有延期开奖和组织调整",
       "angle": "反常识行业洞察",
-      "thesis": "AI岗位存在薪资溢价，同时样本披薪不完整，高端个案不能推导出全行业普涨。",
-      "audience": "考虑进入AI行业的求职者、行业观察者",
+      "thesis": "稀缺人才的高价与普通候选人的等待可以同时存在，个别报价不能证明赛道普遍宽松。",
+      "audience": "AI求职者、转岗者及关注行业趋势的管理者",
       "evidence": [
         {
-          "title": "YASO产品工程师岗位",
-          "url": "https://www.v2ex.com/t/1265658"
+          "title": "上海远程AI后端开发工程师",
+          "url": "https://eleduck.com/posts/3EfRWG"
         },
         {
-          "title": "AI猎头与秋招报道",
+          "title": "AI猎头与秋招观察",
           "url": "https://www.huxiu.com/article/4914485.html?f=rss"
+        },
+        {
+          "title": "AI业务组织调整",
+          "url": "https://www.huxiu.com/article/4914481.html?f=rss"
         }
       ]
     },
     {
-      "title": "AI提效之后，员工能否分到收益？",
+      "title": "AI提效的钱，最后会变成涨薪、缩工时还是利润？",
       "angle": "职场内容创作选题",
-      "thesis": "把企业效率变化、工时薪酬安排和具体岗位要求放在一起，能写出比单纯讨论替代更有价值的文章。",
-      "audience": "职业发展、产业观察及职场内容创作者",
+      "thesis": "用效率改善与薪酬工时变化的对照，讨论收益如何分配，并避免暗示个案之间存在因果关系。",
+      "audience": "职场、自媒体及产业观察内容创作者",
       "evidence": [
         {
-          "title": "TCL披露AI用于研发制造",
-          "url": "https://www.ithome.com/1/044/322.htm"
-        },
-        {
-          "title": "劲牌工时与薪酬计划",
+          "title": "劲牌拟调整工时与薪酬",
           "url": "https://www.jiemian.com/article/15464508.html"
         },
         {
-          "title": "腾讯混元模型商业化运营岗位",
-          "url": "https://careers.tencent.com/jobdesc.html?postId=2100413634491629568"
+          "title": "TCL披露AI应用",
+          "url": "https://www.ithome.com/1/044/322.htm"
+        },
+        {
+          "title": "YASO上海产品工程师招聘",
+          "url": "https://www.v2ex.com/t/1265658"
         }
       ]
     }
@@ -1281,22 +1281,22 @@
       "detail": "两次观测的正文记录不同。具体招聘条件仍需核对。"
     }
   ],
-  "exported_at_utc": "2026-12-18T15:26:59Z",
-  "source_fingerprint": "79a2d7a298919eacd31c",
+  "exported_at_utc": "2026-12-18T15:40:59Z",
+  "source_fingerprint": "fbd08b32a05720f763de",
   "latest_run": {
-    "run_id": "daily-2026-12-18-2300",
+    "run_id": "daily-2026-12-18-2300-retry",
     "trigger_kind": "scheduled",
-    "finished_at": "2026-12-18T15:05:13.680Z",
+    "finished_at": "2026-12-18T15:32:28.827Z",
     "status": "partial"
   },
   "date": "2026-12-18",
   "weekly_range": "2026-12-14 ~ 2026-12-18",
   "stats": {
-    "total_runs": 102,
-    "total_feed_items": 11974,
-    "daily_news_count": 1387,
-    "weekly_news_count": 4545,
-    "hot_candidates": 472,
+    "total_runs": 103,
+    "total_feed_items": 11979,
+    "daily_news_count": 1395,
+    "weekly_news_count": 4550,
+    "hot_candidates": 474,
     "board_count": 18,
     "public_board_count": 14,
     "topic_count": 14,
@@ -1308,8 +1308,8 @@
     "overall_median_monthly_cny": 8000,
     "national_policies_count": 20,
     "receipts_count": 115,
-    "receipts_ok": 110,
-    "receipts_failed": 5,
+    "receipts_ok": 112,
+    "receipts_failed": 3,
     "receipts_homepage_only": 0
   },
   "market_summary": {
@@ -2261,33 +2261,30 @@
     "covered_cities": 36
   },
   "overall_trend": {
-    "headline": "AI重塑岗位分工，安全与能源转型孕育新需求",
-    "executive_summary": "本期按公开展示口径筛选后有 1023 条岗位记录，其中 809 条披露薪资，794 条可折算为人民币月薪。月薪中位数 8,000 元。企业端，TCL披露AI缩短研发与检测流程，腾讯招聘模型评测及商业化人才，说明机会正从模型研发延伸至行业应用、质量控制和成本管理。与此同时，高通确认全球裁员，字节、阿里AI业务组织调整，热门赛道也存在岗位重组风险。建议求职者以可验证的业务成果和行业知识建立竞争力，在职者关注组织变化并留存绩效与劳动合同证据。",
+    "headline": "岗位分化加深：AI重交付，安全与能源需求待释放",
+    "executive_summary": "本期按公开展示口径筛选后有 1023 条岗位记录，其中 809 条披露薪资，794 条可折算为人民币月薪。月薪中位数 8,000 元。结构性机会正在出现，但高薪并非普遍行情。与此同时，TCL披露AI缩短研发制造流程，腾讯招聘模型评测和商业化人才，显示企业重视可验证的效率、质量与成本；字节、阿里AI业务调整及高通全球裁员则提示，热门赛道同样面临组织风险。建议求职者按具体岗位验证业务、现金薪资和交付要求，在职者留存业绩与劳动凭证，以领域经验叠加AI应用能力。以上为采集快照，不能外推为全国市场水平。",
     "regional_pay_insight": "城市对照只计单一城市岗位。小时、日薪、外币和周期不明的样本单列，分档左含右不含。",
     "risk_signals": [
-      "高通确认全球裁员，中国区涉及比例为消息人士说法；芯片及数据中心从业者应关注岗位调整的正式通知。",
-      "字节、阿里AI业务组织调整据报道涉及团队整合；项目归属、考核口径及预算可能变化，不宜把热门业务等同于岗位稳定。",
-      "江苏劳动法律监督案例涉及欠薪、裁员程序和社保；换岗或离职前应保存合同、工资及社保记录。"
+      "组织调整与裁员并存：报道指字节、阿里整合AI业务；高通确认全球裁员，中国区预计涉及比例仅为消息人士说法。热门业务也要核实汇报线和岗位稳定性。",
+      "高薪结构可能失真：安思罗匹英国员工平均成本包含大量股份支付；远程岗位还需核对固定薪资、期权归属与合同主体。",
+      "招聘周期和岗位状态存在不确定性：受访猎头及应届博士称部分公司秋招开奖迟缓；样本中亦有已招满岗位，应在投入前确认有效性。",
+      "劳动保障不可忽视：江苏工会案例涉及欠薪、裁员程序和社保，求职与在职期间应保存合同、工资记录和考勤证据。"
     ],
     "audience_actions": [
       {
-        "group": "求职与跳槽者",
-        "advice": "按目标岗位筛选城市和薪资区间，逐一核实固定月薪、薪资周期、社保及用工主体；用两个可量化项目成果匹配岗位要求。"
-      },
-      {
         "group": "在职稳盘与谈薪者",
-        "advice": "整理近两个季度的项目收益、成本节省和跨团队交付证据，确认调整后的汇报与考核口径，再依据同类岗位报价讨论固定薪酬。"
+        "advice": "整理近两个季度的收入、成本、质量或效率成果及本人贡献，准备同职责岗位薪资参照；谈薪时单列固定薪资、绩效和股权兑现条件。"
       },
       {
         "group": "应届生与转岗者",
-        "advice": "同时检索国家24365、国聘及广东招聘会岗位；选定一个方向制作作品，例如模型评测集或工程安全排查案例，并核对学历和招聘主体要求。"
+        "advice": "同时查看国家24365就业平台、国聘网及广东招聘会机会，按学历和专业筛选；用一个可展示的评测、仿真或业务流程改进项目证明能力。"
       },
       {
         "group": "职场内容创作者",
-        "advice": "围绕AI提效、岗位薪资和劳动保障做交叉选题；展示样本量、薪资口径与来源，区分企业自述、媒体报道和已生效政策。"
+        "advice": "围绕城市样本差异、AI岗位交付和劳动保障分别制作选题卡，附原始链接、披薪样本数及信息局限，避免将个案高薪写成行业均价。"
       }
     ],
-    "generated_at": "2026-12-18T15:26:39.459Z"
+    "generated_at": "2026-12-18T15:40:49.374Z"
   },
   "national_policies": [
     {
@@ -2295,36 +2292,36 @@
       "issuer": "中国政府网 · 国务院",
       "date": "2026-12-15",
       "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-      "policy_core": "条例自2027年1月1日起施行，着眼提升隐患排查治理质量，推动安全生产治理向事前预防转型。",
-      "employment_transmission": "条例实施可能促使企业完善隐患排查、整改和记录流程，进而增加安全管理、现场检查及相关数字化工作的需求。样本中南通有安全监督岗，先进制造、能源与工程领域135岗中132岗披薪，中位数9000元；不能据此认定政策已推高招聘或薪资。",
-      "strategic_advice": "工程、制造从业者可梳理现场风险识别、整改闭环和事故预防案例，关注目标企业安全岗位要求及条例实施后的具体招聘变化。"
+      "policy_core": "条例自2027年1月1日起施行，强调隐患排查治理和安全生产事前预防。",
+      "employment_transmission": "政策实施可能推动企业完善隐患排查、现场管理和记录流程，进而带动安全、设备维护及工程管理能力需求；本期先进制造、能源与工程岗位135个，披薪中位数9000元，重庆样本含现场及工程管理岗。现有数据不能证明薪资已因政策上升。",
+      "strategic_advice": "工程和制造从业者可梳理隐患识别、整改闭环与现场协作案例，并核对目标岗位所需资质及企业实际招聘计划。"
     },
     {
       "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
       "issuer": "中国政府网 · 国务院",
       "date": "2026-12-15",
       "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
-      "policy_core": "国务院原则同意太湖流域防洪规划，批复涉及上海、江苏、浙江、安徽及相关部门。",
-      "employment_transmission": "规划落实可能带动流域防洪相关的工程设计、施工管理和运维需求，具体取决于后续项目和资金安排。样本中上海有行业项目经理，南通有设计工程师，但现有材料不能证明这些岗位由该规划直接产生，也无法判断薪资倾斜。",
-      "strategic_advice": "相关工程人员可跟踪四地项目公告与招聘要求，整理项目管理、工程设计或现场安全经历，避免仅凭规划批复推断短期招聘规模。"
+      "policy_core": "国务院原则同意太湖流域防洪规划，涉及上海、江苏、浙江、安徽等地区。",
+      "employment_transmission": "规划为相关地区防洪工作提供政策依据；若后续项目获批并投入实施，可能形成规划、工程和运维需求。本期杭州样本有CAE仿真岗、南通样本有设计工程师岗，但不能认定这些岗位由该规划直接产生或存在薪资溢价。",
+      "strategic_advice": "工程与仿真人员可关注当地项目落地和招标信息，将建模、工程设计或现场管理经验对应到具体招聘要求。"
     },
     {
       "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
       "issuer": "中国政府网 · 国务院",
       "date": "2026-12-02",
       "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
-      "policy_core": "意见提出深入推进基础教育高质量发展；输入仅提供开头摘要，未列出具体措施。",
-      "employment_transmission": "若后续落实涉及学校建设、教学支持或人才配置，可能影响相关岗位需求；具体方向须以完整政策和地方实施方案为准。样本科教医疗与生物医药领域105岗、103岗披薪，中位数8500元，但该混合行业数据不能代表基础教育薪资。",
-      "strategic_advice": "有教育背景的求职者可关注地方教育部门和学校招聘公告，核对岗位资格、编制及待遇；暂不依据摘要判断特定岗位扩招。"
+      "policy_core": "文件提出深入推进基础教育高质量发展；所给摘录未展示具体措施。",
+      "employment_transmission": "教育质量导向可能影响地方教育资源配置和人才培养需求，但具体岗位及薪资变化须等待实施措施。本期科教医疗与生物医药有105岗、103岗披薪，中位数8500元；该宽口径包含医疗等行业，不能当作基础教育薪资。",
+      "strategic_advice": "有教育专业背景的求职者可跟踪地方教育部门和学校的实际招聘，核对资格条件，不依据宽行业中位数判断教师待遇。"
     },
     {
       "title": "关于核发核电零碳电力证书的通知(发改能源〔2026〕1770号)",
       "issuer": "国家发改委",
       "date": "2026-12-17",
       "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261217_1410678.html",
-      "policy_core": "国家发展改革委、国家能源局印发核发核电零碳电力证书的通知；配套解读称该制度旨在体现核电低碳价值。",
-      "employment_transmission": "证书制度落地可能增加电力数据管理、证书业务及相关合规工作的需求；实际岗位数量和待遇取决于实施细则及企业业务。样本中天津有热工工程师，先进制造、能源与工程领域披薪中位数9000元，但并非核电岗位专属薪资。",
-      "strategic_advice": "能源和财务数据从业者可跟踪证书核发与使用规则，补充电力业务和数据核验知识，结合具体岗位判断可迁移能力。"
+      "policy_core": "国家发展改革委、国家能源局联合印发通知，探索体现核电低碳价值的制度；输入摘录未列出具体核发细则。",
+      "employment_transmission": "证书制度可能增加发电企业及用电企业对电力数据、证书管理和低碳核算的关注，并间接影响相关招聘；本期先进制造、能源与工程披薪中位数为9000元，但无法归因于该通知。",
+      "strategic_advice": "能源、财务和数据岗位从业者可先学习电力业务及数据核对方法，持续核实正式细则与企业岗位要求，再决定是否投入专项转型。"
     },
     {
       "title": "跨境赌博防治条例",
@@ -19869,6 +19866,11 @@
           "source": "ThePaper.cn"
         },
         {
+          "title": "特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报",
+          "url": "https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html",
+          "source": "雷峰网"
+        },
+        {
           "title": "湖北劲牌公司宣布：明年全员涨薪6000元 12月17日，劲牌有限公司发布决定：从2027年1月1日起，公司全员每周工作4.5天，每天工作8小时；全员年薪涨6000元（含退休员工）；人员总量只增不减，不因人工智能发展而减员；缩短工作时间后，鼓励员工多点时间陪伴家人，",
           "url": "https://m.sohu.com/a/1116562086_116062?scm",
           "source": "Sohu"
@@ -20384,6 +20386,61 @@
       ]
     },
     {
+      "title": "报道称亚马逊云科技大中华区调整高管分工和团队",
+      "url": "https://www.leiphone.com/category/industrynews/oVxlLW7fes39Pa0e.html",
+      "source": "雷峰网",
+      "topic": "其他背景",
+      "published_at": "2026-12-18T06:10:00.000Z",
+      "excerpt": "报道指大中华区调整多位高管分工、整合多个团队，并将迁移业务拓展人员转入销售条线，2027年1月1日生效。",
+      "score": 69,
+      "score1": 68,
+      "score2": 70,
+      "independent_sources": 2,
+      "roles": [
+        "云计算销售",
+        "解决方案架构师",
+        "客户成功经理",
+        "业务负责人"
+      ],
+      "domestic_relevance": "云计算销售、解决方案架构师和客户成功经理可关注团队归属变化。",
+      "evidence": [
+        {
+          "title": "亚马逊云科技AWS大中华区组织架构与L8高管调整",
+          "url": "https://www.bianews.com/news/details?id=251170",
+          "source": "鞭牛士 · 职场与组织"
+        },
+        {
+          "title": "独家丨AWS 大中华区多位 L8 高管分工大调整",
+          "url": "https://www.leiphone.com/category/industrynews/oVxlLW7fes39Pa0e.html",
+          "source": "雷峰网"
+        }
+      ]
+    },
+    {
+      "title": "报道称Anthropic实验让千个智能体自主协作",
+      "url": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
+      "source": "雷峰网",
+      "topic": "AI 应用",
+      "published_at": "2026-12-17T15:57:00.000Z",
+      "excerpt": "报道介绍，千个智能体自建协作表；另据报道，代码工具移除超过八成系统提示词规则后，代码评测未出现可测量的性能损失。",
+      "score": 69,
+      "score1": 69,
+      "score2": 69,
+      "independent_sources": 1,
+      "roles": [
+        "人工智能工程师",
+        "软件工程师"
+      ],
+      "domestic_relevance": "人工智能工程师可参考智能体协作设计与结果验收思路。",
+      "evidence": [
+        {
+          "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
+          "url": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
+          "source": "雷峰网"
+        }
+      ]
+    },
+    {
       "title": "报道称美国员工用人工智能完成强制培训",
       "url": "https://www.fastcompany.com/91659171/workers-are-finding-ways-to-cheat-through-onboarding-and-ai-is-making-it-easier?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
       "source": "FastCompany",
@@ -20581,54 +20638,6 @@
           "source": "证券之星"
         }
       ]
-    },
-    {
-      "title": "美特斯邦威收缩部分岗位并调整留任员工薪酬",
-      "url": "https://www.bjnews.com.cn/detail/1797556160129948.html",
-      "source": "新京报",
-      "topic": "就业与工作",
-      "published_at": "2026-12-17T15:41:00.000Z",
-      "excerpt": "报道称公司收缩部分岗位、逐步兑现工资，留任员工薪酬将调整。",
-      "score": 64,
-      "score1": 64,
-      "score2": 64,
-      "independent_sources": 2,
-      "roles": [
-        "美特斯邦威员工"
-      ],
-      "domestic_relevance": "服装及零售业员工可关注岗位收缩和薪酬调整。",
-      "evidence": [
-        {
-          "title": "美邦服饰官宣转型：业务收缩、裁员，供应商账期或延长",
-          "url": "https://www.bjnews.com.cn/detail/1797556160129948.html",
-          "source": "新京报"
-        }
-      ]
-    },
-    {
-      "title": "中汽摩联通报赛车事故并提出加强救援培训",
-      "url": "https://www.ithome.com/1/044/330.htm",
-      "source": "IT之家 · 职场相关报道",
-      "topic": "就业与工作",
-      "published_at": "2026-12-18T14:14:47.000Z",
-      "excerpt": "事故造成两名车手受伤；协会承认核心救援岗位应急响应失效，并表示将加强裁判员和救援人员培训。",
-      "score": 64,
-      "score1": 64,
-      "score2": 64,
-      "independent_sources": 1,
-      "roles": [
-        "赛事救援人员",
-        "赛事裁判员",
-        "安全管理人员"
-      ],
-      "domestic_relevance": "赛事救援和安全管理岗位可参考岗位培训与应急协同问题。",
-      "evidence": [
-        {
-          "title": "中汽摩联发布“关于 China GT 上海站 9·5 事故的情况说明”：救援时间线公布，“保安每天 60 元工资”不实",
-          "url": "https://www.ithome.com/1/044/330.htm",
-          "source": "IT之家"
-        }
-      ]
     }
   ],
   "benchmarks": [
@@ -20665,7 +20674,7 @@
     {
       "topic": "AI 应用",
       "slug": "ai-apps",
-      "count": 702,
+      "count": 705,
       "sources": 49,
       "items": [
         {
@@ -20753,6 +20762,13 @@
           "excerpt": "文 | 商隐社，作者 | 浩然 01 大厂收权运动 12月8日 ，字节跳动宣布了新一轮的组织架构调整： 将抖音、 TikTok、头条、番茄小说和红果短剧等信息平台业务的产品战略、研发、算法团队整合到一起，分别由支颖、梁宇明、刘作涛负责 ； AI业务提级至最高优先级，由 CEO梁汝波兼任大模型部门负责人 。 这可以看作是字节跳动自 2021"
         },
         {
+          "title": "特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报",
+          "url": "https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html",
+          "source": "leiphone-rss",
+          "published_at": "2026-12-18T10:48:00.000Z",
+          "excerpt": "要闻提示 1.特朗普称支持放松对华芯片管制:即便美国不卖,中国也能造好芯片 2.欧盟对字节TikTok罚款137亿元,TikTok指决定基于政治原因并将上诉 3.知名酒企宣布:因为AI,员工每周只上4.5天班,全员年涨薪6000元 4.长安汽车:暂缓阿维塔10%股权转让 5.泡泡玛特旗下IP星星人成为春晚官方吉祥物 6.美国四州联合起诉中"
+        },
+        {
           "title": "湖北头部酒企因AI给员工减工时涨薪，大多数企业会跟进吗？",
           "url": "https://user.guancha.cn/main/content?id",
           "source": "gnews-cn-pay",
@@ -20774,6 +20790,13 @@
           "excerpt": "界面新闻记者 | 侯瑞宁 当AI浪潮袭来,不少打工人被失业焦虑裹挟时,湖北一家公司的探索,让人们看到了技术的善意和温度。 近日,劲牌有限公司员工在社交平台发文称,公司开会让大家善用AI,在不减员不降薪原则下,缩短员工工作时长,鼓励大家用多余的时间去享受生活。另据湖北日报报道,12月17日,该公司进一步明确:自2027年1月1日起,全公司同"
         },
         {
+          "title": "云图知行张凡：放弃地面采集，押注 AI 生成地图 | 世界模型 50 人",
+          "url": "https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html",
+          "source": "leiphone-rss",
+          "published_at": "2026-12-18T09:38:00.000Z",
+          "excerpt": "从高德到腾讯,一位深耕地图行业十余年的亲历者,如何用AI重绘世界地图。 作者丨 李秋悦 编辑丨 吴 彤 地图行业,早已越过了创业的黄金时代。 谷歌、高德、腾讯等地图厂商用十几年乃至几十年积累的地理数据,对一家创业公司而言,如果继续沿用传统路径采集、生产和维护全球地图,无疑是一笔沉重投入。 2025年7月,张凡离开腾讯,与两位高德时期老同事"
+        },
+        {
           "title": "I build AI for a San Francisco startup from Kapadvanj",
           "url": "https://dev.to/jiyauddin_saiyad/i-build-ai-for-a-san-francisco-startup-from-kapadvanj-12h0",
           "source": "devto-career",
@@ -20793,20 +20816,6 @@
           "source": "devto-career",
           "published_at": "2026-12-18T08:33:11Z",
           "excerpt": "The AI Act asks for measures so that people using AI at work know enough. What Article 4 says after the 2026 reform and how to keep a record."
-        },
-        {
-          "title": "AI抢饭碗加速：美国今年超14万人被“优化”，同比暴增160%",
-          "url": "https://tech.ifeng.com/c/8yxTDONWHIU",
-          "source": "gnews-cn-layoff",
-          "published_at": "2026-12-18T08:18:18.000Z",
-          "excerpt": "AI抢饭碗加速：美国今年超14万人被“优化”，同比暴增160%"
-        },
-        {
-          "title": "AI 抢饭碗加速：美国今年超 14 万人被 AI“优化”，同比暴增 160%",
-          "url": "https://finance.sina.com.cn/tech/digi/2026-12-18/doc-inkepxnq0661367.shtml",
-          "source": "gnews-cn-layoff",
-          "published_at": "2026-12-18T08:17:30.000Z",
-          "excerpt": "AI 抢饭碗加速：美国今年超 14 万人被 AI“优化”，同比暴增 160%"
         }
       ]
     },
