@@ -1,13 +1,13 @@
 {
   "date": "2026-12-14",
   "kind": "weekly",
-  "through": "2026-12-17T15:32:08.724Z",
+  "through": "2026-12-18T15:05:13.680Z",
   "partial": true,
   "revision": 1,
   "boards": [
     {
       "name": "腾讯",
-      "count": 22
+      "count": 21
     },
     {
       "name": "合共软件",
@@ -35,15 +35,15 @@
     },
     {
       "name": "国家24365就业平台 · 全国17城",
-      "count": 574
+      "count": 569
     },
     {
       "name": "国聘网 · 全国国央企与名企",
-      "count": 217
+      "count": 208
     },
     {
       "name": "电鸭社区 · 互联网与远程带薪岗",
-      "count": 23
+      "count": 25
     },
     {
       "name": "美团 · 全国多城社招",
@@ -89,19 +89,19 @@
       "source": "Sohu"
     },
     {
-      "title": "GPT-6.3 Astra 有多「惨绝人寰」，让《黑神话》制作人都「怀疑人生」？",
-      "url": "https://www.ifanr.com/1701500?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿"
+      "title": "[内推][深圳留仙洞]Momcozy 路特-中高级数据库工程师（DBA）",
+      "url": "https://www.v2ex.com/t/1265829",
+      "source": "V2EX 酷工作"
     },
     {
-      "title": "甲骨文全球裁员3 万人，多为AI 可替代职位；雷军将在今晚直播拆车；OpenAI 股票被曝转售市场滞销",
-      "url": "https://www.geekpark.net/news/362045",
-      "source": "极客公园"
+      "title": "Pinpoint 招聘远程「Customer Support Specialist」",
+      "url": "https://weworkremotely.com/remote-jobs/pinpoint-customer-support-specialist",
+      "source": "Pinpoint"
     },
     {
-      "title": "机构报告：新发AI岗位同比增长173.1% AI人才需求加速扩散",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-17/doc-inkenfck0901945.shtml",
-      "source": "证券时报网"
+      "title": "巨额亏损！外媒：消息人士称WTA裁员20至30人，准备关闭中国业务",
+      "url": "https://news.zhibo8.com/other/2026-12-18/6b2543dc38153native.htm",
+      "source": "直播吧"
     }
   ]
 }

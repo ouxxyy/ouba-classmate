@@ -1,0 +1,2157 @@
+{
+  "date": "2026-12-18",
+  "kind": "daily",
+  "through": "2026-12-18T15:05:13.680Z",
+  "partial": true,
+  "revision": 1,
+  "boards": [
+    {
+      "name": "腾讯",
+      "count": 21
+    },
+    {
+      "name": "合共软件",
+      "count": 12
+    },
+    {
+      "name": "云简业财",
+      "count": 30
+    },
+    {
+      "name": "飞轮科技 SelectDB",
+      "count": 15
+    },
+    {
+      "name": "统信软件",
+      "count": 30
+    },
+    {
+      "name": "明道云",
+      "count": 1
+    },
+    {
+      "name": "先进数通",
+      "count": 14
+    },
+    {
+      "name": "国家24365就业平台 · 全国17城",
+      "count": 569
+    },
+    {
+      "name": "国聘网 · 全国国央企与名企",
+      "count": 208
+    },
+    {
+      "name": "电鸭社区 · 互联网与远程带薪岗",
+      "count": 25
+    },
+    {
+      "name": "美团 · 全国多城社招",
+      "count": 60
+    },
+    {
+      "name": "武汉迈维代谢生物科技股份有限公司",
+      "count": 9
+    },
+    {
+      "name": "通天晓软件",
+      "count": 8
+    },
+    {
+      "name": "合肥海威客科技有限公司",
+      "count": 5
+    }
+  ],
+  "links": [
+    {
+      "title": "[内推][深圳留仙洞]Momcozy 路特-中高级数据库工程师（DBA）",
+      "url": "https://www.v2ex.com/t/1265829",
+      "source": "V2EX 酷工作"
+    },
+    {
+      "title": "NVIDIA 招聘远程「Senior Verification Engineer, SoC」",
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-verification-engineer-soc",
+      "source": "NVIDIA"
+    },
+    {
+      "title": "Companial Companial 招聘「Senior Partner Success Manager DACH Recruit」（Austria / Germany / Switzerland）",
+      "url": "https://himalayas.app/companies/companial-companial/jobs/senior-partner-success-manager-dach-recruit",
+      "source": "Companial Companial"
+    },
+    {
+      "title": "Pinpoint 招聘远程「Customer Support Specialist」",
+      "url": "https://weworkremotely.com/remote-jobs/pinpoint-customer-support-specialist",
+      "source": "Pinpoint"
+    },
+    {
+      "title": "巨额亏损！外媒：消息人士称WTA裁员20至30人，准备关闭中国业务",
+      "url": "https://news.zhibo8.com/other/2026-12-18/6b2543dc38153native.htm",
+      "source": "直播吧"
+    },
+    {
+      "title": "中汽摩联发布“关于 China GT 上海站 9·5 事故的情况说明”：救援时间线公布，“保安每天 60 元工资”不实",
+      "url": "https://www.ithome.com/1/044/330.htm",
+      "source": "IT之家 · 职场相关报道"
+    },
+    {
+      "title": "为什么有的程序员一直在做需求，而有的人却主导大型项目？",
+      "url": "https://juejin.cn/post/7720503508432453672",
+      "source": "掘金 · 开发者职场与 AI 实战"
+    },
+    {
+      "title": "专家吁两岸青年把握机遇 以科研进步赋能民生发展",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751387.shtml",
+      "source": "中国新闻网"
+    }
+  ],
+  "job_changes": [
+    {
+      "title": "#AI产品经理#-内容创作与增长方向",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2119722270380441600",
+      "source": "",
+      "state": "首次缺席",
+      "board": "腾讯",
+      "employer": "",
+      "observed": "2026-12-18T15:01:48.797Z"
+    },
+    {
+      "title": "数字人娱音主播",
+      "url": "https://www.ncss.cn/student/jobs/12MfuuHN8iMaYoFpaPPKLi/detail.html",
+      "source": "",
+      "state": "首次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "福建米多多网络科技有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "销售",
+      "url": "https://www.ncss.cn/student/jobs/15khJMVCR5P1Utn7kbk45r/detail.html",
+      "source": "",
+      "state": "再次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "重庆市武隆区晓河家居有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "亚马逊及TK运营专员",
+      "url": "https://www.ncss.cn/student/jobs/24t8aXJ5iKWSWBdhc6P86s/detail.html",
+      "source": "",
+      "state": "首次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "福州佳洋启航科技有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "设备技术员",
+      "url": "https://www.ncss.cn/student/jobs/26EmKvUgtNZyoWqE4zie7N/detail.html",
+      "source": "",
+      "state": "首次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "宁德时代新能源科技股份有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "行政接待",
+      "url": "https://www.ncss.cn/student/jobs/2JGDYaiXWhp5P6oTRcv2ag/detail.html",
+      "source": "",
+      "state": "再次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "恒力石化（大连）有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "储备干部",
+      "url": "https://www.ncss.cn/student/jobs/2P7jQHdiaqkekyKJG39sEY/detail.html",
+      "source": "",
+      "state": "首次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "榕垦科技发展有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "2027届大客户经理管培生（山东）",
+      "url": "https://www.ncss.cn/student/jobs/2UqYVcRzm1mMc6V3CC7dGM/detail.html",
+      "source": "",
+      "state": "再次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "中建电子商务有限责任公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "项目助理",
+      "url": "https://www.ncss.cn/student/jobs/2he5zRJotad84T8wPiNe8C/detail.html",
+      "source": "",
+      "state": "首次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "福建立行电气有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "前台受理员",
+      "url": "https://www.ncss.cn/student/jobs/2x6t3xPr3iTFP1i37nKUJF/detail.html",
+      "source": "",
+      "state": "首次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "福建东南铁正工程质量检测有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "酒店前台",
+      "url": "https://www.ncss.cn/student/jobs/36CTW1zudjTn2NXUnF35Wo/detail.html",
+      "source": "",
+      "state": "首次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "福建盛丰智慧产业园管理有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "生产运营储备干部",
+      "url": "https://www.ncss.cn/student/jobs/3K2HTBKfpy1HkcYQw7hpms/detail.html",
+      "source": "",
+      "state": "再次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "蜂巢能源科技股份有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "初中班课全职双岗英语教师",
+      "url": "https://www.ncss.cn/student/jobs/3PtPR4oouGahhLAfhmFFa5/detail.html",
+      "source": "",
+      "state": "首次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "天津未来学思网络科技有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "仪表设计工程师",
+      "url": "https://www.ncss.cn/student/jobs/3SNgMWezLWic6fbBKuaAyY/detail.html",
+      "source": "",
+      "state": "再次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "山东鑫海矿业集团股份有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "仓库数据统计员",
+      "url": "https://www.ncss.cn/student/jobs/3nJxE2jT55SvbrGYwogbYi/detail.html",
+      "source": "",
+      "state": "首次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "建艺佳鲜供应链有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "储备技术员",
+      "url": "https://www.ncss.cn/student/jobs/4BXwBsWdKjppMtSFHimnHT/detail.html",
+      "source": "",
+      "state": "再次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "健鼎（无锡）电子有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "客服接待",
+      "url": "https://www.ncss.cn/student/jobs/4gnZeaYDqbR9yEgcSxP16y/detail.html",
+      "source": "",
+      "state": "首次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "福州市数字福州城市服务有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "跨境电商跟单专员",
+      "url": "https://www.ncss.cn/student/jobs/4nXVYAQUeyFroiX8CzrS6x/detail.html",
+      "source": "",
+      "state": "首次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "福州云上惠购网络科技有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "管培生",
+      "url": "https://www.ncss.cn/student/jobs/4p1p82hwrkP6JsEE1KTCCD/detail.html",
+      "source": "",
+      "state": "再次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "广州开发区投资集团有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "外贸业务专员",
+      "url": "https://www.ncss.cn/student/jobs/5UMyYyQsCpqeYwqP4zj7jW/detail.html",
+      "source": "",
+      "state": "首次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "福建华源威尔进出口贸易有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "开发运维岗",
+      "url": "https://www.ncss.cn/student/jobs/5Y4FUXj6HZd8wEbZwKKAqh/detail.html",
+      "source": "",
+      "state": "再次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "山东省农村信用社联合社",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "货代市场专员",
+      "url": "https://www.ncss.cn/student/jobs/5dQFgXLmUEW7hKJMZ314Y5/detail.html",
+      "source": "",
+      "state": "首次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "福建保航国际物流有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "设备技术员",
+      "url": "https://www.ncss.cn/student/jobs/5ebS7UJbJcnxA467EcHLXp/detail.html",
+      "source": "",
+      "state": "再次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "蜂巢能源科技股份有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "英语国际销售代表",
+      "url": "https://www.ncss.cn/student/jobs/64ATFd9a5Pv8ULYVz9guTM/detail.html",
+      "source": "",
+      "state": "再次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "山东鑫海矿业集团股份有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "工艺工程师",
+      "url": "https://www.ncss.cn/student/jobs/65f2dUigWEtDyNndiZkkAF/detail.html",
+      "source": "",
+      "state": "再次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "绍兴三花汽车热管理科技有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "营运助理",
+      "url": "https://www.ncss.cn/student/jobs/6EfMZSVRTdGM2fxnWFseJb/detail.html",
+      "source": "",
+      "state": "首次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "福建省博达企业管理咨询服务有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "行政助理实习生",
+      "url": "https://www.ncss.cn/student/jobs/6HRYmzXs5eiMp2Bbahk4aR/detail.html",
+      "source": "",
+      "state": "首次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "福州拾光信息科技有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "设备技术员",
+      "url": "https://www.ncss.cn/student/jobs/6Kx8qysK4tS41T4LU3iqn7/detail.html",
+      "source": "",
+      "state": "再次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "甬矽电子（宁波）股份有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "品质工程师",
+      "url": "https://www.ncss.cn/student/jobs/6NgMPp5Ju5D8vRFsBd143Q/detail.html",
+      "source": "",
+      "state": "再次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "武汉云岭光电股份有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "工人",
+      "url": "https://www.ncss.cn/student/jobs/6UrMJcbpZUQ8yJY5XFehgi/detail.html",
+      "source": "",
+      "state": "再次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "山东能源集团枣庄矿业（集团）有限责任公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "中年级托管教师",
+      "url": "https://www.ncss.cn/student/jobs/6YXWUfjZ3oLAGia6sJZFRU/detail.html",
+      "source": "",
+      "state": "首次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "福州由爱教育咨询有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "四川省自然资源投资集团有限责任公司2027届校园招聘公告",
+      "url": "https://www.ncss.cn/student/jobs/6bkFvwnB8HqW8KYuosf5XB/detail.html",
+      "source": "",
+      "state": "再次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "四川省自然资源投资集团有限责任公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "钣金返修技术员",
+      "url": "https://www.ncss.cn/student/jobs/6cyaMsW2G8iwTpDXwfYmbN/detail.html",
+      "source": "",
+      "state": "再次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "零跑汽车有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "助理工程师",
+      "url": "https://www.ncss.cn/student/jobs/6dJKgnrSJVqB5qPUir9aXa/detail.html",
+      "source": "",
+      "state": "再次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "江苏立讯机器人有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "生产学员",
+      "url": "https://www.ncss.cn/student/jobs/6iFqP9rmPwZ3v7fZtWGmE8/detail.html",
+      "source": "",
+      "state": "再次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "恒力石化（大连）有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "仓库管理实习生",
+      "url": "https://www.ncss.cn/student/jobs/6k7xptMuxmNirezur5U9oG/detail.html",
+      "source": "",
+      "state": "首次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "福建万润新能源科技有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "2026年烟台中农大研究院高层次人才招聘",
+      "url": "https://www.ncss.cn/student/jobs/6qjYUnMYJ8AhAsLxHHCVPU/detail.html",
+      "source": "",
+      "state": "再次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "北京鑫众博信息技术有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "储备工程师",
+      "url": "https://www.ncss.cn/student/jobs/7a8NuE2KVgrKQud7vNgW6y/detail.html",
+      "source": "",
+      "state": "再次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "安费诺嘉力讯（海盐）连接技术有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "国际客户经理",
+      "url": "https://www.ncss.cn/student/jobs/7dRDV5XtC1pxu3CdNqZBFk/detail.html",
+      "source": "",
+      "state": "再次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "特变电工沈阳变压器集团有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "总装返修技术员",
+      "url": "https://www.ncss.cn/student/jobs/7j9xTPyDvvbiKGcGn4pwwr/detail.html",
+      "source": "",
+      "state": "再次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "零跑汽车有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "品检员",
+      "url": "https://www.ncss.cn/student/jobs/7vggwY8yT9g7NDAdu1LW1K/detail.html",
+      "source": "",
+      "state": "再次见到",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "启东乾朔电子有限公司",
+      "observed": "2026-12-18T15:01:53.463Z"
+    },
+    {
+      "title": "通用管理岗（2027校招）",
+      "url": "https://www.iguopin.com/job/detail?id=218218347915904550",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "南通远洋船舶配套有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "设计工程师（2027校招）",
+      "url": "https://www.iguopin.com/job/detail?id=218218709347468840",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "南通远洋船舶配套有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "设备维护",
+      "url": "https://www.iguopin.com/job/detail?id=218370490522142354",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "中铝（郑州）铝业有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "数据审核操作岗",
+      "url": "https://www.iguopin.com/job/detail?id=218777503349604628",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "上海中远海运集装箱运输信息服务有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "数据审核操作岗",
+      "url": "https://www.iguopin.com/job/detail?id=218778048424575252",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "上海中远海运集装箱运输信息服务有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "数据审核操作岗",
+      "url": "https://www.iguopin.com/job/detail?id=218778286862369044",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "上海中远海运集装箱运输信息服务有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "安全监督岗（2027校招）",
+      "url": "https://www.iguopin.com/job/detail?id=218969447669432599",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "南通远洋船舶配套有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "经营管理岗（2027校招）",
+      "url": "https://www.iguopin.com/job/detail?id=218970219069047103",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "南通远洋船舶配套有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "电气工程师（2027校招）",
+      "url": "https://www.iguopin.com/job/detail?id=218970705692197161",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "南通远洋船舶配套有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "招标代理项目经理",
+      "url": "https://www.iguopin.com/job/detail?id=220201214594253814",
+      "source": "",
+      "state": "再次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "上策管理咨询有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "合规审计岗",
+      "url": "https://www.iguopin.com/job/detail?id=220495915050337287",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "易普力股份有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "外贸业务员(J13542)",
+      "url": "https://www.iguopin.com/job/detail?id=224109976870719061",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "华中药业股份有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "国际物流操作",
+      "url": "https://www.iguopin.com/job/detail?id=224720341350485591",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "中色（上海）贸易有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "施工工程师(000968)",
+      "url": "https://www.iguopin.com/job/detail?id=227738832068414619",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "中国成达工程有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "喀什 市场推广员（临床医药代表、2025届/2026届应届、药学/医学/生物/化学专业）",
+      "url": "https://www.iguopin.com/job/detail?id=228611453475622619",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "国药集团新疆新特药业有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "理财顾问",
+      "url": "https://www.iguopin.com/job/detail?id=228778602294939364",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "东莞证券股份有限公司深圳龙岗腾飞路证券营业部",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "技术支撑工程师（安全方向）",
+      "url": "https://www.iguopin.com/job/detail?id=231846622458284048",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "中国—东盟信息港股份有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "JAVA开发(J10244)",
+      "url": "https://www.iguopin.com/job/detail?id=231853958497306643",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "北京神舟航天软件技术股份有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "能源科技公司-新能源监督管理（三级单位正科级、副科级、一般管理）",
+      "url": "https://www.iguopin.com/job/detail?id=231857998786463760",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "国家电投集团东北电力有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "能源科技公司-汽机监督管理（三级单位主管级及以下）",
+      "url": "https://www.iguopin.com/job/detail?id=231858047406835728",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "国家电投集团东北电力有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "能源科技公司-热工监督管理（三级单位主管级及以下）",
+      "url": "https://www.iguopin.com/job/detail?id=231858090775939088",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "国家电投集团东北电力有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "清河检修公司-核电常规岛汽轮机本体设备检修(生产岗位-主检修工及以下）",
+      "url": "https://www.iguopin.com/job/detail?id=231858134413477904",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "国家电投集团东北电力有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "清河检修公司-核电常规岛电气设备检修(生产岗位-主检修工及以下）",
+      "url": "https://www.iguopin.com/job/detail?id=231858171340130322",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "国家电投集团东北电力有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "清河检修公司-核电常规岛静机设备检修(生产岗位-主检修工及以下）",
+      "url": "https://www.iguopin.com/job/detail?id=231858208786880390",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "国家电投集团东北电力有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "清河检修公司-核电常规岛电气发电机设备检修(生产岗位-主检修工及以下）",
+      "url": "https://www.iguopin.com/job/detail?id=231858277875451920",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "国家电投集团东北电力有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "清河检修公司-核电常规岛转机设备检修(生产岗位-主检修工及以下）",
+      "url": "https://www.iguopin.com/job/detail?id=231858317671008271",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "国家电投集团东北电力有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "清河检修公司-核电常规岛仪控设备检修(生产岗位-主检修工及以下）",
+      "url": "https://www.iguopin.com/job/detail?id=231858360117364754",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "国家电投集团东北电力有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "费用控制工程师(000969)",
+      "url": "https://www.iguopin.com/job/detail?id=231862083065481230",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "中国成达工程有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "国际商务专员(000967)",
+      "url": "https://www.iguopin.com/job/detail?id=231862564856793100",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "中国成达工程有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "出纳员",
+      "url": "https://www.iguopin.com/job/detail?id=231866669922781204",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "托里国电投发电有限责任公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "动力保障岗(电气技术员)",
+      "url": "https://www.iguopin.com/job/detail?id=231866765854902283",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "中国航发贵州黎阳航空动力有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "物流专员",
+      "url": "https://www.iguopin.com/job/detail?id=231869032037353494",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "中色国贸赞比亚有限公司 CNIT ZAMBIA LIMITED",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "土建造价工程师",
+      "url": "https://www.iguopin.com/job/detail?id=231933165109774352",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "三亚科城文化发展有限公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "数智化管理岗",
+      "url": "https://www.iguopin.com/job/detail?id=231935898504136726",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "上海裕诚海运有限责任公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "财务岗",
+      "url": "https://www.iguopin.com/job/detail?id=231935931504920592",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "上海裕诚海运有限责任公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "厨师",
+      "url": "https://www.iguopin.com/job/detail?id=231939169625053066",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "儋州市市场开发总公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "切配工",
+      "url": "https://www.iguopin.com/job/detail?id=231939212876711955",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "儋州市市场开发总公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "面点师",
+      "url": "https://www.iguopin.com/job/detail?id=231939274465875850",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "儋州市市场开发总公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "称重员",
+      "url": "https://www.iguopin.com/job/detail?id=231939746207631376",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "儋州市市场开发总公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "保洁员",
+      "url": "https://www.iguopin.com/job/detail?id=231939933491693579",
+      "source": "",
+      "state": "首次见到",
+      "board": "国聘网 · 全国国央企与名企",
+      "employer": "儋州市市场开发总公司",
+      "observed": "2026-12-18T15:01:54.860Z"
+    },
+    {
+      "title": "【志愿者发布】新媒体运营·用户增长方向（自由之地）｜远程办公｜6–8K/月＋绩效＋季度奖金",
+      "url": "https://eleduck.com/posts/dDfp1d",
+      "source": "",
+      "state": "再次见到",
+      "board": "电鸭社区 · 互联网与远程带薪岗",
+      "employer": "志愿者发布",
+      "observed": "2026-12-18T15:01:55.758Z"
+    },
+    {
+      "title": "3-4k招聘运营专员！ 有留学背景加分！ 英语好加分！ 有会计背景再加分！",
+      "url": "https://eleduck.com/posts/gYf3vp",
+      "source": "",
+      "state": "首次见到",
+      "board": "电鸭社区 · 互联网与远程带薪岗",
+      "employer": "电鸭雇主 · 188****0726",
+      "observed": "2026-12-18T15:01:55.758Z"
+    },
+    {
+      "title": "AI 视频生成 底薪20K-40K",
+      "url": "https://eleduck.com/posts/mbfKgo",
+      "source": "",
+      "state": "连续缺席",
+      "board": "电鸭社区 · 互联网与远程带薪岗",
+      "employer": "",
+      "observed": "2026-12-18T15:01:55.758Z"
+    },
+    {
+      "title": "【志愿者发布】海外广告投放优化师（SecVibe）｜远程办公｜12–18K/月＋绩效奖金",
+      "url": "https://eleduck.com/posts/rdf32p",
+      "source": "",
+      "state": "连续缺席",
+      "board": "电鸭社区 · 互联网与远程带薪岗",
+      "employer": "",
+      "observed": "2026-12-18T15:01:55.758Z"
+    },
+    {
+      "title": "食品三组采购",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4120043058",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "快乐猴-成都门店区域中台-效率标准",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4760447551",
+      "source": "",
+      "state": "首次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "差旅场景组-产品经理",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4826532250",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "餐饮系统-解决方案负责人",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4892757114",
+      "source": "",
+      "state": "首次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "到餐-商业分析师（供给策略方向）",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4895246532",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "美团骑行-大区策略运营",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4956053782",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "闪购-歪马-库存管理专家",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4968982524",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "机票供给运营专家",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4982008076",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "PMO",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4992145348",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "业务助理",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4992193603",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "小象超市-分区经理（无锡）",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4992335633",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "小象超市-分区经理（中山）",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4993939574",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "餐饮系统-餐饮营运专家",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4994596398",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "商业分析师",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4998563480",
+      "source": "",
+      "state": "首次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "用户分析-产品方向",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=5002825623",
+      "source": "",
+      "state": "再次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "酒旅C端用户产品（酒旅频道方向）",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=5002844244",
+      "source": "",
+      "state": "首次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "外卖商品价格策略产品经理",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=5002935350",
+      "source": "",
+      "state": "首次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "小象超市—北京线上店副店长（含保定/廊坊）",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=5005254641",
+      "source": "",
+      "state": "首次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "外卖商品图片产品经理",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=5005627435",
+      "source": "",
+      "state": "首次见到",
+      "board": "美团 · 全国多城社招",
+      "employer": "美团",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "渠道经理",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=3980404007",
+      "source": "",
+      "state": "首次缺席",
+      "board": "美团 · 全国多城社招",
+      "employer": "",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "酒店流量策略和供需匹配机制负责人",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4688538477",
+      "source": "",
+      "state": "首次缺席",
+      "board": "美团 · 全国多城社招",
+      "employer": "",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "招聘Leader",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4713448383",
+      "source": "",
+      "state": "首次缺席",
+      "board": "美团 · 全国多城社招",
+      "employer": "",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "快乐猴-成都门店区域中台-经营提升",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4760361836",
+      "source": "",
+      "state": "首次缺席",
+      "board": "美团 · 全国多城社招",
+      "employer": "",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "快乐猴-厦门门店区域中台",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4760849176",
+      "source": "",
+      "state": "首次缺席",
+      "board": "美团 · 全国多城社招",
+      "employer": "",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "拼好饭-区域品牌采购策略",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4817278574",
+      "source": "",
+      "state": "首次缺席",
+      "board": "美团 · 全国多城社招",
+      "employer": "",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "流量运营专家",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4827692244",
+      "source": "",
+      "state": "首次缺席",
+      "board": "美团 · 全国多城社招",
+      "employer": "",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "Partner Strategy & Operations（合作商策略运营）",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4929937195",
+      "source": "",
+      "state": "首次缺席",
+      "board": "美团 · 全国多城社招",
+      "employer": "",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "内容生态治理产品经理-大众点评",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4933240979",
+      "source": "",
+      "state": "首次缺席",
+      "board": "美团 · 全国多城社招",
+      "employer": "",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "客户交付专家（餐饮SaaS发票方向）",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4961417218",
+      "source": "",
+      "state": "首次缺席",
+      "board": "美团 · 全国多城社招",
+      "employer": "",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "小象超市-商品内容运营",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4965440580",
+      "source": "",
+      "state": "首次缺席",
+      "board": "美团 · 全国多城社招",
+      "employer": "",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "流量产品运营",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4988470366",
+      "source": "",
+      "state": "首次缺席",
+      "board": "美团 · 全国多城社招",
+      "employer": "",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "长沙蔬菜自营采购",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4991661577",
+      "source": "",
+      "state": "首次缺席",
+      "board": "美团 · 全国多城社招",
+      "employer": "",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "小象超市--石家庄供应链生鲜品控",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=5000372611",
+      "source": "",
+      "state": "首次缺席",
+      "board": "美团 · 全国多城社招",
+      "employer": "",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "小象超市-深圳门店运维主管",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=5001997014",
+      "source": "",
+      "state": "首次缺席",
+      "board": "美团 · 全国多城社招",
+      "employer": "",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "品控运营-策略运营方向",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=5003851876",
+      "source": "",
+      "state": "首次缺席",
+      "board": "美团 · 全国多城社招",
+      "employer": "",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "品控产品运营",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=5004823744",
+      "source": "",
+      "state": "首次缺席",
+      "board": "美团 · 全国多城社招",
+      "employer": "",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "自营蔬菜批市采购",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=5005742990",
+      "source": "",
+      "state": "首次缺席",
+      "board": "美团 · 全国多城社招",
+      "employer": "",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "杭州PC-烘焙主管",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=5007142147",
+      "source": "",
+      "state": "首次缺席",
+      "board": "美团 · 全国多城社招",
+      "employer": "",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "AI组织转型",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4288521829",
+      "source": "",
+      "state": "连续缺席",
+      "board": "美团 · 全国多城社招",
+      "employer": "",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "中北储备配送经理",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4731801532",
+      "source": "",
+      "state": "连续缺席",
+      "board": "美团 · 全国多城社招",
+      "employer": "",
+      "observed": "2026-12-18T15:01:57.089Z"
+    },
+    {
+      "title": "解决方案经理 行业大客户经理 商业客户经理",
+      "url": "https://www.ncss.cn/student/jobs/V6ctqp3PfGxqkNRx6j6z6z/detail.html",
+      "source": "国家24365就业平台 · 全国17城",
+      "state": "正文变动待核",
+      "board": "国家24365就业平台 · 全国17城",
+      "employer": "",
+      "observed": "2026-12-18T15:01:53.463Z",
+      "detail": "两次观测的正文记录不同。具体招聘条件仍需核对。"
+    }
+  ],
+  "public_salary": {
+    "through": "2026-12-18T15:05:13.680Z",
+    "boards": [
+      "adtec",
+      "cloudpense",
+      "eleduck-jobs",
+      "hegong",
+      "iguopin-national-jobs",
+      "meituan-jobs",
+      "mingdao",
+      "ncss-regional-jobs",
+      "selectdb",
+      "tencent-ai-pm",
+      "uniontech",
+      "verified-55e8f665585782d5365eeb87",
+      "verified-76be3cb0640f19fb85de9cb3",
+      "verified-97db4428a7801b2cde481391"
+    ],
+    "groups": {
+      "shanghai": {
+        "n": 67,
+        "median": 9600
+      },
+      "beijing": {
+        "n": 41,
+        "median": 9500
+      },
+      "chongqing": {
+        "n": 35,
+        "median": 7000
+      },
+      "tianjin": {
+        "n": 29,
+        "median": 6500
+      },
+      "guangzhou": {
+        "n": 5,
+        "median": 13500
+      },
+      "chengdu": {
+        "n": 8,
+        "median": 6000
+      },
+      "hangzhou": {
+        "n": 9,
+        "median": 17500
+      },
+      "danzhou": {
+        "n": 8,
+        "median": 4000
+      },
+      "hefei": {
+        "n": 3,
+        "median": 14450
+      },
+      "zhuhai": {
+        "n": 6,
+        "median": 13750
+      },
+      "haikou": {
+        "n": 5,
+        "median": 16500
+      },
+      "zhengzhou": {
+        "n": 5,
+        "median": 7500
+      },
+      "shijiazhuang": {
+        "n": 4,
+        "median": 4750
+      },
+      "sanya": {
+        "n": 3,
+        "median": 6500
+      },
+      "dongguan": {
+        "n": 3,
+        "median": 6250
+      },
+      "kunming": {
+        "n": 3,
+        "median": 5000
+      },
+      "shenyang": {
+        "n": 3,
+        "median": 9000
+      },
+      "qingdao": {
+        "n": 3,
+        "median": 8000
+      },
+      "other": {
+        "n": 370,
+        "median": 7000
+      },
+      "software": {
+        "n": 175,
+        "median": 10000
+      },
+      "product": {
+        "n": 84,
+        "median": 7500
+      },
+      "business": {
+        "n": 70,
+        "median": 9000
+      },
+      "education-health": {
+        "n": 51,
+        "median": 9000
+      },
+      "industry": {
+        "n": 29,
+        "median": 8500
+      },
+      "ai-algorithm": {
+        "n": 15,
+        "median": 12500
+      }
+    }
+  },
+  "events": [
+    {
+      "title": "劲牌拟全员涨薪并实行每周四天半工作制",
+      "url": "https://www.jiemian.com/article/15464508.html",
+      "source": "Jiemian.com",
+      "topic": "AI 应用",
+      "published_at": "2026-12-18T10:13:31.000Z",
+      "excerpt": "报道称劲牌自2027年1月1日起实行每周工作4.5天，全员年涨薪6000元，并承诺不因新技术减员。",
+      "score": 79.5,
+      "score1": 78,
+      "score2": 81,
+      "independent_sources": 8,
+      "roles": [
+        "企业员工",
+        "车间工人"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "界面快评｜劲牌借AI“缩时涨薪”，闯过这三关才更见成色",
+          "url": "https://www.jiemian.com/article/15464508.html",
+          "source": "Jiemian.com"
+        },
+        {
+          "title": "全员年涨薪6000元，每周工作4.5天，劲酒母公司放大招",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34722847",
+          "source": "ThePaper.cn"
+        },
+        {
+          "title": "湖北劲牌公司宣布：明年全员涨薪6000元 12月17日，劲牌有限公司发布决定：从2027年1月1日起，公司全员每周工作4.5天，每天工作8小时；全员年薪涨6000元（含退休员工）；人员总量只增不减，不因人工智能发展而减员；缩短工作时间后，鼓励员工多点时间陪伴家人，",
+          "url": "https://m.sohu.com/a/1116562086_116062?scm",
+          "source": "Sohu"
+        },
+        {
+          "title": "每周4.5天工作制，全员年涨薪6000元！劲牌借AI缩工时还涨薪，企业经营与员工权益从来不是割裂的两端",
+          "url": "https://www.nbd.com.cn/articles/2026-12-18/4681825.html",
+          "source": "每日经济新闻"
+        },
+        {
+          "title": "知名酒企承诺不因AI减员：每周工作4.5天、全员年涨薪6000元",
+          "url": "https://www.guancha.cn/ZhengZhi/2026_12_18_913054.shtml",
+          "source": "观察者网"
+        }
+      ]
+    },
+    {
+      "title": "GitHub介绍编程助手模型选择与智能体开发流程",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "source": "GitHub 工程博客",
+      "topic": "AI 应用",
+      "published_at": "2026-12-17T23:34:10.000Z",
+      "excerpt": "GitHub介绍工具按任务选择模型，并将团队标准、检查和审查纳入智能体工作流，由开发者审查结果并决定合并。",
+      "score": 78,
+      "score1": 78,
+      "score2": 78,
+      "independent_sources": 1,
+      "roles": [
+        "软件工程师",
+        "代码审查人员"
+      ],
+      "domestic_relevance": "软件工程师可参考智能体执行开发流程与人工审查的分工。",
+      "evidence": [
+        {
+          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+          "source": "GitHub工程博客"
+        }
+      ]
+    },
+    {
+      "title": "报道称人工智能猎头受高端抢人带动收入上涨",
+      "url": "https://www.huxiu.com/article/4914485.html?f=rss",
+      "source": "虎嗅 · 原生RSS",
+      "topic": "其他背景",
+      "published_at": "2026-12-18T01:33:40.000Z",
+      "excerpt": "受访猎头称曾有具身智能算法专家招聘单费率达26%，同时一些公司秋招开奖迟缓。",
+      "score": 78,
+      "score1": 78,
+      "score2": 78,
+      "independent_sources": 1,
+      "roles": [
+        "猎头",
+        "人工智能算法工程师",
+        "应届博士"
+      ],
+      "domestic_relevance": "人工智能算法人才和猎头可参考高端招聘及薪酬变化。",
+      "evidence": [
+        {
+          "title": "猎头今年赚翻了",
+          "url": "https://www.huxiu.com/article/4914485.html?f=rss",
+          "source": "虎嗅 · 原生RSS"
+        }
+      ]
+    },
+    {
+      "title": "TCL披露人工智能用于显示研发和制造流程",
+      "url": "https://www.ithome.com/1/044/322.htm",
+      "source": "IT之家 · 职场相关报道",
+      "topic": "AI 应用",
+      "published_at": "2026-12-18T13:36:55.000Z",
+      "excerpt": "TCL称其显示研发工具覆盖需求分析至仿真验证；印刷控制软件自动化后，新品编辑周期由十天缩短至三天。",
+      "score": 78,
+      "score1": 78,
+      "score2": 78,
+      "independent_sources": 1,
+      "roles": [
+        "显示研发工程师",
+        "制造工程师",
+        "检测工程师"
+      ],
+      "domestic_relevance": "显示研发和制造工程师可参考人工智能自动设计、检测及参数计算流程。",
+      "evidence": [
+        {
+          "title": "TCL：2026 年 Token 消耗量超 14 万亿，AI 设计的首款显示器面板已发布",
+          "url": "https://www.ithome.com/1/044/322.htm",
+          "source": "IT之家"
+        }
+      ]
+    },
+    {
+      "title": "报道汇总海外科技公司2026年裁员情况",
+      "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-all-the-job-losses-across-spotify-amazon-intel-disney-apple-meta-and-others-130310544.html",
+      "source": "Yahoo Tech",
+      "topic": "组织变化",
+      "published_at": "2026-12-18T13:03:10.000Z",
+      "excerpt": "报道援引甲骨文年度披露称其过去一年裁减2.1万个岗位，并称微软7月裁减4800个岗位。",
+      "score": 77,
+      "score1": 76,
+      "score2": 78,
+      "independent_sources": 1,
+      "roles": [
+        "软件工程师",
+        "游戏从业者"
+      ],
+      "domestic_relevance": "科技公司工程师可参考海外裁员规模及企业披露的人工智能影响。",
+      "evidence": [
+        {
+          "title": "Tech layoffs 2026: Tracking all the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
+          "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-all-the-job-losses-across-spotify-amazon-intel-disney-apple-meta-and-others-130310544.html",
+          "source": "Yahoo Tech"
+        }
+      ]
+    },
+    {
+      "title": "高通确认全球裁员，消息称中国区也受影响",
+      "url": "https://www.ithome.com/1/044/262.htm",
+      "source": "IT之家 · 职场相关报道",
+      "topic": "组织变化",
+      "published_at": "2026-12-18T11:15:23.000Z",
+      "excerpt": "高通确认全球裁员，预计裁减旗下英国芯片公司约5%员工；消息人士称中国区调整预计涉及7%。",
+      "score": 76.5,
+      "score1": 78,
+      "score2": 75,
+      "independent_sources": 2,
+      "roles": [
+        "芯片行业员工",
+        "数据中心业务员工"
+      ],
+      "domestic_relevance": "芯片行业员工可关注绩效评估与业务调整对岗位的影响",
+      "evidence": [
+        {
+          "title": "高通确认裁员计划！涉及中国区员工，知情人士：已在内部进行，预计涉及7%的员工比例",
+          "url": "https://www.mrjjxw.com/articles/2026-12-18/4682199.html",
+          "source": "www.mrjjxw.com"
+        },
+        {
+          "title": "智能手机芯片需求疲软 高通启动全球裁员",
+          "url": "https://www.klsescreener.com/v2/news/view/1844112/%E6%99%BA%E8%83%BD%E6%89%8B%E6%9C%BA%E8%8A%AF%E7%89%87%E9%9C%80%E6%B1%82%E7%96%B2%E8%BD%AF-%E9%AB%98%E9%80%9A%E5%90%AF%E5%8A%A8%E5%85%A8%E7%90%83%E8%A3%81%E5%91%98",
+          "source": "KLSE Screener"
+        },
+        {
+          "title": "高通宣布全球裁员，消息称涉及部分中国区员工",
+          "url": "https://www.ithome.com/1/044/262.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "高通证实全球裁员 英国子公司Alphawave料削减约5%员工",
+          "url": "https://www.zaobao.com.sg/finance/world/story20261218-10176058",
+          "source": "联合早报"
+        }
+      ]
+    },
+    {
+      "title": "腾讯招聘混元模型商业化运营负责人或专家",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2100413634491629568",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-18",
+      "excerpt": "岗位负责模型接口用量增长、算力成本及毛利分析、需求预测和海外定价等工作。",
+      "score": 76,
+      "score1": 77,
+      "score2": 75,
+      "independent_sources": 1,
+      "roles": [
+        "大模型商业化运营负责人",
+        "商业分析师"
+      ],
+      "domestic_relevance": "大模型商业化运营人员可参考用量增长、成本建模和出海定价职责。",
+      "evidence": [
+        {
+          "title": "腾讯招聘「混元模型商业化运营负责人/专家（深圳/北京）」（深圳）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2100413634491629568",
+          "source": "腾讯"
+        }
+      ]
+    },
+    {
+      "title": "腾讯在广州招聘微信小微大模型评测工程师",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2133761239074136064",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-18",
+      "excerpt": "岗位涵盖自动化评测、评测模型数据构建与后训练，以及从线上反馈中沉淀评测集和回归机制。",
+      "score": 75,
+      "score1": 75,
+      "score2": 75,
+      "independent_sources": 1,
+      "roles": [
+        "大模型算法工程师",
+        "评测工程师"
+      ],
+      "domestic_relevance": "算法工程师可参考大模型评测、数据构建与后训练职责。",
+      "evidence": [
+        {
+          "title": "腾讯招聘「微信小微-大模型算法工程师-评测方向」（广州）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2133761239074136064",
+          "source": "腾讯"
+        }
+      ]
+    },
+    {
+      "title": "腾讯招聘混元多模态模型算法加速工程师",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2007768437438439424",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-18",
+      "excerpt": "岗位负责多模态模型推理加速、性能瓶颈分析，并与框架及业务算法团队协作。",
+      "score": 75,
+      "score1": 75,
+      "score2": 75,
+      "independent_sources": 1,
+      "roles": [
+        "大模型算法工程师"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "腾讯招聘「混元多模态大模型算法加速工程师（深圳/北京/上海/杭州）」（深圳）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2007768437438439424",
+          "source": "腾讯"
+        }
+      ]
+    },
+    {
+      "title": "文章梳理字节和阿里人工智能业务组织调整",
+      "url": "https://www.huxiu.com/article/4914481.html?f=rss",
+      "source": "虎嗅 · 原生RSS",
+      "topic": "AI 应用",
+      "published_at": "2026-12-18T00:52:10.000Z",
+      "excerpt": "文章称12月8日梁汝波宣布兼任大模型部门负责人，次日阿里整合千问办公等四块业务。",
+      "score": 74.5,
+      "score1": 74,
+      "score2": 75,
+      "independent_sources": 1,
+      "roles": [
+        "大模型研发人员",
+        "人工智能产品人员",
+        "业务管理人员"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "大厂搞AI确实挺费老板",
+          "url": "https://www.huxiu.com/article/4914481.html?f=rss",
+          "source": "虎嗅 · 原生RSS"
+        }
+      ]
+    },
+    {
+      "title": "腾讯在深圳招聘人工智能围栏高级产品经理",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2044312228425003008",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-18",
+      "excerpt": "岗位负责人工智能围栏设计、多模型协同与多模态内容安全。",
+      "score": 74,
+      "score1": 75,
+      "score2": 73,
+      "independent_sources": 1,
+      "roles": [
+        "高级产品经理",
+        "人工智能产品经理"
+      ],
+      "domestic_relevance": "产品经理可参考多模态内容安全与人工智能围栏岗位职责。",
+      "evidence": [
+        {
+          "title": "腾讯招聘「音视频 PaaS 高级产品经理（多模态内容理解 / AI 围栏方向）」（深圳）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2044312228425003008",
+          "source": "腾讯"
+        }
+      ]
+    },
+    {
+      "title": "江苏省总工会发布劳动法律监督十大案例",
+      "url": "https://www.workercn.cn/papers/grrb/2026/12/18/2/news-4.html",
+      "source": "工人日报",
+      "topic": "其他背景",
+      "published_at": "2026-12-18",
+      "excerpt": "案例涉及欠薪、裁员程序、社保及骑手理赔；其中江阴88名职工获发被拖欠的145万元工资。",
+      "score": 74,
+      "score1": 75,
+      "score2": 73,
+      "independent_sources": 1,
+      "roles": [
+        "企业职工",
+        "外卖骑手",
+        "非全日制劳动者"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "江苏发布工会劳动法律监督十大典型案例",
+          "url": "https://www.workercn.cn/papers/grrb/2026/12/18/2/news-4.html",
+          "source": "工人日报"
+        }
+      ]
+    },
+    {
+      "title": "研究发现美国近四分之一职业档案修改过往工作经历",
+      "url": "https://www.reveliolabs.com/blog/labor-market-news-fractional-cmos",
+      "source": "Revelio Labs",
+      "topic": "就业与工作",
+      "published_at": "2026-12-17T22:09:22.000Z",
+      "excerpt": "研究追踪3170万份美国职业档案，发现23.4%修改过往职位名称或描述；用2026年档案衡量2022年人工智能技能会高估约35%。",
+      "score": 73.5,
+      "score1": 73,
+      "score2": 74,
+      "independent_sources": 1,
+      "roles": [
+        "招聘人员",
+        "人才研究员"
+      ],
+      "domestic_relevance": "招聘和人才研究人员可参考历史履历修改对人工智能技能统计的影响。",
+      "evidence": [
+        {
+          "title": "Labor market news: AI jobs, fractional CMOs, Santa pay",
+          "url": "https://www.reveliolabs.com/blog/labor-market-news-fractional-cmos",
+          "source": "Revelio Labs"
+        }
+      ]
+    },
+    {
+      "title": "报道关注雨雪天骑手收入与配送安全",
+      "url": "https://www.yicai.com/news/103497597.html",
+      "source": "第一财经",
+      "topic": "其他背景",
+      "published_at": "2026-12-18T13:06:23.000Z",
+      "excerpt": "受访骑手称雪天4公里订单可从平时约5至6元升至12至13元；报道亦提及超时免责和安全风险。",
+      "score": 72.5,
+      "score1": 73,
+      "score2": 72,
+      "independent_sources": 1,
+      "roles": [
+        "外卖骑手",
+        "平台运营人员"
+      ],
+      "domestic_relevance": "外卖骑手和平台运营人员可参考恶劣天气保障问题",
+      "evidence": [
+        {
+          "title": "记者观察 | 雪天该不该点外卖，答案不在消费者的愧疚里",
+          "url": "https://www.yicai.com/news/103497597.html",
+          "source": "第一财经"
+        }
+      ]
+    },
+    {
+      "title": "卫报称安思罗匹英国员工去年平均薪酬120万英镑",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+      "source": "卫报 · 科技",
+      "topic": "其他背景",
+      "published_at": "2026-12-18T13:45:00.000Z",
+      "excerpt": "报道援引公司登记文件称，英国团队2025年有103人，员工成本1.208亿英镑，其中股份支付8250万英镑。",
+      "score": 72,
+      "score1": 72,
+      "score2": 72,
+      "independent_sources": 3,
+      "roles": [
+        "人工智能从业者"
+      ],
+      "domestic_relevance": "人工智能从业者可参考英国团队薪酬、股权支付和扩招情况。",
+      "evidence": [
+        {
+          "title": "Anthropic英国员工2025年平均薪酬约120万英镑",
+          "url": "https://36kr.com/newsflashes/4117578499297285?f=rss",
+          "source": "36氪 · RSS"
+        },
+        {
+          "title": "Anthropic英国员工平均薪酬约为120万英镑",
+          "url": "https://emwap.eastmoney.com/a/202612183959140353.html",
+          "source": "东方财富"
+        },
+        {
+          "title": "Anthropic英国员工2025年人均薪酬达120万英镑",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqcuh5976590.shtml",
+          "source": "环球市场播报"
+        },
+        {
+          "title": "Anthropic paid UK staff £1.2m on average last year",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+          "source": "卫报 · 科技"
+        },
+        {
+          "title": "Anthropic英国员工2025年人均薪酬达120万英镑",
+          "url": "https://www.zaobao.com.sg/finance/world/story20261218-10175849",
+          "source": "联合早报"
+        }
+      ]
+    },
+    {
+      "title": "广东秋招会提供超9.2万个岗位",
+      "url": "http://www.banyuetan.org/xszg/detail/20261218/1000200033137251797576593619882052_1.html",
+      "source": "半月谈",
+      "topic": "就业与工作",
+      "published_at": "2026-12-18T06:49:53.000Z",
+      "excerpt": "招聘会汇聚超2500家单位，提供超9.2万个岗位，首次设立实习专场。",
+      "score": 71.5,
+      "score1": 73,
+      "score2": 70,
+      "independent_sources": 1,
+      "roles": [
+        "高校毕业生",
+        "人工智能应用人员",
+        "后台开发工程师"
+      ],
+      "domestic_relevance": "高校毕业生可参考广东招聘规模与岗位方向。",
+      "evidence": [
+        {
+          "title": "把“就业优先”落到实处——从“百万英才汇南粤”2026秋招会看广东引才聚才实践",
+          "url": "http://www.banyuetan.org/xszg/detail/20261218/1000200033137251797576593619882052_1.html",
+          "source": "半月谈"
+        }
+      ]
+    },
+    {
+      "title": "人工智能产品大会分享小团队增长与运营案例",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651936296&idx=2&sn=c4214c37381b49633bbc6e2e6dbabf77",
+      "source": "人人都是产品经理 · 公众号",
+      "topic": "AI 应用",
+      "published_at": "2026-12-17T12:09:00.000Z",
+      "excerpt": "大会回顾记录了应用增长与团队提效讨论，包括通过智能巡检区分游戏用户流失原因等案例。",
+      "score": 71,
+      "score1": 71,
+      "score2": 71,
+      "independent_sources": 1,
+      "roles": [
+        "产品经理",
+        "运营人员",
+        "应用开发者"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "从「造得出」到「长得起」：一个人 + AI 凭什么撑起一支增长团队",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651936296&idx=2&sn=c4214c37381b49633bbc6e2e6dbabf77",
+          "source": "人人都是产品经理"
+        }
+      ]
+    },
+    {
+      "title": "字节展示人工智能同事并开放岗位定制工作台",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU4MTcxODM2MA==&mid=2247754531&idx=1&sn=1859a669dd868c98fc3e4fb6c32bce74",
+      "source": "运营研究社 · 公众号",
+      "topic": "AI 应用",
+      "published_at": "2026-12-16T11:31:00.000Z",
+      "excerpt": "文章称人工智能同事可参会和修改表格，定制工作台首批覆盖营销、人财法等岗位；文末包含引流内容。",
+      "score": 71,
+      "score1": 71,
+      "score2": 71,
+      "independent_sources": 1,
+      "roles": [
+        "运营人员",
+        "营销人员",
+        "人力资源人员"
+      ],
+      "domestic_relevance": "运营人员可参考岗位工作台和投放流程。",
+      "evidence": [
+        {
+          "title": "豆包工作日活1200万，又推AI办公新能力",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4MTcxODM2MA==&mid=2247754531&idx=1&sn=1859a669dd868c98fc3e4fb6c32bce74",
+          "source": "运营研究社"
+        }
+      ]
+    },
+    {
+      "title": "千问办公产品负责人分享智能体融入企业工作流案例",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651936296&idx=3&sn=9f938436bc66cf1e6aaa46092b251b5c",
+      "source": "人人都是产品经理 · 公众号",
+      "topic": "AI 应用",
+      "published_at": "2026-12-17T12:09:00.000Z",
+      "excerpt": "产品负责人称，酒店集团将物业和客群评估方法接入千问办公后，加盟方案准备从约两三周缩至约两小时；该效率为分享者所述。",
+      "score": 71,
+      "score1": 71,
+      "score2": 71,
+      "independent_sources": 1,
+      "roles": [
+        "产品经理",
+        "酒店拓展人员",
+        "财务人员"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "企业级 AI 的真实战场：如何把 Agent 从个人助手做成组织提效工具",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651936296&idx=3&sn=9f938436bc66cf1e6aaa46092b251b5c",
+          "source": "人人都是产品经理"
+        }
+      ]
+    },
+    {
+      "title": "YASO在上海招聘产品工程师并披露薪资",
+      "url": "https://www.v2ex.com/t/1265658",
+      "source": "V2EX 多节点 · 职场招聘与程序员",
+      "topic": "AI 应用",
+      "published_at": "2026-12-18T03:45:09.000Z",
+      "excerpt": "岗位披露月薪3万至4万元、13薪及期权，每周到岗三天，要求使用人工智能编程工具推进开发并端到端交付。",
+      "score": 69.5,
+      "score1": 70,
+      "score2": 69,
+      "independent_sources": 1,
+      "roles": [
+        "产品工程师",
+        "全栈工程师",
+        "人工智能应用工程师"
+      ],
+      "domestic_relevance": "全栈及人工智能应用工程师可参考薪资、混合办公安排与交付要求。",
+      "evidence": [
+        {
+          "title": "[上海] YASO（A 轮外企）招产品工程师 Product Engineer（AI Agent / 全栈）30-40K·13 薪",
+          "url": "https://www.v2ex.com/t/1265658",
+          "source": "YASO 招聘帖"
+        }
+      ]
+    },
+    {
+      "title": "报道称美国员工用人工智能完成强制培训",
+      "url": "https://www.fastcompany.com/91659171/workers-are-finding-ways-to-cheat-through-onboarding-and-ai-is-making-it-easier?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "FastCompany",
+      "topic": "就业与工作",
+      "published_at": "2026-12-17T22:00:00.000Z",
+      "excerpt": "报道援引调查称，52%的美国受访员工用人工智能完成公司安排的强制培训。",
+      "score": 68.5,
+      "score1": 70,
+      "score2": 67,
+      "independent_sources": 1,
+      "roles": [
+        "人力资源人员",
+        "企业培训人员",
+        "企业员工"
+      ],
+      "domestic_relevance": "人力资源与培训人员可参考人工智能对入职培训和考核的影响。",
+      "evidence": [
+        {
+          "title": "Workers are finding ways to cheat through onboarding—and AI is making it easier",
+          "url": "https://www.fastcompany.com/91659171/workers-are-finding-ways-to-cheat-through-onboarding-and-ai-is-making-it-easier?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+          "source": "FastCompany"
+        }
+      ]
+    },
+    {
+      "title": "发帖者为地瓜机器人内推人工智能基础设施岗位",
+      "url": "https://www.v2ex.com/t/1265782",
+      "source": "V2EX 多节点 · 职场招聘与程序员",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-18T10:01:11.000Z",
+      "excerpt": "发帖者称北京社招主推8个方向，覆盖图形处理器调度、训练推理平台、分布式存储和产品规划。",
+      "score": 68.5,
+      "score1": 67,
+      "score2": 70,
+      "independent_sources": 1,
+      "roles": [
+        "算力平台工程师",
+        "人工智能基础设施运维工程师",
+        "软件平台产品经理"
+      ],
+      "domestic_relevance": "基础设施工程师和产品经理可参考具身智能相关岗位的技能迁移方向。",
+      "evidence": [
+        {
+          "title": "[地瓜机器人] 热招 AI Infra：GPU 调度 / 训练推理平台 / 分布式存储 / DevOps / 具身 AI 平台等大量岗，无偿内推",
+          "url": "https://www.v2ex.com/t/1265782",
+          "source": "V2EX内推发帖者"
+        }
+      ]
+    },
+    {
+      "title": "纽约州报告称自动化高风险岗位八成由非本科者担任",
+      "url": "https://hoodline.com/2026/12/new-york-ai-jobs-report-warns-workers-without-degrees-face-biggest-risk/",
+      "source": "Hoodline",
+      "topic": "就业与工作",
+      "published_at": "2026-12-17T21:36:54.000Z",
+      "excerpt": "报告称最易受自动化影响的岗位中，80%由没有学士学位的劳动者担任；21项建议属于提议而非政策承诺。",
+      "score": 67,
+      "score1": 67,
+      "score2": 67,
+      "independent_sources": 1,
+      "roles": [
+        "非本科劳动者",
+        "转岗求职者"
+      ],
+      "domestic_relevance": "低学历劳动者和人力资源人员可参考自动化风险及转岗支持提议。",
+      "evidence": [
+        {
+          "title": "New York AI Jobs Report: Hochul Warns of Risk to Workers",
+          "url": "https://hoodline.com/2026/12/new-york-ai-jobs-report-warns-workers-without-degrees-face-biggest-risk/",
+          "source": "Hoodline"
+        }
+      ]
+    },
+    {
+      "title": "运营研究社分享用人工智能拆解视频号作品的流程",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU4MTcxODM2MA==&mid=2247754637&idx=3&sn=e1a2de5fb6ab77aedf1a76cc9d3416fb",
+      "source": "运营研究社 · 公众号",
+      "topic": "其他背景",
+      "published_at": "2026-12-17T11:40:00.000Z",
+      "excerpt": "作者分享用工具转写、拆镜头、生成选题并同步表格的实操，实测拆出22个镜头。",
+      "score": 66,
+      "score1": 65,
+      "score2": 67,
+      "independent_sources": 1,
+      "roles": [
+        "内容运营",
+        "短视频编导"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "用WorkBuddy一键拆解视频号爆款，脚本、画面、选题自动存入飞书表格",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4MTcxODM2MA==&mid=2247754637&idx=3&sn=e1a2de5fb6ab77aedf1a76cc9d3416fb",
+          "source": "运营研究社"
+        }
+      ]
+    },
+    {
+      "title": "传叠纸《无限暖暖》项目大幅裁员，官方暂无回应",
+      "url": "https://news.cnblogs.com/n/848085/",
+      "source": "博客园",
+      "topic": "组织变化",
+      "published_at": "2026-12-18T05:10:00.000Z",
+      "excerpt": "报道称项目组开启较大幅度人员优化，传出补偿为N+1加年终奖，官方暂无回应。",
+      "score": 65,
+      "score1": 65,
+      "score2": 65,
+      "independent_sources": 2,
+      "roles": [
+        "游戏项目人员"
+      ],
+      "domestic_relevance": "游戏从业者可关注项目调整及传出的补偿方案",
+      "evidence": [
+        {
+          "title": "传叠纸游戏《无限暖暖》项目大幅度裁员，官方暂无回应",
+          "url": "https://finance.sina.com.cn/tech/2026-12-18/doc-inkepnwu0740038.shtml",
+          "source": "新浪财经"
+        },
+        {
+          "title": "传叠纸游戏《无限暖暖》项目大幅度裁员，官方暂无回应",
+          "url": "https://news.cnblogs.com/n/848085/",
+          "source": "博客园"
+        }
+      ]
+    },
+    {
+      "title": "欧洲调查显示女性远程工作者更常占用休息时间工作",
+      "url": "https://www.fastcompany.com/91660031/working-from-home-isnt-the-same-experience-for-men-and-women?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "FastCompany",
+      "topic": "其他背景",
+      "published_at": "2026-12-17T21:30:00.000Z",
+      "excerpt": "报道援引欧洲工作条件调查称，超过三分之一女性远程工作者每月至少数次在休息时间工作，男性为四分之一。",
+      "score": 64,
+      "score1": 64,
+      "score2": 64,
+      "independent_sources": 1,
+      "roles": [
+        "远程办公员工",
+        "人力资源人员"
+      ],
+      "domestic_relevance": "远程办公员工和人力资源人员可参考工作与生活边界的性别差异。",
+      "evidence": [
+        {
+          "title": "Working from home isn’t the same experience for men and women",
+          "url": "https://www.fastcompany.com/91660031/working-from-home-isnt-the-same-experience-for-men-and-women?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+          "source": "FastCompany"
+        }
+      ]
+    },
+    {
+      "title": "爱范儿对话嘉宾分享设计师使用人工智能团队开发工具",
+      "url": "https://www.ifanr.com/1702586?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "topic": "AI 应用",
+      "published_at": "2026-12-18T12:16:11.000Z",
+      "excerpt": "受访者介绍设计师确定工具方向和视觉细节，人工智能团队提供选项并据反馈迭代。",
+      "score": 64,
+      "score1": 63,
+      "score2": 65,
+      "independent_sources": 1,
+      "roles": [
+        "设计师",
+        "产品经理"
+      ],
+      "domestic_relevance": "设计师和产品经理可参考人工智能协作中的分工。",
+      "evidence": [
+        {
+          "title": "AI 助理帮我们做了很多，但让我们更自由了吗？｜2026 明日产品榜单年度对话",
+          "url": "https://www.ifanr.com/1702586?utm_source=rss&utm_medium=rss&utm_campaign",
+          "source": "爱范儿"
+        }
+      ]
+    },
+    {
+      "title": "中国一重预计未来一年招聘人数总体稳定",
+      "url": "https://stock.stockstar.com/RB2026121800032672.shtml",
+      "source": "证券之星",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-18T11:00:52.000Z",
+      "excerpt": "公司在投资者关系平台表示，未来一年招聘人数预计总体稳定，重点补充研发、数字化智能化及高技能操作人才。",
+      "score": 64,
+      "score1": 64,
+      "score2": 64,
+      "independent_sources": 1,
+      "roles": [
+        "研发人员",
+        "数字化人才",
+        "高技能操作人员"
+      ],
+      "domestic_relevance": "研发、数字化和高技能操作人才可参考装备制造企业招聘方向。",
+      "evidence": [
+        {
+          "title": "中国一重：预计未来一年招聘人数将保持总体稳定_公司新闻",
+          "url": "https://stock.stockstar.com/RB2026121800032672.shtml",
+          "source": "证券之星"
+        }
+      ]
+    },
+    {
+      "title": "美特斯邦威收缩部分岗位并调整留任员工薪酬",
+      "url": "https://www.bjnews.com.cn/detail/1797556160129948.html",
+      "source": "新京报",
+      "topic": "就业与工作",
+      "published_at": "2026-12-17T15:41:00.000Z",
+      "excerpt": "报道称公司收缩部分岗位、逐步兑现工资，留任员工薪酬将调整。",
+      "score": 64,
+      "score1": 64,
+      "score2": 64,
+      "independent_sources": 2,
+      "roles": [
+        "美特斯邦威员工"
+      ],
+      "domestic_relevance": "服装及零售业员工可关注岗位收缩和薪酬调整。",
+      "evidence": [
+        {
+          "title": "美邦服饰官宣转型：业务收缩、裁员，供应商账期或延长",
+          "url": "https://www.bjnews.com.cn/detail/1797556160129948.html",
+          "source": "新京报"
+        }
+      ]
+    },
+    {
+      "title": "中汽摩联通报赛车事故并提出加强救援培训",
+      "url": "https://www.ithome.com/1/044/330.htm",
+      "source": "IT之家 · 职场相关报道",
+      "topic": "就业与工作",
+      "published_at": "2026-12-18T14:14:47.000Z",
+      "excerpt": "事故造成两名车手受伤；协会承认核心救援岗位应急响应失效，并表示将加强裁判员和救援人员培训。",
+      "score": 64,
+      "score1": 64,
+      "score2": 64,
+      "independent_sources": 1,
+      "roles": [
+        "赛事救援人员",
+        "赛事裁判员",
+        "安全管理人员"
+      ],
+      "domestic_relevance": "赛事救援和安全管理岗位可参考岗位培训与应急协同问题。",
+      "evidence": [
+        {
+          "title": "中汽摩联发布“关于 China GT 上海站 9·5 事故的情况说明”：救援时间线公布，“保安每天 60 元工资”不实",
+          "url": "https://www.ithome.com/1/044/330.htm",
+          "source": "IT之家"
+        }
+      ]
+    }
+  ],
+  "issue_revision": 1
+}
