@@ -15,38 +15,94 @@
   "use strict";
 
   const isEn = (document.documentElement.lang || "").toLowerCase().startsWith("en");
-  function record(name) {
-    try { window.umami?.track(name)?.catch?.(() => {}); } catch (_) {}
-  }
-  // Carry a coarse referral category to our own tools. No user IDs or search terms.
-  if (navigator.doNotTrack !== "1") {
+  function record(name, data) {
     try {
-      const key = "ouba-route-start-v1";
-      const ref = document.referrer ? new URL(document.referrer).hostname : "";
-      const previous = JSON.parse(sessionStorage.getItem(key) || "null");
-      let origin = /(^|\.)(google\.(com|com.hk|co.jp|cn)|bing\.com|baidu\.com|sogou\.com|so\.com)$/.test(ref)
-        ? "search_ref" : (ref === "github.com" ? "github" : null);
-      if (ref === location.hostname && previous && Date.now()-previous.at < 1800000 &&
-          ["github","search_ref"].includes(previous.origin)) origin=previous.origin;
-      sessionStorage.setItem(key,JSON.stringify({origin,at:Date.now()}));
-      if (origin) for (const a of document.querySelectorAll('a[href^="https://interview.redboook.cn/"],a[href^="https://albertou.redboook.cn/"]')) {
-        const u=new URL(a.href);
-        u.searchParams.set("via",origin);
-        a.href=u.href;
-      }
-    } catch (_) { /* Navigation still works when storage is disabled. */ }
+      const pending = data === undefined ? window.umami?.track(name) : window.umami?.track(name, data);
+      pending?.catch?.(() => {});
+    } catch (_) {}
   }
-  // Deliberate interaction after ten visible seconds. No text, coordinates or identifiers.
-  let visibleSince = document.hidden ? null : performance.now();
-  let engaged = false;
-  document.addEventListener("visibilitychange", () => { visibleSince = document.hidden ? null : performance.now(); });
-  const mark = (e) => {
-    if (engaged || !e.isTrusted || visibleSince === null || performance.now()-visibleSince < 10000) return;
-    engaged = true;
-    record("active-10s");
-    for (const type of ["pointerdown","keydown","wheel","touchstart"]) document.removeEventListener(type,mark);
-  };
-  for (const type of ["pointerdown","keydown","wheel","touchstart"]) document.addEventListener(type,mark,{passive:true});
+  // 透传粗粒度来源分类至自有工具（不含用户 ID 或搜索词）
+  try {
+    const key = "ouba-route-start-v1";
+    const ref = document.referrer ? new URL(document.referrer).hostname : "";
+    const previous = JSON.parse(sessionStorage.getItem(key) || "null");
+    let origin = /(^|\.)(google\.(com|com.hk|co.jp|cn)|bing\.com|baidu\.com|sogou\.com|so\.com)$/.test(ref)
+      ? "search_ref" : (ref === "github.com" ? "github" : null);
+    if (ref === location.hostname && previous && Date.now()-previous.at < 1800000 &&
+        ["github","search_ref"].includes(previous.origin)) origin=previous.origin;
+    sessionStorage.setItem(key,JSON.stringify({origin,at:Date.now()}));
+    if (origin) for (const a of document.querySelectorAll('a[href^="https://interview.redboook.cn/"],a[href^="https://albertou.redboook.cn/"]')) {
+      const u=new URL(a.href);
+      u.searchParams.set("via",origin);
+      a.href=u.href;
+    }
+  } catch (_) { /* Navigation still works when storage is disabled. */ }
+  // 可见态真实互动停留心跳（排除无头爬虫与自动化特征；不采集文本、坐标或标识）
+  const isBot = Boolean(navigator.webdriver) || /HeadlessChrome|PhantomJS|Playwright|Puppeteer/i.test(navigator.userAgent || "");
+  if (!isBot) {
+    let visibleSince = document.hidden ? null : performance.now();
+    let engaged = false;
+    let hasInteracted = false;
+    let engagedMs = 0;
+    let lastPingAt = 0;
+    let scrollDepth = 0;
+    const sentMilestones = new Set();
+    const updateScrollDepth = () => {
+      try {
+        const doc = document.documentElement;
+        const scrollHeight = Math.max(doc ? doc.scrollHeight : 0, document.body ? document.body.scrollHeight : 0);
+        const vh = window.innerHeight || (doc ? doc.clientHeight : 0) || 0;
+        if (scrollHeight <= vh + 2) {
+          scrollDepth = 100;
+          return scrollDepth;
+        }
+        const top = window.scrollY || (doc ? doc.scrollTop : 0) || 0;
+        const pct = (top + vh) >= scrollHeight - 2 ? 100 : Math.min(100, Math.max(0, Math.round((top + vh) / scrollHeight * 100)));
+        const bucket = pct >= 100 ? 100 : pct >= 75 ? 75 : pct >= 50 ? 50 : pct >= 25 ? 25 : 0;
+        if (bucket > scrollDepth) scrollDepth = bucket;
+      } catch (_) {}
+      return scrollDepth;
+    };
+    const sendEngaged = (name) => {
+      lastPingAt = Date.now();
+      record(name, { engaged_sec: Math.round(engagedMs / 1000), scroll_depth: updateScrollDepth() });
+    };
+    const flushEngagedPing = () => {
+      if (engagedMs >= 15000 && (Date.now() - lastPingAt) >= 15000) {
+        sendEngaged("engaged_ping");
+      }
+    };
+    updateScrollDepth();
+    document.addEventListener("visibilitychange", () => {
+      visibleSince = document.hidden ? null : performance.now();
+      if (document.hidden) flushEngagedPing();
+    });
+    window.addEventListener("pagehide", flushEngagedPing);
+    const mark = (e) => {
+      if (!e.isTrusted) return;
+      hasInteracted = true;
+      if (e.type === "scroll") updateScrollDepth();
+      if (!engaged && e.type !== "scroll" && visibleSince !== null && performance.now() - visibleSince >= 10000) {
+        engaged = true;
+        record("active-10s");
+      }
+    };
+    for (const type of ["pointerdown", "keydown", "wheel", "touchstart", "scroll"]) {
+      document.addEventListener(type, mark, { passive: true, capture: true });
+    }
+    window.addEventListener("scroll", mark, { passive: true });
+    window.setInterval(() => {
+      if (document.hidden || !hasInteracted) return;
+      engagedMs += 1000;
+      updateScrollDepth();
+      for (const sec of [15, 45, 120]) {
+        if (engagedMs >= sec * 1000 && !sentMilestones.has(sec)) {
+          sentMilestones.add(sec);
+          sendEngaged("engaged_" + sec + "s");
+        }
+      }
+    }, 1000);
+  }
   const exampleCheck = document.getElementById('one-project');
   if (exampleCheck) exampleCheck.addEventListener('change', () => {
     document.getElementById('switch-count').textContent = exampleCheck.checked

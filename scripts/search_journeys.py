@@ -18,8 +18,9 @@ EXTRA=('mbai','codex-gif-video','Attention','postapp','mystery-skill')
 
 def example(key):
     question,ex,url,label=EXAMPLES[key]
+    ext=' target="_blank" rel="noopener noreferrer"' if url.startswith('https://github.com/') else ''
     return (f'<section class="quotable-summary"><h2>{escape(question)}</h2><p>{escape(ex)}</p>'
-            f'<a class="btn-pill is-gold" data-umami-event="example-open" href="{escape(url)}">{escape(label)}</a></section>')
+            f'<a class="btn-pill is-gold" data-umami-event="example-open" href="{escape(url)}"{ext}>{escape(label)}</a></section>')
 
 
 def practice_notes(path):
@@ -44,7 +45,7 @@ def practice_notes(path):
         title='Check one reproducible example' if en else '复核一份可重算的样例'
         note=('The comparison covers 12 repositories. Only the maintainer’s resume scorer was run on the three synthetic cases.' if en else '12 个项目按公开资料对照，3 个合成案例只在维护者的简历核验工具上执行。先看虚构 JD 与简历原句，再到输出文件查同一案例编号。')
         root='https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/'
-        return f'<div class="card"><h2>{title}</h2><p>{note}</p><a data-umami-event="benchmark-input" href="{root}cases/case-01-ai-pm.json">case-01-ai-pm.json</a> · <a data-umami-event="benchmark-output" href="{root}runs/v0.1-runs.json">v0.1-runs.json</a></div>'
+        return f'<div class="card"><h2>{title}</h2><p>{note}</p><a data-umami-event="benchmark-input" href="{root}cases/case-01-ai-pm.json" target="_blank" rel="noopener noreferrer">case-01-ai-pm.json</a> · <a data-umami-event="benchmark-output" href="{root}runs/v0.1-runs.json" target="_blank" rel="noopener noreferrer">v0.1-runs.json</a></div>'
     return ""
 
 
@@ -71,7 +72,7 @@ def extra_pages(add,discovery,site):
         <tbody><tr><td>{escape(cmp_label)}</td><td>{escape(cmp_diff)}</td><td>{escape(item['boundary'])}</td></tr></tbody></table></div></section>
         <details open><summary>开始前先确认这 2 件事</summary><p>{escape(item["boundary"])}</p>
         <p>先在示例上核对输出，再按项目说明决定是否使用个人材料。不同项目有单独的运行条件和许可。</p></details>
-        <div class="action-bar"><a class="btn-star" data-umami-event="tool-repo" href="{repo}">查看 {key} 项目说明</a><a class="btn-pill" href="{site}/integrations/claude-code-codex-cursor/">多宿主集成指南</a><a class="btn-pill" href="/#core-tools">其他工具</a></div>
+        <div class="action-bar"><a class="btn-star" data-umami-event="tool-repo" href="{repo}" target="_blank" rel="noopener noreferrer">查看 {key} 项目说明</a><a class="btn-pill" href="{site}/integrations/claude-code-codex-cursor/">多宿主集成指南</a><a class="btn-pill" href="/#core-tools">其他工具</a></div>
         <small>核查与更新日期：{updated} · 使用边界以项目说明与实际运行环境为准。</small></article>'''
         add('tools/'+key,'tools-'+key,title,desc,body,{'@context':'https://schema.org','@type':'WebPage','name':title,'description':desc,'dateModified':updated,'url':'https://oubacareer.com/tools/'+key+'/','about':{'@type':'SoftwareSourceCode','name':key,'codeRepository':repo}})
 

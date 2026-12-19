@@ -12,7 +12,7 @@
   <link rel="ai-catalog" href="/.well-known/ai-catalog.json">
   <link rel="llms-txt" href="/llms.txt">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-  <link rel="stylesheet" href="/assets/site.css?v=20261213s1">
+  <link rel="stylesheet" href="/assets/site.css?v=20261219cro">
   <link rel="stylesheet" href="/assets/career-paths.css?v=1215a">
   <link rel="modulepreload" href="/assets/xiaoba-v2/companion.js?v=20261218s1">
   <link rel="modulepreload" href="/assets/xiaoba-v2/stage.js?v=20261218s1">
@@ -57,16 +57,15 @@
       }
       return '';
     }
+    const isBot=Boolean(navigator.webdriver)||/HeadlessChrome|PhantomJS|Playwright|Puppeteer/i.test(navigator.userAgent||'');
     const qs=new URLSearchParams(location.search);
     let aiEngine=detectAi(document.referrer,qs.get('utm_source'));
     try{
-      if(navigator.doNotTrack!=='1'){
-        const key='ouba-ai-ref-v1';
-        if(aiEngine){sessionStorage.setItem(key,JSON.stringify({e:aiEngine,at:Date.now()}));}
-        else{
-          const prev=JSON.parse(sessionStorage.getItem(key)||'null');
-          if(prev&&Date.now()-prev.at<1800000)aiEngine=prev.e||'';
-        }
+      const key='ouba-ai-ref-v1';
+      if(aiEngine){sessionStorage.setItem(key,JSON.stringify({e:aiEngine,at:Date.now()}));}
+      else{
+        const prev=JSON.parse(sessionStorage.getItem(key)||'null');
+        if(prev&&Date.now()-prev.at<1800000)aiEngine=prev.e||'';
       }
     }catch(_e){}
     window.__oubaAiEngine=aiEngine;
@@ -77,15 +76,20 @@
         if(!/^utm_(source|medium|campaign|content|term)$/.test(key)||!/^[a-zA-Z0-9._-]{1,80}$/.test(url.searchParams.get(key)))url.searchParams.delete(key);
       }
       let origin="";
-      try {if(payload.referrer)origin=new URL(payload.referrer).origin}catch(_e){}
+      try {
+        if(payload.referrer){
+          const r=new URL(payload.referrer,location.origin);
+          if(r.origin!==location.origin)origin=(r.origin+r.pathname).slice(0,180);
+        }
+      }catch(_e){}
       const qa=qs.get('analytics_test')==='1';
       const eng=aiEngine||detectAi(payload.referrer,url.searchParams.get('utm_source'));
-      const tagObj=qa?{tag:'validation'}:(eng?{tag:'ai:'+eng}:{});
+      const tagObj=isBot?{tag:'bot'}:(qa?{tag:'validation'}:(eng?{tag:'ai:'+eng}:{}));
       const out=Object.assign({},payload,{url:url.pathname+url.search,referrer:origin},tagObj);
       if(eng&&out.name&&out.data&&typeof out.data==='object')out.data=Object.assign({},out.data,{channel:'ai_ref',ai_engine:eng});
       return out;
     };
-    if(aiEngine&&navigator.doNotTrack!=='1'){
+    if(aiEngine&&!isBot){
       try{
         const sentKey='ouba-ai-landed-v1';
         if(!sessionStorage.getItem(sentKey)){
@@ -99,7 +103,7 @@
       }catch(_e){}
     }
   })();</script>
-  <script defer src="https://stats.redboook.cn/script.js" data-website-id="0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708" data-do-not-track="true" data-before-send="oubaPublicMetric"></script>
+  <script defer src="https://stats.redboook.cn/script.js" data-website-id="0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708" data-before-send="oubaPublicMetric"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -141,7 +145,7 @@
       </nav>
       <div class="nav-actions">
         <a class="lang-pill" href="https://oubacareer.com/en/">EN</a>
-        <a class="btn btn-primary btn-sm btn-island nav-cta-desktop" data-action="star" title="在 GitHub 收藏 JD 证据核对和面试练习工具" href="https://github.com/ouxxyy/ouba-classmate">
+        <a class="btn btn-primary btn-sm btn-island nav-cta-desktop" data-action="star" title="在 GitHub 收藏 JD 证据核对和面试练习工具" href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">
           <span>★ Star 收藏工具</span>
           <span class="btn-icon-circle" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span>
         </a>
@@ -162,14 +166,14 @@
   <a href="https://oubacareer.com/storyboard-prompts/">分镜库</a>
   <a href="https://interview.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=nav">免费语音面试</a>
   <a href="https://albertou.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=nav">欧八咨询站</a>
-  <a class="btn btn-primary drawer-cta" data-action="star" href="https://github.com/ouxxyy/ouba-classmate">★ Star 收藏工具</a>
+  <a class="btn btn-primary drawer-cta" data-action="star" href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">★ Star 收藏工具</a>
   </nav>
 
   <div class="sub-breadcrumb-wrap"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://oubacareer.com/">套件首页</a><span class="bc-sep" aria-hidden="true">/</span><a href="https://oubacareer.com/#core-tools">核心工具</a><span class="bc-sep" aria-hidden="true">/</span><span aria-current="page">mystery-skill</span></nav></div>
 
   <main id="main-content" class="container">
     <article class="card"><span class="badge">mystery-skill · 更新于 2026-12-17</span><h1>Mystery 思维模型与职场沟通框架学习</h1>
-        <p>从公开文献整理认知模型与决策启发式，并提供面试框架、谈薪和向上管理的学习材料。</p><section class="quotable-summary"><h2>准备接受新岗位，怎样找出判断中的反例？</h2><p>假设“团队扩张一定能带来成长”。反例是团队同时拆分职责，自己的决策范围反而缩小。核实接下来 90 天要交付什么、可以独立决定什么，再调整判断。</p><a class="btn-pill is-gold" data-umami-event="example-open" href="https://github.com/ouxxyy/mystery-skill">阅读学习材料与使用边界</a></section><section class="card"><h2>一页反例练习</h2><pre><code>当前判断：团队扩大后，我可以独立负责新产品。
+        <p>从公开文献整理认知模型与决策启发式，并提供面试框架、谈薪和向上管理的学习材料。</p><section class="quotable-summary"><h2>准备接受新岗位，怎样找出判断中的反例？</h2><p>假设“团队扩张一定能带来成长”。反例是团队同时拆分职责，自己的决策范围反而缩小。核实接下来 90 天要交付什么、可以独立决定什么，再调整判断。</p><a class="btn-pill is-gold" data-umami-event="example-open" href="https://github.com/ouxxyy/mystery-skill" target="_blank" rel="noopener noreferrer">阅读学习材料与使用边界</a></section><section class="card"><h2>一页反例练习</h2><pre><code>当前判断：团队扩大后，我可以独立负责新产品。
 支持证据：负责人明确了我负责的目标。
 可能的反例：新团队拆分职责，我只负责一小段流程。
 能改变决定的问题：跨部门意见不一致时，谁有最终决定权？
@@ -179,7 +183,7 @@
         <tbody><tr><td>与碎片化话术模板相比</td><td>聚焦反例核查与沟通边界学习；仅供个人非商业学习且严禁操控用途</td><td>仅供个人非商业学习，不代表官方认证；保留伦理限制，尊重自主选择，不将影响技巧当作操控他人的工具。</td></tr></tbody></table></div></section>
         <details open><summary>开始前先确认这 2 件事</summary><p>仅供个人非商业学习，不代表官方认证；保留伦理限制，尊重自主选择，不将影响技巧当作操控他人的工具。</p>
         <p>先在示例上核对输出，再按项目说明决定是否使用个人材料。不同项目有单独的运行条件和许可。</p></details>
-        <div class="action-bar"><a class="btn-star" data-umami-event="tool-repo" href="https://github.com/ouxxyy/mystery-skill">查看 mystery-skill 项目说明</a><a class="btn-pill" href="https://oubacareer.com/integrations/claude-code-codex-cursor/">多宿主集成指南</a><a class="btn-pill" href="/#core-tools">其他工具</a></div>
+        <div class="action-bar"><a class="btn-star" data-umami-event="tool-repo" href="https://github.com/ouxxyy/mystery-skill" target="_blank" rel="noopener noreferrer">查看 mystery-skill 项目说明</a><a class="btn-pill" href="https://oubacareer.com/integrations/claude-code-codex-cursor/">多宿主集成指南</a><a class="btn-pill" href="/#core-tools">其他工具</a></div>
         <small>核查与更新日期：2026-12-17 · 使用边界以项目说明与实际运行环境为准。</small></article>
     <footer class="site-footer">
       <div class="footer-links">
@@ -192,13 +196,13 @@
         <a href="https://oubacareer.com/pricing.md">定价与免费额度</a>
         <a href="https://oubacareer.com/llms.txt">llms.txt</a>
         <a href="https://oubacareer.com/en/">English Hub</a>
-        <a href="https://github.com/ouxxyy/ouba-classmate">GitHub 开源主仓</a>
+        <a href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">GitHub 开源主仓</a>
       </div>
-      <p class="footer-meta">横评数据许可：<a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/LICENSE-data">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="https://github.com/ouxxyy/ouba-classmate">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
+      <p class="footer-meta">横评数据许可：<a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/LICENSE-data" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
     </footer>
   </main>
-  <script defer src="/assets/site.js?v=20261213s1"></script>
-  <script src="/assets/career-paths.js?v=1215a"></script>
+  <script defer src="/assets/site.js?v=20261219cro"></script>
+  <script src="/assets/career-paths.js?v=20261219cro"></script>
   <script type="module" src="/assets/xiaoba-v2/companion.js?v=20261218s1"></script>
 </body>
 </html>

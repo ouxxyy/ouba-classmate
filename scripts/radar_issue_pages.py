@@ -12,8 +12,10 @@ from radar_salary import slug
 from career_paths import radar_paths
 
 def a(url,title,event=""):
+    href=str(unescape(str(url)))
     tag=f' data-umami-event="{escape(event)}"' if event else ""
-    return f'<a href="{escape(unescape(str(url)),quote=True)}"{tag}>{escape(str(title))}</a>'
+    ext=' target="_blank" rel="noopener noreferrer"' if href.startswith("https://github.com/") else ""
+    return f'<a href="{escape(href,quote=True)}"{ext}{tag}>{escape(str(title))}</a>'
 
 def li(lines):
     return "<ul>"+"".join("<li>"+line+"</li>" for line in lines)+"</ul>"

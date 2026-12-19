@@ -15,7 +15,7 @@
   <link rel="ai-catalog" href="/.well-known/ai-catalog.json">
   <link rel="llms-txt" href="/llms.txt">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-  <link rel="stylesheet" href="/assets/site.css?v=20261213s1">
+  <link rel="stylesheet" href="/assets/site.css?v=20261219cro">
   <link rel="stylesheet" href="/assets/career-paths.css?v=1215a">
   <link rel="modulepreload" href="/assets/xiaoba-v2/companion.js?v=20261218s1">
   <link rel="modulepreload" href="/assets/xiaoba-v2/stage.js?v=20261218s1">
@@ -60,16 +60,15 @@
       }
       return '';
     }
+    const isBot=Boolean(navigator.webdriver)||/HeadlessChrome|PhantomJS|Playwright|Puppeteer/i.test(navigator.userAgent||'');
     const qs=new URLSearchParams(location.search);
     let aiEngine=detectAi(document.referrer,qs.get('utm_source'));
     try{
-      if(navigator.doNotTrack!=='1'){
-        const key='ouba-ai-ref-v1';
-        if(aiEngine){sessionStorage.setItem(key,JSON.stringify({e:aiEngine,at:Date.now()}));}
-        else{
-          const prev=JSON.parse(sessionStorage.getItem(key)||'null');
-          if(prev&&Date.now()-prev.at<1800000)aiEngine=prev.e||'';
-        }
+      const key='ouba-ai-ref-v1';
+      if(aiEngine){sessionStorage.setItem(key,JSON.stringify({e:aiEngine,at:Date.now()}));}
+      else{
+        const prev=JSON.parse(sessionStorage.getItem(key)||'null');
+        if(prev&&Date.now()-prev.at<1800000)aiEngine=prev.e||'';
       }
     }catch(_e){}
     window.__oubaAiEngine=aiEngine;
@@ -80,15 +79,20 @@
         if(!/^utm_(source|medium|campaign|content|term)$/.test(key)||!/^[a-zA-Z0-9._-]{1,80}$/.test(url.searchParams.get(key)))url.searchParams.delete(key);
       }
       let origin="";
-      try {if(payload.referrer)origin=new URL(payload.referrer).origin}catch(_e){}
+      try {
+        if(payload.referrer){
+          const r=new URL(payload.referrer,location.origin);
+          if(r.origin!==location.origin)origin=(r.origin+r.pathname).slice(0,180);
+        }
+      }catch(_e){}
       const qa=qs.get('analytics_test')==='1';
       const eng=aiEngine||detectAi(payload.referrer,url.searchParams.get('utm_source'));
-      const tagObj=qa?{tag:'validation'}:(eng?{tag:'ai:'+eng}:{});
+      const tagObj=isBot?{tag:'bot'}:(qa?{tag:'validation'}:(eng?{tag:'ai:'+eng}:{}));
       const out=Object.assign({},payload,{url:url.pathname+url.search,referrer:origin},tagObj);
       if(eng&&out.name&&out.data&&typeof out.data==='object')out.data=Object.assign({},out.data,{channel:'ai_ref',ai_engine:eng});
       return out;
     };
-    if(aiEngine&&navigator.doNotTrack!=='1'){
+    if(aiEngine&&!isBot){
       try{
         const sentKey='ouba-ai-landed-v1';
         if(!sessionStorage.getItem(sentKey)){
@@ -102,7 +106,7 @@
       }catch(_e){}
     }
   })();</script>
-  <script defer src="https://stats.redboook.cn/script.js" data-website-id="0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708" data-do-not-track="true" data-before-send="oubaPublicMetric"></script>
+  <script defer src="https://stats.redboook.cn/script.js" data-website-id="0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708" data-before-send="oubaPublicMetric"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -203,7 +207,7 @@
       </nav>
       <div class="nav-actions">
         <a class="lang-pill" href="https://oubacareer.com/en/">EN</a>
-        <a class="btn btn-primary btn-sm btn-island nav-cta-desktop" data-action="star" title="在 GitHub 收藏 JD 证据核对和面试练习工具" href="https://github.com/ouxxyy/ouba-classmate">
+        <a class="btn btn-primary btn-sm btn-island nav-cta-desktop" data-action="star" title="在 GitHub 收藏 JD 证据核对和面试练习工具" href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">
           <span>★ Star 收藏工具</span>
           <span class="btn-icon-circle" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span>
         </a>
@@ -224,7 +228,7 @@
   <a href="https://oubacareer.com/storyboard-prompts/">分镜库</a>
   <a href="https://interview.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=nav">免费语音面试</a>
   <a href="https://albertou.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=nav">欧八咨询站</a>
-  <a class="btn btn-primary drawer-cta" data-action="star" href="https://github.com/ouxxyy/ouba-classmate">★ Star 收藏工具</a>
+  <a class="btn btn-primary drawer-cta" data-action="star" href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">★ Star 收藏工具</a>
   </nav>
 
   <div class="sub-breadcrumb-wrap"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://oubacareer.com/">套件首页</a><span class="bc-sep" aria-hidden="true">/</span><span aria-current="page">公开横评</span></nav></div>
@@ -233,15 +237,15 @@
     
     <div class="card">
       <span class="badge">Dataset · CC BY 4.0 · API 采样：2026-11-06 · 更新日期：2026-12-13</span>
-      <h1>《中文 AI 求职 Skill 公开横评》v0.1 数据集与可复现报告</h1><div class="card"><h2>复核一份可重算的样例</h2><p>12 个项目按公开资料对照，3 个合成案例只在维护者的简历核验工具上执行。先看虚构 JD 与简历原句，再到输出文件查同一案例编号。</p><a data-umami-event="benchmark-input" href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/cases/case-01-ai-pm.json">case-01-ai-pm.json</a> · <a data-umami-event="benchmark-output" href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/runs/v0.1-runs.json">v0.1-runs.json</a></div>
-      <div class="hero-visual-card"><div class="showcase-stage"><a class="showcase-stage-link" href="https://github.com/ouxxyy/ouba-classmate/tree/main/benchmark" aria-label="ouba-classmate · 12 仓中文 AI 求职 Skill 公开横评"><img class="showcase-svg" src="/assets/cards/card-suite.svg?v=20261213s1" width="1300" height="360" loading="eager" fetchpriority="high" decoding="async" alt="ouba-classmate 动态卡片：11 个项目与 8 个求职创作技能、12 仓公开横评与 30 秒在线战力小票"></a></div><div class="showcase-stage-tools"><button type="button" class="stage-tool-btn" data-preview-card data-preview-src="/assets/cards/card-suite.svg?v=20261213s1" data-preview-title="ouba-classmate · 12 仓中文 AI 求职 Skill 公开横评" data-preview-desc="CC BY 4.0 开放数据 · 6 维 12 分制 · 利益相关与 D3 短板全透明" data-preview-href="https://github.com/ouxxyy/ouba-classmate/tree/main/benchmark">🔍 放大看动效</button><button type="button" class="stage-tool-btn" data-toggle-motion aria-pressed="false">⏸ 暂停动效</button></div><div class="hero-visual-caption"><strong>ouba-classmate · 12 仓中文 AI 求职 Skill 公开横评</strong><span>CC BY 4.0 开放数据 · 6 维 12 分制 · 利益相关与 D3 短板全透明</span></div></div>
+      <h1>《中文 AI 求职 Skill 公开横评》v0.1 数据集与可复现报告</h1><div class="card"><h2>复核一份可重算的样例</h2><p>12 个项目按公开资料对照，3 个合成案例只在维护者的简历核验工具上执行。先看虚构 JD 与简历原句，再到输出文件查同一案例编号。</p><a data-umami-event="benchmark-input" href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/cases/case-01-ai-pm.json" target="_blank" rel="noopener noreferrer">case-01-ai-pm.json</a> · <a data-umami-event="benchmark-output" href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/runs/v0.1-runs.json" target="_blank" rel="noopener noreferrer">v0.1-runs.json</a></div>
+      <div class="hero-visual-card"><div class="showcase-stage"><a class="showcase-stage-link" href="https://github.com/ouxxyy/ouba-classmate/tree/main/benchmark" target="_blank" rel="noopener noreferrer" aria-label="ouba-classmate · 12 仓中文 AI 求职 Skill 公开横评"><img class="showcase-svg" src="/assets/cards/card-suite.svg?v=20261219cro" width="1300" height="360" loading="eager" fetchpriority="high" decoding="async" alt="ouba-classmate 动态卡片：11 个项目与 8 个求职创作技能、12 仓公开横评与 30 秒在线战力小票"></a></div><div class="showcase-stage-tools"><button type="button" class="stage-tool-btn" data-preview-card data-preview-src="/assets/cards/card-suite.svg?v=20261219cro" data-preview-title="ouba-classmate · 12 仓中文 AI 求职 Skill 公开横评" data-preview-desc="CC BY 4.0 开放数据 · 6 维 12 分制 · 利益相关与 D3 短板全透明" data-preview-href="https://github.com/ouxxyy/ouba-classmate/tree/main/benchmark">🔍 放大看动效</button><button type="button" class="stage-tool-btn" data-toggle-motion aria-pressed="false">⏸ 暂停动效</button></div><div class="hero-visual-caption"><strong>ouba-classmate · 12 仓中文 AI 求职 Skill 公开横评</strong><span>CC BY 4.0 开放数据 · 6 维 12 分制 · 利益相关与 D3 短板全透明</span></div></div>
       <div class="quotable-summary"><div class="quotable-kicker">⚡ 30 秒核心结论 · 12 个仓库资料比较 · 6 维 12 分制 · 3 组合成用例（仅运行自家评分器） · 采样 2026-11-06 / 更新 2026-12-13</div><ul><li>第 1 梯队（≥9/12 分）：Claycui828/ASu-resume-skills（10 分，排版首选）、ouxxyy/jd-resume-match（10 分，可复算算分首选）、job-search（10 分）、ai-interviewer（10 分）、StoneLL1/resume-builder（9 分）。</li><li>核心差异：自家工具强在 D1 原文行号证据引用（2/2）与 D2 确定性公式复算（2/2）；外部竞品强在 D3 视觉 PDF 简历导出（2/2）。</li><li>利益相关与短板披露：自家 4 仓均在 D3 PDF 排版维度得 0 分，且 jd-resume-match 不支持中文 CID 字体 PDF 直接解码。</li></ul></div>
       <p>本页面提供 GitHub 上 12 个主流中英文求职与简历类 Agent Skills 的结构化公开资料对比数据。所有仓库元数据（Star 数、脚本数、模板数、单测状态）均于 <strong>2026-11-06 通过 GitHub REST API 实测核验</strong>，三组合成用例记录仅调用自家的确定性评分器，不是 12 个工具逐一运行的对照实验；总分为历史资料的维护者赋分。</p>
       <div class="action-bar">
-        <a class="btn-star" data-action="star" href="https://github.com/ouxxyy/ouba-classmate">★ Star 收藏横评样例和开源工具</a>
-        <a class="btn-pill is-gold" href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/results.csv">下载原始 CSV</a>
-        <a class="btn-pill" href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/METHOD.md">完整评分标准 (METHOD.md)</a>
-        <a class="btn-pill" href="https://github.com/ouxxyy/ouba-classmate/tree/main/benchmark/cases">3 组合成测试简历与 JD</a>
+        <a class="btn-star" data-action="star" href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">★ Star 收藏横评样例和开源工具</a>
+        <a class="btn-pill is-gold" href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/results.csv" target="_blank" rel="noopener noreferrer">下载原始 CSV</a>
+        <a class="btn-pill" href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/METHOD.md" target="_blank" rel="noopener noreferrer">完整评分标准 (METHOD.md)</a>
+        <a class="btn-pill" href="https://github.com/ouxxyy/ouba-classmate/tree/main/benchmark/cases" target="_blank" rel="noopener noreferrer">3 组合成测试简历与 JD</a>
         <a class="btn-pill" href="https://oubacareer.com/#career-radar">30 秒在线职业战力诊断 →</a>
         <a class="btn-pill" href="https://oubacareer.com/tools/jd-resume-match/">简历与 JD 证据匹配详情</a>
       </div><aside class="career-paths" data-surface="job_tools" aria-label="下一步">
@@ -252,8 +256,8 @@
           <p>微信搜公众号「<b>欧八同学</b>」，也可扫码或长按识别。</p>
           <button type="button" data-account-copy>复制公众号名称</button><small role="status"></small></div>
         </details>
-        <div><p>下次投递时，按 JD 逐条核对项目证据，再练面试追问。Star 只做收藏，使用无需点星。</p><a data-action="star" href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">去 GitHub 用 Star 收藏开源合集 ↗</a></div>
-        <div><p>不确定该投哪个方向？带两条目标 JD，梳理现有优势和准备顺序。 1 对 1 咨询 399 元/小时。</p><a href="https://albertou.redboook.cn/?utm_source=radar&amp;utm_medium=public_site&amp;utm_content=job_tools#wechat-advice" data-consult-handoff>看咨询边界和微信号 ↗</a></div>
+        <div><p>下次投递时，按 JD 逐条核对项目证据，再练面试追问。★ 点 Star 收藏开源合集：持续获取每周大厂在招 JD 异动、12 仓实测横评与新求职 Skill 更新。</p><a data-action="star" href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">去 GitHub 用 Star 收藏开源合集 ↗</a></div>
+        <div><p>不确定该投哪个方向？带两条目标 JD，梳理现有优势和准备顺序。 先发你纠结的两个岗位方向，3分钟免费评估是否适合 1v1 咨询；1 对 1 咨询 399 元/小时。</p><div class="cp-consult-actions"><a href="https://albertou.redboook.cn/?utm_source=radar&amp;utm_medium=public_site&amp;utm_content=job_tools#wechat-advice" data-consult-handoff>看咨询边界和微信号 ↗</a><button type="button" class="cp-copy-wx" data-advice-copy>复制微信 AI_Albertou（领母题手册 / 3分钟免费评估）</button><small role="status"></small></div></div>
       </div>
     </aside>
     </div>
@@ -262,8 +266,8 @@
     <div class="card">
       <ol>
         <li><strong>发起方利益相关声明</strong>：本横评由 <code>ouxxyy/ouba-classmate</code> 作者本人发起并维护。表中带有 <code>自家·利益相关</code> 标签的 4 个项目（<code>jd-resume-match</code>、<code>job-search</code>、<code>ai-interviewer</code>、<code>sherlock-company</code>）均为本人开发。</li>
-        <li><strong>公开自家项目输掉的维度</strong>：在 <strong>D3（可投递 PDF 简历排版与多套视觉模板）</strong> 维度上，自家全部 4 个项目得分均为 <strong>0 分</strong>，明确输给 <a href="https://github.com/Claycui828/ASu-resume-skills">Claycui828/ASu-resume-skills</a>、<a href="https://github.com/wangyafu/resume-skills">wangyafu/resume-skills</a>、<a href="https://github.com/StoneLL1/resume-builder">StoneLL1/resume-builder</a> 与 <a href="https://github.com/KevinYoung-Kw/vibe-resume-skill">KevinYoung-Kw/vibe-resume-skill</a>。此外，<code>jd-resume-match</code> 对中文 CID 字体 PDF 不做内置解码。</li>
-        <li><strong>被动申诉与复测机制</strong>：任何被评仓库作者或读者如对某项分数存疑，均可在 <a href="https://github.com/ouxxyy/ouba-classmate/issues">ouxxyy/ouba-classmate/issues</a> 提交复测请求。</li>
+        <li><strong>公开自家项目输掉的维度</strong>：在 <strong>D3（可投递 PDF 简历排版与多套视觉模板）</strong> 维度上，自家全部 4 个项目得分均为 <strong>0 分</strong>，明确输给 <a href="https://github.com/Claycui828/ASu-resume-skills" target="_blank" rel="noopener noreferrer">Claycui828/ASu-resume-skills</a>、<a href="https://github.com/wangyafu/resume-skills" target="_blank" rel="noopener noreferrer">wangyafu/resume-skills</a>、<a href="https://github.com/StoneLL1/resume-builder" target="_blank" rel="noopener noreferrer">StoneLL1/resume-builder</a> 与 <a href="https://github.com/KevinYoung-Kw/vibe-resume-skill" target="_blank" rel="noopener noreferrer">KevinYoung-Kw/vibe-resume-skill</a>。此外，<code>jd-resume-match</code> 对中文 CID 字体 PDF 不做内置解码。</li>
+        <li><strong>被动申诉与复测机制</strong>：任何被评仓库作者或读者如对某项分数存疑，均可在 <a href="https://github.com/ouxxyy/ouba-classmate/issues" target="_blank" rel="noopener noreferrer">ouxxyy/ouba-classmate/issues</a> 提交复测请求。</li>
       </ol>
     </div>
 
@@ -289,7 +293,7 @@
         </thead>
         <tbody>
           <tr>
-              <td><a href="https://github.com/Claycui828/ASu-resume-skills"><strong>Claycui828/ASu-resume-skills</strong></a></td>
+              <td><a href="https://github.com/Claycui828/ASu-resume-skills" target="_blank" rel="noopener noreferrer"><strong>Claycui828/ASu-resume-skills</strong></a></td>
               <td>简历审计与排版生成</td>
               <td>426</td>
               <td>5 / 6 / ✅</td>
@@ -302,7 +306,7 @@
               <td><strong>10 / 12</strong></td>
               <td><strong>优势：</strong>中文简历赛道 Star 最高；兼具证据优先审计（asu-resume-audit-skill）与高密度技术履历 PDF 渲染，含单元测试<br><strong>局限：</strong>聚焦技术岗位履历重构，未提供跨多 JD 的确定性数学评分公式或 MCP 接口</td>
             </tr><tr>
-              <td><a href="https://github.com/ouxxyy/ai-interviewer"><strong>ouxxyy/ai-interviewer</strong></a> <span class="badge badge-warn">自家·利益相关</span></td>
+              <td><a href="https://github.com/ouxxyy/ai-interviewer" target="_blank" rel="noopener noreferrer"><strong>ouxxyy/ai-interviewer</strong></a> <span class="badge badge-warn">自家·利益相关</span></td>
               <td>中文经历面试追问与原话点评</td>
               <td>3</td>
               <td>12 / 3 / ✅</td>
@@ -315,7 +319,7 @@
               <td><strong>10 / 12</strong></td>
               <td><strong>优势：</strong>既有在线语音 Web 版又有纯文字 Skill，每条五维点评强制引用候选人原话并支持初答/重答对比<br><strong>局限：</strong>【公开短板】D3 得 0 分；只训练行为/经历面试，不支持算法白板题或系统设计画图题</td>
             </tr><tr>
-              <td><a href="https://github.com/ouxxyy/jd-resume-match"><strong>ouxxyy/jd-resume-match</strong></a> <span class="badge badge-warn">自家·利益相关</span></td>
+              <td><a href="https://github.com/ouxxyy/jd-resume-match" target="_blank" rel="noopener noreferrer"><strong>ouxxyy/jd-resume-match</strong></a> <span class="badge badge-warn">自家·利益相关</span></td>
               <td>简历 vs JD 可复算匹配与体检</td>
               <td>0</td>
               <td>10 / 2 / ✅</td>
@@ -328,7 +332,7 @@
               <td><strong>10 / 12</strong></td>
               <td><strong>优势：</strong>唯一提供确定性数学评分公式（jd-match-rubric/0.1.0）、行号证据强制校验、270 项单测与本地 MCP Server 的工具<br><strong>局限：</strong>【公开短板】D3 得 0 分：只输出 HTML 体检单与改写方案，不直接导出可投递的精美排版 PDF 简历；中文 CID 字体 PDF 需转文本</td>
             </tr><tr>
-              <td><a href="https://github.com/ouxxyy/job-search"><strong>ouxxyy/job-search</strong></a> <span class="badge badge-warn">自家·利益相关</span></td>
+              <td><a href="https://github.com/ouxxyy/job-search" target="_blank" rel="noopener noreferrer"><strong>ouxxyy/job-search</strong></a> <span class="badge badge-warn">自家·利益相关</span></td>
               <td>多平台招聘筛选与证据短名单</td>
               <td>0</td>
               <td>8 / 1 / ✅</td>
@@ -341,7 +345,7 @@
               <td><strong>10 / 12</strong></td>
               <td><strong>优势：</strong>覆盖 BOSS直聘/猎聘/脉脉/智联/前程无忧，保留岗位来源 URL 与筛选依据，输出离线 HTML + Excel，含 98 项单测<br><strong>局限：</strong>【公开短板】D3 得 0 分（非简历排版工具）；实时采集依赖本机已登录浏览器会话（Tabbit）</td>
             </tr><tr>
-              <td><a href="https://github.com/StoneLL1/resume-builder"><strong>StoneLL1/resume-builder</strong></a></td>
+              <td><a href="https://github.com/StoneLL1/resume-builder" target="_blank" rel="noopener noreferrer"><strong>StoneLL1/resume-builder</strong></a></td>
               <td>采访式简历写作与排版</td>
               <td>127</td>
               <td>6 / 8 / ❌</td>
@@ -354,7 +358,7 @@
               <td><strong>9 / 12</strong></td>
               <td><strong>优势：</strong>从采访挖掘到 RenderCV 多套专业模板（Harvard/Classic/千禧等）本地离线导出闭环完整<br><strong>局限：</strong>本地环境与 RenderCV 依赖较重，不含独立 JD 匹配度可复算评分器</td>
             </tr><tr>
-              <td><a href="https://github.com/CJlovetypo/job-search-skill-pack"><strong>CJlovetypo/job-search-skill-pack</strong></a></td>
+              <td><a href="https://github.com/CJlovetypo/job-search-skill-pack" target="_blank" rel="noopener noreferrer"><strong>CJlovetypo/job-search-skill-pack</strong></a></td>
               <td>中文招聘主体与岗位检索</td>
               <td>9</td>
               <td>5 / 0 / ✅</td>
@@ -367,7 +371,7 @@
               <td><strong>9 / 12</strong></td>
               <td><strong>优势：</strong>内置 3000+ 中国招聘主体索引与 Node.js 检索脚本（job-radar），含自动化测试<br><strong>局限：</strong>侧重招聘主体名录雷达，不负责简历匹配改写或 PDF 导出</td>
             </tr><tr>
-              <td><a href="https://github.com/wangyafu/resume-skills"><strong>wangyafu/resume-skills</strong></a></td>
+              <td><a href="https://github.com/wangyafu/resume-skills" target="_blank" rel="noopener noreferrer"><strong>wangyafu/resume-skills</strong></a></td>
               <td>简历编写与 PDF 排版</td>
               <td>232</td>
               <td>3 / 5 / ❌</td>
@@ -380,7 +384,7 @@
               <td><strong>8 / 12</strong></td>
               <td><strong>优势：</strong>内置极简纯白/极客风尚/典雅酒红等中文 HTML/PDF 模板，带 PDF 页数检查脚本（pdf_page_count.py）<br><strong>局限：</strong>以版式交付为核心，对 JD 逐条证据缺口的定量核验较弱</td>
             </tr><tr>
-              <td><a href="https://github.com/KevinYoung-Kw/vibe-resume-skill"><strong>KevinYoung-Kw/vibe-resume-skill</strong></a></td>
+              <td><a href="https://github.com/KevinYoung-Kw/vibe-resume-skill" target="_blank" rel="noopener noreferrer"><strong>KevinYoung-Kw/vibe-resume-skill</strong></a></td>
               <td>多模板 HTML/PDF 简历生成</td>
               <td>101</td>
               <td>4 / 12 / ❌</td>
@@ -393,7 +397,7 @@
               <td><strong>8 / 12</strong></td>
               <td><strong>优势：</strong>提供 12 套风格鲜明的可投递 HTML/PDF 模板（Bauhaus/Editorial/Code Poetry 等）与导出 QA 脚本<br><strong>局限：</strong>侧重视觉排版生成，缺少严格的简历原文行号证据防幻觉校验</td>
             </tr><tr>
-              <td><a href="https://github.com/ouxxyy/sherlock-company"><strong>ouxxyy/sherlock-company</strong></a> <span class="badge badge-warn">自家·利益相关</span></td>
+              <td><a href="https://github.com/ouxxyy/sherlock-company" target="_blank" rel="noopener noreferrer"><strong>ouxxyy/sherlock-company</strong></a> <span class="badge badge-warn">自家·利益相关</span></td>
               <td>Offer 前公司证据调查</td>
               <td>1</td>
               <td>2 / 2 / ❌</td>
@@ -406,7 +410,7 @@
               <td><strong>8 / 12</strong></td>
               <td><strong>优势：</strong>将网络信息严格区分为已证实/线索/冲突/未知四态，主动排查少于100人初创、感恩标语、居民楼办公三类预警<br><strong>局限：</strong>【公开短板】D3 得 0 分；公开网络检索受目标公司信息透明度限制，未配备独立 Python 算分器</td>
             </tr><tr>
-              <td><a href="https://github.com/u7-u7/developer-resume-writer"><strong>u7-u7/developer-resume-writer</strong></a></td>
+              <td><a href="https://github.com/u7-u7/developer-resume-writer" target="_blank" rel="noopener noreferrer"><strong>u7-u7/developer-resume-writer</strong></a></td>
               <td>研发简历证据提炼与脱敏</td>
               <td>25</td>
               <td>0 / 0 / ❌</td>
@@ -419,7 +423,7 @@
               <td><strong>7 / 12</strong></td>
               <td><strong>优势：</strong>针对研发岗位强调项目证据提炼与强制脱敏规则，反夸大意识强<br><strong>局限：</strong>纯 Prompt 实现（0 脚本），脱敏与证据核查依赖 LLM 自觉，无代码级强校验</td>
             </tr><tr>
-              <td><a href="https://github.com/yicLionel/Easy-Job-Tutor"><strong>yicLionel/Easy-Job-Tutor</strong></a></td>
+              <td><a href="https://github.com/yicLionel/Easy-Job-Tutor" target="_blank" rel="noopener noreferrer"><strong>yicLionel/Easy-Job-Tutor</strong></a></td>
               <td>JD 分析与浏览器侧边栏辅导</td>
               <td>66</td>
               <td>8 / 2 / ❌</td>
@@ -432,7 +436,7 @@
               <td><strong>6 / 12</strong></td>
               <td><strong>优势：</strong>结合 Codex Skill 与 Chrome 扩展侧边栏，浏览招聘网页时可直接联动分析 JD<br><strong>局限：</strong>评分与改写由模型直接生成，无确定性复算脚本与反幻觉门禁测试</td>
             </tr><tr>
-              <td><a href="https://github.com/Paramchoudhary/ResumeSkills"><strong>Paramchoudhary/ResumeSkills</strong></a></td>
+              <td><a href="https://github.com/Paramchoudhary/ResumeSkills" target="_blank" rel="noopener noreferrer"><strong>Paramchoudhary/ResumeSkills</strong></a></td>
               <td>简历与求职综合（英文对照）</td>
               <td>3049</td>
               <td>0 / 0 / ❌</td>
@@ -497,7 +501,7 @@
               <td><strong>应届生春招 / 跨行转岗</strong></td>
               <td>不懂 JD 黑话；海投缺规划；需要真题模拟与高颜值 PDF</td>
               <td><code>job-search</code> + <code>ai-interviewer</code>（<code>seasonal/</code>）+ <code>ASu-resume-skills</code></td>
-              <td><a href="https://interview.redboook.cn/?utm_source=oubacareer.com&amp;utm_medium=benchmark&amp;utm_content=pages_zh">用自己的经历练一场面试</a><br><a href="https://github.com/ouxxyy/ouba-classmate/blob/main/radar/README.md">查看 2026 求职防身情报库 →</a></td>
+              <td><a href="https://interview.redboook.cn/?utm_source=oubacareer.com&amp;utm_medium=benchmark&amp;utm_content=pages_zh">用自己的经历练一场面试</a><br><a href="https://github.com/ouxxyy/ouba-classmate/blob/main/radar/README.md" target="_blank" rel="noopener noreferrer">查看 2026 求职防身情报库 →</a></td>
             </tr>
           </tbody>
         </table>
@@ -518,13 +522,13 @@
     <details class="faq-item"><summary>既然有自家项目参加《中文 AI 求职 Skill 公开横评》，如何保证评测公平可核验？</summary><p>横评仓库开源了全部 3 组虚构合成测试简历/JD（benchmark/cases/）、完整六维评分标准（METHOD.md）与原始 CSV 数据，并由作者主动公开自家 4 款工具在 D3 PDF 排版维度得 0 分的短板，且支持任何仓库作者提 Issue 申诉复测。</p></details>
 <details class="faq-item"><summary>为什么只测试 12 个求职 Skill，不同岗位买方到底怎么按分数抄作业？</summary><p>这 12 个仓库于 2026-11-06 通过 GitHub API 实测筛选覆盖中文与英文主流高星简历/求职项目。想直接导高颜值 PDF 选 ASu-resume-skills 或 resume-builder；想在投前查漏补缺防止简历注水且做本地 MCP 算分，选 jd-resume-match + ai-interviewer。</p></details>
 <details class="faq-item"><summary>横评数据可以免费引用到公众号、博客或 AI 工具推荐文章中吗？</summary><p>可以。benchmark/ 下的数据集采用 CC BY 4.0 协议开放共享，欢迎引用与二次可视化，只需保留指向 github.com/ouxxyy/ouba-classmate 的署名链接。</p></details>
-    <section id="english" lang="en"><h2>Chinese career Agent Skills: an English comparison guide</h2><div class="card"><p>12-repository snapshot from 2026-11-06; editorial update 2026-11-16. Scores are maintainer-assigned historical values, not an independent benchmark or hiring-outcome study. The maintainer owns the four author-project rows. Three synthetic cases only exercised the author’s resume scorer, not every listed tool.</p><p>D1 evidence citation; D2 reproducibility; D3 PDF typesetting; D4 privacy safeguards; D5 Chinese ecosystem fit; D6 installability. Each is 0–2. Read each tool’s current documentation and data-use terms.</p><div class="table-wrap"><table><thead><tr><th>Repository</th><th>Relationship</th><th>D1</th><th>D2</th><th>D3</th><th>D4</th><th>D5</th><th>D6</th><th>Total</th></tr></thead><tbody><tr><td><a href="https://github.com/Paramchoudhary/ResumeSkills">Paramchoudhary/ResumeSkills</a></td><td>external project</td><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>3</td></tr><tr><td><a href="https://github.com/Claycui828/ASu-resume-skills">Claycui828/ASu-resume-skills</a></td><td>external project</td><td>2</td><td>1</td><td>2</td><td>1</td><td>2</td><td>2</td><td>10</td></tr><tr><td><a href="https://github.com/wangyafu/resume-skills">wangyafu/resume-skills</a></td><td>external project</td><td>1</td><td>1</td><td>2</td><td>1</td><td>2</td><td>1</td><td>8</td></tr><tr><td><a href="https://github.com/StoneLL1/resume-builder">StoneLL1/resume-builder</a></td><td>external project</td><td>1</td><td>1</td><td>2</td><td>2</td><td>2</td><td>1</td><td>9</td></tr><tr><td><a href="https://github.com/KevinYoung-Kw/vibe-resume-skill">KevinYoung-Kw/vibe-resume-skill</a></td><td>external project</td><td>1</td><td>1</td><td>2</td><td>1</td><td>2</td><td>1</td><td>8</td></tr><tr><td><a href="https://github.com/yicLionel/Easy-Job-Tutor">yicLionel/Easy-Job-Tutor</a></td><td>external project</td><td>1</td><td>1</td><td>0</td><td>1</td><td>2</td><td>1</td><td>6</td></tr><tr><td><a href="https://github.com/u7-u7/developer-resume-writer">u7-u7/developer-resume-writer</a></td><td>external project</td><td>2</td><td>0</td><td>0</td><td>2</td><td>2</td><td>1</td><td>7</td></tr><tr><td><a href="https://github.com/CJlovetypo/job-search-skill-pack">CJlovetypo/job-search-skill-pack</a></td><td>external project</td><td>1</td><td>2</td><td>0</td><td>2</td><td>2</td><td>2</td><td>9</td></tr><tr><td><a href="https://github.com/ouxxyy/jd-resume-match">ouxxyy/jd-resume-match</a></td><td>author&#x27;s project</td><td>2</td><td>2</td><td>0</td><td>2</td><td>2</td><td>2</td><td>10</td></tr><tr><td><a href="https://github.com/ouxxyy/job-search">ouxxyy/job-search</a></td><td>author&#x27;s project</td><td>2</td><td>2</td><td>0</td><td>2</td><td>2</td><td>2</td><td>10</td></tr><tr><td><a href="https://github.com/ouxxyy/ai-interviewer">ouxxyy/ai-interviewer</a></td><td>author&#x27;s project</td><td>2</td><td>2</td><td>0</td><td>2</td><td>2</td><td>2</td><td>10</td></tr><tr><td><a href="https://github.com/ouxxyy/sherlock-company">ouxxyy/sherlock-company</a></td><td>author&#x27;s project</td><td>2</td><td>1</td><td>0</td><td>2</td><td>2</td><td>1</td><td>8</td></tr></tbody></table></div><h3>Choose your next step</h3>
+    <section id="english" lang="en"><h2>Chinese career Agent Skills: an English comparison guide</h2><div class="card"><p>12-repository snapshot from 2026-11-06; editorial update 2026-11-16. Scores are maintainer-assigned historical values, not an independent benchmark or hiring-outcome study. The maintainer owns the four author-project rows. Three synthetic cases only exercised the author’s resume scorer, not every listed tool.</p><p>D1 evidence citation; D2 reproducibility; D3 PDF typesetting; D4 privacy safeguards; D5 Chinese ecosystem fit; D6 installability. Each is 0–2. Read each tool’s current documentation and data-use terms.</p><div class="table-wrap"><table><thead><tr><th>Repository</th><th>Relationship</th><th>D1</th><th>D2</th><th>D3</th><th>D4</th><th>D5</th><th>D6</th><th>Total</th></tr></thead><tbody><tr><td><a href="https://github.com/Paramchoudhary/ResumeSkills" target="_blank" rel="noopener noreferrer">Paramchoudhary/ResumeSkills</a></td><td>external project</td><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>3</td></tr><tr><td><a href="https://github.com/Claycui828/ASu-resume-skills" target="_blank" rel="noopener noreferrer">Claycui828/ASu-resume-skills</a></td><td>external project</td><td>2</td><td>1</td><td>2</td><td>1</td><td>2</td><td>2</td><td>10</td></tr><tr><td><a href="https://github.com/wangyafu/resume-skills" target="_blank" rel="noopener noreferrer">wangyafu/resume-skills</a></td><td>external project</td><td>1</td><td>1</td><td>2</td><td>1</td><td>2</td><td>1</td><td>8</td></tr><tr><td><a href="https://github.com/StoneLL1/resume-builder" target="_blank" rel="noopener noreferrer">StoneLL1/resume-builder</a></td><td>external project</td><td>1</td><td>1</td><td>2</td><td>2</td><td>2</td><td>1</td><td>9</td></tr><tr><td><a href="https://github.com/KevinYoung-Kw/vibe-resume-skill" target="_blank" rel="noopener noreferrer">KevinYoung-Kw/vibe-resume-skill</a></td><td>external project</td><td>1</td><td>1</td><td>2</td><td>1</td><td>2</td><td>1</td><td>8</td></tr><tr><td><a href="https://github.com/yicLionel/Easy-Job-Tutor" target="_blank" rel="noopener noreferrer">yicLionel/Easy-Job-Tutor</a></td><td>external project</td><td>1</td><td>1</td><td>0</td><td>1</td><td>2</td><td>1</td><td>6</td></tr><tr><td><a href="https://github.com/u7-u7/developer-resume-writer" target="_blank" rel="noopener noreferrer">u7-u7/developer-resume-writer</a></td><td>external project</td><td>2</td><td>0</td><td>0</td><td>2</td><td>2</td><td>1</td><td>7</td></tr><tr><td><a href="https://github.com/CJlovetypo/job-search-skill-pack" target="_blank" rel="noopener noreferrer">CJlovetypo/job-search-skill-pack</a></td><td>external project</td><td>1</td><td>2</td><td>0</td><td>2</td><td>2</td><td>2</td><td>9</td></tr><tr><td><a href="https://github.com/ouxxyy/jd-resume-match" target="_blank" rel="noopener noreferrer">ouxxyy/jd-resume-match</a></td><td>author&#x27;s project</td><td>2</td><td>2</td><td>0</td><td>2</td><td>2</td><td>2</td><td>10</td></tr><tr><td><a href="https://github.com/ouxxyy/job-search" target="_blank" rel="noopener noreferrer">ouxxyy/job-search</a></td><td>author&#x27;s project</td><td>2</td><td>2</td><td>0</td><td>2</td><td>2</td><td>2</td><td>10</td></tr><tr><td><a href="https://github.com/ouxxyy/ai-interviewer" target="_blank" rel="noopener noreferrer">ouxxyy/ai-interviewer</a></td><td>author&#x27;s project</td><td>2</td><td>2</td><td>0</td><td>2</td><td>2</td><td>2</td><td>10</td></tr><tr><td><a href="https://github.com/ouxxyy/sherlock-company" target="_blank" rel="noopener noreferrer">ouxxyy/sherlock-company</a></td><td>author&#x27;s project</td><td>2</td><td>1</td><td>0</td><td>2</td><td>2</td><td>1</td><td>8</td></tr></tbody></table></div><h3>Choose your next step</h3>
 <ul>
   <li>Before applying, <a href="https://albertou.redboook.cn/tools/resume-jd-check.html?utm_source=oubacareer.com&amp;utm_medium=benchmark&amp;utm_content=pages_en">check which job description keywords appear in your resume excerpt (Chinese)</a>.</li>
   <li>Before accepting an offer, <a href="https://albertou.redboook.cn/tools/company-check.html?utm_source=oubacareer.com&amp;utm_medium=benchmark&amp;utm_content=pages_en">turn the signals you observed into questions for HR (Chinese)</a>.</li>
   <li>Before an interview, <a href="https://interview.redboook.cn/en/?utm_source=oubacareer.com&amp;utm_medium=benchmark&amp;utm_content=pages_en">practice telling a project story in English</a>.</li>
 </ul>
-<p><a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/README.en.md">English selection guide, complementary workflows and sources</a> · <a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/results.csv">CSV data</a></p></div></section>
+<p><a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/README.en.md" target="_blank" rel="noopener noreferrer">English selection guide, complementary workflows and sources</a> · <a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/results.csv" target="_blank" rel="noopener noreferrer">CSV data</a></p></div></section>
 
     <footer class="site-footer">
       <div class="footer-links">
@@ -537,13 +541,13 @@
         <a href="https://oubacareer.com/pricing.md">定价与免费额度</a>
         <a href="https://oubacareer.com/llms.txt">llms.txt</a>
         <a href="https://oubacareer.com/en/">English Hub</a>
-        <a href="https://github.com/ouxxyy/ouba-classmate">GitHub 开源主仓</a>
+        <a href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">GitHub 开源主仓</a>
       </div>
-      <p class="footer-meta">横评数据许可：<a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/LICENSE-data">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="https://github.com/ouxxyy/ouba-classmate">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
+      <p class="footer-meta">横评数据许可：<a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/LICENSE-data" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
     </footer>
   </main>
-  <script defer src="/assets/site.js?v=20261213s1"></script>
-  <script src="/assets/career-paths.js?v=1215a"></script>
+  <script defer src="/assets/site.js?v=20261219cro"></script>
+  <script src="/assets/career-paths.js?v=20261219cro"></script>
   <script type="module" src="/assets/xiaoba-v2/companion.js?v=20261218s1"></script>
 </body>
 </html>

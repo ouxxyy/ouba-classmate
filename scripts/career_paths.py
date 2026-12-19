@@ -17,6 +17,15 @@ def choices(surface, question, account, decision, *, sample='', repo='ouba-class
     else:
         contact = (f'<a href="{ADVICE}?utm_source=radar&amp;utm_medium=public_site&amp;utm_content={surface}#wechat-advice" '
                    'data-consult-handoff>看咨询边界和微信号 ↗</a>')
+    copy_wx = ('<button type="button" class="cp-copy-wx" data-advice-copy>'
+               '复制微信 AI_Albertou（领母题手册 / 3分钟免费评估）</button><small role="status"></small>')
+    if url == SUITE:
+        star_reason = '★ 点 Star 收藏开源合集：持续获取每周大厂在招 JD 异动、12 仓实测横评与新求职 Skill 更新。'
+    else:
+        star_reason = '★ 点 Star 收藏开源项目：持续获取模板、示例与功能更新。'
+    consult_copy = (f'{decision} 1 对 1 咨询 399 元/小时。'
+                    if '3分钟免费' in decision
+                    else f'{decision} 先发你纠结的两个岗位方向，3分钟免费评估是否适合 1v1 咨询；1 对 1 咨询 399 元/小时。')
     return f'''<aside class="career-paths" data-surface="{surface}" aria-label="下一步"{' hidden' if hidden else ''}>
       <div class="cp-reason"><strong>{escape(question)}</strong> {sample}</div>
       <div class="cp-options">
@@ -25,8 +34,8 @@ def choices(surface, question, account, decision, *, sample='', repo='ouba-class
           <p>微信搜公众号「<b>欧八同学</b>」，也可扫码或长按识别。</p>
           <button type="button" data-account-copy>复制公众号名称</button><small role="status"></small>{author}</div>
         </details>
-        <div><p>{escape(benefit)}Star 只做收藏，使用无需点星。</p><a data-action="star" href="{url}" target="_blank" rel="noopener noreferrer">{star} ↗</a></div>
-        <div><p>{escape(decision)} 1 对 1 咨询 399 元/小时。</p>{contact}</div>
+        <div><p>{escape(benefit)}{star_reason}</p><a data-action="star" href="{url}" target="_blank" rel="noopener noreferrer">{star} ↗</a></div>
+        <div><p>{escape(consult_copy)}</p><div class="cp-consult-actions">{contact}{copy_wx}</div></div>
       </div>
     </aside>'''
 
@@ -39,6 +48,23 @@ def radar_paths(surface):
 
 def tool_paths(path):
     first = path.split('/')[0]
+    if first == 'storyboard-prompts':
+        return choices(
+            'storyboard_prompts',
+            '这套分镜 Prompt 想留着下次做视频直接抄？',
+            '看可灵、即梦、Veo、Sora 真实出片复盘与 AI 创作工作流。',
+            '做 AI 副业或内容转型拿不准方向？带作品或目标岗位，3分钟免费判断下一步。',
+            repo='storyboard-scavenger',
+            benefit='收藏 38 种运镜与七要素分镜模板，下次写脚本直接调用。',
+        )
+    if first in {'integrations', 'alternatives'}:
+        return choices(
+            'job_tools',
+            '想把这套开源求职工作流接入你的 Claude Code / Cursor？',
+            '看真实求职工作流拆解、多宿主接入与 12 仓公开横评更新。',
+            '不确定先装哪款或该投哪个方向？带两条目标 JD，3分钟免费评估准备顺序。',
+            benefit='收藏多宿主接入命令与替代选型边界，下次升级 Skill 直接复用。',
+        )
     if first not in {'resume-check', 'interview-prep', 'company-check', 'tools', 'benchmark'}:
         return ''
     slug = path.partition('/')[2] if first == 'tools' else ''

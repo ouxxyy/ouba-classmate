@@ -12,7 +12,7 @@
   <link rel="ai-catalog" href="/.well-known/ai-catalog.json">
   <link rel="llms-txt" href="/llms.txt">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-  <link rel="stylesheet" href="/assets/site.css?v=20261213s1">
+  <link rel="stylesheet" href="/assets/site.css?v=20261219cro">
   <link rel="stylesheet" href="/assets/career-paths.css?v=1215a">
   <link rel="modulepreload" href="/assets/xiaoba-v2/companion.js?v=20261218s1">
   <link rel="modulepreload" href="/assets/xiaoba-v2/stage.js?v=20261218s1">
@@ -57,16 +57,15 @@
       }
       return '';
     }
+    const isBot=Boolean(navigator.webdriver)||/HeadlessChrome|PhantomJS|Playwright|Puppeteer/i.test(navigator.userAgent||'');
     const qs=new URLSearchParams(location.search);
     let aiEngine=detectAi(document.referrer,qs.get('utm_source'));
     try{
-      if(navigator.doNotTrack!=='1'){
-        const key='ouba-ai-ref-v1';
-        if(aiEngine){sessionStorage.setItem(key,JSON.stringify({e:aiEngine,at:Date.now()}));}
-        else{
-          const prev=JSON.parse(sessionStorage.getItem(key)||'null');
-          if(prev&&Date.now()-prev.at<1800000)aiEngine=prev.e||'';
-        }
+      const key='ouba-ai-ref-v1';
+      if(aiEngine){sessionStorage.setItem(key,JSON.stringify({e:aiEngine,at:Date.now()}));}
+      else{
+        const prev=JSON.parse(sessionStorage.getItem(key)||'null');
+        if(prev&&Date.now()-prev.at<1800000)aiEngine=prev.e||'';
       }
     }catch(_e){}
     window.__oubaAiEngine=aiEngine;
@@ -77,15 +76,20 @@
         if(!/^utm_(source|medium|campaign|content|term)$/.test(key)||!/^[a-zA-Z0-9._-]{1,80}$/.test(url.searchParams.get(key)))url.searchParams.delete(key);
       }
       let origin="";
-      try {if(payload.referrer)origin=new URL(payload.referrer).origin}catch(_e){}
+      try {
+        if(payload.referrer){
+          const r=new URL(payload.referrer,location.origin);
+          if(r.origin!==location.origin)origin=(r.origin+r.pathname).slice(0,180);
+        }
+      }catch(_e){}
       const qa=qs.get('analytics_test')==='1';
       const eng=aiEngine||detectAi(payload.referrer,url.searchParams.get('utm_source'));
-      const tagObj=qa?{tag:'validation'}:(eng?{tag:'ai:'+eng}:{});
+      const tagObj=isBot?{tag:'bot'}:(qa?{tag:'validation'}:(eng?{tag:'ai:'+eng}:{}));
       const out=Object.assign({},payload,{url:url.pathname+url.search,referrer:origin},tagObj);
       if(eng&&out.name&&out.data&&typeof out.data==='object')out.data=Object.assign({},out.data,{channel:'ai_ref',ai_engine:eng});
       return out;
     };
-    if(aiEngine&&navigator.doNotTrack!=='1'){
+    if(aiEngine&&!isBot){
       try{
         const sentKey='ouba-ai-landed-v1';
         if(!sessionStorage.getItem(sentKey)){
@@ -99,7 +103,7 @@
       }catch(_e){}
     }
   })();</script>
-  <script defer src="https://stats.redboook.cn/script.js" data-website-id="0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708" data-do-not-track="true" data-before-send="oubaPublicMetric"></script>
+  <script defer src="https://stats.redboook.cn/script.js" data-website-id="0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708" data-before-send="oubaPublicMetric"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -182,7 +186,7 @@
       </nav>
       <div class="nav-actions">
         <a class="lang-pill" href="https://oubacareer.com/en/">EN</a>
-        <a class="btn btn-primary btn-sm btn-island nav-cta-desktop" data-action="star" title="在 GitHub 收藏 JD 证据核对和面试练习工具" href="https://github.com/ouxxyy/ouba-classmate">
+        <a class="btn btn-primary btn-sm btn-island nav-cta-desktop" data-action="star" title="在 GitHub 收藏 JD 证据核对和面试练习工具" href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">
           <span>★ Star 收藏工具</span>
           <span class="btn-icon-circle" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span>
         </a>
@@ -203,7 +207,7 @@
   <a href="https://oubacareer.com/storyboard-prompts/" class="is-active" aria-current="page">分镜库</a>
   <a href="https://interview.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=nav">免费语音面试</a>
   <a href="https://albertou.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=nav">欧八咨询站</a>
-  <a class="btn btn-primary drawer-cta" data-action="star" href="https://github.com/ouxxyy/ouba-classmate">★ Star 收藏工具</a>
+  <a class="btn btn-primary drawer-cta" data-action="star" href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">★ Star 收藏工具</a>
   </nav>
 
   <div class="sub-breadcrumb-wrap"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://oubacareer.com/">套件首页</a><span class="bc-sep" aria-hidden="true">/</span><a href="https://oubacareer.com/storyboard-prompts/">AI 分镜 Prompt 库</a><span class="bc-sep" aria-hidden="true">/</span><span aria-current="page">veo3-tech-product-launch</span></nav></div>
@@ -214,7 +218,18 @@
               <span class="badge">Google Veo 3 · AI 产品发布片 / SaaS 官网首屏 · 更新 2026-12-13</span>
               <h1>Google Veo 3 科技硬件发布会级开场动画分镜</h1>
               <div class="quotable-summary"><div class="quotable-kicker">⚡ 30 秒核心结论 · 适配模型：Google Veo 3 · 场景：AI 产品发布片 / SaaS 官网首屏 · 核心运镜：极简暗黑棚拍扫光（Sweeping Rim Light Reveal）</div><ul><li>遵循七要素电影分镜结构：主体设定 + 单一明确动作 + 环境前景 + 镜头焦段运镜 + 光影对比 + 胶片质感 + 节奏时长。</li><li>支持在 Claude Code / Cursor / Codex 安装 <code>storyboard-scavenger</code> Skill，输入一句话创意自动扩展为 6–12 个连贯镜头。</li><li>效果边界：AI 视频生成存在抽卡随机性，若人物一致性偏移请配合首尾帧参考图或固定种子微调。</li></ul></div>
-              <div class="action-bar"><a class="btn-star" href="https://github.com/ouxxyy/storyboard-scavenger">★ 获取完整分镜 Skill 源码</a><a class="btn-pill" href="https://oubacareer.com/storyboard-prompts/">← 返回 15 套模板总库</a></div>
+              <div class="action-bar"><a class="btn-star" href="https://github.com/ouxxyy/storyboard-scavenger" target="_blank" rel="noopener noreferrer">★ 获取完整分镜 Skill 源码</a><a class="btn-pill" href="https://oubacareer.com/storyboard-prompts/">← 返回 15 套模板总库</a></div><aside class="career-paths" data-surface="storyboard_prompts" aria-label="下一步">
+      <div class="cp-reason"><strong>这套分镜 Prompt 想留着下次做视频直接抄？</strong> </div>
+      <div class="cp-options">
+        <details class="cp-account"><summary data-action="official"><span>公众号 · 欧八同学</span>看可灵、即梦、Veo、Sora 真实出片复盘与 AI 创作工作流。</summary>
+          <div class="cp-reveal"><img data-official-qr loading="lazy" width="156" height="156" src="/assets/wechat-qr.jpg" alt="欧八同学微信公众号二维码">
+          <p>微信搜公众号「<b>欧八同学</b>」，也可扫码或长按识别。</p>
+          <button type="button" data-account-copy>复制公众号名称</button><small role="status"></small></div>
+        </details>
+        <div><p>收藏 38 种运镜与七要素分镜模板，下次写脚本直接调用。★ 点 Star 收藏开源项目：持续获取模板、示例与功能更新。</p><a data-action="star" href="https://github.com/ouxxyy/storyboard-scavenger" target="_blank" rel="noopener noreferrer">去 GitHub 用 Star 收藏这个项目 ↗</a></div>
+        <div><p>做 AI 副业或内容转型拿不准方向？带作品或目标岗位，3分钟免费判断下一步。 1 对 1 咨询 399 元/小时。</p><div class="cp-consult-actions"><a href="https://albertou.redboook.cn/?utm_source=radar&amp;utm_medium=public_site&amp;utm_content=storyboard_prompts#wechat-advice" data-consult-handoff>看咨询边界和微信号 ↗</a><button type="button" class="cp-copy-wx" data-advice-copy>复制微信 AI_Albertou（领母题手册 / 3分钟免费评估）</button><small role="status"></small></div></div>
+      </div>
+    </aside>
             </div>
             <h2>一、直接可复制 Prompt（点击全选复制）</h2>
             <pre><code>Sleek anodized titanium wearable device emerging from soft obsidian shadow, precision laser-thin cyan rim light sweeping slowly across chamfered edges, ultra-smooth robotic arm camera reveal, Apple-keynote level industrial minimalism, crisp subtle metallic resonance.</code></pre>
@@ -247,13 +262,13 @@
         <a href="https://oubacareer.com/pricing.md">定价与免费额度</a>
         <a href="https://oubacareer.com/llms.txt">llms.txt</a>
         <a href="https://oubacareer.com/en/">English Hub</a>
-        <a href="https://github.com/ouxxyy/ouba-classmate">GitHub 开源主仓</a>
+        <a href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">GitHub 开源主仓</a>
       </div>
-      <p class="footer-meta">横评数据许可：<a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/LICENSE-data">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="https://github.com/ouxxyy/ouba-classmate">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
+      <p class="footer-meta">横评数据许可：<a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/LICENSE-data" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
     </footer>
   </main>
-  <script defer src="/assets/site.js?v=20261213s1"></script>
-  <script src="/assets/career-paths.js?v=1215a"></script>
+  <script defer src="/assets/site.js?v=20261219cro"></script>
+  <script src="/assets/career-paths.js?v=20261219cro"></script>
   <script type="module" src="/assets/xiaoba-v2/companion.js?v=20261218s1"></script>
 </body>
 </html>

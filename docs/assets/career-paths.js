@@ -4,7 +4,7 @@
   const consult = !!document.querySelector('script[data-domain="albertou.redboook.cn"]');
   const qa = new URLSearchParams(location.search).get('analytics_test') === '1';
   const surfaces = new Set(['home', 'radar', 'daily', 'weekly', 'daily_issue', 'weekly_issue', 'board',
-    'job_tools', 'interview', 'offer', 'hero', 'social', 'services', 'guide', 'guide_example', 'directory',
+    'job_tools', 'interview', 'offer', 'storyboard_prompts', 'hero', 'social', 'services', 'guide', 'guide_example', 'directory',
     'jd_result', 'jd_example', 'offer_result', 'task_result', 'nav', 'drawer', 'dock', 'footer', 'body',
     'advice', 'receipt', 'welfare', 'banner', 'pipeline', 'other']);
   function surface(el) {
@@ -37,7 +37,6 @@
   const pending = [];
   const send = (name, data) => {
     try {
-      if (navigator.doNotTrack === '1') return;
       const sdk = consult ? window.oubaAnalytics : window.umami;
       if (!sdk && document.readyState !== 'complete' && pending.length < 30) {
         pending.push([name, data]); return;
@@ -62,7 +61,6 @@
     }
   }
   const actionSelector = 'a[href],[data-action="official"],[data-modal="gzh"],[data-modal="contact"],[data-copy-wechat],[data-copy="AI_Albertou"],[data-advice-copy]';
-  const buttons = document.querySelectorAll(actionSelector);
   document.addEventListener('click', e => {
     const el = e.target.closest?.(actionSelector);
     const info = describe(el);
@@ -101,7 +99,7 @@
       send(official ? (ok ? 'official_account_copied' : 'official_copy_failed') : (ok ? 'wechat_copied' : 'wechat_copy_failed'), fields);
     });
   }
-  // One exposure per page, location and intent. Never infer visibility from a click alone.
+  // 仅对真正展开可见的公众号二维码与 #wechat-advice 落地锚点计一次曝光，不再对普通按钮连发 action_viewed。
   if (!window.IntersectionObserver) return;
   const seen = new Set(), inView = new Set(), timers = new Map();
   function measure(el) {
@@ -109,15 +107,15 @@
     if (!inView.has(el) || document.hidden) return;
     const qr = el.matches('[data-official-qr]');
     const landed = el.id === 'wechat-advice';
+    if (!qr && !landed) return;
     if (qr && (!el.complete || !el.naturalWidth)) return;
-    const info = qr ? {surface:surface(el),target:'official',action:'qr'} : landed ? {surface:'advice',target:'wechat',action:'land'} : describe(el);
-    if (!info || (landed && location.hash !== '#wechat-advice')) return;
+    const info = qr ? {surface:surface(el),target:'official',action:'qr'} : {surface:'advice',target:'wechat',action:'land'};
+    if (landed && location.hash !== '#wechat-advice') return;
     const key = JSON.stringify(info);
     if (seen.has(key)) return;
     timers.set(el, setTimeout(() => {
       timers.delete(el);
       if (!inView.has(el) || document.hidden || seen.has(key) || !el.isConnected || el.closest('[hidden],[aria-hidden="true"]')) return;
-      if (!landed && !qr && JSON.stringify(describe(el)) !== key) return;
       if (qr && (!el.complete || !el.naturalWidth || el.closest('details:not([open])') || surface(el) !== info.surface)) return;
       if (landed && location.hash !== '#wechat-advice') return;
       const rect = el.getBoundingClientRect(), style = getComputedStyle(el);
@@ -129,7 +127,7 @@
         if (!atCenter || !el.contains(atCenter)) return;
       }
       seen.add(key);
-      send(qr ? 'official_qr_viewed' : landed ? 'contact_landed' : 'action_viewed', info);
+      send(qr ? 'official_qr_viewed' : 'contact_landed', info);
     }, 750));
   }
   const view = new IntersectionObserver(entries => {
@@ -139,18 +137,6 @@
       measure(el);
     }
   }, {threshold:[0,.5]});
-  for (const el of buttons) if (describe(el)) view.observe(el);
-  const updated = new MutationObserver(records => {
-    for (const {target} of records) {
-      for (const el of target.querySelectorAll(actionSelector)) if (describe(el)) {
-        view.observe(el); measure(el);
-      }
-      if (target.matches(actionSelector)) measure(target);
-    }
-  });
-  for (const el of document.querySelectorAll('.career-paths,#pipe-detail-link,#re-output')) {
-    updated.observe(el, {attributes:true, attributeFilter:['data-surface','href','hidden'], childList:el.id === 're-output'});
-  }
   for (const el of document.querySelectorAll('[data-official-qr],#wechat-advice')) {
     view.observe(el); el.addEventListener('load', () => measure(el));
   }

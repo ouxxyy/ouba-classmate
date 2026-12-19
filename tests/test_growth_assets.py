@@ -1,5 +1,6 @@
 """Verification tests for growth assets: SVG badges, radar intelligence hub, dataset card, and interactive career receipt."""
 import importlib.util
+from html.parser import HTMLParser
 import json
 from pathlib import Path
 import tempfile
@@ -174,6 +175,69 @@ class GrowthAssetsTests(unittest.TestCase):
             page.write_text("<html><header>v2</header><main><h1>Hello</h1><p>Data 2</p></main></html>", encoding="utf-8")
             changed_3, _ = indexnow_push.collect_changed_urls(tmp_docs, state)
             self.assertEqual(changed_3, ["https://oubacareer.com/"])
+
+    def test_cro_retention_and_github_link_hygiene(self):
+        # 1. 首页关键转化节点与漏斗埋点
+        index_html = (ROOT / "docs" / "index.html").read_text(encoding="utf-8")
+        self.assertEqual(index_html.count('id="core-tools"'), 1)
+        for token in (
+            "ouba-hero-strip",
+            "receipt_calculated",
+            "resume_evidence_checked",
+            "receipt_copied",
+            "receipt_png_downloaded",
+            "copyWechatInline",
+            "ev-cta-row",
+        ):
+            self.assertIn(token, index_html, f"Missing {token} in docs/index.html")
+
+        # 2. 全站公开 HTML 的 GitHub 外链新窗口打开且携带 noopener noreferrer
+        class _GhLinkParser(HTMLParser):
+            def __init__(self, page_label: str):
+                super().__init__()
+                self.page_label = page_label
+                self.bad = []
+                self.total = 0
+
+            def handle_starttag(self, tag, attrs):
+                if tag != "a":
+                    return
+                d = dict(attrs)
+                href = d.get("href", "")
+                if href.startswith("https://github.com/"):
+                    self.total += 1
+                    rel_tokens = set((d.get("rel") or "").split())
+                    if d.get("target") != "_blank" or not {"noopener", "noreferrer"}.issubset(rel_tokens):
+                        self.bad.append((self.page_label, href, d.get("target"), d.get("rel")))
+
+        # 3. 全站公开 HTML 不再出现消极 Star 劝退文案
+        forbidden_star_copy = ("安装不需要先点 Star", "使用无需点星", "无需点星")
+        html_files = [
+            p for p in sorted((ROOT / "docs").rglob("*.html"))
+            if not p.name.startswith(("baidu_verify_", "google7b14da8058002b39", "openai-business-profile-")) and p.name != "404.html"
+        ]
+        total_gh = 0
+        bad_gh = []
+        for p in html_files:
+            text = p.read_text(encoding="utf-8")
+            for phrase in forbidden_star_copy:
+                self.assertNotIn(phrase, text, f"Found negative star copy '{phrase}' in {p}")
+            parser = _GhLinkParser(str(p.relative_to(ROOT)))
+            parser.feed(text)
+            total_gh += parser.total
+            bad_gh.extend(parser.bad)
+        self.assertGreater(total_gh, 0)
+        self.assertEqual(bad_gh, [], f"GitHub links missing _blank/noopener/noreferrer: {bad_gh[:10]}")
+
+        # 4. /storyboard-prompts/ 与 /integrations/ /alternatives/ 转化卡与原地复制微信已打通
+        for rel in (
+            "docs/storyboard-prompts/index.html",
+            "docs/integrations/claude-code-codex-cursor/index.html",
+            "docs/alternatives/open-source-ai-career-tools/index.html",
+        ):
+            text = (ROOT / rel).read_text(encoding="utf-8")
+            self.assertIn('class="career-paths"', text, f"Missing career-paths in {rel}")
+            self.assertIn("data-advice-copy", text, f"Missing data-advice-copy in {rel}")
 
 
 if __name__ == "__main__":
