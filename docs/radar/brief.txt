@@ -1,14 +1,14 @@
-AI职场雷达 · 2026-12-18
+AI职场雷达 · 2026-12-19
 
-1. 劲牌拟全员涨薪并实行每周四天半工作制
-https://www.jiemian.com/article/15464508.html
-2. GitHub介绍编程助手模型选择与智能体开发流程
-https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/
-3. 报道称人工智能猎头受高端抢人带动收入上涨
-https://www.huxiu.com/article/4914485.html?f=rss
-4. TCL披露人工智能用于显示研发和制造流程
-https://www.ithome.com/1/044/322.htm
-5. 报道汇总海外科技公司2026年裁员情况
-https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-all-the-job-losses-across-spotify-amazon-intel-disney-apple-meta-and-others-130310544.html
+1. OpenAI披露研究人员监督智能体的情况
+https://openai.com/index/human-oversight-of-ai-research
+2. OpenAI与Etched展示模型辅助芯片内核开发
+https://openai.com/index/faster-inference-with-etched
+3. 报道称电脑智能体可修改稿件但使用成本高
+https://www.nbd.com.cn/articles/2026-12-19/4682382.html
+4. Seven Starling 在美国招聘资深工程师
+https://himalayas.app/companies/seven-starling/jobs/staff-engineer
+5. 腾讯在广州招聘微信小店售后产品策划
+https://careers.tencent.com/jobdesc.html?postId=2089620347539341312
 
-完整日报 https://oubacareer.com/radar/daily/2026-12-18/
+完整日报 https://oubacareer.com/radar/daily/2026-12-19/
