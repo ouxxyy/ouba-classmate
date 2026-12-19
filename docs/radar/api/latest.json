@@ -6,10 +6,10 @@
     "attribution": "AI职场雷达 · 欧八同学",
     "source": "https://oubacareer.com/radar/"
   },
-  "weekly_through": "2026-12-19T15:04:56.755Z",
-  "changes_through": "2026-12-19T15:04:56.755Z",
-  "issue_revision": 1,
-  "issue_cutoff": "2026-12-19T15:03:51.062Z",
+  "weekly_through": "2026-12-19T15:27:14.271Z",
+  "changes_through": "2026-12-19T15:27:14.271Z",
+  "issue_revision": 2,
+  "issue_cutoff": "2026-12-19T15:27:13.575Z",
   "creator_topics": [
     {
       "title": "安全治理的机会，藏在隐患整改的每一步",
@@ -1187,21 +1187,21 @@
       "detail": "两次观测的正文记录不同。具体招聘条件仍需核对。"
     }
   ],
-  "exported_at_utc": "2026-12-19T15:22:37Z",
-  "source_fingerprint": "965ba3ec0de9f5f4d011",
+  "exported_at_utc": "2026-12-19T15:29:37Z",
+  "source_fingerprint": "abaaae929782fcde6b40",
   "latest_run": {
-    "run_id": "daily-2026-12-19-2300",
+    "run_id": "daily-2026-12-19-2300-retry",
     "trigger_kind": "scheduled",
-    "finished_at": "2026-12-19T15:04:56.755Z",
+    "finished_at": "2026-12-19T15:27:14.271Z",
     "status": "partial"
   },
   "date": "2026-12-19",
   "weekly_range": "2026-12-14 ~ 2026-12-19",
   "stats": {
-    "total_runs": 104,
-    "total_feed_items": 12657,
-    "daily_news_count": 1399,
-    "weekly_news_count": 5234,
+    "total_runs": 105,
+    "total_feed_items": 12660,
+    "daily_news_count": 1412,
+    "weekly_news_count": 5237,
     "hot_candidates": 272,
     "board_count": 18,
     "public_board_count": 14,
@@ -1214,8 +1214,8 @@
     "overall_median_monthly_cny": 8000,
     "national_policies_count": 20,
     "receipts_count": 115,
-    "receipts_ok": 112,
-    "receipts_failed": 3,
+    "receipts_ok": 113,
+    "receipts_failed": 2,
     "receipts_homepage_only": 0
   },
   "market_summary": {
@@ -20530,7 +20530,7 @@
     {
       "topic": "职业发展",
       "slug": "career-growth",
-      "count": 412,
+      "count": 414,
       "sources": 39,
       "items": [
         {
@@ -20618,6 +20618,13 @@
           "excerpt": "6 data-backed predictions about the job market, hiring, AI and earning power, and how they’re changing the career rules you play by."
         },
         {
+          "title": "跨部门协作切记：沟通不留痕吃大亏！",
+          "url": "https://www.bilibili.com/video/BV1UvUNzeE7m",
+          "source": "creator-laozeng",
+          "published_at": "2026-12-17T12:00:00.000Z",
+          "excerpt": ""
+        },
+        {
           "title": "现在面试还要求在线手写代码吗？",
           "url": "https://www.v2ex.com/t/1265471",
           "source": "v2ex-feeds",
@@ -20637,13 +20644,6 @@
           "source": "creator-alison",
           "published_at": "2026-12-17T05:03:08.000Z",
           "excerpt": "I’m on vacation. Here are some past letters that I’m making new again, rather than leaving them to wilt in the archives. 1. Employee is bringing pet spiders and roaches…"
-        },
-        {
-          "title": "已失业的程序员现在或者打算转行做什么？ 求分享一下",
-          "url": "https://www.v2ex.com/t/1265344",
-          "source": "v2ex-feeds",
-          "published_at": "2026-12-17T01:31:46.000Z",
-          "excerpt": "最近一直在看餐饮勇哥的视频,我感觉虽然大多数都是亏钱,但是越让我觉得好像如果把亏钱的点都注意到:位置选好,做刚需,低投资,不加盟,做直播引流。 还是能赚到钱。 AI 冲击下,白领是没得干了,转行做底层本的刚需感觉如何,为人服务的还是能干的"
         }
       ]
     },
@@ -21220,138 +21220,18 @@
       ]
     },
     {
-      "topic": "国家政策",
-      "slug": "national-policy",
-      "count": 459,
-      "sources": 11,
-      "items": [
-        {
-          "title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751800.shtml",
-          "source": "chinanews-politics",
-          "published_at": "2026-12-19T13:34:01.000Z",
-          "excerpt": "2026年12月19日,中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议时表示,作为东道国,中国政府将为合作组织开展工作提供全力支持。"
-        },
-        {
-          "title": "王毅宣布世界人工智能合作组织正式投入实体化运行",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751798.shtml",
-          "source": "chinanews-politics",
-          "published_at": "2026-12-19T13:33:03.000Z",
-          "excerpt": "2026年12月19日,中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议时表示,世界人工智能合作组织今天正式投入实体化运行。各成员国要同心聚力、接续耕耘,为了我们共同的事业而不懈努力。中方提出以下几点建议:"
-        },
-        {
-          "title": "在榕高校台生座谈交流活动在福州举行",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751748.shtml",
-          "source": "chinanews-politics",
-          "published_at": "2026-12-19T12:31:47.000Z",
-          "excerpt": "中新网福州12月19日电 (郑江洛)由福州市台湾同胞联谊会主办的“青春聚榕城 同心促融合”在榕高校台生座谈交流活动19日在福州举行,来自福建师范大学、福建医科大学等高校的40名台湾学子与在榕就业创业台青代表等50余人参加。"
-        },
-        {
-          "title": "地球与行星科学前沿及学科发展战略论坛在西安举行",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751745.shtml",
-          "source": "chinanews-politics",
-          "published_at": "2026-12-19T12:27:19.000Z",
-          "excerpt": "中新网西安12月19日电 (记者 阿琳娜)由西北大学主办的地球与行星科学前沿及学科发展战略论坛19日在西安举行。来自全国各地的地学领域两院院士、顶尖专家共180余位,围绕地球与行星科学前沿重大科学问题、地球科学发展战略、地学高等教育改革与拔尖创新人才培养等开展深入研讨,共谋中国地球与行星科学高质量发展大计。论坛开幕式上,西北大学地球与行星"
-        },
-        {
-          "title": "王毅会见肯尼亚内阁首席部长兼外长穆达瓦迪",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751753.shtml",
-          "source": "chinanews-politics",
-          "published_at": "2026-12-19T12:21:26.000Z",
-          "excerpt": "中新社上海12月19日电 12月19日,中共中央政治局委员、外交部长王毅在上海会见来华出席世界人工智能合作组织理事会全体会议的肯尼亚内阁首席部长兼外长穆达瓦迪。"
-        },
-        {
-          "title": "王毅出席世界人工智能合作组织理事会全体会议",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751743.shtml",
-          "source": "chinanews-politics",
-          "published_at": "2026-12-19T12:20:58.000Z",
-          "excerpt": "中新社上海12月19日电 12月19日,中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议并致辞。"
-        },
-        {
-          "title": "中国国际学术会议发展蓝皮书2026发布 解码学术会议影响力",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751720.shtml",
-          "source": "chinanews-politics",
-          "published_at": "2026-12-19T11:49:54.000Z",
-          "excerpt": "中新网广州12月19日电 (记者 王坚)第八届国际科技创新学术交流大会(IAECST2026)19日在广州举行。会上,《中国国际学术会议发展蓝皮书2026》(简称《蓝皮书2026》)正式发布。"
-        },
-        {
-          "title": "昆山市台湾同胞投资企业协会第十六届第三次会员大会召开",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751731.shtml",
-          "source": "chinanews-politics",
-          "published_at": "2026-12-19T11:48:54.000Z",
-          "excerpt": "中新网昆山12月19日电 (记者 钟升)“昆山对于台商来说,是一片发展的沃土。台商在昆山发展得好,产业链、服务、政策、生活配套等昆山都做得很完善,台商来了能赚钱、能扎根、能安心。”在18日晚召开的昆山市台湾同胞投资企业协会第十六届第三次会员大会上,昆山市台协会辅导会长宗绪惠说道。"
-        },
-        {
-          "title": "广西加大知识产权全链条财政投入 助力知识产权强区建设",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751677.shtml",
-          "source": "chinanews-politics",
-          "published_at": "2026-12-19T10:16:57.000Z",
-          "excerpt": "中新网南宁12月19日电(韦佳秀)广西壮族自治区财政厅近日发布消息称,2026年以来,该厅围绕知识产权全链条加大财政投入,夯实知识产权强区建设财力保障。"
-        },
-        {
-          "title": "鲁英“石榴籽·阳光巴郎”青少年文化体育交流及人才培育项目在济宁结营",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751649.shtml",
-          "source": "chinanews-politics",
-          "published_at": "2026-12-19T09:44:45.000Z",
-          "excerpt": "中新网山东邹城12月19日电 (吕妍 冯伟)鲁英“石榴籽·阳光巴郎”青少年文化体育交流及人才培育项目结营仪式12月19日在济宁邹城市举行。近40名来自新疆维吾尔自治区喀什地区英吉沙县的青少年相聚孟子故里,以足球为纽带、以文化为桥梁,在同场竞技与研学体验中增进了解、厚植情谊,在交流交融中铸牢中华民族共同体意识。"
-        },
-        {
-          "title": "世界人工智能合作组织进入实体化运行新阶段",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751645.shtml",
-          "source": "chinanews-politics",
-          "published_at": "2026-12-19T09:12:01.000Z",
-          "excerpt": "新华社快讯:12月19日,世界人工智能合作组织理事会全体会议在上海举行。会议审议通过理事会议事规则、秘书处工作条例等,任命首任秘书长,围绕2027年合作组织重点工作进行深入交流,形成广泛共识,标志着世界人工智能合作组织进入实体化运行的新阶段。"
-        },
-        {
-          "title": "12月19日：人社部与财政部发布一条消息，明年开始实施，太重要！",
-          "url": "https://www.163.com/v/video/VKDIVG5SD.html",
-          "source": "gnews-cn-labor",
-          "published_at": "2026-12-19T08:27:36.000Z",
-          "excerpt": "12月19日：人社部与财政部发布一条消息，明年开始实施，太重要！"
-        },
-        {
-          "title": "以技赋能稳就业 一技在手惠民生",
-          "url": "https://m.sohu.com/a/1117042924_122014422?scm",
-          "source": "gnews-cn-labor",
-          "published_at": "2026-12-19T07:30:42.000Z",
-          "excerpt": "(来源:玉州发布) “以前打散工,收入不稳定,一个月也就1800元左右;现在有了专业技能,在医院工作月收入能到4500元,稳定多了。”说起参加医疗护理员技能培训带来的变化,学员李某的语气里满是踏实。 从“打散工”到“持证上岗”,李某的转变始于玉州区人社局组织的医疗护理员技能培训。在培训中,该学员系统学习了患者基础照护、管路看护、病情观察、"
-        },
-        {
-          "title": "专家吁两岸青年把握机遇 以科研进步赋能民生发展",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751387.shtml",
-          "source": "chinanews-politics",
-          "published_at": "2026-12-18T13:41:59.000Z",
-          "excerpt": "中新网北京12月18日电 (李百加 金志成)多位专家18日在北京一场交流活动上分享前沿科研与产业实践,呼吁两岸青年把握机遇,促进科创成果转化落地、服务民生需求。"
-        },
-        {
-          "title": "上海留学生企业协会举行年度会员大会 凝聚海归力量助力高质量发展",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751374.shtml",
-          "source": "chinanews-politics",
-          "published_at": "2026-12-18T13:32:45.000Z",
-          "excerpt": "中新网上海12月18日电(范宇斌)上海留学生企业协会2026年度会员大会18日在上海静安国际会客厅举行。上海留学生企业协会会长闻振翩主持会议,并作协会2026年理事会工作报告。"
-        },
-        {
-          "title": "财政部人社部 117 号令出炉，养老金要调整？一次性说清楚",
-          "url": "https://m.sohu.com/a/1116773818_122543305?scm",
-          "source": "gnews-cn-labor",
-          "published_at": "2026-12-18T13:21:00.000Z",
-          "excerpt": "财政部人社部 117 号令出炉，养老金要调整？一次性说清楚"
-        },
-        {
-          "title": "“筑基”工程让新疆青少年更阳光更自信更有认同感",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751336.shtml",
-          "source": "chinanews-politics",
-          "published_at": "2026-12-18T12:58:38.000Z",
-          "excerpt": "中新网乌鲁木齐12月18日电 (胡嘉琛)“‘筑基’工程让新疆各族青少年更阳光、更自信、更有认同感。筑基,筑的是青少年成长之基,基础打得牢、扎得深,我们的青少年才能茁壮成长。”新疆教育厅党组副书记、厅长买买提明·木沙18日在乌鲁木齐说。"
-        }
-      ]
-    },
-    {
       "topic": "岗位实践",
       "slug": "role-practice",
-      "count": 32,
-      "sources": 11,
+      "count": 33,
+      "sources": 12,
       "items": [
+        {
+          "title": "我无权无势，该如何管理团队？",
+          "url": "https://www.bilibili.com/video/BV13RUhz2E81",
+          "source": "creator-laozeng",
+          "published_at": "2026-12-18T12:00:00.000Z",
+          "excerpt": ""
+        },
         {
           "title": "Be brief. Be brilliant. Be gone.",
           "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
@@ -21484,13 +21364,133 @@
           "source": "wx-bytedance",
           "published_at": "2026-10-30T08:53:00.000Z",
           "excerpt": "一个 95.8 分的 Skill 为什么还不敢上生产？"
+        }
+      ]
+    },
+    {
+      "topic": "国家政策",
+      "slug": "national-policy",
+      "count": 459,
+      "sources": 11,
+      "items": [
+        {
+          "title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751800.shtml",
+          "source": "chinanews-politics",
+          "published_at": "2026-12-19T13:34:01.000Z",
+          "excerpt": "2026年12月19日,中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议时表示,作为东道国,中国政府将为合作组织开展工作提供全力支持。"
         },
         {
-          "title": "VOL64丨中年转型的原地内耗：38岁想把兴趣变副业，为何总是卡在商业化的阵痛期",
-          "url": "https://www.xiaoyuzhoufm.com/episode/6ad7a2172de08fa5a188bbc1",
-          "source": "creator-mandy",
-          "published_at": "2026-10-20T16:00:00.000Z",
-          "excerpt": "十年国企中层，工作安稳却陷入温水煮青蛙。学教练课发掘沟通天赋，想开启副业，却卡在商业化落地，迟迟无法 0 到 1？ 本期嘉宾，38 岁，地产国企十年中层经理，负责战略支撑与团队管理。她被教练课程吸引，看见自身沟通天赋，想要发展教练副业，却陷入两难：留在原有赛道个人价值持续被稀释；转型做教练，分不清是单纯热爱沟通，还是真的适合把教练当成职业"
+          "title": "王毅宣布世界人工智能合作组织正式投入实体化运行",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751798.shtml",
+          "source": "chinanews-politics",
+          "published_at": "2026-12-19T13:33:03.000Z",
+          "excerpt": "2026年12月19日,中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议时表示,世界人工智能合作组织今天正式投入实体化运行。各成员国要同心聚力、接续耕耘,为了我们共同的事业而不懈努力。中方提出以下几点建议:"
+        },
+        {
+          "title": "在榕高校台生座谈交流活动在福州举行",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751748.shtml",
+          "source": "chinanews-politics",
+          "published_at": "2026-12-19T12:31:47.000Z",
+          "excerpt": "中新网福州12月19日电 (郑江洛)由福州市台湾同胞联谊会主办的“青春聚榕城 同心促融合”在榕高校台生座谈交流活动19日在福州举行,来自福建师范大学、福建医科大学等高校的40名台湾学子与在榕就业创业台青代表等50余人参加。"
+        },
+        {
+          "title": "地球与行星科学前沿及学科发展战略论坛在西安举行",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751745.shtml",
+          "source": "chinanews-politics",
+          "published_at": "2026-12-19T12:27:19.000Z",
+          "excerpt": "中新网西安12月19日电 (记者 阿琳娜)由西北大学主办的地球与行星科学前沿及学科发展战略论坛19日在西安举行。来自全国各地的地学领域两院院士、顶尖专家共180余位,围绕地球与行星科学前沿重大科学问题、地球科学发展战略、地学高等教育改革与拔尖创新人才培养等开展深入研讨,共谋中国地球与行星科学高质量发展大计。论坛开幕式上,西北大学地球与行星"
+        },
+        {
+          "title": "王毅会见肯尼亚内阁首席部长兼外长穆达瓦迪",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751753.shtml",
+          "source": "chinanews-politics",
+          "published_at": "2026-12-19T12:21:26.000Z",
+          "excerpt": "中新社上海12月19日电 12月19日,中共中央政治局委员、外交部长王毅在上海会见来华出席世界人工智能合作组织理事会全体会议的肯尼亚内阁首席部长兼外长穆达瓦迪。"
+        },
+        {
+          "title": "王毅出席世界人工智能合作组织理事会全体会议",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751743.shtml",
+          "source": "chinanews-politics",
+          "published_at": "2026-12-19T12:20:58.000Z",
+          "excerpt": "中新社上海12月19日电 12月19日,中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议并致辞。"
+        },
+        {
+          "title": "中国国际学术会议发展蓝皮书2026发布 解码学术会议影响力",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751720.shtml",
+          "source": "chinanews-politics",
+          "published_at": "2026-12-19T11:49:54.000Z",
+          "excerpt": "中新网广州12月19日电 (记者 王坚)第八届国际科技创新学术交流大会(IAECST2026)19日在广州举行。会上,《中国国际学术会议发展蓝皮书2026》(简称《蓝皮书2026》)正式发布。"
+        },
+        {
+          "title": "昆山市台湾同胞投资企业协会第十六届第三次会员大会召开",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751731.shtml",
+          "source": "chinanews-politics",
+          "published_at": "2026-12-19T11:48:54.000Z",
+          "excerpt": "中新网昆山12月19日电 (记者 钟升)“昆山对于台商来说,是一片发展的沃土。台商在昆山发展得好,产业链、服务、政策、生活配套等昆山都做得很完善,台商来了能赚钱、能扎根、能安心。”在18日晚召开的昆山市台湾同胞投资企业协会第十六届第三次会员大会上,昆山市台协会辅导会长宗绪惠说道。"
+        },
+        {
+          "title": "广西加大知识产权全链条财政投入 助力知识产权强区建设",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751677.shtml",
+          "source": "chinanews-politics",
+          "published_at": "2026-12-19T10:16:57.000Z",
+          "excerpt": "中新网南宁12月19日电(韦佳秀)广西壮族自治区财政厅近日发布消息称,2026年以来,该厅围绕知识产权全链条加大财政投入,夯实知识产权强区建设财力保障。"
+        },
+        {
+          "title": "鲁英“石榴籽·阳光巴郎”青少年文化体育交流及人才培育项目在济宁结营",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751649.shtml",
+          "source": "chinanews-politics",
+          "published_at": "2026-12-19T09:44:45.000Z",
+          "excerpt": "中新网山东邹城12月19日电 (吕妍 冯伟)鲁英“石榴籽·阳光巴郎”青少年文化体育交流及人才培育项目结营仪式12月19日在济宁邹城市举行。近40名来自新疆维吾尔自治区喀什地区英吉沙县的青少年相聚孟子故里,以足球为纽带、以文化为桥梁,在同场竞技与研学体验中增进了解、厚植情谊,在交流交融中铸牢中华民族共同体意识。"
+        },
+        {
+          "title": "世界人工智能合作组织进入实体化运行新阶段",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751645.shtml",
+          "source": "chinanews-politics",
+          "published_at": "2026-12-19T09:12:01.000Z",
+          "excerpt": "新华社快讯:12月19日,世界人工智能合作组织理事会全体会议在上海举行。会议审议通过理事会议事规则、秘书处工作条例等,任命首任秘书长,围绕2027年合作组织重点工作进行深入交流,形成广泛共识,标志着世界人工智能合作组织进入实体化运行的新阶段。"
+        },
+        {
+          "title": "12月19日：人社部与财政部发布一条消息，明年开始实施，太重要！",
+          "url": "https://www.163.com/v/video/VKDIVG5SD.html",
+          "source": "gnews-cn-labor",
+          "published_at": "2026-12-19T08:27:36.000Z",
+          "excerpt": "12月19日：人社部与财政部发布一条消息，明年开始实施，太重要！"
+        },
+        {
+          "title": "以技赋能稳就业 一技在手惠民生",
+          "url": "https://m.sohu.com/a/1117042924_122014422?scm",
+          "source": "gnews-cn-labor",
+          "published_at": "2026-12-19T07:30:42.000Z",
+          "excerpt": "(来源:玉州发布) “以前打散工,收入不稳定,一个月也就1800元左右;现在有了专业技能,在医院工作月收入能到4500元,稳定多了。”说起参加医疗护理员技能培训带来的变化,学员李某的语气里满是踏实。 从“打散工”到“持证上岗”,李某的转变始于玉州区人社局组织的医疗护理员技能培训。在培训中,该学员系统学习了患者基础照护、管路看护、病情观察、"
+        },
+        {
+          "title": "专家吁两岸青年把握机遇 以科研进步赋能民生发展",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751387.shtml",
+          "source": "chinanews-politics",
+          "published_at": "2026-12-18T13:41:59.000Z",
+          "excerpt": "中新网北京12月18日电 (李百加 金志成)多位专家18日在北京一场交流活动上分享前沿科研与产业实践,呼吁两岸青年把握机遇,促进科创成果转化落地、服务民生需求。"
+        },
+        {
+          "title": "上海留学生企业协会举行年度会员大会 凝聚海归力量助力高质量发展",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751374.shtml",
+          "source": "chinanews-politics",
+          "published_at": "2026-12-18T13:32:45.000Z",
+          "excerpt": "中新网上海12月18日电(范宇斌)上海留学生企业协会2026年度会员大会18日在上海静安国际会客厅举行。上海留学生企业协会会长闻振翩主持会议,并作协会2026年理事会工作报告。"
+        },
+        {
+          "title": "财政部人社部 117 号令出炉，养老金要调整？一次性说清楚",
+          "url": "https://m.sohu.com/a/1116773818_122543305?scm",
+          "source": "gnews-cn-labor",
+          "published_at": "2026-12-18T13:21:00.000Z",
+          "excerpt": "财政部人社部 117 号令出炉，养老金要调整？一次性说清楚"
+        },
+        {
+          "title": "“筑基”工程让新疆青少年更阳光更自信更有认同感",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751336.shtml",
+          "source": "chinanews-politics",
+          "published_at": "2026-12-18T12:58:38.000Z",
+          "excerpt": "中新网乌鲁木齐12月18日电 (胡嘉琛)“‘筑基’工程让新疆各族青少年更阳光、更自信、更有认同感。筑基,筑的是青少年成长之基,基础打得牢、扎得深,我们的青少年才能茁壮成长。”新疆教育厅党组副书记、厅长买买提明·木沙18日在乌鲁木齐说。"
         }
       ]
     },
