@@ -12,7 +12,7 @@
   <link rel="ai-catalog" href="/.well-known/ai-catalog.json">
   <link rel="llms-txt" href="/llms.txt">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-  <link rel="stylesheet" href="/assets/site.css?v=20261219cro">
+  <link rel="stylesheet" href="/assets/site.css?v=20261219v2">
   <link rel="stylesheet" href="/assets/career-paths.css?v=1215a">
   <link rel="modulepreload" href="/assets/xiaoba-v2/companion.js?v=20261218s1">
   <link rel="modulepreload" href="/assets/xiaoba-v2/stage.js?v=20261218s1">
@@ -79,7 +79,7 @@
       try {
         if(payload.referrer){
           const r=new URL(payload.referrer,location.origin);
-          if(r.origin!==location.origin)origin=(r.origin+r.pathname).slice(0,180);
+          if(r.hostname.replace(/^www\./,'')!==location.hostname.replace(/^www\./,''))origin=(r.origin+r.pathname).slice(0,180);
         }
       }catch(_e){}
       const qa=qs.get('analytics_test')==='1';
@@ -224,7 +224,7 @@
           <h1>中文语音 AI 面试陪练与模拟面试｜ai-interviewer</h1>
           <section class="quotable-summary"><h2>一次调用更便宜，为什么每张工单反而更贵？</h2><p>试着按成功解决的工单数计算，把失败重试、人工接管和处理时间一并算入。打开教学示例可先看问题，再决定是否开始。</p><a class="btn-pill is-gold" data-umami-event="example-open" href="https://interview.redboook.cn/?practice=ai-pm-cost&amp;utm_source=ouba_pages&amp;utm_medium=tool">查看 AI 产品经理练习</a></section>
 
-          <div class="hero-visual-card"><div class="showcase-stage"><a class="showcase-stage-link" href="https://github.com/ouxxyy/ai-interviewer" target="_blank" rel="noopener noreferrer" aria-label="AI面试大师 · ai-interviewer"><img class="showcase-svg" src="/assets/cards/card-interviewer.svg?v=20261219cro" width="1300" height="360" loading="eager" fetchpriority="high" decoding="async" alt="AI面试大师动态卡片：中文语音实时模拟面试声波、五维原话点评与初答重答对比"></a></div><div class="showcase-stage-tools"><button type="button" class="stage-tool-btn" data-preview-card data-preview-src="/assets/cards/card-interviewer.svg?v=20261219cro" data-preview-title="AI面试大师 · ai-interviewer" data-preview-desc="欧八面试陪练结合岗位 JD 与真实经历，训练自我介绍和三道经历题，提供引用回答原话的五维点评及重答对比。" data-preview-href="https://github.com/ouxxyy/ai-interviewer">🔍 放大看动效</button><button type="button" class="stage-tool-btn" data-toggle-motion aria-pressed="false">⏸ 暂停动效</button></div><div class="hero-visual-caption"><strong>AI面试大师 · ai-interviewer</strong><span>欧八面试陪练结合岗位 JD 与真实经历，训练自我介绍和三道经历题，提供引用回答原话的五维点评及重答对比。</span></div></div>
+          <div class="hero-visual-card"><div class="showcase-stage"><a class="showcase-stage-link" href="https://github.com/ouxxyy/ai-interviewer" target="_blank" rel="noopener noreferrer" aria-label="AI面试大师 · ai-interviewer"><img class="showcase-svg" src="/assets/cards/card-interviewer.svg?v=20261219v2" width="1300" height="360" loading="eager" fetchpriority="high" decoding="async" alt="AI面试大师动态卡片：中文语音实时模拟面试声波、五维原话点评与初答重答对比"></a></div><div class="showcase-stage-tools"><button type="button" class="stage-tool-btn" data-preview-card data-preview-src="/assets/cards/card-interviewer.svg?v=20261219v2" data-preview-title="AI面试大师 · ai-interviewer" data-preview-desc="欧八面试陪练结合岗位 JD 与真实经历，训练自我介绍和三道经历题，提供引用回答原话的五维点评及重答对比。" data-preview-href="https://github.com/ouxxyy/ai-interviewer">🔍 放大看动效</button><button type="button" class="stage-tool-btn" data-toggle-motion aria-pressed="false">⏸ 暂停动效</button></div><div class="hero-visual-caption"><strong>AI面试大师 · ai-interviewer</strong><span>欧八面试陪练结合岗位 JD 与真实经历，训练自我介绍和三道经历题，提供引用回答原话的五维点评及重答对比。</span></div></div>
           <div class="quotable-summary"><div class="quotable-kicker">⚡ 30 秒核心结论 · 用途与边界</div><ul><li>欧八面试陪练结合岗位 JD 与真实经历，训练自我介绍和三道经历题，提供引用回答原话的五维点评及重答对比。</li><li>Chinese voice mock interview and interview preparation</li><li>在线版默认免 Key，访客每天可免费新建 8 场（每 IP 30 场），受共享额度限制。默认 OpenAI 调用由站方付费；选用自己的百炼 Key 时由本人付费。必要材料、回答与音频会发送至所选模型。练习用于复盘，不预测录用结果。</li></ul></div>
           <div class="action-bar">
             <a class="btn-star" href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer" data-action="star">★ 查看合集与其他安装方式</a>
@@ -302,8 +302,8 @@
       <p class="footer-meta">横评数据许可：<a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/LICENSE-data" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
     </footer>
   </main>
-  <script defer src="/assets/site.js?v=20261219cro"></script>
-  <script src="/assets/career-paths.js?v=20261219cro"></script>
+  <script defer src="/assets/site.js?v=20261219v2"></script>
+  <script src="/assets/career-paths.js?v=20261219v2"></script>
   <script type="module" src="/assets/xiaoba-v2/companion.js?v=20261218s1"></script>
 </body>
 </html>

@@ -12,7 +12,7 @@
   <link rel="ai-catalog" href="/.well-known/ai-catalog.json">
   <link rel="llms-txt" href="/llms.txt">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-  <link rel="stylesheet" href="/assets/site.css?v=20261219cro">
+  <link rel="stylesheet" href="/assets/site.css?v=20261219v2">
   <link rel="stylesheet" href="/assets/career-paths.css?v=1215a">
   <link rel="modulepreload" href="/assets/xiaoba-v2/companion.js?v=20261218s1">
   <link rel="modulepreload" href="/assets/xiaoba-v2/stage.js?v=20261218s1">
@@ -79,7 +79,7 @@
       try {
         if(payload.referrer){
           const r=new URL(payload.referrer,location.origin);
-          if(r.origin!==location.origin)origin=(r.origin+r.pathname).slice(0,180);
+          if(r.hostname.replace(/^www\./,'')!==location.hostname.replace(/^www\./,''))origin=(r.origin+r.pathname).slice(0,180);
         }
       }catch(_e){}
       const qa=qs.get('analytics_test')==='1';
@@ -201,8 +201,8 @@
       <p class="footer-meta">横评数据许可：<a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/LICENSE-data" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
     </footer>
   </main>
-  <script defer src="/assets/site.js?v=20261219cro"></script>
-  <script src="/assets/career-paths.js?v=20261219cro"></script>
+  <script defer src="/assets/site.js?v=20261219v2"></script>
+  <script src="/assets/career-paths.js?v=20261219v2"></script>
   <script type="module" src="/assets/xiaoba-v2/companion.js?v=20261218s1"></script>
 </body>
 </html>

@@ -15,7 +15,7 @@
   <link rel="ai-catalog" href="/.well-known/ai-catalog.json">
   <link rel="llms-txt" href="/llms.txt">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-  <link rel="stylesheet" href="/assets/site.css?v=20261219cro">
+  <link rel="stylesheet" href="/assets/site.css?v=20261219v2">
   <link rel="stylesheet" href="/assets/career-paths.css?v=1215a">
   <link rel="modulepreload" href="/assets/xiaoba-v2/companion.js?v=20261218s1">
   <link rel="modulepreload" href="/assets/xiaoba-v2/stage.js?v=20261218s1">
@@ -82,7 +82,7 @@
       try {
         if(payload.referrer){
           const r=new URL(payload.referrer,location.origin);
-          if(r.origin!==location.origin)origin=(r.origin+r.pathname).slice(0,180);
+          if(r.hostname.replace(/^www\./,'')!==location.hostname.replace(/^www\./,''))origin=(r.origin+r.pathname).slice(0,180);
         }
       }catch(_e){}
       const qa=qs.get('analytics_test')==='1';
@@ -206,7 +206,7 @@
     <div class="card">
       <span class="badge">Open Benchmark Dataset · CC BY 4.0 · Sampled 2026-11-06 · Updated 2026-12-13</span>
       <h1>Open-Source AI Career &amp; Resume Agent Skills Benchmark (12 Repositories)</h1><div class="card"><h2>Check one reproducible example</h2><p>The comparison covers 12 repositories. Only the maintainer’s resume scorer was run on the three synthetic cases.</p><a data-umami-event="benchmark-input" href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/cases/case-01-ai-pm.json" target="_blank" rel="noopener noreferrer">case-01-ai-pm.json</a> · <a data-umami-event="benchmark-output" href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/runs/v0.1-runs.json" target="_blank" rel="noopener noreferrer">v0.1-runs.json</a></div>
-      <div class="hero-visual-card"><div class="showcase-stage"><a class="showcase-stage-link" href="https://github.com/ouxxyy/ouba-classmate/tree/main/benchmark" target="_blank" rel="noopener noreferrer" aria-label="12-Repo Open Benchmark · CC BY 4.0 Dataset"><img class="showcase-svg" src="/assets/cards/card-suite.svg?v=20261219cro" width="1300" height="360" loading="eager" fetchpriority="high" decoding="async" alt="ouba-classmate 动态卡片：11 个项目与 8 个求职创作技能、12 仓公开横评与 30 秒在线战力小票"></a></div><div class="showcase-stage-tools"><button type="button" class="stage-tool-btn" data-preview-card data-preview-src="/assets/cards/card-suite.svg?v=20261219cro" data-preview-title="12-Repo Open Benchmark · CC BY 4.0 Dataset" data-preview-desc="6 Dimensions · Full COI Disclosure · Transparent D3 PDF Gap" data-preview-href="https://github.com/ouxxyy/ouba-classmate/tree/main/benchmark">🔍 Zoom</button><button type="button" class="stage-tool-btn" data-toggle-motion aria-pressed="false">⏸ Pause Motion</button></div><div class="hero-visual-caption"><strong>12-Repo Open Benchmark · CC BY 4.0 Dataset</strong><span>6 Dimensions · Full COI Disclosure · Transparent D3 PDF Gap</span></div></div>
+      <div class="hero-visual-card"><div class="showcase-stage"><a class="showcase-stage-link" href="https://github.com/ouxxyy/ouba-classmate/tree/main/benchmark" target="_blank" rel="noopener noreferrer" aria-label="12-Repo Open Benchmark · CC BY 4.0 Dataset"><img class="showcase-svg" src="/assets/cards/card-suite.svg?v=20261219v2" width="1300" height="360" loading="eager" fetchpriority="high" decoding="async" alt="ouba-classmate 动态卡片：11 个项目与 8 个求职创作技能、12 仓公开横评与 30 秒在线战力小票"></a></div><div class="showcase-stage-tools"><button type="button" class="stage-tool-btn" data-preview-card data-preview-src="/assets/cards/card-suite.svg?v=20261219v2" data-preview-title="12-Repo Open Benchmark · CC BY 4.0 Dataset" data-preview-desc="6 Dimensions · Full COI Disclosure · Transparent D3 PDF Gap" data-preview-href="https://github.com/ouxxyy/ouba-classmate/tree/main/benchmark">🔍 Zoom</button><button type="button" class="stage-tool-btn" data-toggle-motion aria-pressed="false">⏸ Pause Motion</button></div><div class="hero-visual-caption"><strong>12-Repo Open Benchmark · CC BY 4.0 Dataset</strong><span>6 Dimensions · Full COI Disclosure · Transparent D3 PDF Gap</span></div></div>
       <div class="quotable-summary"><div class="quotable-kicker">⚡ 30-Second Executive Summary · $0 Open Dataset (CC BY 4.0) · 12 Repositories · 6 Dimensions (12-Point Scale) · Full COI Disclosure · Updated 2026-12-13</div><ul><li>Top overall tier (≥9/12): Claycui828/ASu-resume-skills (10/12, best for visual PDF resumes), ouxxyy/jd-resume-match (10/12, best for deterministic evidence scoring &amp; local PyPI MCP), StoneLL1/resume-builder (9/12).</li><li>Explicit COI &amp; Limitation: This benchmark is maintained by the author of ouba-classmate; all 4 author repos explicitly score 0/2 on D3 (visual PDF resume export).</li><li>Reproducible dataset: raw CSV and synthetic test cases available under CC BY 4.0 on GitHub.</li></ul></div>
       <div class="action-bar">
         <a class="btn-star" href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/results.csv" target="_blank" rel="noopener noreferrer">Download Raw CSV Dataset</a>
@@ -244,8 +244,8 @@
       <p class="footer-meta">Dataset License: <a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/LICENSE-data" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> (attribution to <a href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">github.com/ouxxyy/ouba-classmate</a> appreciated) | Code License: MIT (see each sub-repo LICENSE) | All tools provide structured methodology and evidence checks with no hiring or salary guarantees.</p>
     </footer>
   </main>
-  <script defer src="/assets/site.js?v=20261219cro"></script>
-  <script src="/assets/career-paths.js?v=20261219cro"></script>
+  <script defer src="/assets/site.js?v=20261219v2"></script>
+  <script src="/assets/career-paths.js?v=20261219v2"></script>
   <script type="module" src="/assets/xiaoba-v2/companion.js?v=20261218s1"></script>
 </body>
 </html>

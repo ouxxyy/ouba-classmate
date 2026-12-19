@@ -43,8 +43,11 @@
     let visibleSince = document.hidden ? null : performance.now();
     let engaged = false;
     let hasInteracted = false;
+    let lastActivityAt = 0;
+    let lastClockAt = document.hidden ? null : performance.now();
     let engagedMs = 0;
     let lastPingAt = 0;
+    let lastScrollCheckAt = 0;
     let scrollDepth = 0;
     const sentMilestones = new Set();
     const updateScrollDepth = () => {
@@ -63,44 +66,73 @@
       } catch (_) {}
       return scrollDepth;
     };
+    const syncEngagedClock = (forceHide) => {
+      const now = performance.now();
+      if (lastClockAt !== null && hasInteracted && (now - lastActivityAt) <= 60000) {
+        engagedMs += Math.max(0, Math.min(now - lastClockAt, 5000));
+      }
+      lastClockAt = (forceHide || document.hidden) ? null : now;
+    };
     const sendEngaged = (name) => {
       lastPingAt = Date.now();
-      record(name, { engaged_sec: Math.round(engagedMs / 1000), scroll_depth: updateScrollDepth() });
+      record(name, { engaged_sec: Math.max(1, Math.round(engagedMs / 1000)), scroll_depth: updateScrollDepth() });
     };
-    const flushEngagedPing = () => {
-      if (engagedMs >= 15000 && (Date.now() - lastPingAt) >= 15000) {
-        sendEngaged("engaged_ping");
-      }
-    };
-    updateScrollDepth();
-    document.addEventListener("visibilitychange", () => {
-      visibleSince = document.hidden ? null : performance.now();
-      if (document.hidden) flushEngagedPing();
-    });
-    window.addEventListener("pagehide", flushEngagedPing);
-    const mark = (e) => {
-      if (!e.isTrusted) return;
-      hasInteracted = true;
-      if (e.type === "scroll") updateScrollDepth();
-      if (!engaged && e.type !== "scroll" && visibleSince !== null && performance.now() - visibleSince >= 10000) {
-        engaged = true;
-        record("active-10s");
-      }
-    };
-    for (const type of ["pointerdown", "keydown", "wheel", "touchstart", "scroll"]) {
-      document.addEventListener(type, mark, { passive: true, capture: true });
-    }
-    window.addEventListener("scroll", mark, { passive: true });
-    window.setInterval(() => {
-      if (document.hidden || !hasInteracted) return;
-      engagedMs += 1000;
-      updateScrollDepth();
-      for (const sec of [15, 45, 120]) {
+    const checkMilestones = () => {
+      for (const sec of [5, 15, 45, 120]) {
         if (engagedMs >= sec * 1000 && !sentMilestones.has(sec)) {
           sentMilestones.add(sec);
           sendEngaged("engaged_" + sec + "s");
         }
       }
+    };
+    const flushEngagedPing = () => {
+      syncEngagedClock(true);
+      if (hasInteracted && engagedMs >= 3000 && (Date.now() - lastPingAt) >= 2000) {
+        sendEngaged("engaged_ping");
+      }
+    };
+    updateScrollDepth();
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) {
+        visibleSince = null;
+        flushEngagedPing();
+      } else {
+        const now = performance.now();
+        visibleSince = now;
+        lastClockAt = now;
+      }
+    });
+    window.addEventListener("pagehide", flushEngagedPing);
+    const mark = (e) => {
+      if (!e || !e.isTrusted) return;
+      const now = performance.now();
+      if (!hasInteracted) {
+        hasInteracted = true;
+        lastActivityAt = now;
+        if (!document.hidden && lastClockAt === null) lastClockAt = now;
+      } else {
+        syncEngagedClock(false);
+        lastActivityAt = now;
+      }
+      if (e.type === "scroll" && (now - lastScrollCheckAt) >= 250) {
+        lastScrollCheckAt = now;
+        updateScrollDepth();
+      }
+      if (!engaged && e.type !== "scroll" && e.type !== "pointermove" && e.type !== "touchmove" && visibleSince !== null && now - visibleSince >= 10000) {
+        engaged = true;
+        record("active-10s");
+      }
+    };
+    for (const type of ["pointerdown", "pointermove", "keydown", "wheel", "touchstart", "touchmove", "scroll"]) {
+      document.addEventListener(type, mark, { passive: true, capture: true });
+    }
+    window.addEventListener("scroll", mark, { passive: true });
+    window.setInterval(() => {
+      if (document.hidden) return;
+      syncEngagedClock(false);
+      if (!hasInteracted) return;
+      updateScrollDepth();
+      checkMilestones();
     }, 1000);
   }
   const exampleCheck = document.getElementById('one-project');

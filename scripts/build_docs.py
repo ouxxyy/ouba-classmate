@@ -20,7 +20,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS_DIR = pathlib.Path(os.environ.get("DOCS_OUT_DIR", str(ROOT / "docs"))).resolve()
 SITE_ASSETS_SRC = ROOT / "assets" / "site"
 BENCH_JSON = ROOT / "benchmark" / "repos.json"
-ASSET_VERSION = "20261219cro"
+ASSET_VERSION = "20261219v2"
 XIAOBA_VERSION = "20261218s1"
 
 SITE_BASE = os.environ.get("SITE_BASE", "https://oubacareer.com").rstrip("/")
@@ -973,7 +973,7 @@ def layout(
       try {{
         if(payload.referrer){{
           const r=new URL(payload.referrer,location.origin);
-          if(r.origin!==location.origin)origin=(r.origin+r.pathname).slice(0,180);
+          if(r.hostname.replace(/^www\\./,'')!==location.hostname.replace(/^www\\./,''))origin=(r.origin+r.pathname).slice(0,180);
         }}
       }}catch(_e){{}}
       const qa=qs.get('analytics_test')==='1';

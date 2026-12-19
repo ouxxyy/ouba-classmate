@@ -12,7 +12,7 @@
   <link rel="ai-catalog" href="/.well-known/ai-catalog.json">
   <link rel="llms-txt" href="/llms.txt">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-  <link rel="stylesheet" href="/assets/site.css?v=20261219cro">
+  <link rel="stylesheet" href="/assets/site.css?v=20261219v2">
   <link rel="stylesheet" href="/assets/career-paths.css?v=1215a">
   <link rel="modulepreload" href="/assets/xiaoba-v2/companion.js?v=20261218s1">
   <link rel="modulepreload" href="/assets/xiaoba-v2/stage.js?v=20261218s1">
@@ -79,7 +79,7 @@
       try {
         if(payload.referrer){
           const r=new URL(payload.referrer,location.origin);
-          if(r.origin!==location.origin)origin=(r.origin+r.pathname).slice(0,180);
+          if(r.hostname.replace(/^www\./,'')!==location.hostname.replace(/^www\./,''))origin=(r.origin+r.pathname).slice(0,180);
         }
       }catch(_e){}
       const qa=qs.get('analytics_test')==='1';
@@ -227,7 +227,7 @@
         <details open><summary>01　抵达前</summary><p>雨停在站台。整页横图只留远处一道光，地名放在页脚。</p></details>
         <details><summary>02　车窗旁</summary><p>左侧放车票，右侧放窗上的雨滴。保留一行手写日期，先遮盖票上的姓名和证件号码。</p></details>
         <details><summary>03　第一条街</summary><p>竖图靠右，左侧留一句沿途笔记。打印预览检查装订边，再确认是否处理整组原片。</p></details></section>
-          <div class="hero-visual-card"><div class="showcase-stage"><a class="showcase-stage-link" href="https://github.com/ouxxyy/travel-art-album-skill" target="_blank" rel="noopener noreferrer" aria-label="重拍画册 · travel-art-album-skill"><img class="showcase-svg" src="/assets/cards/card-album.svg?v=20261219cro" width="1300" height="360" loading="eager" fetchpriority="high" decoding="async" alt="重拍画册动态卡片：4 种艺术风格小样门禁轮循与单文件离线 3D 翻页精装画册"></a></div><div class="showcase-stage-tools"><button type="button" class="stage-tool-btn" data-preview-card data-preview-src="/assets/cards/card-album.svg?v=20261219cro" data-preview-title="重拍画册 · travel-art-album-skill" data-preview-desc="先清点 10–30 张照片、确认艺术风格小样，再制作单文件 HTML 翻页相册；成品支持离线阅读和浏览器打印。" data-preview-href="https://github.com/ouxxyy/travel-art-album-skill">🔍 放大看动效</button><button type="button" class="stage-tool-btn" data-toggle-motion aria-pressed="false">⏸ 暂停动效</button></div><div class="hero-visual-caption"><strong>重拍画册 · travel-art-album-skill</strong><span>先清点 10–30 张照片、确认艺术风格小样，再制作单文件 HTML 翻页相册；成品支持离线阅读和浏览器打印。</span></div></div>
+          <div class="hero-visual-card"><div class="showcase-stage"><a class="showcase-stage-link" href="https://github.com/ouxxyy/travel-art-album-skill" target="_blank" rel="noopener noreferrer" aria-label="重拍画册 · travel-art-album-skill"><img class="showcase-svg" src="/assets/cards/card-album.svg?v=20261219v2" width="1300" height="360" loading="eager" fetchpriority="high" decoding="async" alt="重拍画册动态卡片：4 种艺术风格小样门禁轮循与单文件离线 3D 翻页精装画册"></a></div><div class="showcase-stage-tools"><button type="button" class="stage-tool-btn" data-preview-card data-preview-src="/assets/cards/card-album.svg?v=20261219v2" data-preview-title="重拍画册 · travel-art-album-skill" data-preview-desc="先清点 10–30 张照片、确认艺术风格小样，再制作单文件 HTML 翻页相册；成品支持离线阅读和浏览器打印。" data-preview-href="https://github.com/ouxxyy/travel-art-album-skill">🔍 放大看动效</button><button type="button" class="stage-tool-btn" data-toggle-motion aria-pressed="false">⏸ 暂停动效</button></div><div class="hero-visual-caption"><strong>重拍画册 · travel-art-album-skill</strong><span>先清点 10–30 张照片、确认艺术风格小样，再制作单文件 HTML 翻页相册；成品支持离线阅读和浏览器打印。</span></div></div>
           <div class="quotable-summary"><div class="quotable-kicker">⚡ 30 秒核心结论 · 用途与边界</div><ul><li>先清点 10–30 张照片、确认艺术风格小样，再制作单文件 HTML 翻页相册；成品支持离线阅读和浏览器打印。</li><li>Travel photo art album and offline HTML flipbook</li><li>原图只读，确认小样后才批量处理；成品离线不代表艺术化生成离线，图像模型可能产生费用。</li></ul></div>
           <div class="action-bar">
             <a class="btn-star" href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer" data-action="star">★ 查看合集与其他安装方式</a>
@@ -294,8 +294,8 @@
       <p class="footer-meta">横评数据许可：<a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/LICENSE-data" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
     </footer>
   </main>
-  <script defer src="/assets/site.js?v=20261219cro"></script>
-  <script src="/assets/career-paths.js?v=20261219cro"></script>
+  <script defer src="/assets/site.js?v=20261219v2"></script>
+  <script src="/assets/career-paths.js?v=20261219v2"></script>
   <script type="module" src="/assets/xiaoba-v2/companion.js?v=20261218s1"></script>
 </body>
 </html>
