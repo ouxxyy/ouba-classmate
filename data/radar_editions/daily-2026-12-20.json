@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "kind": "daily",
-  "through": "2026-12-20T15:03:56.144Z",
+  "through": "2026-12-20T15:24:06.610Z",
   "partial": true,
   "revision": 1,
   "boards": [
@@ -522,7 +522,7 @@
     }
   ],
   "public_salary": {
-    "through": "2026-12-20T15:03:56.144Z",
+    "through": "2026-12-20T15:24:06.610Z",
     "boards": [
       "adtec",
       "cloudpense",
@@ -700,6 +700,31 @@
       ]
     },
     {
+      "title": "多位职场人分享三款AI办公工具的实际使用体验",
+      "url": "https://www.tmtpost.com/8246734.html",
+      "source": "钛媒体",
+      "topic": "职业发展",
+      "published_at": "2026-12-20T09:00:32.000Z",
+      "excerpt": "受访者称AI压缩备课和内容整理时间，但也出现客户资料串用、错误运镜描述等问题。",
+      "score": 83,
+      "score1": 83,
+      "score2": 83,
+      "independent_sources": 1,
+      "roles": [
+        "内容运营",
+        "教师",
+        "经营分析经理"
+      ],
+      "domestic_relevance": "内容运营、教师和经营分析岗位可参考AI办公工具的提效边界与校验责任",
+      "evidence": [
+        {
+          "title": "打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？",
+          "url": "https://www.tmtpost.com/8246734.html",
+          "source": "钛媒体"
+        }
+      ]
+    },
+    {
       "title": "贝壳调整贝好家汇报线并强化新房业务",
       "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeurzu3502479.shtml",
       "source": "新浪科技",
@@ -750,6 +775,31 @@
           "title": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末",
           "url": "https://www.tmtpost.com/8246901.html",
           "source": "钛媒体"
+        }
+      ]
+    },
+    {
+      "title": "英国高级软件工程师AI智能体岗位年薪中位数11万英镑",
+      "url": "https://www.ithome.com/1/044/675.htm",
+      "source": "IT之家 · 职场相关报道",
+      "topic": "就业与工作",
+      "published_at": "2026-12-20T02:03:00.000Z",
+      "excerpt": "报道援引Indeed称英国提及AI智能体的高级软件工程师岗位年薪中位数11万英镑，比同类岗位高57%；相关职位占比从1月5%升至11月逾12.5%。",
+      "score": 81,
+      "score1": 82,
+      "score2": 80,
+      "independent_sources": 1,
+      "roles": [
+        "软件工程师",
+        "AI工程师",
+        "机器学习工程师"
+      ],
+      "domestic_relevance": "国内软件工程师可参考智能体技能溢价及高级岗位能力要求",
+      "evidence": [
+        {
+          "title": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价",
+          "url": "https://www.ithome.com/1/044/675.htm",
+          "source": "IT之家转述金融时报"
         }
       ]
     },
@@ -966,6 +1016,36 @@
       ]
     },
     {
+      "title": "韩文秀称将加强人工智能就业影响监测应对",
+      "url": "https://36kr.com/newsflashes/4120102555111688?f=rss",
+      "source": "36氪 · 职场快讯",
+      "topic": "就业与工作",
+      "published_at": "2026-12-20T05:05:03.000Z",
+      "excerpt": "韩文秀表示将监测评估人工智能对就业的影响，并指出高校毕业生供给增长、招聘需求不足和结构性矛盾。",
+      "score": 76,
+      "score1": 77,
+      "score2": 75,
+      "independent_sources": 1,
+      "roles": [
+        "高校毕业生",
+        "就业服务人员",
+        "AI从业者"
+      ],
+      "domestic_relevance": "求职与职业规划可关注AI就业监测及高校毕业生岗位供需",
+      "evidence": [
+        {
+          "title": "韩文秀：关注就业结构性矛盾 加强对人工智能就业影响监测应对",
+          "url": "https://36kr.com/newsflashes/4120102555111688?f=rss",
+          "source": "36氪 · 职场快讯"
+        },
+        {
+          "title": "韩文秀：关注就业结构性矛盾，加强对人工智能就业影响监测应对",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34747073",
+          "source": "ThePaper.cn"
+        }
+      ]
+    },
+    {
       "title": "报告称2026年全球科技行业裁员超过16.5万人",
       "url": "https://m.economictimes.com/tech/technology/year-in-review-global-tech-layoffs-cross-165000-in-2026-amid-ai-boom/articleshow/136896912.cms",
       "source": "The Economic Times",
@@ -975,7 +1055,7 @@
       "score": 75.5,
       "score1": 75,
       "score2": 76,
-      "independent_sources": 2,
+      "independent_sources": 3,
       "roles": [
         "软件工程师",
         "科技产品经理",
@@ -987,6 +1067,11 @@
           "title": "Year in review: Global tech layoffs cross 165,000 in 2026 amid AI boom",
           "url": "https://m.economictimes.com/tech/technology/year-in-review-global-tech-layoffs-cross-165000-in-2026-amid-ai-boom/articleshow/136896912.cms",
           "source": "The Economic Times"
+        },
+        {
+          "title": "Spotify Cuts 400 Jobs, Meta 8,000: Tech Layoffs Tracker",
+          "url": "https://shattered.io/tech-layoffs-tracker-spotify-400-meta-8000-amazon-disney-intel-apple-dec-19/",
+          "source": "shattered.io"
         },
         {
           "title": "Could AI job cuts slow Bengaluru home sales? Here's how IT workforce layoffs could impact the housing market",
@@ -1017,6 +1102,11 @@
           "title": "劲牌宣布不因AI减员降薪并拟缩短工时，快消行业反思AI收益分配与增长逻辑",
           "url": "https://www.huxiu.com/article/4914908.html",
           "source": "虎嗅网"
+        },
+        {
+          "title": "中国劲酒用上AI，给员工涨薪放假，太羡慕了",
+          "url": "https://www.pai.com.cn/p/01ma4fjqnzcdsc0255b0vay4xa",
+          "source": "电商派"
         }
       ]
     },
@@ -1145,27 +1235,27 @@
       ]
     },
     {
-      "title": "科技裁员追踪称Spotify裁员约400人并波及多家公司",
-      "url": "https://shattered.io/tech-layoffs-tracker-spotify-400-meta-8000-amazon-disney-intel-apple-dec-19/",
-      "source": "shattered.io",
-      "topic": "组织变化",
-      "published_at": "2026-12-19T17:03:13.000Z",
-      "excerpt": "报道汇总Spotify约裁5%、Amazon数百岗位及Meta等公司的裁员信息，并提醒部分条目尚未获公司确认。",
+      "title": "北京为一人公司创业者筹办500人拼桌年会",
+      "url": "https://www.huxiu.com/article/4915089.html",
+      "source": "虎嗅网",
+      "topic": "其他背景",
+      "published_at": "2026-12-20T09:50:42.000Z",
+      "excerpt": "北京主办方计划招募500名一人公司创业者、席开50桌，参与者覆盖AI、法律和自媒体领域。",
       "score": 70.5,
       "score1": 70,
       "score2": 71,
       "independent_sources": 1,
       "roles": [
-        "软件工程师",
-        "平台工程师",
-        "技术负责人"
+        "一人公司创业者",
+        "创业服务运营",
+        "酒店会务"
       ],
-      "domestic_relevance": "国内科技从业者可参考海外裁员核验方法及软件团队预算影响",
+      "domestic_relevance": "一人公司创业者可参考低成本社交、资源交换和合作撮合",
       "evidence": [
         {
-          "title": "Spotify Cuts 400 Jobs, Meta 8,000: Tech Layoffs Tracker",
-          "url": "https://shattered.io/tech-layoffs-tracker-spotify-400-meta-8000-amazon-disney-intel-apple-dec-19/",
-          "source": "shattered.io"
+          "title": "一人公司兴起催生拼桌年会：北京计划500人50桌，酒店年会转向拼单化",
+          "url": "https://www.huxiu.com/article/4915089.html",
+          "source": "虎嗅网"
         }
       ]
     },
@@ -1241,6 +1331,70 @@
           "title": "Digital Business Manager 数字化业务拓展与解决方案顾问",
           "url": "https://jobs.siemens.com.cn/siemens/position/detail?positionId=6b278ced5643cc5f6a5a174c&recruitmentType=SOCIALRECRUITMENT&currentLang=cn",
           "source": "西门子中国"
+        }
+      ]
+    },
+    {
+      "title": "苹果招聘Siri智能体建模机器学习研究工程师",
+      "url": "https://www.ithome.com/1/044/635.htm",
+      "source": "IT之家",
+      "topic": "AI 应用",
+      "published_at": "2026-12-19T22:49:10.000Z",
+      "excerpt": "苹果Siri团队招聘机器学习研究工程师，研究模型理解请求、推理执行任务及端侧运行效率。",
+      "score": 69,
+      "score1": 67,
+      "score2": 71,
+      "independent_sources": 6,
+      "roles": [
+        "机器学习研究工程师",
+        "AI智能体工程师"
+      ],
+      "domestic_relevance": "AI产品、机器学习与端侧推理岗位可参考智能体研发方向",
+      "evidence": [
+        {
+          "title": "苹果招聘Siri智能体建模工程师",
+          "url": "https://www.36kr.com/newsflashes/4119832786571526",
+          "source": "36kr"
+        },
+        {
+          "title": "苹果Siri团队：正研发新一代AI智能体",
+          "url": "https://es.tradingview.com/news/gelonghui:54771bffce3f9:0/",
+          "source": "TradingView"
+        },
+        {
+          "title": "苹果发力端侧AI智能体 正研发新一代Siri服务全球10亿用户",
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591662.htm",
+          "source": "cnBeta"
+        },
+        {
+          "title": "苹果为 Siri 智能体招兵买马，进一步探索 AI 智能体布局",
+          "url": "https://www.ithome.com/1/044/635.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "苹果招聘Siri智能体建模工程师，推进本地化AI研发",
+          "url": "https://www.donews.com/news/detail/8/6805119.html",
+          "source": "DoNews"
+        },
+        {
+          "title": "苹果为Siri智能体招兵买马，进一步探索AI智能体布局",
+          "url": "https://tech.ifeng.com/c/8z05bG2F3x2",
+          "source": "凤凰网科技"
+        },
+        {
+          "title": "苹果招聘Siri智能体建模工程师，正构建下一代智能体",
+          "url": "https://www.bjnews.com.cn/detail/1797735463129137.html",
+          "source": "新京报"
+        },
+        {
+          "title": "苹果宣布正研发下一代Siri智能体，招聘信息公布：寻求机器学习研究工程师，基本年薪约100万至151万元人民币",
+          "url": "https://finance.sina.com.cn/wm/2026-12-20/doc-inketzea3680942.shtml",
+          "source": "新浪财经"
+        },
+        {
+          "title": "苹果为Siri智能体招人，基本工资超百万元",
+          "url": "https://m.21jingji.com/article/20261220/herald/bf81db33492dd75eb9a8c72540b0ecfc.html",
+          "source": "21世纪经济报道 · 公司"
         }
       ]
     },
@@ -1325,145 +1479,7 @@
           "source": "工人日报"
         }
       ]
-    },
-    {
-      "title": "苹果招聘岗位透露新一代Siri智能体研发计划",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591662.htm",
-      "source": "cnBeta",
-      "topic": "工程与技能",
-      "published_at": "2026-12-20T08:25:30.000Z",
-      "excerpt": "苹果招聘Siri智能体建模工程师，目标让模型理解需求、自主推理并在iPhone等设备端运行。",
-      "score": 66.5,
-      "score1": 67,
-      "score2": 66,
-      "independent_sources": 6,
-      "roles": [
-        "机器学习工程师",
-        "AI智能体工程师"
-      ],
-      "domestic_relevance": "国内AI工程师可参考端侧智能体岗位对模型训练、推理效率和多应用协同的要求。",
-      "evidence": [
-        {
-          "title": "苹果招聘Siri智能体建模工程师",
-          "url": "https://www.36kr.com/newsflashes/4119832786571526",
-          "source": "36kr"
-        },
-        {
-          "title": "苹果Siri团队：正研发新一代AI智能体",
-          "url": "https://es.tradingview.com/news/gelonghui:54771bffce3f9:0/",
-          "source": "TradingView"
-        },
-        {
-          "title": "苹果发力端侧AI智能体 正研发新一代Siri服务全球10亿用户",
-          "url": "https://www.cnbeta.com.tw/articles/tech/1591662.htm",
-          "source": "cnBeta"
-        },
-        {
-          "title": "苹果为 Siri 智能体招兵买马，进一步探索 AI 智能体布局",
-          "url": "https://www.ithome.com/1/044/635.htm",
-          "source": "IT之家"
-        },
-        {
-          "title": "苹果招聘Siri智能体建模工程师，推进本地化AI研发",
-          "url": "https://www.donews.com/news/detail/8/6805119.html",
-          "source": "DoNews"
-        },
-        {
-          "title": "苹果为Siri智能体招兵买马，进一步探索AI智能体布局",
-          "url": "https://tech.ifeng.com/c/8z05bG2F3x2",
-          "source": "凤凰网科技"
-        },
-        {
-          "title": "苹果招聘Siri智能体建模工程师，正构建下一代智能体",
-          "url": "https://www.bjnews.com.cn/detail/1797735463129137.html",
-          "source": "新京报"
-        },
-        {
-          "title": "苹果宣布正研发下一代Siri智能体，招聘信息公布：寻求机器学习研究工程师，基本年薪约100万至151万元人民币",
-          "url": "https://finance.sina.com.cn/wm/2026-12-20/doc-inketzea3680942.shtml",
-          "source": "新浪财经"
-        },
-        {
-          "title": "苹果为Siri智能体招人，基本工资超百万元",
-          "url": "https://m.21jingji.com/article/20261220/herald/bf81db33492dd75eb9a8c72540b0ecfc.html",
-          "source": "21世纪经济报道 · 公司"
-        }
-      ]
-    },
-    {
-      "title": "网易员工因外传敏感工作信息被解除劳动合同",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591588.htm",
-      "source": "cnBeta",
-      "topic": "其他背景",
-      "published_at": "2026-12-19T14:10:12.000Z",
-      "excerpt": "报道指网易员工将敏感工作信息传播到外部群聊，公司据员工手册解除劳动关系并保留追责权利。",
-      "score": 65.5,
-      "score1": 65,
-      "score2": 66,
-      "independent_sources": 1,
-      "roles": [
-        "游戏音频工程师",
-        "互联网员工",
-        "信息安全人员"
-      ],
-      "domestic_relevance": "国内互联网员工和管理者可参考泄露敏感工作信息导致解除劳动关系的纪律边界。",
-      "evidence": [
-        {
-          "title": "网易一员工因“泄露敏感信息至外部群聊”被通报开除 官方暂无回应",
-          "url": "https://www.cnbeta.com.tw/articles/tech/1591588.htm",
-          "source": "cnBeta"
-        }
-      ]
-    },
-    {
-      "title": "新加坡员工获工会协助谈判重组离职配套",
-      "url": "https://www.zaobao.com.sg/news/singapore/story20261220-10159803",
-      "source": "联合早报",
-      "topic": "组织变化",
-      "published_at": "2026-12-19T21:00:00.000Z",
-      "excerpt": "公司重组撤销岗位后仅提出替代通知金，员工向工会求助并整理绩效与诉求，最终协商获得更好离职配套。",
-      "score": 65.5,
-      "score1": 66,
-      "score2": 65,
-      "independent_sources": 1,
-      "roles": [
-        "员工",
-        "人力资源",
-        "工会代表"
-      ],
-      "domestic_relevance": "国内员工可参考重组离职谈判、替代通知金与工会协助",
-      "evidence": [
-        {
-          "title": "说法识法：收到离职协议别急签字 替代通知金非裁员补偿 裁员与解雇性质须分清",
-          "url": "https://www.zaobao.com.sg/news/singapore/story20261220-10159803",
-          "source": "联合早报"
-        }
-      ]
-    },
-    {
-      "title": "海外团队新增15个中高级Go开发岗位",
-      "url": "https://www.v2ex.com/t/1266046",
-      "source": "V2EX 多节点 · 职场招聘与程序员",
-      "topic": "其他背景",
-      "published_at": "2026-12-20T06:30:34.000Z",
-      "excerpt": "帖子披露15个海外全职Onsite岗位，月薪3.5万至7万元，要求3年以上Go经验及高并发、分布式系统能力。",
-      "score": 63.5,
-      "score1": 62,
-      "score2": 65,
-      "independent_sources": 1,
-      "roles": [
-        "Go开发工程师",
-        "分布式系统工程师"
-      ],
-      "domestic_relevance": "中高级Go工程师可参考海外岗位对分布式、高并发和系统设计能力的要求。",
-      "evidence": [
-        {
-          "title": "海外科技团队急招中/高级 Go 开发（15 HC）| 35K-70K RMB/月 | 正规工签",
-          "url": "https://www.v2ex.com/t/1266046",
-          "source": "V2EX用户/海外团队委托"
-        }
-      ]
     }
   ],
-  "issue_revision": 1
+  "issue_revision": 2
 }

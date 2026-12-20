@@ -6,64 +6,128 @@
     "attribution": "AI职场雷达 · 欧八同学",
     "source": "https://oubacareer.com/radar/"
   },
-  "weekly_through": "2026-12-20T15:03:56.144Z",
-  "changes_through": "2026-12-20T15:03:56.144Z",
-  "issue_revision": 1,
-  "issue_cutoff": "2026-12-20T15:03:15.122Z",
+  "weekly_through": "2026-12-20T15:24:06.610Z",
+  "changes_through": "2026-12-20T15:24:06.610Z",
+  "issue_revision": 2,
+  "issue_cutoff": "2026-12-20T15:24:05.644Z",
   "creator_topics": [
     {
-      "title": "组织调整时代，谈薪要谈“稀缺责任”而不是辛苦程度",
-      "angle": "在职防风险与谈薪筹码视角",
-      "thesis": "汇报线变化和产能压力下，能直接影响交付、安全或收入的岗位更容易获得制度化加薪。",
-      "audience": "制造业技工、业务骨干、中层管理者",
+      "title": "安全、教育、零碳三条政策线，正在改写招聘清单",
+      "angle": "国家政策红利视角",
+      "thesis": "政策落地首先创造的是合规、工程和服务岗位，而不是抽象的宏大叙事。",
+      "audience": "工程、能源、教育及公共事务从业者",
       "evidence": [
         {
-          "title": "武汉天马定向涨薪",
+          "title": "生产安全事故隐患排查治理条例",
+          "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm"
+        },
+        {
+          "title": "核电零碳电力证书通知",
+          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261217_1410678.html"
+        },
+        {
+          "title": "科技创新中心主任",
+          "url": "https://www.iguopin.com/job/detail?id=228798577650962129"
+        }
+      ]
+    },
+    {
+      "title": "AI没有平均替代人，而是在抬高复合型工程师的门槛",
+      "angle": "AI冲击与技能重构视角",
+      "thesis": "被压缩的是初级通用执行，增值的是能驾驭基础设施、业务场景和责任边界的人。",
+      "audience": "软件工程师、算法工程师和应届IT求职者",
+      "evidence": [
+        {
+          "title": "DeepSeek升级3FS",
+          "url": "https://www.tmtpost.com/8246901.html"
+        },
+        {
+          "title": "印度高校称AI导致IT校招下降",
+          "url": "https://indianexpress.com/article/technology/tech-news-technology/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-right-11013454/"
+        },
+        {
+          "title": "AI后端开发工程师",
+          "url": "https://eleduck.com/posts/3EfRWG"
+        }
+      ]
+    },
+    {
+      "title": "组织调整期，能把效率写进制度的人更有谈薪筹码",
+      "angle": "在职防风险与谈薪筹码视角",
+      "thesis": "谈薪的核心从加班时长转向可复用的效率、质量和风险结果。",
+      "audience": "在职员工、班组长和中层管理者",
+      "evidence": [
+        {
+          "title": "武汉天马定向涨薪和晋升",
           "url": "http://www.pjtime.com/2026/12/303168567369.shtml"
         },
         {
           "title": "贝壳调整贝好家汇报线",
           "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeurzu3502479.shtml"
+        },
+        {
+          "title": "高通计划裁减Alphawave员工",
+          "url": "https://m.sohu.com/a/1117372717_121487107?scm"
         }
       ]
     },
     {
-      "title": "应届生的硬科技入口，藏在“博士专项+工程现场”",
+      "title": "校招的安全垫在硬科技，但入口已从学历转向项目可用性",
       "angle": "应届生/国央企与硬科技切入视角",
-      "thesis": "校招竞争加剧时，国聘、24365和制造业现场岗位提供了比泛互联网更清晰的能力积累路径。",
-      "audience": "应届生、硕博毕业生、硬科技转岗者",
+      "thesis": "国聘和国家24365仍提供高薪技术入口，真正筛选点是能否快速进入研发或工程现场。",
+      "audience": "应届生、硕博毕业生和转入硬科技者",
       "evidence": [
         {
-          "title": "武汉6G工业场景技术试验",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752057.shtml"
+          "title": "精英算法研发工程师",
+          "url": "https://www.ncss.cn/student/jobs/DsQF5LdzUCKRUGLSaxxmH7/detail.html"
+        },
+        {
+          "title": "苏州华太电子博士专项",
+          "url": "https://www.ncss.cn/student/jobs/XNCqZk8EpajihLKJR4WGjE/detail.html"
         },
         {
           "title": "嵌入式驱动高级工程师（博士）",
           "url": "https://www.ncss.cn/student/jobs/6ks4Y4SGSj4iNY5gMyVM5Z/detail.html"
-        },
-        {
-          "title": "奇瑞汽车博士岗",
-          "url": "https://www.ncss.cn/student/jobs/Fi18p79ZthrWQe8Sw9chYt/detail.html"
         }
       ]
     },
     {
-      "title": "AI繁荣与裁员同时发生，真正稀缺的是“少数能把钱花对的人”",
+      "title": "AI越热，越不能只学提示词：基础设施和安全岗位在升温",
       "angle": "反常识行业洞察视角",
-      "thesis": "裁员并不等于技术需求消失，而是预算从人头扩张转向基础设施、效率和高责任岗位。",
-      "audience": "35岁职场人、技术管理者、行业观察者",
+      "thesis": "AI浪潮的就业增量更多藏在存储、评测、安全、能源和现场工程，而非单纯内容生成。",
+      "audience": "对AI职业前景焦虑的职场人和转行者",
       "evidence": [
         {
-          "title": "全球科技裁员报告",
+          "title": "北京人工智能安全产业园",
+          "url": "https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html"
+        },
+        {
+          "title": "武汉启动6G工业场景技术试验",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752057.shtml"
+        },
+        {
+          "title": "劲牌拟缩短工时",
+          "url": "https://www.huxiu.com/article/4914908.html"
+        }
+      ]
+    },
+    {
+      "title": "用一张薪资分布图，讲清AI时代谁在涨薪、谁在被重估",
+      "angle": "职场内容创作选题视角",
+      "thesis": "最有传播力的职场内容，是把政策、岗位数字和具体事件串成可验证的决策故事。",
+      "audience": "职业发展、自媒体和人力资源内容创作者",
+      "evidence": [
+        {
+          "title": "多位职场人分享AI办公工具体验",
+          "url": "https://www.tmtpost.com/8246734.html"
+        },
+        {
+          "title": "全球科技行业裁员超过16.5万人",
           "url": "https://m.economictimes.com/tech/technology/year-in-review-global-tech-layoffs-cross-165000-in-2026-amid-ai-boom/articleshow/136896912.cms"
         },
         {
-          "title": "劲牌AI用工表态",
-          "url": "https://www.huxiu.com/article/4914908.html"
-        },
-        {
-          "title": "高通裁减Alphawave员工",
-          "url": "https://m.sohu.com/a/1117372717_121487107?scm"
+          "title": "美团会员权益运营岗位",
+          "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4737441487"
         }
       ]
     }
@@ -485,21 +549,21 @@
       "detail": "经验要求从至少 3 年变为3–4 年。"
     }
   ],
-  "exported_at_utc": "2026-12-20T15:20:40Z",
-  "source_fingerprint": "f663f0c127c6e1aa7953",
+  "exported_at_utc": "2026-12-20T15:31:41Z",
+  "source_fingerprint": "d4e146966d6633a422e0",
   "latest_run": {
-    "run_id": "daily-2026-12-20-2300",
+    "run_id": "daily-2026-12-20-2300-retry",
     "trigger_kind": "scheduled",
-    "finished_at": "2026-12-20T15:03:56.144Z",
+    "finished_at": "2026-12-20T15:24:06.610Z",
     "status": "partial"
   },
   "date": "2026-12-20",
   "weekly_range": "2026-12-14 ~ 2026-12-20",
   "stats": {
-    "total_runs": 106,
-    "total_feed_items": 13250,
-    "daily_news_count": 1258,
-    "weekly_news_count": 5836,
+    "total_runs": 107,
+    "total_feed_items": 13252,
+    "daily_news_count": 1273,
+    "weekly_news_count": 5838,
     "hot_candidates": 237,
     "board_count": 18,
     "public_board_count": 14,
@@ -512,8 +576,8 @@
     "overall_median_monthly_cny": 8000,
     "national_policies_count": 20,
     "receipts_count": 115,
-    "receipts_ok": 112,
-    "receipts_failed": 3,
+    "receipts_ok": 113,
+    "receipts_failed": 2,
     "receipts_homepage_only": 0
   },
   "market_summary": {
@@ -1465,34 +1529,34 @@
     "covered_cities": 36
   },
   "overall_trend": {
-    "headline": "岗位总量尚稳，价值加速向AI、硬科技与合规能力集中",
-    "executive_summary": "本期按公开展示口径筛选后有 1018 条岗位记录，其中 804 条披露薪资，789 条可折算为人民币月薪。月薪中位数 8,000 元。国内政策则强化安全生产、基础教育和核电零碳认证，带来合规、安全、能源数字化等更确定的岗位。建议个人从“会工具”升级为“能交付、懂行业、可审计”，企业招聘从学历筛选转向关键场景能力验证。",
+    "headline": "岗位总量尚稳，薪资向AI、硬科技与高技能岗位集中",
+    "executive_summary": "本期按公开展示口径筛选后有 1018 条岗位记录，其中 804 条披露薪资，789 条可折算为人民币月薪。月薪中位数 8,000 元。国家层面通过安全生产条例、基础教育高质量发展、核电零碳电力证书等政策，把需求推向安全治理、教育数字化、能源低碳和工程技术。建议个人从“通用执行”迁移到“行业知识+AI工具+合规责任”的复合能力，企业则应把招聘预算投向能直接改善效率、质量和安全的岗位。",
     "regional_pay_insight": "城市对照只计单一城市岗位。小时、日薪、外币和周期不明的样本单列，分档左含右不含。",
     "risk_signals": [
-      "AI基础设施投入上升与全球科技裁员并存，通用开发、初级IT和平台重复岗位被压缩。",
-      "组织汇报线和业务重心频繁调整，房地产等行业岗位稳定性取决于新业务兑现速度。",
-      "薪资从固定月薪转向补贴、绩效、年终奖和项目周期组合，口头承诺存在兑现风险。",
-      "外包、灵活就业和跨境远程岗位增多，社保、工时、签证及劳动争议风险同步上升。"
+      "AI效率提升与组织收缩并行：高通拟裁减约5% Alphawave员工，全球科技业2026年裁员超16.5万人。",
+      "初级岗位受到挤压：印度高校称IT校招下降10%—20%，个别地区最高50%，通用开发和内容执行的议价权下降。",
+      "薪资结构从普调转向技能定价：武汉天马拟上调L4—L6技术工人补贴并打通晋升，绩效和年终奖仍与经营结果挂钩。",
+      "AI使用责任外溢：办公工具出现客户资料串用、错误描述等问题，数据保密、事实校验和合规留痕成为隐性考核。"
     ],
     "audience_actions": [
       {
         "group": "求职与跳槽者",
-        "advice": "优先投递AI安全、分布式存储、工业互联网、能源工程和数智化管理岗位；用一个可量化项目证明降本、提效或合规结果，并核实绩效、年终奖和社保条款。"
+        "advice": "优先投递AI安全、AI基础设施、先进制造、能源工程和数据化运营岗位；把简历改成“业务结果+工具+合规责任”，并准备可验证作品。"
       },
       {
         "group": "在职稳盘与谈薪者",
-        "advice": "把工作成果改写成可审计指标，争取将稀缺技能、岗位补贴和晋升等级写入制度；关注汇报线变化，提前准备内部转岗方案。"
+        "advice": "用自动化节省工时、良率提升、故障下降等量化证据谈薪；同步确认绩效口径、补贴晋升规则及年终奖条件，避免只看月薪。"
       },
       {
         "group": "应届生与转岗者",
-        "advice": "避开只要求“熟悉AI”的泛岗位，选择有真实设备、数据或客户场景的训练项目；同步准备国家24365、国聘及制造业校招通道。"
+        "advice": "避开纯执行型初级岗位，选择国聘、国家24365及校招中的博士专项、嵌入式、算法、工程管理岗位；用6—8周补齐Python/数据分析/行业法规并完成项目。"
       },
       {
         "group": "职场内容创作者",
-        "advice": "用城市薪资中位数、岗位样本和政策原文做三角验证，围绕“AI带来何种新工种”“中西部技术岗是否更划算”等具体问题持续产出。"
+        "advice": "围绕“岗位薪资分布+政策传导+真实事件”做系列内容，明确样本量和局限；重点拆解AI转岗补贴、技术工人晋升、AI安全等可操作议题。"
       }
     ],
-    "generated_at": "2026-12-20T15:20:20.524Z"
+    "generated_at": "2026-12-20T15:30:41.346Z"
   },
   "national_policies": [
     {
@@ -1500,36 +1564,36 @@
       "issuer": "中国政府网 · 国务院",
       "date": "2026-12-15",
       "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-      "policy_core": "条例自2027年1月1日起施行，推动安全生产从事后处置转向事前预防，要求系统排查和治理事故隐患。",
-      "employment_transmission": "企业需增加风险辨识、隐患数据闭环、现场工程与审计能力，先进制造、能源、工程和物流岗位会更看重安全工程、数字化监测与合规记录。重庆、天津的工程物流、热工和现场管理岗位可直接承接这一需求。",
-      "strategic_advice": "工程、设备、生产和项目人员应补齐注册安全、风险评估、工业数据和应急流程能力；求职时用隐患整改闭环、事故率下降等证据谈薪。"
-    },
-    {
-      "title": "关于核发核电零碳电力证书的通知(发改能源〔2026〕1770号)",
-      "issuer": "国家发改委",
-      "date": "2026-12-17",
-      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261217_1410678.html",
-      "policy_core": "建立核电低碳价值的零碳电力证书机制，服务碳达峰、碳中和与全国统一电力市场建设。",
-      "employment_transmission": "证书核发、计量核算、交易与合规披露会扩大能源管理、碳核算、电力市场和核电运维需求；jobMarket中的先进制造、能源与工程岗位中位数9000元，具备能源数字化能力者有更高溢价。",
-      "strategic_advice": "能源、工程、财务和咨询从业者应学习电力市场规则、碳核算和证书交易，争取进入核电、能源服务及大型制造企业的低碳项目。"
+      "policy_core": "自2027年1月1日起实施，推动安全生产从事后处置转向事前预防，强化隐患排查治理责任。",
+      "employment_transmission": "条例实施将增加制造、能源、工程、物流企业的安全工程、设备维护、风险评估和合规审计需求。jobMarket中先进制造、能源与工程岗位136个、薪资中位9000元，热工工程师、工程物流等岗位将更看重安全资质与现场管理能力。",
+      "strategic_advice": "工程和制造从业者应补齐隐患排查、设备可靠性、应急管理和法规记录能力；求职时用事故预防、停机减少和审计通过率证明价值。"
     },
     {
       "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
       "issuer": "中国政府网 · 国务院",
       "date": "2026-12-02",
       "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
-      "policy_core": "以建设教育强国为目标，推进基础教育质量、资源配置和人才培养体系升级。",
-      "employment_transmission": "学校治理、教师培训、教育数字化、质量评价和区域协同项目将获得持续投入，科教医疗与生物医药岗位中位数9000元，校园招聘与教育管理岗位需求更稳定。",
-      "strategic_advice": "教育从业者应把学科能力与数据分析、课程产品、教师发展或区域项目管理结合；应届生可关注校园招聘专员、教育管理和数字化项目岗位。"
+      "policy_core": "以教育强国为目标，提升基础教育质量，推动教师队伍、课程建设和教育治理升级。",
+      "employment_transmission": "政策会扩大教师培训、教育评价、校园数字化、教育内容与管理岗位需求。Top20显示AI已用于教师备课但存在资料串用和错误校验问题，教育岗位将同时需要教学能力、数据素养和AI使用规范。",
+      "strategic_advice": "教师及教育产品从业者应建立可审计的AI备课流程，掌握数据隐私、内容核验和学习效果评估；转岗者可从教研、培训运营、教育数据分析切入。"
+    },
+    {
+      "title": "关于核发核电零碳电力证书的通知(发改能源〔2026〕1770号)",
+      "issuer": "国家发改委",
+      "date": "2026-12-17",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261217_1410678.html",
+      "policy_core": "建立核电零碳电力证书制度，体现核电低碳价值，服务碳达峰碳中和与全国统一电力市场。",
+      "employment_transmission": "证书制度将带动核电项目运营、碳核算、绿电交易、能源数据和合规咨询需求，并提升能源工程岗位的专业溢价。jobMarket中先进制造、能源与工程岗位薪资中位9000元，具备能源管理和碳市场能力者更易进入高薪细分。",
+      "strategic_advice": "能源、工程、财务和咨询从业者应学习绿证/零碳证书规则、碳核算与电力交易基础，优先积累项目台账和合规报告案例。"
     },
     {
       "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
       "issuer": "中国政府网 · 国务院",
       "date": "2026-12-15",
       "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
-      "policy_core": "同意太湖流域防洪规划，强化跨区域水利、生态与应急治理协同。",
-      "employment_transmission": "规划落地将带动水利工程、生态修复、城市韧性、监测预警和项目管理需求，上海、江苏、浙江、安徽相关工程与数字化岗位更受益。",
-      "strategic_advice": "工程师和项目经理应补足水利数字孪生、GIS、灾害监测及跨部门协调能力；区域求职者可把流域治理项目经验作为核心作品集。"
+      "policy_core": "国务院关于《国家重要江河(太湖)流域防洪规划》的批复国函〔2026〕125号上海市、江苏省、浙江省、安徽省人民政府,国家发展改革委、财政部、自然资源部、生态环境部、水利部、应急管理部:《水利部关于审批〈国家重要江河(太湖)流域防洪规划(送审稿)〉的请示》(水规计〔2026〕204号)收悉。现批复如下:一、原则同意《国家重要江河(太湖)流域",
+      "employment_transmission": "",
+      "strategic_advice": ""
     },
     {
       "title": "跨境赌博防治条例",
@@ -19018,6 +19082,31 @@
       ]
     },
     {
+      "title": "多位职场人分享三款AI办公工具的实际使用体验",
+      "url": "https://www.tmtpost.com/8246734.html",
+      "source": "钛媒体",
+      "topic": "职业发展",
+      "published_at": "2026-12-20T09:00:32.000Z",
+      "excerpt": "受访者称AI压缩备课和内容整理时间，但也出现客户资料串用、错误运镜描述等问题。",
+      "score": 83,
+      "score1": 83,
+      "score2": 83,
+      "independent_sources": 1,
+      "roles": [
+        "内容运营",
+        "教师",
+        "经营分析经理"
+      ],
+      "domestic_relevance": "内容运营、教师和经营分析岗位可参考AI办公工具的提效边界与校验责任",
+      "evidence": [
+        {
+          "title": "打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？",
+          "url": "https://www.tmtpost.com/8246734.html",
+          "source": "钛媒体"
+        }
+      ]
+    },
+    {
       "title": "贝壳调整贝好家汇报线并强化新房业务",
       "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeurzu3502479.shtml",
       "source": "新浪科技",
@@ -19068,6 +19157,31 @@
           "title": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末",
           "url": "https://www.tmtpost.com/8246901.html",
           "source": "钛媒体"
+        }
+      ]
+    },
+    {
+      "title": "英国高级软件工程师AI智能体岗位年薪中位数11万英镑",
+      "url": "https://www.ithome.com/1/044/675.htm",
+      "source": "IT之家 · 职场相关报道",
+      "topic": "就业与工作",
+      "published_at": "2026-12-20T02:03:00.000Z",
+      "excerpt": "报道援引Indeed称英国提及AI智能体的高级软件工程师岗位年薪中位数11万英镑，比同类岗位高57%；相关职位占比从1月5%升至11月逾12.5%。",
+      "score": 81,
+      "score1": 82,
+      "score2": 80,
+      "independent_sources": 1,
+      "roles": [
+        "软件工程师",
+        "AI工程师",
+        "机器学习工程师"
+      ],
+      "domestic_relevance": "国内软件工程师可参考智能体技能溢价及高级岗位能力要求",
+      "evidence": [
+        {
+          "title": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价",
+          "url": "https://www.ithome.com/1/044/675.htm",
+          "source": "IT之家转述金融时报"
         }
       ]
     },
@@ -19284,6 +19398,36 @@
       ]
     },
     {
+      "title": "韩文秀称将加强人工智能就业影响监测应对",
+      "url": "https://36kr.com/newsflashes/4120102555111688?f=rss",
+      "source": "36氪 · 职场快讯",
+      "topic": "就业与工作",
+      "published_at": "2026-12-20T05:05:03.000Z",
+      "excerpt": "韩文秀表示将监测评估人工智能对就业的影响，并指出高校毕业生供给增长、招聘需求不足和结构性矛盾。",
+      "score": 76,
+      "score1": 77,
+      "score2": 75,
+      "independent_sources": 1,
+      "roles": [
+        "高校毕业生",
+        "就业服务人员",
+        "AI从业者"
+      ],
+      "domestic_relevance": "求职与职业规划可关注AI就业监测及高校毕业生岗位供需",
+      "evidence": [
+        {
+          "title": "韩文秀：关注就业结构性矛盾 加强对人工智能就业影响监测应对",
+          "url": "https://36kr.com/newsflashes/4120102555111688?f=rss",
+          "source": "36氪 · 职场快讯"
+        },
+        {
+          "title": "韩文秀：关注就业结构性矛盾，加强对人工智能就业影响监测应对",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34747073",
+          "source": "ThePaper.cn"
+        }
+      ]
+    },
+    {
       "title": "报告称2026年全球科技行业裁员超过16.5万人",
       "url": "https://m.economictimes.com/tech/technology/year-in-review-global-tech-layoffs-cross-165000-in-2026-amid-ai-boom/articleshow/136896912.cms",
       "source": "The Economic Times",
@@ -19293,7 +19437,7 @@
       "score": 75.5,
       "score1": 75,
       "score2": 76,
-      "independent_sources": 2,
+      "independent_sources": 3,
       "roles": [
         "软件工程师",
         "科技产品经理",
@@ -19305,6 +19449,11 @@
           "title": "Year in review: Global tech layoffs cross 165,000 in 2026 amid AI boom",
           "url": "https://m.economictimes.com/tech/technology/year-in-review-global-tech-layoffs-cross-165000-in-2026-amid-ai-boom/articleshow/136896912.cms",
           "source": "The Economic Times"
+        },
+        {
+          "title": "Spotify Cuts 400 Jobs, Meta 8,000: Tech Layoffs Tracker",
+          "url": "https://shattered.io/tech-layoffs-tracker-spotify-400-meta-8000-amazon-disney-intel-apple-dec-19/",
+          "source": "shattered.io"
         },
         {
           "title": "Could AI job cuts slow Bengaluru home sales? Here's how IT workforce layoffs could impact the housing market",
@@ -19335,6 +19484,11 @@
           "title": "劲牌宣布不因AI减员降薪并拟缩短工时，快消行业反思AI收益分配与增长逻辑",
           "url": "https://www.huxiu.com/article/4914908.html",
           "source": "虎嗅网"
+        },
+        {
+          "title": "中国劲酒用上AI，给员工涨薪放假，太羡慕了",
+          "url": "https://www.pai.com.cn/p/01ma4fjqnzcdsc0255b0vay4xa",
+          "source": "电商派"
         }
       ]
     },
@@ -19463,27 +19617,27 @@
       ]
     },
     {
-      "title": "科技裁员追踪称Spotify裁员约400人并波及多家公司",
-      "url": "https://shattered.io/tech-layoffs-tracker-spotify-400-meta-8000-amazon-disney-intel-apple-dec-19/",
-      "source": "shattered.io",
-      "topic": "组织变化",
-      "published_at": "2026-12-19T17:03:13.000Z",
-      "excerpt": "报道汇总Spotify约裁5%、Amazon数百岗位及Meta等公司的裁员信息，并提醒部分条目尚未获公司确认。",
+      "title": "北京为一人公司创业者筹办500人拼桌年会",
+      "url": "https://www.huxiu.com/article/4915089.html",
+      "source": "虎嗅网",
+      "topic": "其他背景",
+      "published_at": "2026-12-20T09:50:42.000Z",
+      "excerpt": "北京主办方计划招募500名一人公司创业者、席开50桌，参与者覆盖AI、法律和自媒体领域。",
       "score": 70.5,
       "score1": 70,
       "score2": 71,
       "independent_sources": 1,
       "roles": [
-        "软件工程师",
-        "平台工程师",
-        "技术负责人"
+        "一人公司创业者",
+        "创业服务运营",
+        "酒店会务"
       ],
-      "domestic_relevance": "国内科技从业者可参考海外裁员核验方法及软件团队预算影响",
+      "domestic_relevance": "一人公司创业者可参考低成本社交、资源交换和合作撮合",
       "evidence": [
         {
-          "title": "Spotify Cuts 400 Jobs, Meta 8,000: Tech Layoffs Tracker",
-          "url": "https://shattered.io/tech-layoffs-tracker-spotify-400-meta-8000-amazon-disney-intel-apple-dec-19/",
-          "source": "shattered.io"
+          "title": "一人公司兴起催生拼桌年会：北京计划500人50桌，酒店年会转向拼单化",
+          "url": "https://www.huxiu.com/article/4915089.html",
+          "source": "虎嗅网"
         }
       ]
     },
@@ -19559,6 +19713,70 @@
           "title": "Digital Business Manager 数字化业务拓展与解决方案顾问",
           "url": "https://jobs.siemens.com.cn/siemens/position/detail?positionId=6b278ced5643cc5f6a5a174c&recruitmentType=SOCIALRECRUITMENT&currentLang=cn",
           "source": "西门子中国"
+        }
+      ]
+    },
+    {
+      "title": "苹果招聘Siri智能体建模机器学习研究工程师",
+      "url": "https://www.ithome.com/1/044/635.htm",
+      "source": "IT之家",
+      "topic": "AI 应用",
+      "published_at": "2026-12-19T22:49:10.000Z",
+      "excerpt": "苹果Siri团队招聘机器学习研究工程师，研究模型理解请求、推理执行任务及端侧运行效率。",
+      "score": 69,
+      "score1": 67,
+      "score2": 71,
+      "independent_sources": 6,
+      "roles": [
+        "机器学习研究工程师",
+        "AI智能体工程师"
+      ],
+      "domestic_relevance": "AI产品、机器学习与端侧推理岗位可参考智能体研发方向",
+      "evidence": [
+        {
+          "title": "苹果招聘Siri智能体建模工程师",
+          "url": "https://www.36kr.com/newsflashes/4119832786571526",
+          "source": "36kr"
+        },
+        {
+          "title": "苹果Siri团队：正研发新一代AI智能体",
+          "url": "https://es.tradingview.com/news/gelonghui:54771bffce3f9:0/",
+          "source": "TradingView"
+        },
+        {
+          "title": "苹果发力端侧AI智能体 正研发新一代Siri服务全球10亿用户",
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591662.htm",
+          "source": "cnBeta"
+        },
+        {
+          "title": "苹果为 Siri 智能体招兵买马，进一步探索 AI 智能体布局",
+          "url": "https://www.ithome.com/1/044/635.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "苹果招聘Siri智能体建模工程师，推进本地化AI研发",
+          "url": "https://www.donews.com/news/detail/8/6805119.html",
+          "source": "DoNews"
+        },
+        {
+          "title": "苹果为Siri智能体招兵买马，进一步探索AI智能体布局",
+          "url": "https://tech.ifeng.com/c/8z05bG2F3x2",
+          "source": "凤凰网科技"
+        },
+        {
+          "title": "苹果招聘Siri智能体建模工程师，正构建下一代智能体",
+          "url": "https://www.bjnews.com.cn/detail/1797735463129137.html",
+          "source": "新京报"
+        },
+        {
+          "title": "苹果宣布正研发下一代Siri智能体，招聘信息公布：寻求机器学习研究工程师，基本年薪约100万至151万元人民币",
+          "url": "https://finance.sina.com.cn/wm/2026-12-20/doc-inketzea3680942.shtml",
+          "source": "新浪财经"
+        },
+        {
+          "title": "苹果为Siri智能体招人，基本工资超百万元",
+          "url": "https://m.21jingji.com/article/20261220/herald/bf81db33492dd75eb9a8c72540b0ecfc.html",
+          "source": "21世纪经济报道 · 公司"
         }
       ]
     },
@@ -19641,144 +19859,6 @@
           "title": "【关爱新就业形态劳动者】200家驿站焕新温暖城市奔跑者",
           "url": "https://www.workercn.cn/papers/grrb/2026/12/20/1/news-5.html",
           "source": "工人日报"
-        }
-      ]
-    },
-    {
-      "title": "苹果招聘岗位透露新一代Siri智能体研发计划",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591662.htm",
-      "source": "cnBeta",
-      "topic": "工程与技能",
-      "published_at": "2026-12-20T08:25:30.000Z",
-      "excerpt": "苹果招聘Siri智能体建模工程师，目标让模型理解需求、自主推理并在iPhone等设备端运行。",
-      "score": 66.5,
-      "score1": 67,
-      "score2": 66,
-      "independent_sources": 6,
-      "roles": [
-        "机器学习工程师",
-        "AI智能体工程师"
-      ],
-      "domestic_relevance": "国内AI工程师可参考端侧智能体岗位对模型训练、推理效率和多应用协同的要求。",
-      "evidence": [
-        {
-          "title": "苹果招聘Siri智能体建模工程师",
-          "url": "https://www.36kr.com/newsflashes/4119832786571526",
-          "source": "36kr"
-        },
-        {
-          "title": "苹果Siri团队：正研发新一代AI智能体",
-          "url": "https://es.tradingview.com/news/gelonghui:54771bffce3f9:0/",
-          "source": "TradingView"
-        },
-        {
-          "title": "苹果发力端侧AI智能体 正研发新一代Siri服务全球10亿用户",
-          "url": "https://www.cnbeta.com.tw/articles/tech/1591662.htm",
-          "source": "cnBeta"
-        },
-        {
-          "title": "苹果为 Siri 智能体招兵买马，进一步探索 AI 智能体布局",
-          "url": "https://www.ithome.com/1/044/635.htm",
-          "source": "IT之家"
-        },
-        {
-          "title": "苹果招聘Siri智能体建模工程师，推进本地化AI研发",
-          "url": "https://www.donews.com/news/detail/8/6805119.html",
-          "source": "DoNews"
-        },
-        {
-          "title": "苹果为Siri智能体招兵买马，进一步探索AI智能体布局",
-          "url": "https://tech.ifeng.com/c/8z05bG2F3x2",
-          "source": "凤凰网科技"
-        },
-        {
-          "title": "苹果招聘Siri智能体建模工程师，正构建下一代智能体",
-          "url": "https://www.bjnews.com.cn/detail/1797735463129137.html",
-          "source": "新京报"
-        },
-        {
-          "title": "苹果宣布正研发下一代Siri智能体，招聘信息公布：寻求机器学习研究工程师，基本年薪约100万至151万元人民币",
-          "url": "https://finance.sina.com.cn/wm/2026-12-20/doc-inketzea3680942.shtml",
-          "source": "新浪财经"
-        },
-        {
-          "title": "苹果为Siri智能体招人，基本工资超百万元",
-          "url": "https://m.21jingji.com/article/20261220/herald/bf81db33492dd75eb9a8c72540b0ecfc.html",
-          "source": "21世纪经济报道 · 公司"
-        }
-      ]
-    },
-    {
-      "title": "网易员工因外传敏感工作信息被解除劳动合同",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591588.htm",
-      "source": "cnBeta",
-      "topic": "其他背景",
-      "published_at": "2026-12-19T14:10:12.000Z",
-      "excerpt": "报道指网易员工将敏感工作信息传播到外部群聊，公司据员工手册解除劳动关系并保留追责权利。",
-      "score": 65.5,
-      "score1": 65,
-      "score2": 66,
-      "independent_sources": 1,
-      "roles": [
-        "游戏音频工程师",
-        "互联网员工",
-        "信息安全人员"
-      ],
-      "domestic_relevance": "国内互联网员工和管理者可参考泄露敏感工作信息导致解除劳动关系的纪律边界。",
-      "evidence": [
-        {
-          "title": "网易一员工因“泄露敏感信息至外部群聊”被通报开除 官方暂无回应",
-          "url": "https://www.cnbeta.com.tw/articles/tech/1591588.htm",
-          "source": "cnBeta"
-        }
-      ]
-    },
-    {
-      "title": "新加坡员工获工会协助谈判重组离职配套",
-      "url": "https://www.zaobao.com.sg/news/singapore/story20261220-10159803",
-      "source": "联合早报",
-      "topic": "组织变化",
-      "published_at": "2026-12-19T21:00:00.000Z",
-      "excerpt": "公司重组撤销岗位后仅提出替代通知金，员工向工会求助并整理绩效与诉求，最终协商获得更好离职配套。",
-      "score": 65.5,
-      "score1": 66,
-      "score2": 65,
-      "independent_sources": 1,
-      "roles": [
-        "员工",
-        "人力资源",
-        "工会代表"
-      ],
-      "domestic_relevance": "国内员工可参考重组离职谈判、替代通知金与工会协助",
-      "evidence": [
-        {
-          "title": "说法识法：收到离职协议别急签字 替代通知金非裁员补偿 裁员与解雇性质须分清",
-          "url": "https://www.zaobao.com.sg/news/singapore/story20261220-10159803",
-          "source": "联合早报"
-        }
-      ]
-    },
-    {
-      "title": "海外团队新增15个中高级Go开发岗位",
-      "url": "https://www.v2ex.com/t/1266046",
-      "source": "V2EX 多节点 · 职场招聘与程序员",
-      "topic": "其他背景",
-      "published_at": "2026-12-20T06:30:34.000Z",
-      "excerpt": "帖子披露15个海外全职Onsite岗位，月薪3.5万至7万元，要求3年以上Go经验及高并发、分布式系统能力。",
-      "score": 63.5,
-      "score1": 62,
-      "score2": 65,
-      "independent_sources": 1,
-      "roles": [
-        "Go开发工程师",
-        "分布式系统工程师"
-      ],
-      "domestic_relevance": "中高级Go工程师可参考海外岗位对分布式、高并发和系统设计能力的要求。",
-      "evidence": [
-        {
-          "title": "海外科技团队急招中/高级 Go 开发（15 HC）| 35K-70K RMB/月 | 正规工签",
-          "url": "https://www.v2ex.com/t/1266046",
-          "source": "V2EX用户/海外团队委托"
         }
       ]
     }
@@ -19951,9 +20031,16 @@
     {
       "topic": "职业发展",
       "slug": "career-growth",
-      "count": 422,
+      "count": 424,
       "sources": 39,
       "items": [
+        {
+          "title": "想把工作AI化？先从这里开始！",
+          "url": "https://www.bilibili.com/video/BV1DZUhzyECZ",
+          "source": "creator-laozeng",
+          "published_at": "2026-12-20T12:00:00.000Z",
+          "excerpt": ""
+        },
         {
           "title": "打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？",
           "url": "https://www.tmtpost.com/8246734.html",
@@ -19981,6 +20068,13 @@
           "source": "cnblogs-news",
           "published_at": "2026-12-20T06:36:57.000Z",
           "excerpt": "五位重度用户的产品观察。 定焦 One(dingjiaoone)原创 作者 |陈丹金玙璠雷晶王璐李梦冉 编辑 | 王璐 2026 年,大厂扎堆 AI 办公,腾讯、阿里和字节展开正面竞争。 WorkBuddy 日活已超过 1000 万,豆包工作日活突破 1200 万,据 QuestMobile 统计, 本文链接"
+        },
+        {
+          "title": "老板提离谱要求怎么办？千万别当场拒绝和要资源！",
+          "url": "https://www.bilibili.com/video/BV1wxULzHELK",
+          "source": "creator-laozeng",
+          "published_at": "2026-12-19T23:30:00.000Z",
+          "excerpt": ""
         },
         {
           "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on bus",
@@ -20044,20 +20138,6 @@
           "source": "creator-alison",
           "published_at": "2026-12-17T21:59:41.000Z",
           "excerpt": "It’s “where are you now?” month at Ask a Manager, and all December I’m running updates from people who had their letters here answered in the past. Remember the letter-w…"
-        },
-        {
-          "title": "update: managing ADHD at work when you can’t use medication",
-          "url": "https://www.askamanager.org/2026/12/update-managing-adhd-at-work-when-you-cant-use-medication.html",
-          "source": "creator-alison",
-          "published_at": "2026-12-17T20:29:34.000Z",
-          "excerpt": "It’s “where are you now?” month at Ask a Manager, and all December I’m running updates from people who had their letters here answered in the past. There will be more po…"
-        },
-        {
-          "title": "8 remote jobs hiring this week (worldwide + salaries up to $148K)",
-          "url": "https://itsatravelod.substack.com/p/list-dec17",
-          "source": "creator-andrea",
-          "published_at": "2026-12-17T19:59:00.000Z",
-          "excerpt": "I research and find legit remote jobs to save you time in your remote job search. Hiring worldwide, paying well & offering cool benefits & perks. Here are this week’s op…"
         }
       ]
     },
