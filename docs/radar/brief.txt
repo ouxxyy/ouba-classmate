@@ -1,14 +1,14 @@
-AI职场雷达 · 2026-12-19
+AI职场雷达 · 2026-12-20
 
-1. OpenAI披露研究人员监督智能体的情况
-https://openai.com/index/human-oversight-of-ai-research
-2. OpenAI与Etched展示模型辅助芯片内核开发
-https://openai.com/index/faster-inference-with-etched
-3. 报道称电脑智能体可修改稿件但使用成本高
-https://www.nbd.com.cn/articles/2026-12-19/4682382.html
-4. Seven Starling 在美国招聘资深工程师
-https://himalayas.app/companies/seven-starling/jobs/staff-engineer
-5. 腾讯在广州招聘微信小店售后产品策划
-https://careers.tencent.com/jobdesc.html?postId=2089620347539341312
+1. 重庆发布34条稳就业稳企业政策举措
+https://www.cqcb.com/news/28/2026-12-20/6278120.html
+2. 武汉天马与技术工人协商定向涨薪和晋升
+http://www.pjtime.com/2026/12/303168567369.shtml
+3. 贝壳调整贝好家汇报线并强化新房业务
+https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeurzu3502479.shtml
+4. DeepSeek升级3FS并披露缓存系统工程实践
+https://www.tmtpost.com/8246901.html
+5. 北京朝阳开园首个人工智能安全产业园
+https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html
 
-完整日报 https://oubacareer.com/radar/daily/2026-12-19/
+完整日报 https://oubacareer.com/radar/daily/2026-12-20/

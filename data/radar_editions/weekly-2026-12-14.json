@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
   "kind": "weekly",
-  "through": "2026-12-19T15:27:14.271Z",
+  "through": "2026-12-20T15:03:56.144Z",
   "partial": true,
   "revision": 1,
   "boards": [
@@ -35,11 +35,11 @@
     },
     {
       "name": "国家24365就业平台 · 全国17城",
-      "count": 567
+      "count": 562
     },
     {
       "name": "国聘网 · 全国国央企与名企",
-      "count": 208
+      "count": 210
     },
     {
       "name": "电鸭社区 · 互联网与远程带薪岗",
@@ -64,14 +64,14 @@
   ],
   "links": [
     {
+      "title": "霍楚尔否决针对纽约雇主的AI就业影响报告强制令",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inketzar9793474.shtml",
+      "source": "环球市场播报"
+    },
+    {
       "title": "Anthropic报告：AI未对失业率或工资有明显影响",
       "url": "https://www.eeo.com.cn/2026/1216/1128433.shtml",
       "source": "经济观察报 · 科技与互联网"
-    },
-    {
-      "title": "Anthropic研究：AI推高美国生产率，但尚未带动薪资上涨",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeimhm1830445.shtml",
-      "source": "环球市场播报"
     },
     {
       "title": "脉脉发布2026年度人才洞察：AI岗位量增长173.1%，Agent开发领跑热招技术岗",
@@ -89,19 +89,19 @@
       "source": "Sohu"
     },
     {
-      "title": "Syneos Health 招聘远程「Site Contracts Specialist I/ II - Sponsor dedicated」",
-      "url": "https://weworkremotely.com/remote-jobs/syneos-health-site-contracts-specialist-i-ii-sponsor-dedicated",
-      "source": "Syneos Health"
+      "title": "NBA薪资突破5亿的球员",
+      "url": "https://m.hupu.com/score-item/common_second/3763876",
+      "source": "虎扑"
     },
     {
-      "title": "The Nielsen Company 招聘远程「IT Support Specialist II」",
-      "url": "https://weworkremotely.com/remote-jobs/the-nielsen-company-it-support-specialist-ii",
-      "source": "The Nielsen Company"
+      "title": "公鹿违规操作薪资帽遭重罚 被剥夺首轮选秀权兼罚款千万美元",
+      "url": "https://www.zaobao.com.sg/news/sports/story20261220-10182484",
+      "source": "联合早报"
     },
     {
-      "title": "13人！芜湖一国企公开招聘",
-      "url": "https://finance.sina.com.cn/wm/2026-12-19/doc-inkestkq9507901.shtml",
-      "source": "新浪财经"
+      "title": "Blockaid 招聘「Business Development Representative- UK」（United Kingdom）",
+      "url": "https://himalayas.app/companies/blockaid/jobs/business-development-representative-uk",
+      "source": "Blockaid"
     }
   ]
 }
