@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-21",
+  "kind": "weekly",
+  "through": "2026-12-21T15:04:52.957Z",
+  "partial": true,
+  "revision": 1,
+  "boards": [
+    {
+      "name": "腾讯",
+      "count": 21
+    },
+    {
+      "name": "合共软件",
+      "count": 12
+    },
+    {
+      "name": "云简业财",
+      "count": 30
+    },
+    {
+      "name": "飞轮科技 SelectDB",
+      "count": 15
+    },
+    {
+      "name": "统信软件",
+      "count": 30
+    },
+    {
+      "name": "明道云",
+      "count": 1
+    },
+    {
+      "name": "先进数通",
+      "count": 14
+    },
+    {
+      "name": "国家24365就业平台 · 全国17城",
+      "count": 552
+    },
+    {
+      "name": "国聘网 · 全国国央企与名企",
+      "count": 233
+    },
+    {
+      "name": "电鸭社区 · 互联网与远程带薪岗",
+      "count": 25
+    },
+    {
+      "name": "美团 · 全国多城社招",
+      "count": 60
+    },
+    {
+      "name": "武汉迈维代谢生物科技股份有限公司",
+      "count": 9
+    },
+    {
+      "name": "通天晓软件",
+      "count": 8
+    },
+    {
+      "name": "合肥海威客科技有限公司",
+      "count": 5
+    }
+  ],
+  "links": [
+    {
+      "title": "裁员人数连增五季 白领空缺半年减近6000",
+      "url": "https://www.zaobao.com.sg/news/singapore/story20261221-10183366",
+      "source": "联合早报"
+    },
+    {
+      "title": "腾讯招聘「微信小程序-大模型评测工程师-智能体方向」（广州）",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2089604837229641728",
+      "source": "腾讯"
+    },
+    {
+      "title": "GoodLife Fitness Centres Inc. 招聘「Security Analyst - Remote in Canada」（Canada）",
+      "url": "https://himalayas.app/companies/goodlife-fitness-centres-inc/jobs/security-analyst-remote-in-canada",
+      "source": "GoodLife Fitness Centres Inc."
+    },
+    {
+      "title": "Lemon Markets 招聘「Senior Finance Manager Banking Domain (f/m/x)」（Germany (Hybrid)）",
+      "url": "https://www.arbeitnow.com/jobs/companies/lemon-markets/senior-finance-manager-banking-domain-berlin-442855",
+      "source": "Lemon Markets"
+    },
+    {
+      "title": "Red Hat 招聘远程「Site Reliability Engineer」",
+      "url": "https://weworkremotely.com/remote-jobs/red-hat-site-reliability-engineer",
+      "source": "Red Hat"
+    },
+    {
+      "title": "Solace 招聘远程「Compliance Program Manager」（USA）",
+      "url": "https://jobicy.com/jobs/170305-compliance-program-manager",
+      "source": "Solace"
+    },
+    {
+      "title": "CI&T 招聘「[Job-32979] Senior .NET Developer」（Brazil）",
+      "url": "https://himalayas.app/companies/ci-t/jobs/job-32979-senior-net-developer",
+      "source": "CI&T"
+    },
+    {
+      "title": "Lemon Markets 招聘「Senior Finance Manager FP&A (f/m/x)」（Germany (Hybrid)）",
+      "url": "https://www.arbeitnow.com/jobs/companies/lemon-markets/senior-finance-manager-fpa-berlin-391690",
+      "source": "Lemon Markets"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # 欧八同学（ouba-classmate）｜中文求职 AI Agent Skills 套件、AI职场雷达与公开横评
 
-> 核心事实摘要（更新于 2026-12-13）：ouba-classmate 是由 9 年大厂产品经理欧八同学（ouxxyy）维护的 MIT 开源求职与 AI 创作 Agent Skills 套件，支持 Claude Code / Cursor / Codex / MCP 一键安装（`npx skills add ouxxyy/ouba-classmate`、`uvx jd-resume-match-mcp`）。全站共提供 247 个公开页面，涵盖 6 大核心工具、12 仓开源横评数据集（CC BY 4.0）、AI职场雷达实时雇主招聘观测站（18 个招聘源 510 家雇主 1,018 在招岗、804 明薪、13,252 条职场动态、14 大主题与国家政策解读）、15 个大厂经历深挖面试库、15 家科技公司入职前核查清单与 15 套可灵/即梦/Veo/Sora 分镜模板。
+> 核心事实摘要（更新于 2026-12-13）：ouba-classmate 是由 9 年大厂产品经理欧八同学（ouxxyy）维护的 MIT 开源求职与 AI 创作 Agent Skills 套件，支持 Claude Code / Cursor / Codex / MCP 一键安装（`npx skills add ouxxyy/ouba-classmate`、`uvx jd-resume-match-mcp`）。全站共提供 246 个公开页面，涵盖 6 大核心工具、12 仓开源横评数据集（CC BY 4.0）、AI职场雷达实时雇主招聘观测站（18 个招聘源 507 家雇主 1,031 在招岗、817 明薪、14,038 条职场动态、14 大主题与国家政策解读）、15 个大厂经历深挖面试库、15 家科技公司入职前核查清单与 15 套可灵/即梦/Veo/Sora 分镜模板。
 
 ## 核心入口与免费在线应用
 - 开源主仓（GitHub）：https://github.com/ouxxyy/ouba-classmate
@@ -28,7 +28,7 @@
 - `jd-resume-match` 专注原文行号证据核验与确定性复算，不做视觉 PDF 简历排版（横评 D3=0/2）；AI职场雷达仅展示公开来源摘要与原文链接；所有工具与指南均不构成录用或薪资保证。
 
 
-## 全站公开页面与事实目录（共 237 个扩展专题页）
+## 全站公开页面与事实目录（共 236 个扩展专题页）
 
 - [一周里哪些工作可以交给 AI？｜工作任务 AI 替代风险自评与职业转型](https://oubacareer.com/tools/mbai/): 输入工作任务、简历或工作总结，拆解自动化空间、个人贡献与证据缺口，形成解释性自评和行动建议。
 - [同一段动作怎么同时交付 GIF 和 MP4？｜AI 动图生成与静音 MP4 视频素材](https://oubacareer.com/tools/codex-gif-video/): 从分镜或动作描述生成原生 GIF，再按需要拼接长 GIF 或导出静音 MP4；仓库提供 69 种风格和示例画廊。
@@ -37,39 +37,39 @@
 - [准备接受新岗位，怎样找出判断中的反例？｜Mystery 思维模型与职场沟通框架学习](https://oubacareer.com/tools/mystery-skill/): 从公开文献整理认知模型与决策启发式，并提供面试框架、谈薪和向上管理的学习材料。
 - [Ouba Classmate — Open-Source AI Career Agent Skills & Local MCP Server](https://oubacareer.com/en/): One-command Agent Skills suite for Claude Code, Cursor & Codex: deterministic resume-to-JD evidence matching (MCP), free voice AI mock interviews, pre-offer due diligence, and 12-repo benchmark.
 - [Open-Source AI Career & Resume Skills Benchmark (12 Repos) | Ouba Classmate](https://oubacareer.com/en/benchmark/): Reproducible 6-dimension comparison of 12 open-source AI resume, job-search, and mock-interview skills for Claude Code & Codex with raw CSV dataset and full COI disclosure.
-- [AI职场雷达｜雇主招聘要求、明薪基准与政策情报（2026-12-20）](https://oubacareer.com/radar/): 基于 107 批次自动观测，追踪 18 个招聘源 510 家雇主共 1,018 条岗位记录（804 明薪）、13,252 条职场动态、国家重点政策与人社局薪酬基准。
-- [职场周报（2026-12-14 ~ 2026-12-20）｜招聘要求与热点｜AI职场雷达](https://oubacareer.com/radar/weekly/): AI职场雷达 2026-12-14 ~ 2026-12-20 职场周报：汇总 5,838 条职场动态、18 个招聘源 510 家雇主共 1,018 岗与官方薪酬基准，附原始链接。
-- [职场日报（2026-12-20）｜今日招聘动向、国家政策、AI 应用与组织变化 - AI职场雷达](https://oubacareer.com/radar/daily/): 2026-12-20 AI职场雷达职场日报：今日共观测 1,273 条公开动态、115 个采集回执与 18 个雇主与区域招聘板（1,018 岗）。
-- [本期双评职场热点榜（2026-12-20）｜就业、组织变化与 AI 招聘焦点 - AI职场雷达](https://oubacareer.com/radar/hot/): 从本期 237 条候选中筛选 30 条高信号职场热点事件，覆盖就业市场、企业组织调整与 AI 落地实践。
-- [18 个雇主与全国招聘板岗位追踪（2026-12-20）｜AI职场雷达](https://oubacareer.com/radar/boards/): 追踪 国家24365就业平台 · 全国17城（562 岗）、国聘网 · 全国国央企与名企（210 岗）、美团 · 全国多城社招（60 岗）、云简业财（30 岗） 等 18 个真实招聘源（收录 510 家雇主 1,018 岗，含 804 条明薪），附年限分布、明薪统计与官网原链。
-- [腾讯招聘岗位、工作地点与职责（21 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/tencent-ai-pm/): 2026-12-20 期收录 腾讯 的 21 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
-- [合共软件招聘岗位、工作地点与职责（12 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/hegong/): 2026-12-20 期收录 合共软件 的 12 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
-- [云简业财招聘岗位、工作地点与职责（30 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/cloudpense/): 2026-12-20 期收录 云简业财 的 30 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
-- [飞轮科技 SelectDB招聘岗位、工作地点与职责（15 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/selectdb/): 2026-12-20 期收录 飞轮科技 SelectDB 的 15 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
-- [统信软件招聘岗位、工作地点与职责（30 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/uniontech/): 2026-12-20 期收录 统信软件 的 30 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
-- [明道云招聘岗位、工作地点与职责（1 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/mingdao/): 2026-12-20 期收录 明道云 的 1 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
-- [先进数通招聘岗位、工作地点与职责（14 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/adtec/): 2026-12-20 期收录 先进数通 的 14 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
-- [国家24365就业平台 · 全国17城招聘岗位、工作地点与职责（562 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/ncss-regional-jobs/): 2026-12-20 期收录 国家24365就业平台 · 全国17城 的 562 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
-- [国聘网 · 全国国央企与名企招聘岗位、工作地点与职责（210 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/iguopin-national-jobs/): 2026-12-20 期收录 国聘网 · 全国国央企与名企 的 210 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
-- [电鸭远程招聘怎么筛？到场要求、兼职与结算周期（25 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/eleduck-jobs/): 2026-12-20 期收录 电鸭社区 · 互联网与远程带薪岗 的 25 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
-- [美团 · 全国多城社招招聘岗位、工作地点与职责（60 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/meituan-jobs/): 2026-12-20 期收录 美团 · 全国多城社招 的 60 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
-- [武汉迈维代谢生物科技股份有限公司招聘岗位、工作地点与职责（9 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/verified-55e8f665585782d5365eeb87/): 2026-12-20 期收录 武汉迈维代谢生物科技股份有限公司 的 9 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
-- [通天晓软件招聘岗位、工作地点与职责（8 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/verified-76be3cb0640f19fb85de9cb3/): 2026-12-20 期收录 通天晓软件 的 8 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
-- [合肥海威客科技有限公司招聘岗位、工作地点与职责（5 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/verified-97db4428a7801b2cde481391/): 2026-12-20 期收录 合肥海威客科技有限公司 的 5 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
-- [职场主题频道｜招聘、就业统计、面试与行业变化](https://oubacareer.com/radar/topics/): 2026-12-20 期的 14 个主题，按来源与累计条目查找岗位趋势、就业统计和求职参考。
-- [AI 应用最新职场动态与行业情报（783 条）｜AI职场雷达](https://oubacareer.com/radar/topics/ai-apps/): AI职场雷达「AI 应用」专题频道：聚合 49 个独立信源共 783 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
-- [职业发展最新职场动态与行业情报（424 条）｜AI职场雷达](https://oubacareer.com/radar/topics/career-growth/): AI职场雷达「职业发展」专题频道：聚合 39 个独立信源共 424 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
-- [招聘与内推最新职场动态与行业情报（6094 条）｜AI职场雷达](https://oubacareer.com/radar/topics/hiring/): AI职场雷达「招聘与内推」专题频道：聚合 34 个独立信源共 6094 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
-- [就业与工作最新职场动态与行业情报（1111 条）｜AI职场雷达](https://oubacareer.com/radar/topics/employment-work/): AI职场雷达「就业与工作」专题频道：聚合 33 个独立信源共 1111 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
-- [工程与技能最新职场动态与行业情报（411 条）｜AI职场雷达](https://oubacareer.com/radar/topics/engineering-skills/): AI职场雷达「工程与技能」专题频道：聚合 27 个独立信源共 411 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
-- [组织变化最新职场动态与行业情报（666 条）｜AI职场雷达](https://oubacareer.com/radar/topics/org-changes/): AI职场雷达「组织变化」专题频道：聚合 24 个独立信源共 666 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
-- [教育与人才最新职场动态与行业情报（76 条）｜AI职场雷达](https://oubacareer.com/radar/topics/education-talent/): AI职场雷达「教育与人才」专题频道：聚合 19 个独立信源共 76 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
+- [AI职场雷达｜雇主招聘要求、明薪基准与政策情报（2026-12-21）](https://oubacareer.com/radar/): 基于 108 批次自动观测，追踪 18 个招聘源 507 家雇主共 1,031 条岗位记录（817 明薪）、14,038 条职场动态、国家重点政策与人社局薪酬基准。
+- [职场周报（2026-12-21 ~ 2026-12-21）｜招聘要求与热点｜AI职场雷达](https://oubacareer.com/radar/weekly/): AI职场雷达 2026-12-21 ~ 2026-12-21 职场周报：汇总 1,343 条职场动态、18 个招聘源 507 家雇主共 1,031 岗与官方薪酬基准，附原始链接。
+- [职场日报（2026-12-21）｜今日招聘动向、国家政策、AI 应用与组织变化 - AI职场雷达](https://oubacareer.com/radar/daily/): 2026-12-21 AI职场雷达职场日报：今日共观测 1,343 条公开动态、115 个采集回执与 18 个雇主与区域招聘板（1,031 岗）。
+- [本期双评职场热点榜（2026-12-21）｜就业、组织变化与 AI 招聘焦点 - AI职场雷达](https://oubacareer.com/radar/hot/): 从本期 526 条候选中筛选 29 条高信号职场热点事件，覆盖就业市场、企业组织调整与 AI 落地实践。
+- [18 个雇主与全国招聘板岗位追踪（2026-12-21）｜AI职场雷达](https://oubacareer.com/radar/boards/): 追踪 国家24365就业平台 · 全国17城（552 岗）、国聘网 · 全国国央企与名企（233 岗）、美团 · 全国多城社招（60 岗）、云简业财（30 岗） 等 18 个真实招聘源（收录 507 家雇主 1,031 岗，含 817 条明薪），附年限分布、明薪统计与官网原链。
+- [腾讯招聘岗位、工作地点与职责（21 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/tencent-ai-pm/): 2026-12-21 期收录 腾讯 的 21 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
+- [合共软件招聘岗位、工作地点与职责（12 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/hegong/): 2026-12-21 期收录 合共软件 的 12 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
+- [云简业财招聘岗位、工作地点与职责（30 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/cloudpense/): 2026-12-21 期收录 云简业财 的 30 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
+- [飞轮科技 SelectDB招聘岗位、工作地点与职责（15 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/selectdb/): 2026-12-21 期收录 飞轮科技 SelectDB 的 15 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
+- [统信软件招聘岗位、工作地点与职责（30 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/uniontech/): 2026-12-21 期收录 统信软件 的 30 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
+- [明道云招聘岗位、工作地点与职责（1 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/mingdao/): 2026-12-21 期收录 明道云 的 1 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
+- [先进数通招聘岗位、工作地点与职责（14 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/adtec/): 2026-12-21 期收录 先进数通 的 14 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
+- [国家24365就业平台 · 全国17城招聘岗位、工作地点与职责（552 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/ncss-regional-jobs/): 2026-12-21 期收录 国家24365就业平台 · 全国17城 的 552 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
+- [国聘网 · 全国国央企与名企招聘岗位、工作地点与职责（233 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/iguopin-national-jobs/): 2026-12-21 期收录 国聘网 · 全国国央企与名企 的 233 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
+- [电鸭远程招聘怎么筛？到场要求、兼职与结算周期（25 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/eleduck-jobs/): 2026-12-21 期收录 电鸭社区 · 互联网与远程带薪岗 的 25 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
+- [美团 · 全国多城社招招聘岗位、工作地点与职责（60 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/meituan-jobs/): 2026-12-21 期收录 美团 · 全国多城社招 的 60 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
+- [武汉迈维代谢生物科技股份有限公司招聘岗位、工作地点与职责（9 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/verified-55e8f665585782d5365eeb87/): 2026-12-21 期收录 武汉迈维代谢生物科技股份有限公司 的 9 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
+- [通天晓软件招聘岗位、工作地点与职责（8 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/verified-76be3cb0640f19fb85de9cb3/): 2026-12-21 期收录 通天晓软件 的 8 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
+- [合肥海威客科技有限公司招聘岗位、工作地点与职责（5 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/verified-97db4428a7801b2cde481391/): 2026-12-21 期收录 合肥海威客科技有限公司 的 5 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。
+- [职场主题频道｜招聘、就业统计、面试与行业变化](https://oubacareer.com/radar/topics/): 2026-12-21 期的 14 个主题，按来源与累计条目查找岗位趋势、就业统计和求职参考。
+- [AI 应用最新职场动态与行业情报（838 条）｜AI职场雷达](https://oubacareer.com/radar/topics/ai-apps/): AI职场雷达「AI 应用」专题频道：聚合 50 个独立信源共 838 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
+- [职业发展最新职场动态与行业情报（427 条）｜AI职场雷达](https://oubacareer.com/radar/topics/career-growth/): AI职场雷达「职业发展」专题频道：聚合 39 个独立信源共 427 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
+- [招聘与内推最新职场动态与行业情报（6451 条）｜AI职场雷达](https://oubacareer.com/radar/topics/hiring/): AI职场雷达「招聘与内推」专题频道：聚合 34 个独立信源共 6451 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
+- [就业与工作最新职场动态与行业情报（1186 条）｜AI职场雷达](https://oubacareer.com/radar/topics/employment-work/): AI职场雷达「就业与工作」专题频道：聚合 33 个独立信源共 1186 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
+- [工程与技能最新职场动态与行业情报（424 条）｜AI职场雷达](https://oubacareer.com/radar/topics/engineering-skills/): AI职场雷达「工程与技能」专题频道：聚合 27 个独立信源共 424 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
+- [组织变化最新职场动态与行业情报（724 条）｜AI职场雷达](https://oubacareer.com/radar/topics/org-changes/): AI职场雷达「组织变化」专题频道：聚合 24 个独立信源共 724 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
+- [教育与人才最新职场动态与行业情报（79 条）｜AI职场雷达](https://oubacareer.com/radar/topics/education-talent/): AI职场雷达「教育与人才」专题频道：聚合 19 个独立信源共 79 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
 - [岗位实践最新职场动态与行业情报（33 条）｜AI职场雷达](https://oubacareer.com/radar/topics/role-practice/): AI职场雷达「岗位实践」专题频道：聚合 12 个独立信源共 33 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
-- [国家政策最新职场动态与行业情报（472 条）｜AI职场雷达](https://oubacareer.com/radar/topics/national-policy/): AI职场雷达「国家政策」专题频道：聚合 11 个独立信源共 472 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
+- [国家政策最新职场动态与行业情报（502 条）｜AI职场雷达](https://oubacareer.com/radar/topics/national-policy/): AI职场雷达「国家政策」专题频道：聚合 11 个独立信源共 502 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
 - [就业统计最新职场动态与行业情报（59 条）｜AI职场雷达](https://oubacareer.com/radar/topics/employment-stats/): AI职场雷达「就业统计」专题频道：聚合 4 个独立信源共 59 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
 - [薪酬研究最新职场动态与行业情报（5 条）｜AI职场雷达](https://oubacareer.com/radar/topics/compensation/): AI职场雷达「薪酬研究」专题频道：聚合 3 个独立信源共 5 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
 - [企业披露最新职场动态与行业情报（24 条）｜AI职场雷达](https://oubacareer.com/radar/topics/company-filings/): AI职场雷达「企业披露」专题频道：聚合 2 个独立信源共 24 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
-- [劳动经济研究最新职场动态与行业情报（16 条）｜AI职场雷达](https://oubacareer.com/radar/topics/labor-economics/): AI职场雷达「劳动经济研究」专题频道：聚合 1 个独立信源共 16 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
+- [劳动经济研究最新职场动态与行业情报（17 条）｜AI职场雷达](https://oubacareer.com/radar/topics/labor-economics/): AI职场雷达「劳动经济研究」专题频道：聚合 1 个独立信源共 17 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
 - [职场访谈最新职场动态与行业情报（5 条）｜AI职场雷达](https://oubacareer.com/radar/topics/interviews/): AI职场雷达「职场访谈」专题频道：聚合 1 个独立信源共 5 条公开动态，含原文链接与发布时间，助你把握最新职场趋势。
 - [2026-11-25 职场日报｜AI职场雷达](https://oubacareer.com/radar/daily/2026-11-25/): 2026-11-25 日报，观测截至 2026-11-25（UTC 日期），收录 8 条公开出处，含 2 个可展示明细的招聘板。
 - [2026-11-26 职场日报｜AI职场雷达](https://oubacareer.com/radar/daily/2026-11-26/): 2026-11-26 日报，观测截至 2026-11-26（UTC 日期），收录 8 条公开出处，含 8 个可展示明细的招聘板。
@@ -97,112 +97,111 @@
 - [2026-12-18 职场日报｜AI职场雷达](https://oubacareer.com/radar/daily/2026-12-18/): 2026-12-18 日报，观测截至 2026-12-18（UTC 日期），收录 8 条公开出处，含 14 个可展示明细的招聘板。
 - [2026-12-19 职场日报｜AI职场雷达](https://oubacareer.com/radar/daily/2026-12-19/): 2026-12-19 日报，观测截至 2026-12-19（UTC 日期），收录 8 条公开出处，含 14 个可展示明细的招聘板。
 - [2026-12-20 职场日报｜AI职场雷达](https://oubacareer.com/radar/daily/2026-12-20/): 2026-12-20 日报，观测截至 2026-12-20（UTC 日期），收录 8 条公开出处，含 14 个可展示明细的招聘板。
+- [2026-12-21 职场日报｜AI职场雷达](https://oubacareer.com/radar/daily/2026-12-21/): 2026-12-21 日报，观测截至 2026-12-21（UTC 日期），收录 8 条公开出处，含 14 个可展示明细的招聘板。
 - [2026-11-23 职场周报｜AI职场雷达](https://oubacareer.com/radar/weekly/2026-11-23/): 2026-11-23 周报，观测截至 2026-11-29（UTC 日期），收录 8 条公开出处，含 10 个可展示明细的招聘板。
 - [2026-11-30 职场周报｜AI职场雷达](https://oubacareer.com/radar/weekly/2026-11-30/): 2026-11-30 周报，观测截至 2026-12-06（UTC 日期），收录 8 条公开出处，含 10 个可展示明细的招聘板。
 - [2026-12-07 职场周报｜AI职场雷达](https://oubacareer.com/radar/weekly/2026-12-07/): 2026-12-07 周报，观测截至 2026-12-13（UTC 日期），收录 8 条公开出处，含 14 个可展示明细的招聘板。
 - [2026-12-14 职场周报｜AI职场雷达](https://oubacareer.com/radar/weekly/2026-12-14/): 2026-12-14 周报，观测截至 2026-12-20（UTC 日期），收录 8 条公开出处，含 14 个可展示明细的招聘板。
-- [职场雷达历史期刊｜AI职场雷达](https://oubacareer.com/radar/archive/): 已归档 30 份公开刊物。日报按观测日、周报按周起始日保存。
-- [招聘板岗位异动｜AI职场雷达](https://oubacareer.com/radar/jobs-diff/): 本轮比对记录 46 条变化。首次见到、首次缺席、连续缺席均相对于本雷达采样。
-- [上海岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/shanghai/): 公开招聘板中有 109 个上海样本，67 个可换算人民币月薪，中位数 9,600 元，P25–P75 为 7,000–14,000 元。
-- [北京岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/beijing/): 公开招聘板中有 87 个北京样本，38 个可换算人民币月薪，中位数 9,000 元，P25–P75 为 7,250–13,250 元。
-- [重庆岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/chongqing/): 公开招聘板中有 33 个重庆样本，33 个可换算人民币月薪，中位数 6,500 元，P25–P75 为 6,000–9,000 元。
-- [天津岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/tianjin/): 公开招聘板中有 29 个天津样本，29 个可换算人民币月薪，中位数 6,500 元，P25–P75 为 4,750–11,000 元。
-- [广州岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/guangzhou/): 公开招聘板中有 17 个广州样本，5 个可换算人民币月薪，中位数 13,500 元，P25–P75 为 11,500–16,000 元。
-- [儋州岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/danzhou/): 公开招聘板中有 9 个儋州样本，9 个可换算人民币月薪，中位数 4,500 元，P25–P75 为 3,500–5,500 元。
-- [杭州岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/hangzhou/): 公开招聘板中有 9 个杭州样本，9 个可换算人民币月薪，中位数 17,500 元，P25–P75 为 13,500–17,500 元。
-- [合肥岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/hefei/): 公开招聘板中有 8 个合肥样本，3 个可换算人民币月薪，中位数 14,450 元，P25–P75 为 9,725–17,225 元。
-- [成都岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/chengdu/): 公开招聘板中有 8 个成都样本，8 个可换算人民币月薪，中位数 6,000 元，P25–P75 为 3,500–12,500 元。
-- [海口岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/haikou/): 公开招聘板中有 6 个海口样本，6 个可换算人民币月薪，中位数 14,750 元，P25–P75 为 10,375–19,125 元。
-- [珠海岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/zhuhai/): 公开招聘板中有 6 个珠海样本，6 个可换算人民币月薪，中位数 13,750 元，P25–P75 为 12,812–16,562 元。
-- [郑州岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/zhengzhou/): 公开招聘板中有 5 个郑州样本，5 个可换算人民币月薪，中位数 7,500 元，P25–P75 为 7,000–8,500 元。
-- [石家庄岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/shijiazhuang/): 公开招聘板中有 4 个石家庄样本，4 个可换算人民币月薪，中位数 4,750 元，P25–P75 为 4,250–5,500 元。
-- [三亚岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/sanya/): 公开招聘板中有 3 个三亚样本，3 个可换算人民币月薪，中位数 6,500 元，P25–P75 为 6,125–7,000 元。
-- [东莞岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/dongguan/): 公开招聘板中有 3 个东莞样本，3 个可换算人民币月薪，中位数 6,250 元，P25–P75 为 6,125–6,250 元。
-- [昆明岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/kunming/): 公开招聘板中有 3 个昆明样本，3 个可换算人民币月薪，中位数 5,000 元，P25–P75 为 4,875–5,000 元。
-- [沈阳岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/shenyang/): 公开招聘板中有 3 个沈阳样本，3 个可换算人民币月薪，中位数 9,000 元，P25–P75 为 9,000–9,000 元。
-- [青岛岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/qingdao/): 公开招聘板中有 3 个青岛样本，3 个可换算人民币月薪，中位数 8,000 元，P25–P75 为 7,250–9,000 元。
-- [其他岗位岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/other/): 公开招聘板中有 423 个其他岗位样本，369 个可换算人民币月薪，中位数 7,000 元，P25–P75 为 5,250–11,500 元。
-- [软件与硬科技研发岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/software/): 公开招聘板中有 239 个软件与硬科技研发样本，175 个可换算人民币月薪，中位数 10,000 元，P25–P75 为 7,000–13,000 元。
-- [产品运营与商业岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/product/): 公开招聘板中有 157 个产品运营与商业样本，83 个可换算人民币月薪，中位数 7,500 元，P25–P75 为 6,000–11,000 元。
-- [金融财法与管理岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/business/): 公开招聘板中有 81 个金融财法与管理样本，71 个可换算人民币月薪，中位数 9,000 元，P25–P75 为 6,250–12,000 元。
-- [科教医疗岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/education-health/): 公开招聘板中有 46 个科教医疗样本，46 个可换算人民币月薪，中位数 9,550 元，P25–P75 为 5,750–12,500 元。
-- [制造能源与工程岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/industry/): 公开招聘板中有 30 个制造能源与工程样本，29 个可换算人民币月薪，中位数 8,500 元，P25–P75 为 7,000–11,500 元。
-- [AI 与算法岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/ai-algorithm/): 公开招聘板中有 26 个AI 与算法样本，16 个可换算人民币月薪，中位数 12,500 元，P25–P75 为 9,000–19,375 元。
-- [岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/): 全行业观测样本 1018 岗，804 个披薪，其中 789 个进入人民币月薪分档。
-- [美团招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/cd6362472aea60ef/): 2026-12-20 观测到 美团 的 60 个公开岗位，其中 0 个披露薪资。
-- [云简业财招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/db2009caa8d767fa/): 2026-12-20 观测到 云简业财 的 30 个公开岗位，其中 0 个披露薪资。
-- [统信软件招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/9694b6354c8f756a/): 2026-12-20 观测到 统信软件 的 30 个公开岗位，其中 0 个披露薪资。
-- [腾讯招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/53874092e000069b/): 2026-12-20 观测到 腾讯 的 21 个公开岗位，其中 0 个披露薪资。
-- [飞轮科技 SelectDB招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/7b80b6ea075b938c/): 2026-12-20 观测到 飞轮科技 SelectDB 的 15 个公开岗位，其中 0 个披露薪资。
-- [先进数通招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/9f4da2a8394d7c2d/): 2026-12-20 观测到 先进数通 的 14 个公开岗位，其中 0 个披露薪资。
-- [合共软件招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/dd83c9eb7b2f9cd4/): 2026-12-20 观测到 合共软件 的 12 个公开岗位，其中 0 个披露薪资。
-- [中邮通建设咨询有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/b585215054da26fd/): 2026-12-20 观测到 中邮通建设咨询有限公司 的 11 个公开岗位，其中 11 个披露薪资。
-- [北京高博中进信息技术有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/bca0fec14103ea0f/): 2026-12-20 观测到 北京高博中进信息技术有限公司 的 10 个公开岗位，其中 10 个披露薪资。
-- [四川华鲲振宇智能科技有限责任公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/2542d67cc4d7370d/): 2026-12-20 观测到 四川华鲲振宇智能科技有限责任公司 的 10 个公开岗位，其中 10 个披露薪资。
-- [国家电投集团东北电力有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/8c4878da25fd0359/): 2026-12-20 观测到 国家电投集团东北电力有限公司 的 9 个公开岗位，其中 9 个披露薪资。
-- [武汉迈维代谢生物科技股份有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/55e8f665585782d5/): 2026-12-20 观测到 武汉迈维代谢生物科技股份有限公司 的 9 个公开岗位，其中 0 个披露薪资。
-- [运达能源科技集团股份有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/e4930877c43f24a9/): 2026-12-20 观测到 运达能源科技集团股份有限公司 的 8 个公开岗位，其中 8 个披露薪资。
-- [通天晓软件招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/76be3cb0640f19fb/): 2026-12-20 观测到 通天晓软件 的 8 个公开岗位，其中 0 个披露薪资。
-- [中建电子商务有限责任公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/09338655a005cb37/): 2026-12-20 观测到 中建电子商务有限责任公司 的 7 个公开岗位，其中 7 个披露薪资。
-- [北京鑫众博信息技术有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/9925f3882b0634d6/): 2026-12-20 观测到 北京鑫众博信息技术有限公司 的 7 个公开岗位，其中 7 个披露薪资。
-- [昂纳科技（深圳）集团股份有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/adf53d8a8de88bfd/): 2026-12-20 观测到 昂纳科技（深圳）集团股份有限公司 的 7 个公开岗位，其中 7 个披露薪资。
-- [西藏珠峰资源股份有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/ef9f752b7a8ac63a/): 2026-12-20 观测到 西藏珠峰资源股份有限公司 的 7 个公开岗位，其中 7 个披露薪资。
-- [陕西嘉盛科技开发有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/7af58ec59c8a279e/): 2026-12-20 观测到 陕西嘉盛科技开发有限公司 的 7 个公开岗位，其中 7 个披露薪资。
-- [云尖信息技术股份有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/be2d12b48d932b0c/): 2026-12-20 观测到 云尖信息技术股份有限公司 的 6 个公开岗位，其中 6 个披露薪资。
-- [儋州市市场开发总公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/0003ff40699b130f/): 2026-12-20 观测到 儋州市市场开发总公司 的 6 个公开岗位，其中 6 个披露薪资。
-- [北京神州硕博信息技术有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/e244d02b5aaf425b/): 2026-12-20 观测到 北京神州硕博信息技术有限公司 的 6 个公开岗位，其中 6 个披露薪资。
-- [郑州西区中医院招聘招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/1b7ebbd36fd32082/): 2026-12-20 观测到 郑州西区中医院招聘 的 6 个公开岗位，其中 6 个披露薪资。
-- [上海中远海运物流供应链有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/d68f5b215b1396a6/): 2026-12-20 观测到 上海中远海运物流供应链有限公司 的 5 个公开岗位，其中 5 个披露薪资。
-- [中核苏能核电有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/a4a00c44c5438574/): 2026-12-20 观测到 中核苏能核电有限公司 的 5 个公开岗位，其中 5 个披露薪资。
-- [北京南方国际人力资源顾问有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/cef0734e53b711c1/): 2026-12-20 观测到 北京南方国际人力资源顾问有限公司 的 5 个公开岗位，其中 5 个披露薪资。
-- [南方水泥有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/a4c82bd35804713d/): 2026-12-20 观测到 南方水泥有限公司 的 5 个公开岗位，其中 5 个披露薪资。
-- [南通远洋船舶配套有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/6ef10dbd7270cfc2/): 2026-12-20 观测到 南通远洋船舶配套有限公司 的 5 个公开岗位，其中 5 个披露薪资。
-- [合肥海威客科技有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/97db4428a7801b2c/): 2026-12-20 观测到 合肥海威客科技有限公司 的 5 个公开岗位，其中 0 个披露薪资。
-- [山东鑫海矿业集团股份有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/9ea2d68261c0abdb/): 2026-12-20 观测到 山东鑫海矿业集团股份有限公司 的 5 个公开岗位，其中 5 个披露薪资。
-- [成都百兴世纪人力资源管理有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/9471bf7155577852/): 2026-12-20 观测到 成都百兴世纪人力资源管理有限公司 的 5 个公开岗位，其中 5 个披露薪资。
-- [方大集团股份有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/6d65613cdbedc2aa/): 2026-12-20 观测到 方大集团股份有限公司 的 5 个公开岗位，其中 5 个披露薪资。
-- [武汉云岭光电股份有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/5c9361623c7e5fa4/): 2026-12-20 观测到 武汉云岭光电股份有限公司 的 5 个公开岗位，其中 5 个披露薪资。
-- [永诚财产保险股份有限公司重庆分公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/13d45a9bb0f0cd19/): 2026-12-20 观测到 永诚财产保险股份有限公司重庆分公司 的 5 个公开岗位，其中 5 个披露薪资。
-- [淮河能源控股集团有限责任公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/cb6de4da7e0b63a6/): 2026-12-20 观测到 淮河能源控股集团有限责任公司 的 5 个公开岗位，其中 5 个披露薪资。
-- [重庆海康威视科技有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/43122c6935368994/): 2026-12-20 观测到 重庆海康威视科技有限公司 的 5 个公开岗位，其中 5 个披露薪资。
-- [上海中远海运集装箱运输信息服务有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/05098d8eaca3cc8f/): 2026-12-20 观测到 上海中远海运集装箱运输信息服务有限公司 的 4 个公开岗位，其中 4 个披露薪资。
-- [信维电子科技（益阳）有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/3cdd55092adb88a8/): 2026-12-20 观测到 信维电子科技（益阳）有限公司 的 4 个公开岗位，其中 4 个披露薪资。
-- [横琴人才集团有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/991e92787f030615/): 2026-12-20 观测到 横琴人才集团有限公司 的 4 个公开岗位，其中 4 个披露薪资。
-- [武汉嘉晨电子技术股份有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/ceebf8a3c5bf403e/): 2026-12-20 观测到 武汉嘉晨电子技术股份有限公司 的 4 个公开岗位，其中 4 个披露薪资。
-- [河南蚂蚁仓网供应链管理有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/497debf9236a3ad7/): 2026-12-20 观测到 河南蚂蚁仓网供应链管理有限公司 的 4 个公开岗位，其中 4 个披露薪资。
-- [济源东湖康复医院招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/7ebec2c1d1c21a54/): 2026-12-20 观测到 济源东湖康复医院 的 4 个公开岗位，其中 4 个披露薪资。
-- [海南农垦科技集团有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/e396eb310f9520c3/): 2026-12-20 观测到 海南农垦科技集团有限公司 的 4 个公开岗位，其中 4 个披露薪资。
-- [西安农垦多粮实业有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/c873dd03be75874f/): 2026-12-20 观测到 西安农垦多粮实业有限公司 的 4 个公开岗位，其中 4 个披露薪资。
-- [西安初智人工智能科技有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/ccf81b4792479b49/): 2026-12-20 观测到 西安初智人工智能科技有限公司 的 4 个公开岗位，其中 4 个披露薪资。
-- [零跑汽车有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/9bd5592f3f858077/): 2026-12-20 观测到 零跑汽车有限公司 的 4 个公开岗位，其中 4 个披露薪资。
-- [高知特信息技术（上海）有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/caa21c23598ef221/): 2026-12-20 观测到 高知特信息技术（上海）有限公司 的 4 个公开岗位，其中 4 个披露薪资。
-- [上海中远海运工程物流有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/5328cb4173c947e5/): 2026-12-20 观测到 上海中远海运工程物流有限公司 的 3 个公开岗位，其中 3 个披露薪资。
-- [上海美迪西生物医药股份有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/b9e8aa32eb445f92/): 2026-12-20 观测到 上海美迪西生物医药股份有限公司 的 3 个公开岗位，其中 3 个披露薪资。
-- [中国成达工程有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/3da20f40c0443f37/): 2026-12-20 观测到 中国成达工程有限公司 的 3 个公开岗位，其中 3 个披露薪资。
-- [中国电建集团北京勘测设计研究院有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/ae98e84dc5915bf8/): 2026-12-20 观测到 中国电建集团北京勘测设计研究院有限公司 的 3 个公开岗位，其中 3 个披露薪资。
-- [北京北辰商业管理有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/91409682ac7c38a8/): 2026-12-20 观测到 北京北辰商业管理有限公司 的 3 个公开岗位，其中 3 个披露薪资。
-- [北京掌上先机网络科技有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/53681b06dc4c992d/): 2026-12-20 观测到 北京掌上先机网络科技有限公司 的 3 个公开岗位，其中 3 个披露薪资。
-- [北京职予教育科技有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/285632ffec6d47df/): 2026-12-20 观测到 北京职予教育科技有限公司 的 3 个公开岗位，其中 3 个披露薪资。
-- [华羿微电子股份有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/1a743dc0575d2de0/): 2026-12-20 观测到 华羿微电子股份有限公司 的 3 个公开岗位，其中 3 个披露薪资。
-- [合肥比洋通信科技有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/b42e188525061877/): 2026-12-20 观测到 合肥比洋通信科技有限公司 的 3 个公开岗位，其中 3 个披露薪资。
-- [大连新东方培训学校有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/34937588ef23d3a1/): 2026-12-20 观测到 大连新东方培训学校有限公司 的 3 个公开岗位，其中 3 个披露薪资。
-- [安徽柏逸激光科技有限责任公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/b20e827f91512d8a/): 2026-12-20 观测到 安徽柏逸激光科技有限责任公司 的 3 个公开岗位，其中 3 个披露薪资。
-- [山东泰开变压器有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/63da149d0e957d36/): 2026-12-20 观测到 山东泰开变压器有限公司 的 3 个公开岗位，其中 3 个披露薪资。
-- [恒力石化（大连）有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/693a7be7427eba06/): 2026-12-20 观测到 恒力石化（大连）有限公司 的 3 个公开岗位，其中 3 个披露薪资。
-- [易展翅（广东）科技信息有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/d6a367afb6cf06cd/): 2026-12-20 观测到 易展翅（广东）科技信息有限公司 的 3 个公开岗位，其中 3 个披露薪资。
-- [武汉品诚唯创商贸有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/db21ad091f7065b3/): 2026-12-20 观测到 武汉品诚唯创商贸有限公司 的 3 个公开岗位，其中 3 个披露薪资。
-- [江苏华安卫士保安服务有限公司西安分公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/12b33d945b5b7215/): 2026-12-20 观测到 江苏华安卫士保安服务有限公司西安分公司 的 3 个公开岗位，其中 3 个披露薪资。
-- [河南中原特钢装备制造有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/59ee88214f851bbd/): 2026-12-20 观测到 河南中原特钢装备制造有限公司 的 3 个公开岗位，其中 3 个披露薪资。
-- [湖北祥云（集团）化工股份有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/49323076fd0353fa/): 2026-12-20 观测到 湖北祥云（集团）化工股份有限公司 的 3 个公开岗位，其中 3 个披露薪资。
-- [特变电工沈阳变压器集团有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/2a763d86f981d89c/): 2026-12-20 观测到 特变电工沈阳变压器集团有限公司 的 3 个公开岗位，其中 3 个披露薪资。
-- [超颖电子电路股份有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/36a02a89dd35e2b5/): 2026-12-20 观测到 超颖电子电路股份有限公司 的 3 个公开岗位，其中 3 个披露薪资。
-- [重庆睿视兴科技有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/001e0519b4f7e860/): 2026-12-20 观测到 重庆睿视兴科技有限公司 的 3 个公开岗位，其中 3 个披露薪资。
-- [长兴太湖龙之梦瑞峰酒店投资管理有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/e202ac3579c66139/): 2026-12-20 观测到 长兴太湖龙之梦瑞峰酒店投资管理有限公司 的 3 个公开岗位，其中 3 个披露薪资。
-- [陵水发控人力资源有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/1641b0bf8a25a3e0/): 2026-12-20 观测到 陵水发控人力资源有限公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [2026-12-21 职场周报｜AI职场雷达](https://oubacareer.com/radar/weekly/2026-12-21/): 2026-12-21 周报，观测截至 2026-12-21（UTC 日期），收录 8 条公开出处，含 14 个可展示明细的招聘板。
+- [职场雷达历史期刊｜AI职场雷达](https://oubacareer.com/radar/archive/): 已归档 32 份公开刊物。日报按观测日、周报按周起始日保存。
+- [招聘板岗位异动｜AI职场雷达](https://oubacareer.com/radar/jobs-diff/): 本轮比对记录 95 条变化。首次见到、首次缺席、连续缺席均相对于本雷达采样。
+- [北京岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/beijing/): 公开招聘板中有 95 个北京样本，47 个可换算人民币月薪，中位数 11,500 元，P25–P75 为 8,000–15,000 元。
+- [上海岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/shanghai/): 公开招聘板中有 91 个上海样本，49 个可换算人民币月薪，中位数 10,000 元，P25–P75 为 7,500–15,500 元。
+- [武汉岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/wuhan/): 公开招聘板中有 27 个武汉样本，4 个可换算人民币月薪，中位数 14,250 元，P25–P75 为 12,000–14,500 元。
+- [重庆岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/chongqing/): 公开招聘板中有 27 个重庆样本，26 个可换算人民币月薪，中位数 7,000 元，P25–P75 为 6,000–9,000 元。
+- [天津岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/tianjin/): 公开招聘板中有 25 个天津样本，24 个可换算人民币月薪，中位数 5,875 元，P25–P75 为 4,750–11,000 元。
+- [广州岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/guangzhou/): 公开招聘板中有 23 个广州样本，11 个可换算人民币月薪，中位数 13,000 元，P25–P75 为 13,000–13,750 元。
+- [深圳岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/shenzhen/): 公开招聘板中有 21 个深圳样本，8 个可换算人民币月薪，中位数 16,250 元，P25–P75 为 12,375–20,250 元。
+- [海口岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/haikou/): 公开招聘板中有 11 个海口样本，11 个可换算人民币月薪，中位数 7,500 元，P25–P75 为 6,750–9,875 元。
+- [西安岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/xian/): 公开招聘板中有 10 个西安样本，7 个可换算人民币月薪，中位数 6,500 元，P25–P75 为 6,250–8,375 元。
+- [杭州岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/hangzhou/): 公开招聘板中有 9 个杭州样本，9 个可换算人民币月薪，中位数 7,500 元，P25–P75 为 7,500–11,500 元。
+- [南昌岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/nanchang/): 公开招聘板中有 4 个南昌样本，3 个可换算人民币月薪，中位数 5,750 元，P25–P75 为 5,625–8,125 元。
+- [珠海岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/zhuhai/): 公开招聘板中有 4 个珠海样本，4 个可换算人民币月薪，中位数 7,000 元，P25–P75 为 6,125–7,750 元。
+- [郑州岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/zhengzhou/): 公开招聘板中有 4 个郑州样本，4 个可换算人民币月薪，中位数 9,700 元，P25–P75 为 8,300–12,500 元。
+- [三亚岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/sanya/): 公开招聘板中有 3 个三亚样本，3 个可换算人民币月薪，中位数 11,500 元，P25–P75 为 9,208–12,000 元。
+- [宁波岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/ningbo/): 公开招聘板中有 3 个宁波样本，3 个可换算人民币月薪，中位数 8,250 元，P25–P75 为 8,250–9,875 元。
+- [其他岗位岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/other/): 公开招聘板中有 439 个其他岗位样本，378 个可换算人民币月薪，中位数 7,000 元，P25–P75 为 5,250–11,500 元。
+- [软件与硬科技研发岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/software/): 公开招聘板中有 207 个软件与硬科技研发样本，144 个可换算人民币月薪，中位数 11,250 元，P25–P75 为 7,000–14,500 元。
+- [产品运营与商业岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/product/): 公开招聘板中有 154 个产品运营与商业样本，82 个可换算人民币月薪，中位数 7,500 元，P25–P75 为 5,500–10,875 元。
+- [金融财法与管理岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/business/): 公开招聘板中有 99 个金融财法与管理样本，87 个可换算人民币月薪，中位数 7,500 元，P25–P75 为 6,375–12,500 元。
+- [科教医疗岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/education-health/): 公开招聘板中有 60 个科教医疗样本，59 个可换算人民币月薪，中位数 10,500 元，P25–P75 为 7,500–12,500 元。
+- [AI 与算法岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/ai-algorithm/): 公开招聘板中有 29 个AI 与算法样本，19 个可换算人民币月薪，中位数 12,500 元，P25–P75 为 9,750–16,750 元。
+- [制造能源与工程岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/industry/): 公开招聘板中有 27 个制造能源与工程样本，25 个可换算人民币月薪，中位数 9,000 元，P25–P75 为 7,000–11,500 元。
+- [岗位明薪行情｜AI职场雷达](https://oubacareer.com/radar/salary/): 全行业观测样本 1031 岗，817 个披薪，其中 794 个进入人民币月薪分档。
+- [美团招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/cd6362472aea60ef/): 2026-12-21 观测到 美团 的 60 个公开岗位，其中 0 个披露薪资。
+- [云简业财招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/db2009caa8d767fa/): 2026-12-21 观测到 云简业财 的 30 个公开岗位，其中 0 个披露薪资。
+- [统信软件招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/9694b6354c8f756a/): 2026-12-21 观测到 统信软件 的 30 个公开岗位，其中 0 个披露薪资。
+- [腾讯招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/53874092e000069b/): 2026-12-21 观测到 腾讯 的 21 个公开岗位，其中 0 个披露薪资。
+- [中远海运（广州）有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/eff97ee6aa69579b/): 2026-12-21 观测到 中远海运（广州）有限公司 的 16 个公开岗位，其中 16 个披露薪资。
+- [飞轮科技 SelectDB招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/7b80b6ea075b938c/): 2026-12-21 观测到 飞轮科技 SelectDB 的 15 个公开岗位，其中 0 个披露薪资。
+- [先进数通招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/9f4da2a8394d7c2d/): 2026-12-21 观测到 先进数通 的 14 个公开岗位，其中 0 个披露薪资。
+- [北京高博中进信息技术有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/bca0fec14103ea0f/): 2026-12-21 观测到 北京高博中进信息技术有限公司 的 12 个公开岗位，其中 12 个披露薪资。
+- [合共软件招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/dd83c9eb7b2f9cd4/): 2026-12-21 观测到 合共软件 的 12 个公开岗位，其中 0 个披露薪资。
+- [富龙控股集团有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/d3eae955ce2aaa46/): 2026-12-21 观测到 富龙控股集团有限公司 的 12 个公开岗位，其中 12 个披露薪资。
+- [四川华鲲振宇智能科技有限责任公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/2542d67cc4d7370d/): 2026-12-21 观测到 四川华鲲振宇智能科技有限责任公司 的 10 个公开岗位，其中 10 个披露薪资。
+- [中色矿用助剂化工（铁岭）有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/50d24cb3d3a8a07f/): 2026-12-21 观测到 中色矿用助剂化工（铁岭）有限公司 的 9 个公开岗位，其中 9 个披露薪资。
+- [武汉迈维代谢生物科技股份有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/55e8f665585782d5/): 2026-12-21 观测到 武汉迈维代谢生物科技股份有限公司 的 9 个公开岗位，其中 0 个披露薪资。
+- [北京鑫众博信息技术有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/9925f3882b0634d6/): 2026-12-21 观测到 北京鑫众博信息技术有限公司 的 8 个公开岗位，其中 8 个披露薪资。
+- [河北雄安博奥高级中学有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/3d1d4cec4028ce08/): 2026-12-21 观测到 河北雄安博奥高级中学有限公司 的 8 个公开岗位，其中 8 个披露薪资。
+- [通天晓软件招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/76be3cb0640f19fb/): 2026-12-21 观测到 通天晓软件 的 8 个公开岗位，其中 0 个披露薪资。
+- [中国一冶集团有限公司资产运营分公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/c7a1316bb0663528/): 2026-12-21 观测到 中国一冶集团有限公司资产运营分公司 的 7 个公开岗位，其中 7 个披露薪资。
+- [中建电子商务有限责任公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/09338655a005cb37/): 2026-12-21 观测到 中建电子商务有限责任公司 的 7 个公开岗位，其中 7 个披露薪资。
+- [中新建电力集团有限责任公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/746d69fc49e192d9/): 2026-12-21 观测到 中新建电力集团有限责任公司 的 7 个公开岗位，其中 7 个披露薪资。
+- [方大集团股份有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/6d65613cdbedc2aa/): 2026-12-21 观测到 方大集团股份有限公司 的 7 个公开岗位，其中 7 个披露薪资。
+- [云尖信息技术股份有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/be2d12b48d932b0c/): 2026-12-21 观测到 云尖信息技术股份有限公司 的 6 个公开岗位，其中 6 个披露薪资。
+- [北京神州硕博信息技术有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/e244d02b5aaf425b/): 2026-12-21 观测到 北京神州硕博信息技术有限公司 的 6 个公开岗位，其中 6 个披露薪资。
+- [文投控股股份有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/1b430a53f553f4d7/): 2026-12-21 观测到 文投控股股份有限公司 的 6 个公开岗位，其中 6 个披露薪资。
+- [郑州西区中医院招聘招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/1b7ebbd36fd32082/): 2026-12-21 观测到 郑州西区中医院招聘 的 6 个公开岗位，其中 6 个披露薪资。
+- [中核苏能核电有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/a4a00c44c5438574/): 2026-12-21 观测到 中核苏能核电有限公司 的 5 个公开岗位，其中 5 个披露薪资。
+- [北京南方国际人力资源顾问有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/cef0734e53b711c1/): 2026-12-21 观测到 北京南方国际人力资源顾问有限公司 的 5 个公开岗位，其中 5 个披露薪资。
+- [北京学而思教育科技有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/b6d5c38249d0b356/): 2026-12-21 观测到 北京学而思教育科技有限公司 的 5 个公开岗位，其中 5 个披露薪资。
+- [北京海光数科信息技术有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/f8bc8830ec38fc7b/): 2026-12-21 观测到 北京海光数科信息技术有限公司 的 5 个公开岗位，其中 5 个披露薪资。
+- [合肥海威客科技有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/97db4428a7801b2c/): 2026-12-21 观测到 合肥海威客科技有限公司 的 5 个公开岗位，其中 0 个披露薪资。
+- [山东鑫海矿业集团股份有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/9ea2d68261c0abdb/): 2026-12-21 观测到 山东鑫海矿业集团股份有限公司 的 5 个公开岗位，其中 5 个披露薪资。
+- [武汉云岭光电股份有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/5c9361623c7e5fa4/): 2026-12-21 观测到 武汉云岭光电股份有限公司 的 5 个公开岗位，其中 5 个披露薪资。
+- [永诚财产保险股份有限公司重庆分公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/13d45a9bb0f0cd19/): 2026-12-21 观测到 永诚财产保险股份有限公司重庆分公司 的 5 个公开岗位，其中 5 个披露薪资。
+- [江苏苏中江人力资源服务有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/348bae9abdcc3e72/): 2026-12-21 观测到 江苏苏中江人力资源服务有限公司 的 5 个公开岗位，其中 5 个披露薪资。
+- [淮河能源控股集团有限责任公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/cb6de4da7e0b63a6/): 2026-12-21 观测到 淮河能源控股集团有限责任公司 的 5 个公开岗位，其中 5 个披露薪资。
+- [中州航空有限责任公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/b6e29b12b36e0f37/): 2026-12-21 观测到 中州航空有限责任公司 的 4 个公开岗位，其中 4 个披露薪资。
+- [中航证券有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/b3cb4dd1a3e74eaa/): 2026-12-21 观测到 中航证券有限公司 的 4 个公开岗位，其中 4 个披露薪资。
+- [包头永和新材料有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/b52bfacc7789ed1d/): 2026-12-21 观测到 包头永和新材料有限公司 的 4 个公开岗位，其中 4 个披露薪资。
+- [横琴人才集团有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/991e92787f030615/): 2026-12-21 观测到 横琴人才集团有限公司 的 4 个公开岗位，其中 4 个披露薪资。
+- [武汉品诚唯创商贸有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/db21ad091f7065b3/): 2026-12-21 观测到 武汉品诚唯创商贸有限公司 的 4 个公开岗位，其中 4 个披露薪资。
+- [河南蚂蚁仓网供应链管理有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/497debf9236a3ad7/): 2026-12-21 观测到 河南蚂蚁仓网供应链管理有限公司 的 4 个公开岗位，其中 4 个披露薪资。
+- [济源东湖康复医院招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/7ebec2c1d1c21a54/): 2026-12-21 观测到 济源东湖康复医院 的 4 个公开岗位，其中 4 个披露薪资。
+- [浙江蓝箭称重技术有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/de7cf2ab27ca4d91/): 2026-12-21 观测到 浙江蓝箭称重技术有限公司 的 4 个公开岗位，其中 4 个披露薪资。
+- [高知特信息技术（上海）有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/caa21c23598ef221/): 2026-12-21 观测到 高知特信息技术（上海）有限公司 的 4 个公开岗位，其中 4 个披露薪资。
+- [三亚科城文化发展有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/1e32b902aac2bab8/): 2026-12-21 观测到 三亚科城文化发展有限公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [上海美迪西生物医药股份有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/b9e8aa32eb445f92/): 2026-12-21 观测到 上海美迪西生物医药股份有限公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [中天晶科（宁波）半导体材料有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/8077f9979e99515c/): 2026-12-21 观测到 中天晶科（宁波）半导体材料有限公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [中陕核工业集团二二四大队有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/b05f20aec3fb55cd/): 2026-12-21 观测到 中陕核工业集团二二四大队有限公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [北京掌上先机网络科技有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/53681b06dc4c992d/): 2026-12-21 观测到 北京掌上先机网络科技有限公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [北京职予教育科技有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/285632ffec6d47df/): 2026-12-21 观测到 北京职予教育科技有限公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [华勤技术股份有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/50e210ce5fd26149/): 2026-12-21 观测到 华勤技术股份有限公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [合肥比洋通信科技有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/b42e188525061877/): 2026-12-21 观测到 合肥比洋通信科技有限公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [大连新东方培训学校有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/34937588ef23d3a1/): 2026-12-21 观测到 大连新东方培训学校有限公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [宁波环球广电科技有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/773fb07387c82f30/): 2026-12-21 观测到 宁波环球广电科技有限公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [安徽柏逸激光科技有限责任公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/b20e827f91512d8a/): 2026-12-21 观测到 安徽柏逸激光科技有限责任公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [山东泰开变压器有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/63da149d0e957d36/): 2026-12-21 观测到 山东泰开变压器有限公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [恒力石化（大连）有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/693a7be7427eba06/): 2026-12-21 观测到 恒力石化（大连）有限公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [易展翅（广东）科技信息有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/d6a367afb6cf06cd/): 2026-12-21 观测到 易展翅（广东）科技信息有限公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [武汉嘉晨电子技术股份有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/ceebf8a3c5bf403e/): 2026-12-21 观测到 武汉嘉晨电子技术股份有限公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [民生人寿保险股份有限公司河北分公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/ed131dfcedc6b6f5/): 2026-12-21 观测到 民生人寿保险股份有限公司河北分公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [江西联创电子有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/af55f8fad42e5a98/): 2026-12-21 观测到 江西联创电子有限公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [海南参和方记健康有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/fc884b0eb0ef9d77/): 2026-12-21 观测到 海南参和方记健康有限公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [深圳市优优绿能股份有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/9dfbe0ade2409f0a/): 2026-12-21 观测到 深圳市优优绿能股份有限公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [深圳市至传科技有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/255378a12cd98e00/): 2026-12-21 观测到 深圳市至传科技有限公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [湖北悦联商业管理有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/988fa3bb664a7a75/): 2026-12-21 观测到 湖北悦联商业管理有限公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [湖北祥云（集团）化工股份有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/49323076fd0353fa/): 2026-12-21 观测到 湖北祥云（集团）化工股份有限公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [特变电工沈阳变压器集团有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/2a763d86f981d89c/): 2026-12-21 观测到 特变电工沈阳变压器集团有限公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [连云港新东方国际货柜码头有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/ad9633b35831e199/): 2026-12-21 观测到 连云港新东方国际货柜码头有限公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [重庆睿视兴科技有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/001e0519b4f7e860/): 2026-12-21 观测到 重庆睿视兴科技有限公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [长兴太湖龙之梦瑞峰酒店投资管理有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/e202ac3579c66139/): 2026-12-21 观测到 长兴太湖龙之梦瑞峰酒店投资管理有限公司 的 3 个公开岗位，其中 3 个披露薪资。
+- [陕西嘉盛科技开发有限公司招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/7af58ec59c8a279e/): 2026-12-21 观测到 陕西嘉盛科技开发有限公司 的 3 个公开岗位，其中 3 个披露薪资。
 - [重点雇主招聘观察｜AI职场雷达](https://oubacareer.com/radar/employers/): 本期 70 家雇主达到至少 3 条公开岗位记录。
-- [本期职场创作者选题｜AI职场雷达](https://oubacareer.com/radar/creator-topics/): 本期有 6 个可以追溯到公开证据的切入点。
+- [本期职场创作者选题｜AI职场雷达](https://oubacareer.com/radar/creator-topics/): 本期有 7 个可以追溯到公开证据的切入点。
 - [就业相关政策与原文｜AI职场雷达](https://oubacareer.com/radar/policies/): 收录 20 份文件，政策条文与编辑研判可逐项回查。
-- [AI Career Radar](https://oubacareer.com/en/radar/): The 2026-12-20 China career edition contains 30 scored events. Each story links to its sources. This sample tracks employer postings, salary disclosures and changes between observations.
+- [AI Career Radar](https://oubacareer.com/en/radar/): The 2026-12-21 China career edition contains 29 scored events. Each story links to its sources. This sample tracks employer postings, salary disclosures and changes between observations.
 - [信源与选题方法｜AI职场雷达](https://oubacareer.com/radar/sources/): 事件经预筛、两次独立评分和跨来源归组，再投影为公开日刊。
 - [署名与使用规则｜AI职场雷达](https://oubacareer.com/radar/terms/): AI职场雷达原创的分析、说明及编排以 CC BY 4.0 发布，允许商业使用和改编。
 - [纠错与版权反馈｜AI职场雷达](https://oubacareer.com/radar/feedback/): 提交期号、出错条目与原始链接，可协助核对招聘记录、薪资口径和引用。
