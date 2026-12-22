@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "kind": "weekly",
-  "through": "2026-12-21T15:32:52.582Z",
+  "through": "2026-12-22T15:05:39.898Z",
   "partial": true,
   "revision": 1,
   "boards": [
@@ -35,11 +35,11 @@
     },
     {
       "name": "国家24365就业平台 · 全国17城",
-      "count": 552
+      "count": 547
     },
     {
       "name": "国聘网 · 全国国央企与名企",
-      "count": 233
+      "count": 220
     },
     {
       "name": "电鸭社区 · 互联网与远程带薪岗",
@@ -69,39 +69,39 @@
       "source": "联合早报"
     },
     {
+      "title": "互联网校招周报：22个新岗位，北京占六成",
+      "url": "https://jinliqiuzhi.com/weekly/2026w51/internet-campus.html",
+      "source": "锦鲤求职 · 互联网招聘周报"
+    },
+    {
       "title": "腾讯招聘「微信小程序-大模型评测工程师-智能体方向」（广州）",
       "url": "https://careers.tencent.com/jobdesc.html?postId=2089604837229641728",
       "source": "腾讯"
     },
     {
-      "title": "GoodLife Fitness Centres Inc. 招聘「Security Analyst - Remote in Canada」（Canada）",
-      "url": "https://himalayas.app/companies/goodlife-fitness-centres-inc/jobs/security-analyst-remote-in-canada",
-      "source": "GoodLife Fitness Centres Inc."
+      "title": "CrowdStrike 招聘远程「Technical Support Engineer - Windows OS (Remote, GBR)」",
+      "url": "https://weworkremotely.com/remote-jobs/crowdstrike-technical-support-engineer-windows-os-remote-gbr",
+      "source": "CrowdStrike"
     },
     {
-      "title": "Lemon Markets 招聘「Senior Finance Manager Banking Domain (f/m/x)」（Germany (Hybrid)）",
-      "url": "https://www.arbeitnow.com/jobs/companies/lemon-markets/senior-finance-manager-banking-domain-berlin-442855",
-      "source": "Lemon Markets"
+      "title": "Reflet Digital 招聘「Senior Business Developer H/F」（Lausanne）",
+      "url": "https://www.arbeitnow.ch/jobs/companies/reflet-digital/senior-business-developer-h-f-lausanne-307840",
+      "source": "Reflet Digital"
     },
     {
-      "title": "Red Hat 招聘远程「Site Reliability Engineer」",
-      "url": "https://weworkremotely.com/remote-jobs/red-hat-site-reliability-engineer",
-      "source": "Red Hat"
+      "title": "micro1 招聘「Senior Mechanical Design Engineer - Consumer Hardware」（Worldwide Remote）",
+      "url": "https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware",
+      "source": "micro1"
     },
     {
-      "title": "Solace 招聘远程「Compliance Program Manager」（USA）",
-      "url": "https://jobicy.com/jobs/170305-compliance-program-manager",
-      "source": "Solace"
+      "title": "ecosio 招聘远程「Test Automation Engineer (f/m/d)」（Austria, Croatia, Germany, Hungary, Italy, Portugal, Spain, UK）",
+      "url": "https://jobicy.com/jobs/170509-test-automation-engineer-f-m-d-2",
+      "source": "ecosio"
     },
     {
-      "title": "CI&T 招聘「[Job-32979] Senior .NET Developer」（Brazil）",
-      "url": "https://himalayas.app/companies/ci-t/jobs/job-32979-senior-net-developer",
-      "source": "CI&T"
-    },
-    {
-      "title": "Lemon Markets 招聘「Senior Finance Manager FP&A (f/m/x)」（Germany (Hybrid)）",
-      "url": "https://www.arbeitnow.com/jobs/companies/lemon-markets/senior-finance-manager-fpa-berlin-391690",
-      "source": "Lemon Markets"
+      "title": "Hi Rasmus 招聘远程「Senior Product Manager, Workforce Management & Staff Competency」（$135k–$150k）",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-workforce-management-staff-competency-hi-rasmus-1139361",
+      "source": "Hi Rasmus"
     }
   ]
 }
