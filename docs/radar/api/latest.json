@@ -6,48 +6,52 @@
     "attribution": "AI职场雷达 · 欧八同学",
     "source": "https://oubacareer.com/radar/"
   },
-  "weekly_through": "2026-12-22T15:05:39.898Z",
-  "changes_through": "2026-12-22T15:05:39.898Z",
-  "issue_revision": 1,
-  "issue_cutoff": "2026-12-22T15:04:39.301Z",
+  "weekly_through": "2026-12-22T15:32:49.269Z",
+  "changes_through": "2026-12-22T15:32:49.269Z",
+  "issue_revision": 2,
+  "issue_cutoff": "2026-12-22T15:32:47.147Z",
   "creator_topics": [
     {
-      "title": "重大项目向民企开放后，先看订单，再看岗位风口",
-      "angle": "国家政策红利",
-      "thesis": "政策提供项目参与空间，个人机会取决于项目是否落地以及企业能否形成持续订单。",
-      "audience": "关注政策方向的研发、工程及项目管理人员",
+      "title": "重大项目向民企开放，机会先看项目能否落地",
+      "angle": "国家政策红利视角",
+      "thesis": "政策拓宽项目参与空间，职业机会取决于企业是否拿到项目、资金及真实订单。",
+      "audience": "硬科技研发、项目管理和希望进入民营科技企业的求职者",
       "evidence": [
         {
-          "title": "民企参与国家重大项目机制",
+          "title": "民营企业参与国家重大项目实施方案",
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261221_1410729.html"
         },
         {
           "title": "发改委政策解读",
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261221_1410728.html"
+        },
+        {
+          "title": "珠海金山办公算法研发岗",
+          "url": "https://www.ncss.cn/student/jobs/DsQF5LdzUCKRUGLSaxxmH7/detail.html"
         }
       ]
     },
     {
-      "title": "选城市先算到手与成本：高薪中位数不是个人报价",
-      "angle": "地域与薪资博弈",
-      "thesis": "城市薪资差异必须结合披薪样本量、岗位结构和个人生活成本解读。",
-      "audience": "考虑跨城求职或回流的从业者",
+      "title": "城市中位数之外，还要算岗位与生活成本",
+      "angle": "地域与薪资博弈视角",
+      "thesis": "城市平均印象无法替代同岗位报价和个人成本核算。",
+      "audience": "跨城求职者、返乡发展者和比较异地报价的人",
       "evidence": [
         {
           "title": "珠海电控软件算法工程师",
           "url": "https://www.iguopin.com/job/detail?id=232560073367357590"
         },
         {
-          "title": "海南昌江化工工艺高级工程师",
+          "title": "海南天然气制氢化工工艺高级工程师",
           "url": "https://www.iguopin.com/job/detail?id=223849887744134728"
         }
       ]
     },
     {
-      "title": "会调用模型只是起点，能评测和保障上线才有筹码",
-      "angle": "AI冲击与技能重构",
-      "thesis": "AI岗位正把传统运维、测试和产品能力重新组合到模型交付链条中。",
-      "audience": "软件工程师、测试工程师、运维人员和产品经理",
+      "title": "AI岗位的增量，藏在部署、评测与业务落地",
+      "angle": "AI冲击与技能重构视角",
+      "thesis": "会调用模型只是起点，能保障效果、成本与稳定性的人更容易证明价值。",
+      "audience": "研发、测试、运维与内容制作从业者",
       "evidence": [
         {
           "title": "腾讯模型服务运维招聘",
@@ -58,76 +62,84 @@
           "url": "https://careers.tencent.com/jobdesc.html?postId=2054531247396532224"
         },
         {
-          "title": "新人使用AI的研究报道",
-          "url": "https://www.donews.com/news/detail/1/6809918.html"
+          "title": "AI短剧制作周期",
+          "url": "https://m.21jingji.com/article/20261222/herald/1af101dc2848d916b5ff3790b4ac1b73.html"
         }
       ]
     },
     {
-      "title": "组织调整期，先留存交付与工资证据，再谈个人价值",
-      "angle": "在职防风险与谈薪筹码",
-      "thesis": "谈薪筹码来自可核验的业务贡献，风险准备来自完整的劳动与收入记录。",
-      "audience": "面临团队调整、绩效变化或谈薪的在职者",
+      "title": "组织调整时，先守住现金流，再谈个人议价",
+      "angle": "在职防风险与谈薪筹码视角",
+      "thesis": "谈薪依据要与工资兑现、社保记录和组织变动证据一起准备。",
+      "audience": "处于组织调整中的员工和准备绩效谈薪的人",
       "evidence": [
         {
-          "title": "元戎启行组织调整",
-          "url": "https://www.nbd.com.cn/articles/2026-12-22/4684212.html"
+          "title": "美特斯邦威员工薪资报道",
+          "url": "https://finance.sina.com.cn/tech/shenji/2026-12-22/doc-inkeytrw2638612.shtml"
         },
         {
-          "title": "美特斯邦威员工反映工资问题",
-          "url": "https://finance.sina.com.cn/tech/shenji/2026-12-22/doc-inkeytrw2638612.shtml"
+          "title": "元戎启行组织调整报道",
+          "url": "https://www.nbd.com.cn/articles/2026-12-22/4684212.html"
         }
       ]
     },
     {
-      "title": "应届生找硬科技入口：同时核对学历、招聘类型和工作地点",
-      "angle": "应届生、国央企与硬科技",
-      "thesis": "全国招聘平台能提供跨行业线索，但岗位门槛和实际地点比平台标签更决定匹配度。",
-      "audience": "应届生、理工科研究生及考虑海外工程岗位者",
+      "title": "校招选硬科技，先看资格和真实工作场景",
+      "angle": "应届生／国央企与硬科技切入视角",
+      "thesis": "全国平台能扩大岗位搜索范围，但学历、招聘类型和工作地点决定机会是否适合自己。",
+      "audience": "应届毕业生、硕博人才和考虑海外工程岗位的人",
       "evidence": [
         {
-          "title": "金山办公算法研发工程师",
+          "title": "金山办公算法研发岗",
           "url": "https://www.ncss.cn/student/jobs/DsQF5LdzUCKRUGLSaxxmH7/detail.html"
         },
         {
           "title": "中色卢安夏铜业机械工程师",
           "url": "https://www.iguopin.com/job/detail?id=232469009608480774"
+        },
+        {
+          "title": "关于深入推进基础教育高质量发展的意见",
+          "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm"
         }
       ]
     },
     {
-      "title": "AI提速不等于所有人被替代：评测、运维和人工审阅仍是工作",
-      "angle": "反常识行业洞察",
-      "thesis": "同一技术既能缩短部分生产流程，也会产生保障质量和稳定性的新任务。",
-      "audience": "担心AI替代的内容、产品与技术从业者",
+      "title": "AI能力之外，验证能力本身也是岗位",
+      "angle": "反常识行业洞察视角",
+      "thesis": "模型能生成结果，不等于结果可直接用于生产；验证与交付仍需要专业判断。",
+      "audience": "测试工程师、产品经理、芯片及行业专业人员",
       "evidence": [
         {
-          "title": "AI短剧制作周期",
+          "title": "AI参与芯片设计报道",
+          "url": "https://www.yicai.com/news/103502044.html"
+        },
+        {
+          "title": "AI产品评测实践分享",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651936380&idx=2&sn=d3549a6aac055e524085cf839de047f7"
+        },
+        {
+          "title": "腾讯智能体评测高级工程师",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2054531247396532224"
+        }
+      ]
+    },
+    {
+      "title": "同样是AI提效，为什么有人担心岗位，有人正在招人？",
+      "angle": "职场内容创作选题视角",
+      "thesis": "用制作周期缩短和新岗位要求的并置，解释工作内容重分配，而非预言统一的就业结局。",
+      "audience": "职业发展、科技和产业观察领域的内容创作者",
+      "evidence": [
+        {
+          "title": "AI短剧制作周期缩短",
           "url": "https://m.21jingji.com/article/20261222/herald/1af101dc2848d916b5ff3790b4ac1b73.html"
         },
         {
-          "title": "腾讯智能体评测岗位",
-          "url": "https://careers.tencent.com/jobdesc.html?postId=2054531247396532224"
-        },
-        {
-          "title": "GitHub技术写作实践",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/"
-        }
-      ]
-    },
-    {
-      "title": "可直接开写：AI岗位中位1.25万元，为什么多数人仍要先看8千元以下岗位？",
-      "angle": "职场内容创作选题",
-      "thesis": "用总体薪资分布和具体岗位要求同时呈现机会与门槛，能避免制造高薪幻觉。",
-      "audience": "职业发展、招聘和AI领域内容创作者",
-      "evidence": [
-        {
-          "title": "腾讯模型服务运维岗",
+          "title": "腾讯模型服务运维工程师",
           "url": "https://careers.tencent.com/jobdesc.html?postId=2100902021447200768"
         },
         {
-          "title": "远程AI后端开发工程师",
-          "url": "https://eleduck.com/posts/3EfRWG"
+          "title": "字节和阿里AI业务组织调整",
+          "url": "https://www.huxiu.com/article/4915875.html?f=rss"
         }
       ]
     }
@@ -1197,20 +1209,20 @@
       "detail": "两次收录的岗位正文相同，结构化字段显示工作地点从「郑州-金水区」变为「郑州-金水区 / 北京-西城区 / 上海」。待核对招聘页和抽取方式。"
     }
   ],
-  "exported_at_utc": "2026-12-22T15:29:20Z",
-  "source_fingerprint": "c98d551c68cfa72fd381",
+  "exported_at_utc": "2026-12-22T15:37:20Z",
+  "source_fingerprint": "b179a59be2721a27ac5f",
   "latest_run": {
-    "run_id": "daily-2026-12-22-2300",
+    "run_id": "daily-2026-12-22-2300-retry",
     "trigger_kind": "scheduled",
-    "finished_at": "2026-12-22T15:05:39.898Z",
+    "finished_at": "2026-12-22T15:32:49.269Z",
     "status": "partial"
   },
   "date": "2026-12-22",
   "weekly_range": "2026-12-21 ~ 2026-12-22",
   "stats": {
-    "total_runs": 110,
+    "total_runs": 111,
     "total_feed_items": 14868,
-    "daily_news_count": 1423,
+    "daily_news_count": 1441,
     "weekly_news_count": 2208,
     "hot_candidates": 511,
     "board_count": 18,
@@ -1224,8 +1236,8 @@
     "overall_median_monthly_cny": 9000,
     "national_policies_count": 20,
     "receipts_count": 115,
-    "receipts_ok": 111,
-    "receipts_failed": 4,
+    "receipts_ok": 113,
+    "receipts_failed": 2,
     "receipts_homepage_only": 0
   },
   "market_summary": {
@@ -2108,33 +2120,29 @@
     "covered_cities": 30
   },
   "overall_trend": {
-    "headline": "政策打开硬科技需求，AI重塑岗位分工，薪资分化加深",
-    "executive_summary": "本期按公开展示口径筛选后有 1013 条岗位记录，其中 799 条披露薪资，777 条可折算为人民币月薪。月薪中位数 9,000 元。事件显示，字节、阿里调整AI组织，腾讯招聘模型运维与智能体评测，AI短剧团队报告制作提速，说明企业正同时重组团队、压缩部分流程并寻找新的交付能力。建议求职者优先验证项目预算、岗位职责和薪资构成，用可展示的评测、工程落地或行业经验争取机会；在职者同步关注组织调整和工资社保兑现。",
+    "headline": "政策拓展项目需求，AI重排岗位价值",
+    "executive_summary": "本期按公开展示口径筛选后有 1013 条岗位记录，其中 799 条披露薪资，777 条可折算为人民币月薪。月薪中位数 9,000 元。与此同时，字节、阿里的AI组织调整，以及腾讯招聘模型运维和智能体评测人员，显示机会不仅在模型研发，也在部署、验证和业务落地。求职者应以可验证的项目成果匹配具体岗位，同时关注企业经营及合同兑现能力。",
     "regional_pay_insight": "城市对照只计单一城市岗位。小时、日薪、外币和周期不明的样本单列，分档左含右不含。",
     "risk_signals": [
-      "组织调整并不等于岗位立即消失：报道指字节、阿里调整AI业务组织，元戎启行有人力优化且部分员工对方案有异议；调整规模与个人影响仍须核实。",
-      "现金流风险可能先于正式裁员显现：美特斯邦威员工称连续四个月未拿足工资，公积金欠缴情形亦见报道；具体劳动关系和实际欠付金额需逐人核对。",
-      "AI提效可能压缩部分初级任务的练手机会。52名工程师研究的信息不足以证明普遍因果关系，但新人应警惕只接受生成结果、缺少独立验证。"
+      "美特斯邦威员工自述多月未拿足工资，公司称部分岗位收缩、工资和补偿将逐步兑现；应核验工资、社保与公积金到账情况并保留记录。",
+      "元戎启行被报道人员优化，接近公司人士称属组织调整，部分员工对方案有异议；规模未披露，勿据此外推整个智驾行业。",
+      "AI短剧团队称同样70集制作周期从45天缩至约两周，重复制作环节可能面临工作重分配；个案不等于行业普遍裁员。"
     ],
     "audience_actions": [
       {
-        "group": "求职与跳槽者",
-        "advice": "选定两个目标城市和一个岗位方向，逐条核对固定月薪、奖金、社保、用工主体及岗位是否仍开放；再结合住房与通勤成本比较实际到手。"
-      },
-      {
         "group": "在职稳盘与谈薪者",
-        "advice": "整理近两个季度的交付结果、成本或故障改善证据，结合外部同职责岗位薪资提出调薪；同时保存工资流水、劳动合同及社保公积金记录。"
+        "advice": "整理近两季可核验的收入、成本、质量或稳定性成果，约定绩效口径和调薪时间；同步留存劳动合同、工资流水及社保公积金记录。"
       },
       {
         "group": "应届生与转岗者",
-        "advice": "在国家24365和国聘网筛选校招或明确学历要求的岗位，做一个可演示作品：展示问题定义、AI辅助过程、人工验证及最终结果，并核对实际工作地点。"
+        "advice": "在国家24365平台与国聘网按学历、城市和招聘类型筛岗，制作一个覆盖需求、实现和验证的作品；投递前确认岗位资格、工作地点及薪酬周期。"
       },
       {
         "group": "职场内容创作者",
-        "advice": "用“政策原文—岗位要求—薪资样本—事件案例”搭建选题，标出样本量和信息边界；采访当事人前避免把单个案例写成全行业结论。"
+        "advice": "以AI短剧提效、腾讯评测招聘和地区薪资快照为素材，分别标明个案、岗位要求与样本统计；标题避免把招聘或组织调整直接写成全行业趋势。"
       }
     ],
-    "generated_at": "2026-12-22T15:28:31.951Z"
+    "generated_at": "2026-12-22T15:37:09.787Z"
   },
   "national_policies": [
     {
@@ -2142,36 +2150,36 @@
       "issuer": "国家发改委",
       "date": "2026-12-21",
       "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261221_1410729.html",
-      "policy_core": "拓展民间投资空间，完善民营企业参与国家重大项目建设的长效机制。配套解读提及人工智能、集成电路、具身智能和生物制造等领域。",
-      "employment_transmission": "政策为民企参与项目提供机制支持；若项目形成实际投资与订单，企业可能增加研发、工程实施和项目管理需求。样本中AI与算法有137个岗位、64个披薪，中位月薪1.25万元；这只能说明当前样本分布，不能证明政策已推高招聘或薪资。",
-      "strategic_advice": "关注企业是否有已落地项目、预算和客户，准备能证明模型评测、系统集成或行业交付能力的项目材料，再比较固定薪酬与绩效条件。"
+      "policy_core": "拓展民间投资空间，完善民营企业参与国家重大项目建设的长效机制；配套解读提到人工智能、集成电路、具身智能和生物制造等方向。",
+      "employment_transmission": "重大项目参与渠道拓展，可能带动民企项目申报、研发与工程交付需求；实际招聘取决于项目落地和融资。本期AI与算法137岗、披薪64岗，月薪中位数12500元，不能据此认定政策已经推高薪资。",
+      "strategic_advice": "关注参与项目的企业及其真实招标、融资和招聘进展，围绕行业场景准备研发或项目交付案例，避免仅凭政策标题追逐岗位。"
     },
     {
       "title": "生产安全事故隐患排查治理条例",
       "issuer": "中国政府网 · 国务院",
       "date": "2026-12-15",
       "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-      "policy_core": "推动安全生产治理向事前预防转型，提升事故隐患排查治理质量；条例自2027年1月1日起施行。",
-      "employment_transmission": "条例实施可能提高企业对隐患排查、整改跟踪和安全管理的实际需求，进而带动相关岗位或现有岗位职责调整。样本中连云港有安全监督岗，先进制造、能源与工程类119个披薪岗位的中位月薪为1万元；尚无证据表明条例已带来新增招聘或薪资上涨。",
-      "strategic_advice": "制造、能源和工程从业者可梳理隐患识别、整改闭环及现场管理案例，投递前核实岗位资质要求、现场工作条件和责任范围。"
-    },
-    {
-      "title": "关于印发《集装箱铁水联运高质量发展行动方案》的通知(发改基础〔2026〕1696号)",
-      "issuer": "国家发改委",
-      "date": "2026-12-21",
-      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261221_1410721.html",
-      "policy_core": "围绕集装箱铁水联运高质量发展发布行动方案；输入摘录未提供具体措施和投资额度。",
-      "employment_transmission": "若后续联运项目和业务量落地，港口、铁路及配套企业可能增加调度、设施运维和运营协同需求。连云港样本列有调度操作及供电设施码头操作岗，但无法据此认定与该方案直接相关，也无法判断薪资倾斜。",
-      "strategic_advice": "关注港口和物流企业的具体项目招录，补充调度流程、设施运维或数据协同经验；核实轮班、工作地点和薪资构成。"
+      "policy_core": "推动安全生产治理向事前预防转型，条例自2027年1月1日起施行。",
+      "employment_transmission": "隐患排查治理要求可能增加制造、能源及工程企业对安全管理、设备维护和治理记录的重视。本期先进制造、能源与工程122岗中119岗披薪，中位数10000元；具体岗位增量和薪资变化仍待观察。",
+      "strategic_advice": "安全与工程从业者可梳理隐患识别、整改闭环和设备维护案例，核对目标岗位对专业资质及现场经验的要求。"
     },
     {
       "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
       "issuer": "中国政府网 · 国务院",
       "date": "2026-12-15",
       "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
-      "policy_core": "原则同意太湖流域防洪规划，涉及上海、江苏、浙江和安徽等地。",
-      "employment_transmission": "规划获批后，若具体工程和运维项目获得资金并启动，可能带动水利工程、设施管理和安全管理需求。样本有工程检测、设备管理等岗位，但不能证明这些岗位由该规划催生；薪资影响也有待项目招标和招聘数据验证。",
-      "strategic_advice": "相关专业人员可跟踪流域地区项目招标和招聘公告，整理工程检测、设备维护或安全管理经历，避免仅凭规划批复判断岗位数量。"
+      "policy_core": "原则同意太湖流域防洪规划，涉及上海、江苏、浙江和安徽。",
+      "employment_transmission": "规划后续若形成具体项目和资金安排，可能传导至水利工程、设施运维和项目管理需求；目前摘录未提供项目清单或招聘承诺。上海样本103岗中55岗披薪，中位数11000元，不能视为水利岗位薪资。",
+      "strategic_advice": "关注相关省市后续项目公告，准备水利、工程管理或设施运维经历，并以具体岗位而非城市总体中位数判断报价。"
+    },
+    {
+      "title": "关于印发《集装箱铁水联运高质量发展行动方案》的通知(发改基础〔2026〕1696号)",
+      "issuer": "国家发改委",
+      "date": "2026-12-21",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261221_1410721.html",
+      "policy_core": "印发集装箱铁水联运高质量发展行动方案。",
+      "employment_transmission": "若联运项目和业务扩展落地，可能带动港口调度、设施运维及物流协同需求。本期连云港6岗均披薪，中位数6500元，样本角色包括调度和供电设施操作；不能据此认定岗位由该政策直接产生。",
+      "strategic_advice": "物流与工程求职者可跟踪港口、铁路及联运企业的具体招聘，突出调度、安全和跨环节协作经验，并核对轮班安排。"
     },
     {
       "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
@@ -19633,6 +19641,35 @@
       ]
     },
     {
+      "title": "OpenAI工程师用新模型协作构建代码引擎",
+      "url": "https://www.ifanr.com/1703472?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "topic": "AI 应用",
+      "published_at": "2026-12-22T00:27:16.000Z",
+      "excerpt": "报道称一名工程师协调约70个智能体，两天编写超过37.5万行非空代码及测试代码，构建代码引擎；投入超过3000个智能体小时。",
+      "score": 78,
+      "score1": 78,
+      "score2": 78,
+      "independent_sources": 1,
+      "roles": [
+        "软件工程师",
+        "芯片工程师"
+      ],
+      "domestic_relevance": "国内软件和芯片工程师可参考多智能体协作承担工程任务的实验案例。",
+      "evidence": [
+        {
+          "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
+          "url": "https://www.ifanr.com/1703327?utm_source=rss&utm_medium=rss&utm_campaign",
+          "source": "爱范儿"
+        },
+        {
+          "title": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
+          "url": "https://www.ifanr.com/1703472?utm_source=rss&utm_medium=rss&utm_campaign",
+          "source": "爱范儿"
+        }
+      ]
+    },
+    {
       "title": "京东宣布向追觅注资并争取稳定团队",
       "url": "https://www.donews.com/news/detail/1/6814448.html",
       "source": "DoNews · 互联网商业",
@@ -19846,31 +19883,51 @@
       ]
     },
     {
-      "title": "报道称工程师用新模型处理棘手工程问题",
-      "url": "https://www.ifanr.com/1703327?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "topic": "AI 应用",
-      "published_at": "2026-12-21T16:45:56.000Z",
-      "excerpt": "报道援引一名资深工程师称，新模型两小时取得的工程进展超过此前模型数日成果；具体任务未在提要中说明。",
+      "title": "腾讯招聘智能办公渠道生态客户成功经理",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2135212044155281408",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-22",
+      "excerpt": "岗位负责席位激活、客户培训和场景落地，涉及智能体技能、系统连接及知识库等。",
       "score": 73,
-      "score1": 72,
-      "score2": 74,
+      "score1": 73,
+      "score2": 73,
       "independent_sources": 1,
       "roles": [
-        "软件工程师",
-        "人工智能研究人员"
+        "客户成功经理",
+        "人工智能产品经理"
       ],
-      "domestic_relevance": "软件工程师可参考报道中人工智能工具处理工程难题的工作方式。",
+      "domestic_relevance": "",
       "evidence": [
         {
-          "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
-          "url": "https://www.ifanr.com/1703327?utm_source=rss&utm_medium=rss&utm_campaign",
-          "source": "爱范儿"
-        },
+          "title": "腾讯招聘「WorkBuddy-渠道生态客户成功经理（北/上/成）」（北京）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2135212044155281408",
+          "source": "腾讯"
+        }
+      ]
+    },
+    {
+      "title": "文章梳理B站和腾讯元宝的跨平台研发实践",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651936380&idx=1&sn=06de915fc9db1e98341770984561564f",
+      "source": "人人都是产品经理 · 公众号",
+      "topic": "工程与技能",
+      "published_at": "2026-12-22T09:30:00.000Z",
+      "excerpt": "文章称B站采用跨平台界面框架，腾讯元宝复用安卓界面代码，三个月完成工程迁移和首版发布。",
+      "score": 73,
+      "score1": 73,
+      "score2": 73,
+      "independent_sources": 1,
+      "roles": [
+        "跨平台开发工程师",
+        "产品经理",
+        "测试工程师"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
         {
-          "title": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
-          "url": "https://www.ifanr.com/1703472?utm_source=rss&utm_medium=rss&utm_campaign",
-          "source": "爱范儿"
+          "title": "从代码复用到社区共建，看大厂如何落地产品多端战略",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651936380&idx=1&sn=06de915fc9db1e98341770984561564f",
+          "source": "人人都是产品经理"
         }
       ]
     },
@@ -19894,29 +19951,6 @@
           "title": "These are the Copilot skills GitHub employees use every day",
           "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
           "source": "GitHub 工程博客"
-        }
-      ]
-    },
-    {
-      "title": "美团招聘人工智能方向搜索产品经理",
-      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4549616172",
-      "source": "美团",
-      "topic": "职场动态",
-      "published_at": "2026-12-22T15:01:32.000Z",
-      "excerpt": "岗位负责图搜链路，建设智能体能力辅助产品设计、模型评测和线上运营，并构建模型体验评估体系。",
-      "score": 72,
-      "score1": 73,
-      "score2": 71,
-      "independent_sources": 1,
-      "roles": [
-        "搜索产品经理"
-      ],
-      "domestic_relevance": "",
-      "evidence": [
-        {
-          "title": "搜索产品经理（AI方向）",
-          "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4549616172",
-          "source": "美团"
         }
       ]
     },
@@ -20300,31 +20334,6 @@
           "title": "20 小时 AI 迭代对标 20 年行业进展，逆矩阵发布自研芯片设计框架 PhysisSilicon",
           "url": "https://www.leiphone.com/category/yanxishe/SZZD10Ofzu3wQW1F.html",
           "source": "雷峰网"
-        }
-      ]
-    },
-    {
-      "title": "物流企业高管分享人工智能改变运费审核流程",
-      "url": "https://www.freightwaves.com/news/logistics-ai-jobs-what-actually-changes-first",
-      "source": "FreightWaves",
-      "topic": "就业与工作",
-      "published_at": "2026-12-21T18:49:03.000Z",
-      "excerpt": "奥德赛物流高管称运费审核、账单支付和货载整合是人工智能可能率先改变的流程；部分无争议账单流程仍属其设想。",
-      "score": 66,
-      "score1": 67,
-      "score2": 65,
-      "independent_sources": 1,
-      "roles": [
-        "物流运营人员",
-        "运费审核员",
-        "财务人员"
-      ],
-      "domestic_relevance": "物流运营和财务人员可参考运费审核、账单匹配的自动化方向。",
-      "evidence": [
-        {
-          "title": "Logistics AI Jobs: What Actually Changes First?",
-          "url": "https://www.freightwaves.com/news/logistics-ai-jobs-what-actually-changes-first",
-          "source": "FreightWaves"
         }
       ]
     }

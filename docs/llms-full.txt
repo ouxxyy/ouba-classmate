@@ -37,9 +37,9 @@
 - [准备接受新岗位，怎样找出判断中的反例？｜Mystery 思维模型与职场沟通框架学习](https://oubacareer.com/tools/mystery-skill/): 从公开文献整理认知模型与决策启发式，并提供面试框架、谈薪和向上管理的学习材料。
 - [Ouba Classmate — Open-Source AI Career Agent Skills & Local MCP Server](https://oubacareer.com/en/): One-command Agent Skills suite for Claude Code, Cursor & Codex: deterministic resume-to-JD evidence matching (MCP), free voice AI mock interviews, pre-offer due diligence, and 12-repo benchmark.
 - [Open-Source AI Career & Resume Skills Benchmark (12 Repos) | Ouba Classmate](https://oubacareer.com/en/benchmark/): Reproducible 6-dimension comparison of 12 open-source AI resume, job-search, and mock-interview skills for Claude Code & Codex with raw CSV dataset and full COI disclosure.
-- [AI职场雷达｜雇主招聘要求、明薪基准与政策情报（2026-12-22）](https://oubacareer.com/radar/): 基于 110 批次自动观测，追踪 18 个招聘源 482 家雇主共 1,013 条岗位记录（799 明薪）、14,868 条职场动态、国家重点政策与人社局薪酬基准。
+- [AI职场雷达｜雇主招聘要求、明薪基准与政策情报（2026-12-22）](https://oubacareer.com/radar/): 基于 111 批次自动观测，追踪 18 个招聘源 482 家雇主共 1,013 条岗位记录（799 明薪）、14,868 条职场动态、国家重点政策与人社局薪酬基准。
 - [职场周报（2026-12-21 ~ 2026-12-22）｜招聘要求与热点｜AI职场雷达](https://oubacareer.com/radar/weekly/): AI职场雷达 2026-12-21 ~ 2026-12-22 职场周报：汇总 2,208 条职场动态、18 个招聘源 482 家雇主共 1,013 岗与官方薪酬基准，附原始链接。
-- [职场日报（2026-12-22）｜今日招聘动向、国家政策、AI 应用与组织变化 - AI职场雷达](https://oubacareer.com/radar/daily/): 2026-12-22 AI职场雷达职场日报：今日共观测 1,423 条公开动态、115 个采集回执与 18 个雇主与区域招聘板（1,013 岗）。
+- [职场日报（2026-12-22）｜今日招聘动向、国家政策、AI 应用与组织变化 - AI职场雷达](https://oubacareer.com/radar/daily/): 2026-12-22 AI职场雷达职场日报：今日共观测 1,441 条公开动态、115 个采集回执与 18 个雇主与区域招聘板（1,013 岗）。
 - [本期双评职场热点榜（2026-12-22）｜就业、组织变化与 AI 招聘焦点 - AI职场雷达](https://oubacareer.com/radar/hot/): 从本期 511 条候选中筛选 30 条高信号职场热点事件，覆盖就业市场、企业组织调整与 AI 落地实践。
 - [18 个雇主与全国招聘板岗位追踪（2026-12-22）｜AI职场雷达](https://oubacareer.com/radar/boards/): 追踪 国家24365就业平台 · 全国17城（547 岗）、国聘网 · 全国国央企与名企（220 岗）、美团 · 全国多城社招（60 岗）、云简业财（30 岗） 等 18 个真实招聘源（收录 482 家雇主 1,013 岗，含 799 条明薪），附年限分布、明薪统计与官网原链。
 - [腾讯招聘岗位、工作地点与职责（21 岗）｜AI职场雷达](https://oubacareer.com/radar/boards/tencent-ai-pm/): 2026-12-22 期收录 腾讯 的 21 条岗位记录。附职位列表、工作地点、明薪区间、职责短摘、来源链接及简历匹配工具。

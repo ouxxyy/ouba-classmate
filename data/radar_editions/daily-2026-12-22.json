@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "kind": "daily",
-  "through": "2026-12-22T15:05:39.898Z",
+  "through": "2026-12-22T15:32:49.269Z",
   "partial": true,
   "revision": 1,
   "boards": [
@@ -1170,7 +1170,7 @@
     }
   ],
   "public_salary": {
-    "through": "2026-12-22T15:05:39.898Z",
+    "through": "2026-12-22T15:32:49.269Z",
     "boards": [
       "adtec",
       "cloudpense",
@@ -1398,6 +1398,35 @@
       ]
     },
     {
+      "title": "OpenAI工程师用新模型协作构建代码引擎",
+      "url": "https://www.ifanr.com/1703472?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "topic": "AI 应用",
+      "published_at": "2026-12-22T00:27:16.000Z",
+      "excerpt": "报道称一名工程师协调约70个智能体，两天编写超过37.5万行非空代码及测试代码，构建代码引擎；投入超过3000个智能体小时。",
+      "score": 78,
+      "score1": 78,
+      "score2": 78,
+      "independent_sources": 1,
+      "roles": [
+        "软件工程师",
+        "芯片工程师"
+      ],
+      "domestic_relevance": "国内软件和芯片工程师可参考多智能体协作承担工程任务的实验案例。",
+      "evidence": [
+        {
+          "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
+          "url": "https://www.ifanr.com/1703327?utm_source=rss&utm_medium=rss&utm_campaign",
+          "source": "爱范儿"
+        },
+        {
+          "title": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
+          "url": "https://www.ifanr.com/1703472?utm_source=rss&utm_medium=rss&utm_campaign",
+          "source": "爱范儿"
+        }
+      ]
+    },
+    {
       "title": "京东宣布向追觅注资并争取稳定团队",
       "url": "https://www.donews.com/news/detail/1/6814448.html",
       "source": "DoNews · 互联网商业",
@@ -1611,31 +1640,51 @@
       ]
     },
     {
-      "title": "报道称工程师用新模型处理棘手工程问题",
-      "url": "https://www.ifanr.com/1703327?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "topic": "AI 应用",
-      "published_at": "2026-12-21T16:45:56.000Z",
-      "excerpt": "报道援引一名资深工程师称，新模型两小时取得的工程进展超过此前模型数日成果；具体任务未在提要中说明。",
+      "title": "腾讯招聘智能办公渠道生态客户成功经理",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2135212044155281408",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-22",
+      "excerpt": "岗位负责席位激活、客户培训和场景落地，涉及智能体技能、系统连接及知识库等。",
       "score": 73,
-      "score1": 72,
-      "score2": 74,
+      "score1": 73,
+      "score2": 73,
       "independent_sources": 1,
       "roles": [
-        "软件工程师",
-        "人工智能研究人员"
+        "客户成功经理",
+        "人工智能产品经理"
       ],
-      "domestic_relevance": "软件工程师可参考报道中人工智能工具处理工程难题的工作方式。",
+      "domestic_relevance": "",
       "evidence": [
         {
-          "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
-          "url": "https://www.ifanr.com/1703327?utm_source=rss&utm_medium=rss&utm_campaign",
-          "source": "爱范儿"
-        },
+          "title": "腾讯招聘「WorkBuddy-渠道生态客户成功经理（北/上/成）」（北京）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2135212044155281408",
+          "source": "腾讯"
+        }
+      ]
+    },
+    {
+      "title": "文章梳理B站和腾讯元宝的跨平台研发实践",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651936380&idx=1&sn=06de915fc9db1e98341770984561564f",
+      "source": "人人都是产品经理 · 公众号",
+      "topic": "工程与技能",
+      "published_at": "2026-12-22T09:30:00.000Z",
+      "excerpt": "文章称B站采用跨平台界面框架，腾讯元宝复用安卓界面代码，三个月完成工程迁移和首版发布。",
+      "score": 73,
+      "score1": 73,
+      "score2": 73,
+      "independent_sources": 1,
+      "roles": [
+        "跨平台开发工程师",
+        "产品经理",
+        "测试工程师"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
         {
-          "title": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
-          "url": "https://www.ifanr.com/1703472?utm_source=rss&utm_medium=rss&utm_campaign",
-          "source": "爱范儿"
+          "title": "从代码复用到社区共建，看大厂如何落地产品多端战略",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651936380&idx=1&sn=06de915fc9db1e98341770984561564f",
+          "source": "人人都是产品经理"
         }
       ]
     },
@@ -1659,29 +1708,6 @@
           "title": "These are the Copilot skills GitHub employees use every day",
           "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
           "source": "GitHub 工程博客"
-        }
-      ]
-    },
-    {
-      "title": "美团招聘人工智能方向搜索产品经理",
-      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4549616172",
-      "source": "美团",
-      "topic": "职场动态",
-      "published_at": "2026-12-22T15:01:32.000Z",
-      "excerpt": "岗位负责图搜链路，建设智能体能力辅助产品设计、模型评测和线上运营，并构建模型体验评估体系。",
-      "score": 72,
-      "score1": 73,
-      "score2": 71,
-      "independent_sources": 1,
-      "roles": [
-        "搜索产品经理"
-      ],
-      "domestic_relevance": "",
-      "evidence": [
-        {
-          "title": "搜索产品经理（AI方向）",
-          "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4549616172",
-          "source": "美团"
         }
       ]
     },
@@ -2067,32 +2093,7 @@
           "source": "雷峰网"
         }
       ]
-    },
-    {
-      "title": "物流企业高管分享人工智能改变运费审核流程",
-      "url": "https://www.freightwaves.com/news/logistics-ai-jobs-what-actually-changes-first",
-      "source": "FreightWaves",
-      "topic": "就业与工作",
-      "published_at": "2026-12-21T18:49:03.000Z",
-      "excerpt": "奥德赛物流高管称运费审核、账单支付和货载整合是人工智能可能率先改变的流程；部分无争议账单流程仍属其设想。",
-      "score": 66,
-      "score1": 67,
-      "score2": 65,
-      "independent_sources": 1,
-      "roles": [
-        "物流运营人员",
-        "运费审核员",
-        "财务人员"
-      ],
-      "domestic_relevance": "物流运营和财务人员可参考运费审核、账单匹配的自动化方向。",
-      "evidence": [
-        {
-          "title": "Logistics AI Jobs: What Actually Changes First?",
-          "url": "https://www.freightwaves.com/news/logistics-ai-jobs-what-actually-changes-first",
-          "source": "FreightWaves"
-        }
-      ]
     }
   ],
-  "issue_revision": 1
+  "issue_revision": 2
 }
