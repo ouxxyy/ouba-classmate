@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "kind": "weekly",
-  "through": "2026-12-22T15:32:49.269Z",
+  "through": "2026-12-23T15:05:34.325Z",
   "partial": true,
   "revision": 1,
   "boards": [
@@ -35,15 +35,15 @@
     },
     {
       "name": "国家24365就业平台 · 全国17城",
-      "count": 547
+      "count": 535
     },
     {
       "name": "国聘网 · 全国国央企与名企",
-      "count": 220
+      "count": 216
     },
     {
       "name": "电鸭社区 · 互联网与远程带薪岗",
-      "count": 25
+      "count": 23
     },
     {
       "name": "美团 · 全国多城社招",
@@ -64,6 +64,16 @@
   ],
   "links": [
     {
+      "title": "华尔街银行酝酿削减分析师招聘，AI采用加速",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcaww1606959.shtml",
+      "source": "环球市场播报"
+    },
+    {
+      "title": "程序员副业新方向：大模型评测实战指南与避坑经验",
+      "url": "https://www.csdn.net/detail/weixin_42526101/221405",
+      "source": "CSDN"
+    },
+    {
       "title": "裁员人数连增五季 白领空缺半年减近6000",
       "url": "https://www.zaobao.com.sg/news/singapore/story20261221-10183366",
       "source": "联合早报"
@@ -79,29 +89,19 @@
       "source": "腾讯"
     },
     {
-      "title": "CrowdStrike 招聘远程「Technical Support Engineer - Windows OS (Remote, GBR)」",
-      "url": "https://weworkremotely.com/remote-jobs/crowdstrike-technical-support-engineer-windows-os-remote-gbr",
-      "source": "CrowdStrike"
+      "title": "Zoom 招聘远程「Renewals Manager - Federal」",
+      "url": "https://weworkremotely.com/remote-jobs/zoom-renewals-manager-federal",
+      "source": "Zoom"
     },
     {
-      "title": "Reflet Digital 招聘「Senior Business Developer H/F」（Lausanne）",
-      "url": "https://www.arbeitnow.ch/jobs/companies/reflet-digital/senior-business-developer-h-f-lausanne-307840",
-      "source": "Reflet Digital"
+      "title": "Mirantis 招聘「Senior Product Manager - AI Infrastructure Management」（United States）",
+      "url": "https://himalayas.app/companies/mirantis/jobs/senior-product-manager-ai-infrastructure-management",
+      "source": "Mirantis"
     },
     {
-      "title": "micro1 招聘「Senior Mechanical Design Engineer - Consumer Hardware」（Worldwide Remote）",
-      "url": "https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware",
-      "source": "micro1"
-    },
-    {
-      "title": "ecosio 招聘远程「Test Automation Engineer (f/m/d)」（Austria, Croatia, Germany, Hungary, Italy, Portugal, Spain, UK）",
-      "url": "https://jobicy.com/jobs/170509-test-automation-engineer-f-m-d-2",
-      "source": "ecosio"
-    },
-    {
-      "title": "Hi Rasmus 招聘远程「Senior Product Manager, Workforce Management & Staff Competency」（$135k–$150k）",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-workforce-management-staff-competency-hi-rasmus-1139361",
-      "source": "Hi Rasmus"
+      "title": "StackAdapt 招聘远程「Principal Product Marketing Manager」（Canada, USA）",
+      "url": "https://jobicy.com/jobs/170814-principal-product-marketing-manager-2",
+      "source": "StackAdapt"
     }
   ]
 }
