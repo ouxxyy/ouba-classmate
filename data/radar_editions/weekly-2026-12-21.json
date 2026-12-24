@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "kind": "weekly",
-  "through": "2026-12-23T15:05:34.325Z",
+  "through": "2026-12-24T15:05:18.043Z",
   "partial": true,
   "revision": 1,
   "boards": [
@@ -35,15 +35,15 @@
     },
     {
       "name": "国家24365就业平台 · 全国17城",
-      "count": 535
+      "count": 537
     },
     {
       "name": "国聘网 · 全国国央企与名企",
-      "count": 216
+      "count": 152
     },
     {
       "name": "电鸭社区 · 互联网与远程带薪岗",
-      "count": 23
+      "count": 22
     },
     {
       "name": "美团 · 全国多城社招",
@@ -89,19 +89,19 @@
       "source": "腾讯"
     },
     {
-      "title": "Zoom 招聘远程「Renewals Manager - Federal」",
-      "url": "https://weworkremotely.com/remote-jobs/zoom-renewals-manager-federal",
-      "source": "Zoom"
+      "title": "CrowdStrike 招聘远程「DevOps Engineer (Remote)」",
+      "url": "https://weworkremotely.com/remote-jobs/crowdstrike-devops-engineer-remote",
+      "source": "CrowdStrike"
     },
     {
-      "title": "Mirantis 招聘「Senior Product Manager - AI Infrastructure Management」（United States）",
-      "url": "https://himalayas.app/companies/mirantis/jobs/senior-product-manager-ai-infrastructure-management",
-      "source": "Mirantis"
+      "title": "线上岗位，技术大佬看过来 后端工程师（高级/资深 Golang 开发工程师-视频播放方向） 薪资范围 30-45k · 远程 高级算法工程师 40-60k · 远程",
+      "url": "https://www.v2ex.com/t/1267386",
+      "source": "V2EX 酷工作"
     },
     {
-      "title": "StackAdapt 招聘远程「Principal Product Marketing Manager」（Canada, USA）",
-      "url": "https://jobicy.com/jobs/170814-principal-product-marketing-manager-2",
-      "source": "StackAdapt"
+      "title": "Syneos Health 招聘远程「Sr Regulatory Associate」",
+      "url": "https://weworkremotely.com/remote-jobs/syneos-health-sr-regulatory-associate",
+      "source": "Syneos Health"
     }
   ]
 }
