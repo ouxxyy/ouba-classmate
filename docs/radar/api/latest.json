@@ -6,8 +6,8 @@
     "attribution": "AI职场雷达 · 欧八同学",
     "source": "https://oubacareer.com/radar/"
   },
-  "weekly_through": "2026-12-24T15:48:17.401Z",
-  "changes_through": "2026-12-24T15:48:17.401Z",
+  "weekly_through": "2026-12-24T16:09:32.815Z",
+  "changes_through": "2026-12-24T16:09:32.815Z",
   "issue_revision": 1,
   "issue_cutoff": "2026-12-24T15:04:09.349Z",
   "creator_topics": [
@@ -1274,18 +1274,18 @@
       "detail": "招聘渠道从「民营企业 · 本科及以上 · 招 5 人」变为「民营企业 · 本科及以上 · 招 2 人」。工作地点从「江苏」变为「辽宁」。薪资区间从 5000–6000 变为 7000–10000（CNY / month）。"
     }
   ],
-  "exported_at_utc": "2026-12-24T15:49:04Z",
-  "source_fingerprint": "de1053b3c66010e5a229",
+  "exported_at_utc": "2026-12-24T16:10:06Z",
+  "source_fingerprint": "ef7777adcbca6a53cf81",
   "latest_run": {
-    "run_id": "daily-2026-12-24-2300-retry-2",
+    "run_id": "daily-2026-12-24-2300-retry-3",
     "trigger_kind": "scheduled",
-    "finished_at": "2026-12-24T15:48:17.401Z",
+    "finished_at": "2026-12-24T16:09:32.815Z",
     "status": "failed"
   },
   "date": "2026-12-24",
   "weekly_range": "2026-12-21 ~ 2026-12-24",
   "stats": {
-    "total_runs": 115,
+    "total_runs": 116,
     "total_feed_items": 16399,
     "daily_news_count": 1462,
     "weekly_news_count": 3798,
