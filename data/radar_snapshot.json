@@ -6,8 +6,8 @@
     "attribution": "AI职场雷达 · 欧八同学",
     "source": "https://oubacareer.com/radar/"
   },
-  "weekly_through": "2026-12-25T15:56:47.543Z",
-  "changes_through": "2026-12-25T15:56:47.543Z",
+  "weekly_through": "2026-12-25T16:44:48.189Z",
+  "changes_through": "2026-12-25T16:44:48.189Z",
   "issue_revision": 1,
   "issue_cutoff": "2026-12-25T15:03:55.545Z",
   "creator_topics": [
@@ -1250,18 +1250,18 @@
       "observed": "2026-12-25T15:02:00.174Z"
     }
   ],
-  "exported_at_utc": "2026-12-25T15:57:08Z",
-  "source_fingerprint": "192137e67a8ad668af7f",
+  "exported_at_utc": "2026-12-25T16:45:10Z",
+  "source_fingerprint": "351c23550dc10e6e0650",
   "latest_run": {
-    "run_id": "daily-2026-12-25-2300-retry-3",
+    "run_id": "daily-2026-12-25-2300-retry-4",
     "trigger_kind": "scheduled",
-    "finished_at": "2026-12-25T15:56:47.543Z",
+    "finished_at": "2026-12-25T16:44:48.189Z",
     "status": "failed"
   },
   "date": "2026-12-25",
   "weekly_range": "2026-12-21 ~ 2026-12-25",
   "stats": {
-    "total_runs": 121,
+    "total_runs": 122,
     "total_feed_items": 17166,
     "daily_news_count": 1439,
     "weekly_news_count": 4573,
