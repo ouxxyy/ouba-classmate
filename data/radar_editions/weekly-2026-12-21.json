@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "kind": "weekly",
-  "through": "2026-12-24T16:51:03.204Z",
+  "through": "2026-12-25T15:04:47.003Z",
   "partial": true,
   "revision": 1,
   "boards": [
@@ -35,15 +35,15 @@
     },
     {
       "name": "国家24365就业平台 · 全国17城",
-      "count": 537
+      "count": 535
     },
     {
       "name": "国聘网 · 全国国央企与名企",
-      "count": 152
+      "count": 278
     },
     {
       "name": "电鸭社区 · 互联网与远程带薪岗",
-      "count": 22
+      "count": 20
     },
     {
       "name": "美团 · 全国多城社招",
@@ -63,6 +63,11 @@
     }
   ],
   "links": [
+    {
+      "title": "FANOW 招聘海外社媒发布助理",
+      "url": "https://www.v2ex.com/t/1267633",
+      "source": "V2EX 多节点 · 职场招聘与程序员"
+    },
     {
       "title": "华尔街银行酝酿削减分析师招聘，AI采用加速",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcaww1606959.shtml",
@@ -89,19 +94,14 @@
       "source": "腾讯"
     },
     {
-      "title": "CrowdStrike 招聘远程「DevOps Engineer (Remote)」",
-      "url": "https://weworkremotely.com/remote-jobs/crowdstrike-devops-engineer-remote",
-      "source": "CrowdStrike"
+      "title": "Revenova 招聘「Senior Quality Assurance Engineer」（United States）",
+      "url": "https://himalayas.app/companies/revenova/jobs/senior-quality-assurance-engineer",
+      "source": "Revenova"
     },
     {
-      "title": "线上岗位，技术大佬看过来 后端工程师（高级/资深 Golang 开发工程师-视频播放方向） 薪资范围 30-45k · 远程 高级算法工程师 40-60k · 远程",
-      "url": "https://www.v2ex.com/t/1267386",
-      "source": "V2EX 酷工作"
-    },
-    {
-      "title": "Syneos Health 招聘远程「Sr Regulatory Associate」",
-      "url": "https://weworkremotely.com/remote-jobs/syneos-health-sr-regulatory-associate",
-      "source": "Syneos Health"
+      "title": "明年国家的钱将重点花在哪里 稳就业与促消费",
+      "url": "https://news.china.com/socialgd/10000169/20261225/50087835.html",
+      "source": "中华网"
     }
   ]
 }
