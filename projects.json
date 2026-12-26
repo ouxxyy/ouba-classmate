@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-25T16:45:29+00:00",
+  "generated_at": "2026-12-26T02:31:14+00:00",
   "owner": "ouxxyy",
   "projects": [
+    {
+      "name": "storyboard-scavenger",
+      "url": "https://github.com/ouxxyy/storyboard-scavenger",
+      "description": "AI 视频分镜与提示词生成 Skill：提供可灵 Kling／即梦 Seedance 工作流与七要素分镜",
+      "category": "skill",
+      "language": "HTML",
+      "stars": 9,
+      "updated_at": "2026-12-25T20:06:44Z",
+      "description_en": "AI video storyboard and prompts for Kling, Seedance, Veo and Sora",
+      "keywords": [
+        "AI 视频分镜",
+        "可灵提示词",
+        "即梦分镜",
+        "AI video storyboard",
+        "Kling",
+        "Seedance",
+        "可灵 Kling 提示词",
+        "即梦 Seedance 分镜",
+        "Veo 视频提示词",
+        "Sora 分镜",
+        "AI storyboard prompts"
+      ],
+      "use_cases": [
+        "把创意拆成逐镜头提示词",
+        "规划多个镜头的环境与运镜",
+        "怎样把一个视频创意拆成可灵、即梦或 Veo 可用的分镜提示词？"
+      ]
+    },
     {
       "name": "mystery-skill",
       "url": "https://github.com/ouxxyy/mystery-skill",
@@ -149,34 +177,6 @@
         "有能用中文语音练自我介绍和项目经历的 AI 模拟面试工具吗？"
       ],
       "order": 2
-    },
-    {
-      "name": "storyboard-scavenger",
-      "url": "https://github.com/ouxxyy/storyboard-scavenger",
-      "description": "AI 视频分镜与提示词生成 Skill：提供可灵 Kling／即梦 Seedance 工作流与七要素分镜",
-      "category": "skill",
-      "language": "HTML",
-      "stars": 8,
-      "updated_at": "2026-12-13T02:04:10Z",
-      "description_en": "AI video storyboard and prompts for Kling, Seedance, Veo and Sora",
-      "keywords": [
-        "AI 视频分镜",
-        "可灵提示词",
-        "即梦分镜",
-        "AI video storyboard",
-        "Kling",
-        "Seedance",
-        "可灵 Kling 提示词",
-        "即梦 Seedance 分镜",
-        "Veo 视频提示词",
-        "Sora 分镜",
-        "AI storyboard prompts"
-      ],
-      "use_cases": [
-        "把创意拆成逐镜头提示词",
-        "规划多个镜头的环境与运镜",
-        "怎样把一个视频创意拆成可灵、即梦或 Veo 可用的分镜提示词？"
-      ]
     },
     {
       "name": "travel-art-album-skill",
