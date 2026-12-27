@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "kind": "weekly",
-  "through": "2026-12-25T16:44:48.189Z",
+  "through": "2026-12-27T15:04:52.877Z",
   "partial": true,
   "revision": 1,
   "boards": [
@@ -39,7 +39,7 @@
     },
     {
       "name": "国聘网 · 全国国央企与名企",
-      "count": 278
+      "count": 282
     },
     {
       "name": "电鸭社区 · 互联网与远程带薪岗",
@@ -63,6 +63,16 @@
     }
   ],
   "links": [
+    {
+      "title": "事业单位招聘，广州南沙有多个岗位！",
+      "url": "https://huacheng.gz-cmc.com/pages/2026/12/26/8b243b8869fa41ea9f4cf4cd8222ee89.html",
+      "source": "广州日报新花城"
+    },
+    {
+      "title": "“工作不好找？”强身健体找准新动向——三谈警惕所谓“经济寒冬论”流感病毒",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755257.shtml",
+      "source": "中国新闻网"
+    },
     {
       "title": "FANOW 招聘海外社媒发布助理",
       "url": "https://www.v2ex.com/t/1267633",
@@ -89,19 +99,9 @@
       "source": "锦鲤求职 · 互联网招聘周报"
     },
     {
-      "title": "腾讯招聘「微信小程序-大模型评测工程师-智能体方向」（广州）",
-      "url": "https://careers.tencent.com/jobdesc.html?postId=2089604837229641728",
-      "source": "腾讯"
-    },
-    {
-      "title": "Revenova 招聘「Senior Quality Assurance Engineer」（United States）",
-      "url": "https://himalayas.app/companies/revenova/jobs/senior-quality-assurance-engineer",
-      "source": "Revenova"
-    },
-    {
-      "title": "明年国家的钱将重点花在哪里 稳就业与促消费",
-      "url": "https://news.china.com/socialgd/10000169/20261225/50087835.html",
-      "source": "中华网"
+      "title": "micro1 招聘「Senior Physician Adjudicator – Internal/Family Medicine」（United States）",
+      "url": "https://himalayas.app/companies/micro1/jobs/senior-physician-adjudicator-internal-family-medicine",
+      "source": "micro1"
     }
   ]
 }
