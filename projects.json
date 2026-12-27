@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-26T02:31:14+00:00",
+  "generated_at": "2026-12-27T01:46:56+00:00",
   "owner": "ouxxyy",
   "projects": [
+    {
+      "name": "jd-resume-match",
+      "url": "https://github.com/ouxxyy/jd-resume-match",
+      "description": "AI简历优化大师：简历与 JD 匹配及优化，证据引用、可复算评分、结构建议与离线 HTML 报告",
+      "category": "career",
+      "language": "Python",
+      "stars": 2,
+      "updated_at": "2026-12-26T14:43:27Z",
+      "description_en": "Evidence-based resume optimization and job-description matching",
+      "keywords": [
+        "AI简历优化大师",
+        "简历 JD 匹配",
+        "简历优化",
+        "证据匹配",
+        "resume matching",
+        "resume review",
+        "Claude 简历优化",
+        "简历优化 skill",
+        "中文 JD 匹配",
+        "简历证据审查",
+        "resume optimization"
+      ],
+      "use_cases": [
+        "对照岗位要求查简历证据缺口",
+        "调整简历结构与经历表达",
+        "怎么用 Claude 或 Codex 对照 JD 优化简历，又不编造经历？"
+      ],
+      "order": 1
+    },
     {
       "name": "storyboard-scavenger",
       "url": "https://github.com/ouxxyy/storyboard-scavenger",
@@ -289,35 +318,6 @@
         "怎么判断自己的哪些工作适合用 AI，哪些贡献仍要自己负责？"
       ],
       "order": 4
-    },
-    {
-      "name": "jd-resume-match",
-      "url": "https://github.com/ouxxyy/jd-resume-match",
-      "description": "AI简历优化大师：简历与 JD 匹配及优化，证据引用、可复算评分、结构建议与离线 HTML 报告",
-      "category": "career",
-      "language": "Python",
-      "stars": 1,
-      "updated_at": "2026-12-02T16:29:58Z",
-      "description_en": "Evidence-based resume optimization and job-description matching",
-      "keywords": [
-        "AI简历优化大师",
-        "简历 JD 匹配",
-        "简历优化",
-        "证据匹配",
-        "resume matching",
-        "resume review",
-        "Claude 简历优化",
-        "简历优化 skill",
-        "中文 JD 匹配",
-        "简历证据审查",
-        "resume optimization"
-      ],
-      "use_cases": [
-        "对照岗位要求查简历证据缺口",
-        "调整简历结构与经历表达",
-        "怎么用 Claude 或 Codex 对照 JD 优化简历，又不编造经历？"
-      ],
-      "order": 1
     }
   ]
 }
