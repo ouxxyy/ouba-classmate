@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-28T02:17:22+00:00",
+  "generated_at": "2026-12-28T16:03:06+00:00",
   "owner": "ouxxyy",
   "projects": [
+    {
+      "name": "travel-art-album-skill",
+      "url": "https://github.com/ouxxyy/travel-art-album-skill",
+      "description": "旅行照片艺术画册 Skill：确认风格小样后制作单文件离线 HTML 翻页相册",
+      "category": "skill",
+      "language": "JavaScript",
+      "stars": 4,
+      "updated_at": "2026-12-28T14:35:36Z",
+      "description_en": "Travel photo art album and offline HTML flipbook",
+      "keywords": [
+        "旅行照片画册",
+        "离线翻页相册",
+        "照片艺术化",
+        "travel photo album",
+        "offline flipbook",
+        "旅行照片艺术画册",
+        "离线 HTML 翻页相册",
+        "照片转水彩画册",
+        "旅行画册 PDF",
+        "offline HTML flipbook"
+      ],
+      "use_cases": [
+        "把旅行照片制作成艺术画册",
+        "离线翻阅相册并用浏览器打印 PDF",
+        "怎样把旅行照片做成能离线翻页、打印 PDF 的艺术画册？"
+      ]
+    },
     {
       "name": "jd-resume-match",
       "url": "https://github.com/ouxxyy/jd-resume-match",
@@ -206,33 +233,6 @@
         "有能用中文语音练自我介绍和项目经历的 AI 模拟面试工具吗？"
       ],
       "order": 2
-    },
-    {
-      "name": "travel-art-album-skill",
-      "url": "https://github.com/ouxxyy/travel-art-album-skill",
-      "description": "旅行照片艺术画册 Skill：确认风格小样后制作单文件离线 HTML 翻页相册",
-      "category": "skill",
-      "language": "JavaScript",
-      "stars": 3,
-      "updated_at": "2026-12-08T01:59:18Z",
-      "description_en": "Travel photo art album and offline HTML flipbook",
-      "keywords": [
-        "旅行照片画册",
-        "离线翻页相册",
-        "照片艺术化",
-        "travel photo album",
-        "offline flipbook",
-        "旅行照片艺术画册",
-        "离线 HTML 翻页相册",
-        "照片转水彩画册",
-        "旅行画册 PDF",
-        "offline HTML flipbook"
-      ],
-      "use_cases": [
-        "把旅行照片制作成艺术画册",
-        "离线翻阅相册并用浏览器打印 PDF",
-        "怎样把旅行照片做成能离线翻页、打印 PDF 的艺术画册？"
-      ]
     },
     {
       "name": "sherlock-company",
