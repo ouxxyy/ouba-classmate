@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-28",
+  "kind": "weekly",
+  "through": "2026-12-28T15:07:33.444Z",
+  "partial": true,
+  "revision": 1,
+  "boards": [
+    {
+      "name": "国家24365就业平台 · 全国17城",
+      "count": 127
+    },
+    {
+      "name": "国聘网 · 全国国央企与名企",
+      "count": 86
+    }
+  ],
+  "links": [
+    {
+      "title": "Workiva 招聘远程「Senior HRIS Analyst」",
+      "url": "https://weworkremotely.com/remote-jobs/workiva-senior-hris-analyst",
+      "source": "Workiva"
+    },
+    {
+      "title": "gocomo GmbH 招聘「Senior Creator Marketing Manager (m/w/d)」（Berlin）",
+      "url": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/senior-creator-marketing-manager-berlin-481009",
+      "source": "gocomo GmbH"
+    },
+    {
+      "title": "23DATA GmbH 招聘「Cloud AI & Data Engineer – Snowflake m/w/d - remote - deutschlandweit」（Germany）",
+      "url": "https://himalayas.app/companies/23data-gmbh/jobs/cloud-ai-data-engineer-snowflake-m-w-d-remote-deutschlandweit",
+      "source": "23DATA GmbH"
+    },
+    {
+      "title": "The New York Times 招聘远程「Designer (Temporary)」（USA）",
+      "url": "https://jobicy.com/jobs/172467-designer-temporary",
+      "source": "The New York Times"
+    },
+    {
+      "title": "[深圳/香港] 招后端/全栈工程师，4-8k USD/月，AI + 金融社区",
+      "url": "https://www.v2ex.com/t/1268227",
+      "source": "V2EX 酷工作"
+    },
+    {
+      "title": "招聘<远程>Devops 工程师",
+      "url": "https://www.v2ex.com/t/1268165",
+      "source": "V2EX 多节点 · 职场招聘与程序员"
+    },
+    {
+      "title": "腾讯招聘「腾讯文档AI套件商业化高级产品经理」（深圳）",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2109982518328606720",
+      "source": "腾讯"
+    },
+    {
+      "title": "Klink Labs 招聘「(Senior) Business Development Manager」（Remote / Berlin）",
+      "url": "https://www.arbeitnow.com/jobs/companies/klink-labs/senior-business-development-manager-berlin-72329",
+      "source": "Klink Labs"
+    }
+  ]
+}

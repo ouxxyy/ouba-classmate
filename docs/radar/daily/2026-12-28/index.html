@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0C0B0A">
+  <title>2026-12-28 职场日报｜AI职场雷达</title>
+  <meta name="description" content="2026-12-28 日报，观测截至 2026-12-28（UTC 日期），收录 8 条公开出处，含 2 个可展示明细的招聘板。">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+  <link rel="canonical" href="https://oubacareer.com/radar/daily/2026-12-28/">
+  <link rel="alternate" type="application/rss+xml" title="AI职场雷达 — 雇主招聘与职场变化" href="https://oubacareer.com/radar/feed.xml">
+  <link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+  <link rel="llms-txt" href="/llms.txt">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/site.css?v=20261219v2">
+  <link rel="stylesheet" href="/assets/career-paths.css?v=1215a">
+  <link rel="modulepreload" href="/assets/xiaoba-v2/companion.js?v=20261218s1">
+  <link rel="modulepreload" href="/assets/xiaoba-v2/stage.js?v=20261218s1">
+  <link rel="preload" as="image" href="/assets/xiaoba-v2/wave.webp" type="image/webp">
+  <link rel="preload" as="image" href="/assets/xiaoba-v2/rest.webp" type="image/webp">
+  <meta property="og:site_name" content="欧八同学 · ouba-classmate">
+  <meta property="og:title" content="2026-12-28 职场日报｜AI职场雷达">
+  <meta property="og:description" content="2026-12-28 日报，观测截至 2026-12-28（UTC 日期），收录 8 条公开出处，含 2 个可展示明细的招聘板。">
+  <meta property="og:url" content="https://oubacareer.com/radar/daily/2026-12-28/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://oubacareer.com/assets/og-radar.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2026-12-28 职场日报｜AI职场雷达">
+  <meta name="twitter:description" content="2026-12-28 日报，观测截至 2026-12-28（UTC 日期），收录 8 条公开出处，含 2 个可展示明细的招聘板。">
+  <meta name="twitter:image" content="https://oubacareer.com/assets/og-radar.png">
+  <meta name="baidu-site-verification" content="codeva-NkSHQYMFtp">
+  <script>(function(){
+    const AI_RULES=[
+      ['chatgpt',/(^|\.)(chatgpt\.com|chat\.openai\.com|openai\.com)$/i],
+      ['perplexity',/(^|\.)perplexity\.ai$/i],
+      ['claude',/(^|\.)claude\.ai$/i],
+      ['gemini',/(^|\.)gemini\.google\.com$/i],
+      ['copilot',/(^|\.)(copilot\.microsoft\.com|edgeservices\.bing\.com)$/i],
+      ['you',/(^|\.)you\.com$/i],
+      ['phind',/(^|\.)phind\.com$/i],
+      ['kimi',/(^|\.)(kimi\.moonshot\.cn|kimi\.com)$/i],
+      ['doubao',/(^|\.)doubao\.com$/i],
+      ['deepseek',/(^|\.)deepseek\.com$/i],
+      ['yuanbao',/(^|\.)yuanbao\.tencent\.com$/i],
+      ['metaso',/(^|\.)metaso\.cn$/i],
+      ['qwen',/(^|\.)(tongyi\.aliyun\.com|qianwen\.com|chat\.qwen\.ai)$/i],
+      ['ernie',/(^|\.)yiyan\.baidu\.com$/i]
+    ];
+    function detectAi(ref,src){
+      let host='';
+      try{if(ref)host=new URL(ref).hostname.toLowerCase();}catch(_e){}
+      const s=(src||'').toLowerCase();
+      for(const [name,re] of AI_RULES){
+        if((host&&re.test(host))||(s&&(re.test(s)||s===name)))return name;
+      }
+      return '';
+    }
+    const isBot=Boolean(navigator.webdriver)||/HeadlessChrome|PhantomJS|Playwright|Puppeteer/i.test(navigator.userAgent||'');
+    const qs=new URLSearchParams(location.search);
+    let aiEngine=detectAi(document.referrer,qs.get('utm_source'));
+    try{
+      const key='ouba-ai-ref-v1';
+      if(aiEngine){sessionStorage.setItem(key,JSON.stringify({e:aiEngine,at:Date.now()}));}
+      else{
+        const prev=JSON.parse(sessionStorage.getItem(key)||'null');
+        if(prev&&Date.now()-prev.at<1800000)aiEngine=prev.e||'';
+      }
+    }catch(_e){}
+    window.__oubaAiEngine=aiEngine;
+    window.oubaPublicMetric=function(type,payload){
+      if(!payload)return false;
+      const url=new URL(payload.url||location.pathname,location.origin);
+      for (const key of [...url.searchParams.keys()]) {
+        if(!/^utm_(source|medium|campaign|content|term)$/.test(key)||!/^[a-zA-Z0-9._-]{1,80}$/.test(url.searchParams.get(key)))url.searchParams.delete(key);
+      }
+      let origin="";
+      try {
+        if(payload.referrer){
+          const r=new URL(payload.referrer,location.origin);
+          if(r.hostname.replace(/^www\./,'')!==location.hostname.replace(/^www\./,''))origin=(r.origin+r.pathname).slice(0,180);
+        }
+      }catch(_e){}
+      const qa=qs.get('analytics_test')==='1';
+      const eng=aiEngine||detectAi(payload.referrer,url.searchParams.get('utm_source'));
+      const tagObj=isBot?{tag:'bot'}:(qa?{tag:'validation'}:(eng?{tag:'ai:'+eng}:{}));
+      const out=Object.assign({},payload,{url:url.pathname+url.search,referrer:origin},tagObj);
+      if(eng&&out.name&&out.data&&typeof out.data==='object')out.data=Object.assign({},out.data,{channel:'ai_ref',ai_engine:eng});
+      return out;
+    };
+    if(aiEngine&&!isBot){
+      try{
+        const sentKey='ouba-ai-landed-v1';
+        if(!sessionStorage.getItem(sentKey)){
+          sessionStorage.setItem(sentKey,'1');
+          window.addEventListener('load',function(){
+            if(window.umami&&typeof window.umami.track==='function'){
+              window.umami.track('ai_referral_landed',{channel:'ai_ref',ai_engine:aiEngine,entry_path:location.pathname});
+            }
+          });
+        }
+      }catch(_e){}
+    }
+  })();</script>
+  <script defer src="https://stats.redboook.cn/script.js" data-website-id="0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708" data-before-send="oubaPublicMetric"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "2026-12-28 职场日报",
+  "dateModified": "2026-12-28",
+  "url": "https://oubacareer.com/radar/daily/2026-12-28/"
+}
+</script>
+</head>
+<body>
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="hero-grid-bg" aria-hidden="true"></div>
+  <a href="#main-content" class="skip-link">跳至正文</a>
+
+  <div class="nav-dock-wrap">
+    <header class="nav-island">
+      <a class="brand-link" href="https://oubacareer.com/">
+        <div class="brand-logo" aria-hidden="true">8</div>
+        <div class="brand-text">
+          <span class="brand-name">AI职场雷达</span>
+          <span class="brand-sub">OUBA CAREER · OPEN SUITE</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="https://oubacareer.com/">首页</a>
+        <a href="https://oubacareer.com/radar/" class="is-active" aria-current="page">AI职场雷达</a>
+        <a href="https://oubacareer.com/benchmark/">公开横评</a>
+        <a href="https://oubacareer.com/interview-prep/">面试深挖</a>
+        <a href="https://oubacareer.com/resume-check/">简历自检</a>
+        <a href="https://oubacareer.com/company-check/">查公司</a>
+        <a href="https://oubacareer.com/storyboard-prompts/">分镜库</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="lang-pill" href="https://oubacareer.com/en/radar/">EN</a>
+        <a class="btn btn-primary btn-sm btn-island nav-cta-desktop" data-action="star" title="在 GitHub 收藏 JD 证据核对和面试练习工具" href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">
+          <span>★ Star 收藏工具</span>
+          <span class="btn-icon-circle" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span>
+        </a>
+        <button type="button" id="nav-burger" class="nav-burger" aria-expanded="false" aria-controls="mobile-drawer" aria-label="展开导航菜单">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <nav id="mobile-drawer" class="mobile-drawer" aria-hidden="true" aria-label="移动端菜单">
+    <a href="https://oubacareer.com/">首页</a>
+  <a href="https://oubacareer.com/radar/" class="is-active" aria-current="page">AI职场雷达</a>
+  <a href="https://oubacareer.com/benchmark/">公开横评</a>
+  <a href="https://oubacareer.com/interview-prep/">面试深挖</a>
+  <a href="https://oubacareer.com/resume-check/">简历自检</a>
+  <a href="https://oubacareer.com/company-check/">查公司</a>
+  <a href="https://oubacareer.com/storyboard-prompts/">分镜库</a>
+  <a href="https://interview.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=nav">免费语音面试</a>
+  <a href="https://albertou.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=nav">欧八咨询站</a>
+  <a class="btn btn-primary drawer-cta" data-action="star" href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">★ Star 收藏工具</a>
+  </nav>
+
+  <div class="sub-breadcrumb-wrap"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://oubacareer.com/">套件首页</a><span class="bc-sep" aria-hidden="true">/</span><a href="https://oubacareer.com/radar/">AI职场雷达</a><span class="bc-sep" aria-hidden="true">/</span><a href="https://oubacareer.com/radar/daily/">今日日报</a><span class="bc-sep" aria-hidden="true">/</span><span aria-current="page">2026-12-28</span></nav></div>
+
+  <main id="main-content" class="container">
+    <article class="card"><h1>2026-12-28 职场日报</h1><div class="quotable-summary"><strong>2026-12-28</strong><p>2026-12-28 日报，观测截至 2026-12-28（UTC 日期），收录 8 条公开出处，含 2 个可展示明细的招聘板。</p></div><section id="event-1" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 01</span><a class="issue-source-link" href="https://finance.eastmoney.com/a/202612273965292944.html" data-umami-event="radar-source">东方财富 · 原始报道 ↗</a></div><h2>中国经营报回访多地一人公司创业者</h2><p>记者回访多地创业者，报道社区扶持、办公成本及经营情况；受访者称一家企业全年预计营收3500万元。</p><details><summary>核对依据与适用岗位</summary><p>创业者、人工智能从业者 · 双评 73 / 77</p><p></p><ul><li><a href="https://finance.eastmoney.com/a/202612273965292944.html" data-umami-event="radar-source">探路“一人公司”｜回望“OPC元年”：风口之上 挑战同在</a> · 东方财富</li></ul></details></section><aside class="career-paths" data-surface="daily_issue" aria-label="下一步">
+      <div class="cp-reason"><strong>这条消息值得你换工作吗？</strong> 先核实岗位是否在招，再看<a href="/resume-check/ai-pm-transition/">一条 JD 怎样对应一段经历</a>。</div>
+      <div class="cp-options">
+        <details class="cp-account"><summary data-action="official"><span>公众号 · 欧八同学</span>看招聘原文怎么读，哪些要求值得为转岗补项目。</summary>
+          <div class="cp-reveal"><img data-official-qr loading="lazy" width="156" height="156" src="/assets/wechat-qr.jpg" alt="欧八同学微信公众号二维码">
+          <p>微信搜公众号「<b>欧八同学</b>」，也可扫码或长按识别。</p>
+          <button type="button" data-account-copy>复制公众号名称</button><small role="status"></small></div>
+        </details>
+        <div><p>下次投递时，按 JD 逐条核对项目证据，再练面试追问。★ 点 Star 收藏开源合集：持续获取每周大厂在招 JD 异动、12 仓实测横评与新求职 Skill 更新。</p><a data-action="star" href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">去 GitHub 用 Star 收藏开源合集 ↗</a></div>
+        <div><p>两个岗位只能选一个？带上岗位要求，和欧八梳理各自的准备成本。 先发你纠结的两个岗位方向，3分钟免费评估是否适合 1v1 咨询；1 对 1 咨询 399 元/小时。</p><div class="cp-consult-actions"><a href="https://albertou.redboook.cn/?utm_source=radar&amp;utm_medium=public_site&amp;utm_content=daily_issue#wechat-advice" data-consult-handoff>看咨询边界和微信号 ↗</a><button type="button" class="cp-copy-wx" data-advice-copy>复制微信 AI_Albertou（领母题手册 / 3分钟免费评估）</button><small role="status"></small></div></div>
+      </div>
+    </aside><section id="event-2" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 02</span><a class="issue-source-link" href="https://careers.tencent.com/jobdesc.html?postId=2077246087458111488" data-umami-event="radar-source">腾讯 · 原始报道 ↗</a></div><h2>腾讯在深圳招聘人工智能游戏策划</h2><p>岗位研究大模型、世界模型及智能体在游戏中的应用，需与算法和引擎团队验证原型。</p><details><summary>核对依据与适用岗位</summary><p>游戏策划、人工智能产品策划 · 双评 73 / 73</p><p></p><ul><li><a href="https://careers.tencent.com/jobdesc.html?postId=2077246087458111488" data-umami-event="radar-source">腾讯招聘「光子 AI-AI 游戏策划-大模型/视频模型方向」（深圳）</a> · 腾讯</li></ul></details></section><section id="event-3" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 03</span><a class="issue-source-link" href="https://careers.tencent.com/jobdesc.html?postId=2071430928898637824" data-umami-event="radar-source">腾讯 · 原始报道 ↗</a></div><h2>腾讯在广州招聘企业微信人工智能全栈工程师</h2><p>岗位涉及在线文档研发、大模型工程化、智能体编排及研发效能建设。</p><details><summary>核对依据与适用岗位</summary><p>人工智能全栈工程师、研发工程师 · 双评 73 / 70</p><p></p><ul><li><a href="https://careers.tencent.com/jobdesc.html?postId=2071430928898637824" data-umami-event="radar-source">腾讯招聘「企业微信-AI全栈研发工程师-协作办公」（广州）</a> · 腾讯</li></ul></details></section><section id="event-4" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 04</span><a class="issue-source-link" href="https://www.leiphone.com/category/industrynews/GrUxsrqcwXa0nmzw.html" data-umami-event="radar-source">雷峰网 · 原始报道 ↗</a></div><h2>字节通报三季度辞退86名违规员工</h2><p>报道称字节通报第三季度86名员工触犯公司红线被辞退，并明确员工不得从事经营性求职辅导活动。</p><details><summary>核对依据与适用岗位</summary><p>互联网公司员工、求职辅导人员、人力资源人员 · 双评 71 / 71</p><p>互联网员工可关注公司保密、兼职辅导及纪律处理规则。</p><ul><li><a href="https://www.leiphone.com/category/industrynews/GrUxsrqcwXa0nmzw.html" data-umami-event="radar-source">字节跳动通报 2026 年三季度内部违规案例，有员工因传播谣言被通报</a> · 雷峰网</li></ul></details></section><section id="event-5" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 05</span><a class="issue-source-link" href="https://careers.tencent.com/jobdesc.html?postId=2109982518328606720" data-umami-event="radar-source">腾讯 · 原始报道 ↗</a></div><h2>腾讯在深圳招聘文档人工智能套件商业化产品经理</h2><p>岗位负责智能体套件规划、定价计费、系统集成及商业化数据漏斗。</p><details><summary>核对依据与适用岗位</summary><p>人工智能产品经理、商业化产品经理 · 双评 68 / 73</p><p></p><ul><li><a href="https://careers.tencent.com/jobdesc.html?postId=2109982518328606720" data-umami-event="radar-source">腾讯招聘「腾讯文档AI套件商业化高级产品经理」（深圳）</a> · 腾讯</li></ul></details></section><section id="event-6" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 06</span><a class="issue-source-link" href="https://himalayas.app/companies/micro1/jobs/senior-advanced-ndt-and-imaging-specialist" data-umami-event="radar-source">micro1 · 原始报道 ↗</a></div><h2>micro1全球远程招聘高级无损检测与影像专家</h2><p>合同岗位每周约十小时，工作包括解读检测数据并为人工智能模型提供专业反馈，无需人工智能经验。</p><details><summary>核对依据与适用岗位</summary><p>无损检测专家、工业影像专家 · 双评 63 / 63</p><p>无损检测和工业影像专家可参考领域经验参与远程人工智能训练的岗位要求。</p><ul><li><a href="https://himalayas.app/companies/micro1/jobs/senior-advanced-ndt-and-imaging-specialist" data-umami-event="radar-source">micro1 招聘「Senior Advanced NDT and Imaging Specialist」（Worldwide Remote）</a> · micro1</li></ul></details></section><section id="event-7" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 07</span><a class="issue-source-link" href="https://www.gov.cn/zhengce/202612/content_7089847.htm" data-umami-event="radar-source">中国政府网 · 国务院 · 原始报道 ↗</a></div><h2>中办印发国家哲学社会科学发展十五五规划</h2><p>规划提出到2030年人才队伍结构持续优化，并布局急需和新兴学科、培育跨领域创新团队。</p><details><summary>核对依据与适用岗位</summary><p>高校教师、哲学社会科学研究人员 · 双评 62 / 63</p><p>高校教师和社科研究人员可关注学科布局与人才队伍建设方向。</p><ul><li><a href="https://www.gov.cn/zhengce/202612/content_7089847.htm" data-umami-event="radar-source">中共中央办公厅印发《国家哲学社会科学发展“十五五”规划》</a> · 中国政府网 · 国务院</li></ul></details></section><section id="event-8" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 08</span><a class="issue-source-link" href="https://www.3elife.net/Art/trends/202612/28/111488.html" data-umami-event="radar-source">三易生活 · 原始报道 ↗</a></div><h2>报道称大疆竞业仲裁裁决三名前员工赔偿</h2><p>报道提要称三名前员工被裁决赔偿，视频取证获认可，未披露赔偿金额及完整裁决内容。</p><details><summary>核对依据与适用岗位</summary><p>科技公司员工、离职员工 · 双评 59 / 61</p><p></p><ul><li><a href="https://www.3elife.net/Art/trends/202612/28/111488.html" data-umami-event="radar-source">大疆竞业仲裁落槌：取证手段正当性获确认，竞业限制协议合法有效</a> · 三易生活</li><li><a href="https://www.donews.com/news/detail/1/6852921.html" data-umami-event="radar-source">拓竹为涉大疆竞业纠纷员工兜底：支持维权，承担其相应经济负担</a> · DoNews</li></ul></details></section><section id="event-9" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 09</span><a class="issue-source-link" href="https://himalayas.app/companies/micro1/jobs/senior-industrial-trades-and-maintenance-expert" data-umami-event="radar-source">micro1 · 原始报道 ↗</a></div><h2>微一公司招聘全球远程工业维修专家参与人工智能训练</h2><p>该合同岗位每周约工作10小时，审核行业图纸并提供专业解释，无须人工智能经验。</p><details><summary>核对依据与适用岗位</summary><p>工业维修专家、人工智能训练专家 · 双评 61 / 63</p><p>工业维修专家可参考远程参与人工智能训练的工作方式。</p><ul><li><a href="https://himalayas.app/companies/micro1/jobs/senior-industrial-trades-and-maintenance-expert" data-umami-event="radar-source">micro1 招聘「Senior Industrial Trades and Maintenance Expert」（Worldwide Remote）</a> · micro1</li></ul></details></section><section id="event-10" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 10</span><a class="issue-source-link" href="https://careers.tencent.com/jobdesc.html?postId=2102975349318135808" data-umami-event="radar-source">腾讯 · 原始报道 ↗</a></div><h2>腾讯云在深圳招聘弹性计算平台研发工程师</h2><p>岗位涉及调度、虚拟化、存储和网络等研发，并探索智能体对基础设施的新需求。</p><details><summary>核对依据与适用岗位</summary><p>弹性计算平台研发工程师、云计算工程师 · 双评 63 / 59</p><p></p><ul><li><a href="https://careers.tencent.com/jobdesc.html?postId=2102975349318135808" data-umami-event="radar-source">腾讯招聘「腾讯云-CubeSandbox弹性计算平台研发工程师」（深圳）</a> · 腾讯</li></ul></details></section><h2>当期来源</h2><ul><li><a href="https://weworkremotely.com/remote-jobs/workiva-senior-hris-analyst" data-umami-event="radar-source">Workiva 招聘远程「Senior HRIS Analyst」</a> · Workiva</li><li><a href="https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/senior-creator-marketing-manager-berlin-481009" data-umami-event="radar-source">gocomo GmbH 招聘「Senior Creator Marketing Manager (m/w/d)」（Berlin）</a> · gocomo GmbH</li><li><a href="https://himalayas.app/companies/23data-gmbh/jobs/cloud-ai-data-engineer-snowflake-m-w-d-remote-deutschlandweit" data-umami-event="radar-source">23DATA GmbH 招聘「Cloud AI &amp; Data Engineer – Snowflake m/w/d - remote - deutschlandweit」（Germany）</a> · 23DATA GmbH</li><li><a href="https://jobicy.com/jobs/172467-designer-temporary" data-umami-event="radar-source">The New York Times 招聘远程「Designer (Temporary)」（USA）</a> · The New York Times</li><li><a href="https://www.v2ex.com/t/1268227" data-umami-event="radar-source">[深圳/香港] 招后端/全栈工程师，4-8k USD/月，AI + 金融社区</a> · V2EX 酷工作</li><li><a href="https://weworkremotely.com/remote-jobs/syneos-health-biostatistician-future-roles-india" data-umami-event="radar-source">Syneos Health 招聘远程「Biostatistician- Future Roles (India)」</a> · Syneos Health</li><li><a href="https://www.chinanews.com.cn/gn/2026/12-28/10756227.shtml" data-umami-event="radar-source">近观2026｜元首外交引领双向奔赴</a> · 中国新闻网</li><li><a href="https://www.chinanews.com.cn/cul/2026/12-28/10756264.shtml" data-umami-event="radar-source">编剧张巍：AI浪潮里，让浙江的故事可持续生长</a> · 中国新闻网</li></ul><h2>招聘板样本</h2><ul><li>国家24365就业平台 · 全国17城 · 127 条岗位记录</li><li>国聘网 · 全国国央企与名企 · 86 条岗位记录</li></ul><div class="pager-bar"><a class="btn-pill" href="/radar/daily/2026-12-27/">2026-12-27 · 上一期</a><a class="btn-pill is-gold" href="/radar/archive/">所有期号</a></div><details><summary>数据口径与使用边界</summary><p>数据来自该期可公开的观测。招聘状态、工作地点和薪酬请以原发布方为准。</p></details></article>
+    <footer class="site-footer">
+      <div class="footer-links">
+        <a href="https://albertou.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=footer">AI 转型与跳槽涨薪咨询站</a>
+        <a href="https://interview.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=footer">免费中英文语音 AI 面试陪练</a>
+        <a href="https://oubacareer.com/radar/">AI职场雷达实时招聘情报</a>
+        <a href="https://oubacareer.com/#agent-install">安装 Skills</a> <a href="https://oubacareer.com/radar/archive/">历史期刊</a> <a href="https://oubacareer.com/radar/sources/">信源方法</a> <a href="https://oubacareer.com/radar/terms/">雷达引用许可</a> <a href="https://oubacareer.com/radar/changelog/">更新日志</a> <a href="https://oubacareer.com/radar/feedback/">纠错反馈</a>
+        <a href="https://oubacareer.com/radar/feed.xml">RSS 订阅</a>
+        <a href="https://oubacareer.com/radar/api/latest.json">JSON API</a>
+        <a href="https://oubacareer.com/pricing.md">定价与免费额度</a>
+        <a href="https://oubacareer.com/llms.txt">llms.txt</a>
+        <a href="https://oubacareer.com/en/">English Hub</a>
+        <a href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">GitHub 开源主仓</a>
+      </div>
+      <p class="footer-meta">横评数据许可：<a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/LICENSE-data" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
+    </footer>
+  </main>
+  <script defer src="/assets/site.js?v=20261219v2"></script>
+  <script src="/assets/career-paths.js?v=20261219v2"></script>
+  <script type="module" src="/assets/xiaoba-v2/companion.js?v=20261218s1"></script>
+</body>
+</html>
