@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0C0B0A">
+  <title>2026-12-29 职场日报｜AI职场雷达</title>
+  <meta name="description" content="2026-12-29 日报，观测截至 2026-12-29（UTC 日期），收录 8 条公开出处，含 11 个可展示明细的招聘板。">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+  <link rel="canonical" href="https://oubacareer.com/radar/daily/2026-12-29/">
+  <link rel="alternate" type="application/rss+xml" title="AI职场雷达 — 雇主招聘与职场变化" href="https://oubacareer.com/radar/feed.xml">
+  <link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+  <link rel="llms-txt" href="/llms.txt">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/site.css?v=20261219v2">
+  <link rel="stylesheet" href="/assets/career-paths.css?v=1215a">
+  <link rel="modulepreload" href="/assets/xiaoba-v2/companion.js?v=20261218s1">
+  <link rel="modulepreload" href="/assets/xiaoba-v2/stage.js?v=20261218s1">
+  <link rel="preload" as="image" href="/assets/xiaoba-v2/wave.webp" type="image/webp">
+  <link rel="preload" as="image" href="/assets/xiaoba-v2/rest.webp" type="image/webp">
+  <meta property="og:site_name" content="欧八同学 · ouba-classmate">
+  <meta property="og:title" content="2026-12-29 职场日报｜AI职场雷达">
+  <meta property="og:description" content="2026-12-29 日报，观测截至 2026-12-29（UTC 日期），收录 8 条公开出处，含 11 个可展示明细的招聘板。">
+  <meta property="og:url" content="https://oubacareer.com/radar/daily/2026-12-29/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://oubacareer.com/assets/og-radar.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2026-12-29 职场日报｜AI职场雷达">
+  <meta name="twitter:description" content="2026-12-29 日报，观测截至 2026-12-29（UTC 日期），收录 8 条公开出处，含 11 个可展示明细的招聘板。">
+  <meta name="twitter:image" content="https://oubacareer.com/assets/og-radar.png">
+  <meta name="baidu-site-verification" content="codeva-NkSHQYMFtp">
+  <script>(function(){
+    const AI_RULES=[
+      ['chatgpt',/(^|\.)(chatgpt\.com|chat\.openai\.com|openai\.com)$/i],
+      ['perplexity',/(^|\.)perplexity\.ai$/i],
+      ['claude',/(^|\.)claude\.ai$/i],
+      ['gemini',/(^|\.)gemini\.google\.com$/i],
+      ['copilot',/(^|\.)(copilot\.microsoft\.com|edgeservices\.bing\.com)$/i],
+      ['you',/(^|\.)you\.com$/i],
+      ['phind',/(^|\.)phind\.com$/i],
+      ['kimi',/(^|\.)(kimi\.moonshot\.cn|kimi\.com)$/i],
+      ['doubao',/(^|\.)doubao\.com$/i],
+      ['deepseek',/(^|\.)deepseek\.com$/i],
+      ['yuanbao',/(^|\.)yuanbao\.tencent\.com$/i],
+      ['metaso',/(^|\.)metaso\.cn$/i],
+      ['qwen',/(^|\.)(tongyi\.aliyun\.com|qianwen\.com|chat\.qwen\.ai)$/i],
+      ['ernie',/(^|\.)yiyan\.baidu\.com$/i]
+    ];
+    function detectAi(ref,src){
+      let host='';
+      try{if(ref)host=new URL(ref).hostname.toLowerCase();}catch(_e){}
+      const s=(src||'').toLowerCase();
+      for(const [name,re] of AI_RULES){
+        if((host&&re.test(host))||(s&&(re.test(s)||s===name)))return name;
+      }
+      return '';
+    }
+    const isBot=Boolean(navigator.webdriver)||/HeadlessChrome|PhantomJS|Playwright|Puppeteer/i.test(navigator.userAgent||'');
+    const qs=new URLSearchParams(location.search);
+    let aiEngine=detectAi(document.referrer,qs.get('utm_source'));
+    try{
+      const key='ouba-ai-ref-v1';
+      if(aiEngine){sessionStorage.setItem(key,JSON.stringify({e:aiEngine,at:Date.now()}));}
+      else{
+        const prev=JSON.parse(sessionStorage.getItem(key)||'null');
+        if(prev&&Date.now()-prev.at<1800000)aiEngine=prev.e||'';
+      }
+    }catch(_e){}
+    window.__oubaAiEngine=aiEngine;
+    window.oubaPublicMetric=function(type,payload){
+      if(!payload)return false;
+      const url=new URL(payload.url||location.pathname,location.origin);
+      for (const key of [...url.searchParams.keys()]) {
+        if(!/^utm_(source|medium|campaign|content|term)$/.test(key)||!/^[a-zA-Z0-9._-]{1,80}$/.test(url.searchParams.get(key)))url.searchParams.delete(key);
+      }
+      let origin="";
+      try {
+        if(payload.referrer){
+          const r=new URL(payload.referrer,location.origin);
+          if(r.hostname.replace(/^www\./,'')!==location.hostname.replace(/^www\./,''))origin=(r.origin+r.pathname).slice(0,180);
+        }
+      }catch(_e){}
+      const qa=qs.get('analytics_test')==='1';
+      const eng=aiEngine||detectAi(payload.referrer,url.searchParams.get('utm_source'));
+      const tagObj=isBot?{tag:'bot'}:(qa?{tag:'validation'}:(eng?{tag:'ai:'+eng}:{}));
+      const out=Object.assign({},payload,{url:url.pathname+url.search,referrer:origin},tagObj);
+      if(eng&&out.name&&out.data&&typeof out.data==='object')out.data=Object.assign({},out.data,{channel:'ai_ref',ai_engine:eng});
+      return out;
+    };
+    if(aiEngine&&!isBot){
+      try{
+        const sentKey='ouba-ai-landed-v1';
+        if(!sessionStorage.getItem(sentKey)){
+          sessionStorage.setItem(sentKey,'1');
+          window.addEventListener('load',function(){
+            if(window.umami&&typeof window.umami.track==='function'){
+              window.umami.track('ai_referral_landed',{channel:'ai_ref',ai_engine:aiEngine,entry_path:location.pathname});
+            }
+          });
+        }
+      }catch(_e){}
+    }
+  })();</script>
+  <script defer src="https://stats.redboook.cn/script.js" data-website-id="0255d2d8-2197-4aa2-ae3b-8f2f0e7b9708" data-before-send="oubaPublicMetric"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "2026-12-29 职场日报",
+  "dateModified": "2026-12-29",
+  "url": "https://oubacareer.com/radar/daily/2026-12-29/"
+}
+</script>
+</head>
+<body>
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="hero-grid-bg" aria-hidden="true"></div>
+  <a href="#main-content" class="skip-link">跳至正文</a>
+
+  <div class="nav-dock-wrap">
+    <header class="nav-island">
+      <a class="brand-link" href="https://oubacareer.com/">
+        <div class="brand-logo" aria-hidden="true">8</div>
+        <div class="brand-text">
+          <span class="brand-name">AI职场雷达</span>
+          <span class="brand-sub">OUBA CAREER · OPEN SUITE</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="https://oubacareer.com/">首页</a>
+        <a href="https://oubacareer.com/radar/" class="is-active" aria-current="page">AI职场雷达</a>
+        <a href="https://oubacareer.com/benchmark/">公开横评</a>
+        <a href="https://oubacareer.com/interview-prep/">面试深挖</a>
+        <a href="https://oubacareer.com/resume-check/">简历自检</a>
+        <a href="https://oubacareer.com/company-check/">查公司</a>
+        <a href="https://oubacareer.com/storyboard-prompts/">分镜库</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="lang-pill" href="https://oubacareer.com/en/radar/">EN</a>
+        <a class="btn btn-primary btn-sm btn-island nav-cta-desktop" data-action="star" title="在 GitHub 收藏 JD 证据核对和面试练习工具" href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">
+          <span>★ Star 收藏工具</span>
+          <span class="btn-icon-circle" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span>
+        </a>
+        <button type="button" id="nav-burger" class="nav-burger" aria-expanded="false" aria-controls="mobile-drawer" aria-label="展开导航菜单">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <nav id="mobile-drawer" class="mobile-drawer" aria-hidden="true" aria-label="移动端菜单">
+    <a href="https://oubacareer.com/">首页</a>
+  <a href="https://oubacareer.com/radar/" class="is-active" aria-current="page">AI职场雷达</a>
+  <a href="https://oubacareer.com/benchmark/">公开横评</a>
+  <a href="https://oubacareer.com/interview-prep/">面试深挖</a>
+  <a href="https://oubacareer.com/resume-check/">简历自检</a>
+  <a href="https://oubacareer.com/company-check/">查公司</a>
+  <a href="https://oubacareer.com/storyboard-prompts/">分镜库</a>
+  <a href="https://interview.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=nav">免费语音面试</a>
+  <a href="https://albertou.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=nav">欧八咨询站</a>
+  <a class="btn btn-primary drawer-cta" data-action="star" href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">★ Star 收藏工具</a>
+  </nav>
+
+  <div class="sub-breadcrumb-wrap"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://oubacareer.com/">套件首页</a><span class="bc-sep" aria-hidden="true">/</span><a href="https://oubacareer.com/radar/">AI职场雷达</a><span class="bc-sep" aria-hidden="true">/</span><a href="https://oubacareer.com/radar/daily/">今日日报</a><span class="bc-sep" aria-hidden="true">/</span><span aria-current="page">2026-12-29</span></nav></div>
+
+  <main id="main-content" class="container">
+    <article class="card"><h1>2026-12-29 职场日报</h1><div class="quotable-summary"><strong>2026-12-29</strong><p>2026-12-29 日报，观测截至 2026-12-29（UTC 日期），收录 8 条公开出处，含 11 个可展示明细的招聘板。</p></div><section id="event-1" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 01</span><a class="issue-source-link" href="https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html" data-umami-event="radar-source">国家发改委 · 原始报道 ↗</a></div><h2>发改委和财政部发布二〇二七年设备更新政策</h2><p>通知支持工业、电子信息领域通过高端化、智能化、绿色化设备升级现有生产线，并覆盖多类设备更新。</p><details><summary>核对依据与适用岗位</summary><p>工业设备工程师、电子信息工程师、设备运维人员 · 双评 84 / 81</p><p></p><ul><li><a href="https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html" data-umami-event="radar-source">关于2027年实施大规模设备更新和消费品以旧换新政策的通知(发改环资〔2026〕1897号)</a> · 国家发改委</li><li><a href="https://www.ndrc.gov.cn/xxgk/jd/zctj/202612/t20261229_1410921.html" data-umami-event="radar-source">一图读懂 | 2027年“两新”政策</a> · 国家发改委</li><li><a href="https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261229_1410922.html" data-umami-event="radar-source">国家发展改革委有关负责同志就《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》答记者问</a> · 国家发改委</li></ul></details></section><aside class="career-paths" data-surface="daily_issue" aria-label="下一步">
+      <div class="cp-reason"><strong>这条消息值得你换工作吗？</strong> 先核实岗位是否在招，再看<a href="/resume-check/ai-pm-transition/">一条 JD 怎样对应一段经历</a>。</div>
+      <div class="cp-options">
+        <details class="cp-account"><summary data-action="official"><span>公众号 · 欧八同学</span>看招聘原文怎么读，哪些要求值得为转岗补项目。</summary>
+          <div class="cp-reveal"><img data-official-qr loading="lazy" width="156" height="156" src="/assets/wechat-qr.jpg" alt="欧八同学微信公众号二维码">
+          <p>微信搜公众号「<b>欧八同学</b>」，也可扫码或长按识别。</p>
+          <button type="button" data-account-copy>复制公众号名称</button><small role="status"></small></div>
+        </details>
+        <div><p>下次投递时，按 JD 逐条核对项目证据，再练面试追问。★ 点 Star 收藏开源合集：持续获取每周大厂在招 JD 异动、12 仓实测横评与新求职 Skill 更新。</p><a data-action="star" href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">去 GitHub 用 Star 收藏开源合集 ↗</a></div>
+        <div><p>两个岗位只能选一个？带上岗位要求，和欧八梳理各自的准备成本。 先发你纠结的两个岗位方向，3分钟免费评估是否适合 1v1 咨询；1 对 1 咨询 399 元/小时。</p><div class="cp-consult-actions"><a href="https://albertou.redboook.cn/?utm_source=radar&amp;utm_medium=public_site&amp;utm_content=daily_issue#wechat-advice" data-consult-handoff>看咨询边界和微信号 ↗</a><button type="button" class="cp-copy-wx" data-advice-copy>复制微信 AI_Albertou（领母题手册 / 3分钟免费评估）</button><small role="status"></small></div></div>
+      </div>
+    </aside><section id="event-2" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 02</span><a class="issue-source-link" href="https://www.huxiu.com/article/4918123.html" data-umami-event="radar-source">虎嗅网 · 原始报道 ↗</a></div><h2>报道称微博多部门裁员，研发和产品人员被约谈</h2><p>多位员工称微博年底调整涉及研发、算法和产品等岗位，一名受访者称其业务线裁员比例达到一半。</p><details><summary>核对依据与适用岗位</summary><p>产品经理、研发工程师、算法工程师、设计师、前端工程师、测试工程师 · 双评 81 / 81</p><p>产品、研发和设计人员可参考组织调整中的岗位变化与交接压力。</p><ul><li><a href="https://www.huxiu.com/article/4918123.html" data-umami-event="radar-source">微博启动多部门裁员，月活用户三年减少5400万</a> · 虎嗅网</li></ul></details></section><section id="event-3" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 03</span><a class="issue-source-link" href="https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfurpq1899489.shtml" data-umami-event="radar-source">新浪科技 · 原始报道 ↗</a></div><h2>京东称将在宿迁落地六大全球中心并培养运控人才</h2><p>京东称六大中心包括智能体、机器人等运控及培训、客服中心，计划未来五年培养十万名远程运控工程师。</p><details><summary>核对依据与适用岗位</summary><p>远程运控工程师、人工智能训练师、机器人维修工程师、客服人员 · 双评 81 / 78</p><p></p><ul><li><a href="https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfurpq1899489.shtml" data-umami-event="radar-source">京东集团CEO许冉：六大全球中心落地宿迁，包括智能体、机器人、客服中心等</a> · 新浪科技</li><li><a href="https://www.ithome.com/1/049/324.htm" data-umami-event="radar-source">刘强东内部启动“涅槃计划”：在 AI、机器人浪潮下力保京东一线员工岗位</a> · IT之家</li></ul></details></section><section id="event-4" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 04</span><a class="issue-source-link" href="https://www.tmtpost.com/8254777.html" data-umami-event="radar-source">钛媒体 · 大公司 · 原始报道 ↗</a></div><h2>报道称京东采销全年平均薪酬为26薪</h2><p>报道援引传出的年终奖方案称采销平均26薪，并称采销智能体已承担选品、定价和补货等部分工作。</p><details><summary>核对依据与适用岗位</summary><p>京东采销、采购人员 · 双评 81 / 78</p><p></p><ul><li><a href="https://www.tmtpost.com/8254777.html" data-umami-event="radar-source">京东最“贵”的一群人</a> · 钛媒体 · 大公司</li><li><a href="https://www.36kr.com/p/4131146021676804?f=rss" data-umami-event="radar-source">京东最“贵”的一群人</a> · 36氪 · 国内大厂文章</li></ul></details></section><section id="event-5" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 05</span><a class="issue-source-link" href="https://careers.tencent.com/jobdesc.html?postId=2092162749110071296" data-umami-event="radar-source">腾讯 · 原始报道 ↗</a></div><h2>腾讯深圳招聘智能体分发策略高级产品经理</h2><p>岗位负责智能体生态资产分发、混合检索排序、冷启动和质量治理。</p><details><summary>核对依据与适用岗位</summary><p>高级产品经理、人工智能产品经理 · 双评 77 / 75</p><p>产品经理可参考智能体分发策略岗位职责</p><ul><li><a href="https://careers.tencent.com/jobdesc.html?postId=2092162749110071296" data-umami-event="radar-source">腾讯招聘「WorkBuddy-分发策略高级产品经理」（深圳）</a> · 腾讯</li></ul></details></section><section id="event-6" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 06</span><a class="issue-source-link" href="https://m.21jingji.com/article/20261228/herald/c49e4492c9404562de08e1526eb2df7b.html" data-umami-event="radar-source">21世纪经济报道 · 公司 · 原始报道 ↗</a></div><h2>报道称安克创新提供超千个岗位并重金招人</h2><p>记者称招聘网站上安克提供1200多个岗位，一般经理或工程师基础待遇为月薪3万至6万元、16个月薪酬；千人年薪百万为报道转述的预计。</p><details><summary>核对依据与适用岗位</summary><p>硬件工程师、经理 · 双评 78 / 73</p><p>硬件工程师和产品经理可参考报道中的招聘规模与薪酬信息。</p><ul><li><a href="https://m.21jingji.com/article/20261228/herald/c49e4492c9404562de08e1526eb2df7b.html" data-umami-event="radar-source">深圳充电宝大厂，千名员工将年薪百万</a> · 21世纪经济报道 · 公司</li></ul></details></section><section id="event-7" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 07</span><a class="issue-source-link" href="https://careers.tencent.com/jobdesc.html?postId=1934984932162117632" data-umami-event="radar-source">腾讯 · 原始报道 ↗</a></div><h2>腾讯在广州招聘大模型智能体应用研发工程师</h2><p>腾讯广州社招岗位负责智能体运行框架、上下文工程及评测体系建设。</p><details><summary>核对依据与适用岗位</summary><p>大模型应用研发工程师 · 双评 75 / 75</p><p></p><ul><li><a href="https://careers.tencent.com/jobdesc.html?postId=1934984932162117632" data-umami-event="radar-source">腾讯招聘「WeTalk-大模型应用研发工程师-（Agent Harness）」（广州）</a> · 腾讯</li></ul></details></section><section id="event-8" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 08</span><a class="issue-source-link" href="https://news.mydrivers.com/1/1176/1176474.htm" data-umami-event="radar-source">快科技 · 业界 · 原始报道 ↗</a></div><h2>报道称深度求索工程师用专业知识训练人工智能</h2><p>报道转述工程师年终总结称，人工智能已渗透算子设计和编写，他同时为模型构造训练数据并提供反馈。</p><details><summary>核对依据与适用岗位</summary><p>机器学习系统工程师、算子开发工程师 · 双评 78 / 71</p><p>机器学习系统工程师可参考算子开发中的人工智能应用</p><ul><li><a href="https://news.mydrivers.com/1/1176/1176474.htm" data-umami-event="radar-source">正亲手教AI取代自己！DeepSeek研究员自曝或将失业</a> · 快科技 · 业界</li></ul></details></section><section id="event-9" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 09</span><a class="issue-source-link" href="https://www.nbd.com.cn/articles/2026-12-28/4689349.html" data-umami-event="radar-source">每日经济新闻 · 公司 · 原始报道 ↗</a></div><h2>字节跳动通报第三季度辞退86名违规员工</h2><p>公司通报称第三季度86人因触犯红线被辞退，32人被实名通报，并明确员工不得从事经营性面试辅导等活动。</p><details><summary>核对依据与适用岗位</summary><p>互联网企业员工、求职辅导从业者 · 双评 75 / 73</p><p>互联网员工可参考公司对保密信息及经营性求职辅导的规定。</p><ul><li><a href="https://www.ithome.com/1/048/606.htm" data-umami-event="radar-source">字节跳动通报 2026 年三季度内部违规案例：86 名员工触犯红线被辞退，有人因传播谣言被通报</a> · IT之家</li><li><a href="https://m.21jingji.com/article/20261228/herald/f4ad118e91b656b633348e26e5555712.html" data-umami-event="radar-source">字节跳动三季度辞退86名员工 11人涉嫌刑事犯罪移交司法机关</a> · 21世纪经济报道 · 公司</li><li><a href="https://www.nbd.com.cn/articles/2026-12-28/4689349.html" data-umami-event="radar-source">字节跳动：辞退86人</a> · 每日经济新闻 · 公司</li><li><a href="https://www.donews.com/news/detail/1/6852680.html" data-umami-event="radar-source">字节跳动通报 2026 年三季度内部违规案例：86 名员工被辞退</a> · DoNews · 互联网商业</li><li><a href="https://tech.ifeng.com/c/8zEDfcuw0NG" data-umami-event="radar-source">字节跳动通报三季度违规案例：86人被辞退，11人移交司法机关</a> · 凤凰网科技 · 互联网</li><li><a href="https://www.bianews.com/news/details?id=251807" data-umami-event="radar-source">字节跳动通报2026年三季度内部违规案例：86名员工触犯红线被辞退</a> · 鞭牛士 · 职场与组织</li><li><a href="https://finance.sina.com.cn/stock/roll/2026-12-28/doc-inkftcna5967020.shtml" data-umami-event="radar-source">字节跳动通报：第三季度86名员工被辞退，其中11人涉嫌刑事犯罪</a> · 新京报</li></ul></details></section><section id="event-10" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 10</span><a class="issue-source-link" href="https://www.leiphone.com/category/ai/CPCtyokc2C6eD7TF.html" data-umami-event="radar-source">雷峰网 · 原始报道 ↗</a></div><h2>雷峰网报道DeepSeek探索模型参与训练研发</h2><p>报道称DeepSeek于12月14日发布模型更新，其内部评测涵盖分布式通信、集群故障排查等工程任务。</p><details><summary>核对依据与适用岗位</summary><p>人工智能基础设施工程师、大模型训练工程师 · 双评 78 / 68</p><p></p><ul><li><a href="https://www.leiphone.com/category/ai/CPCtyokc2C6eD7TF.html" data-umami-event="radar-source">DeepSeek 首次亮出 RSI 路线，野心已经延伸至下一代模型研发？</a> · 雷峰网</li></ul></details></section><section id="event-11" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 11</span><a class="issue-source-link" href="https://www.ithome.com/1/049/111.htm" data-umami-event="radar-source">IT之家 · 职场相关报道 · 原始报道 ↗</a></div><h2>报道称人工智能减少美国初级程序员招聘需求</h2><p>报道援引研究称，科技公司引入人工智能工具后初级程序员招聘需求下降，高级程序员招聘保持稳定；未提供具体降幅。</p><details><summary>核对依据与适用岗位</summary><p>初级程序员、高级程序员、基础设施工程师 · 双评 72 / 74</p><p>国内初级程序员可关注编码任务变化和企业对经验的要求。</p><ul><li><a href="https://www.c114.net.cn/industry/164320.html" data-umami-event="radar-source">AI 重塑美国就业：初级程序员招聘暴跌，老员工反而更抢手- 产业链</a> · 光通信Pro</li><li><a href="https://tech.ifeng.com/c/8zFg7OEbrSw" data-umami-event="radar-source">AI没带来大裁员，却悄悄锁死了年轻人的入行大门</a> · 凤凰网科技</li><li><a href="https://www.ithome.com/1/049/111.htm" data-umami-event="radar-source">AI 重塑美国就业：初级程序员招聘暴跌，老员工反而更抢手</a> · IT之家</li></ul></details></section><section id="event-12" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 12</span><a class="issue-source-link" href="https://www.leiphone.com/category/industrynews/F3upzYpMCHGKavY6.html" data-umami-event="radar-source">雷峰网 · 原始报道 ↗</a></div><h2>美团称将在二〇二七年扩大骑手社保补贴</h2><p>美团称将扩大补贴覆盖并提高补贴比例；2026年前11个月近14万名骑手领取养老保险补贴。</p><details><summary>核对依据与适用岗位</summary><p>外卖骑手 · 双评 72 / 74</p><p>骑手可关注养老保险补贴覆盖范围及具体规则。</p><ul><li><a href="https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfurpk5699656.shtml" data-umami-event="radar-source">美团：2027年为骑手提供更多社保补贴，减轻骑手参保负担</a> · 新浪科技</li><li><a href="https://www.leiphone.com/category/industrynews/F3upzYpMCHGKavY6.html" data-umami-event="radar-source">美团：2027年为骑手提供更多社保补贴，减轻骑手参保负担</a> · 雷峰网</li></ul></details></section><section id="event-13" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 13</span><a class="issue-source-link" href="https://www.ithome.com/1/048/722.htm" data-umami-event="radar-source">IT之家 · 职场相关报道 · 原始报道 ↗</a></div><h2>韩国调查预计大企业研发招聘收缩，信息技术行业最低</h2><p>500家企业调查显示，2027年大企业研发人力指数为94.9，信息技术行业为90；协会人士认为人工智能扩散可能改变研发人力结构。</p><details><summary>核对依据与适用岗位</summary><p>研发工程师、信息技术从业者 · 双评 74 / 70</p><p>研发工程师可参考韩国科技行业投资与招聘预期的分化。</p><ul><li><a href="https://www.ithome.com/1/048/722.htm" data-umami-event="radar-source">调查：2027 年韩国大企业研发招聘将收缩，IT 行业受 AI 影响最为明显</a> · IT之家；韩联社</li></ul></details></section><section id="event-14" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 14</span><a class="issue-source-link" href="https://careers.tencent.com/jobdesc.html?postId=2137522469475635200" data-umami-event="radar-source">腾讯 · 原始报道 ↗</a></div><h2>腾讯深圳招聘多模态产品营销市场经理</h2><p>岗位负责多模态产品定位、发布策略、商业化增长及开发者社区联动。</p><details><summary>核对依据与适用岗位</summary><p>产品营销经理、市场经理 · 双评 73 / 70</p><p>产品营销人员可参考多模态产品的市场定位和发布职责。</p><ul><li><a href="https://careers.tencent.com/jobdesc.html?postId=2137522469475635200" data-umami-event="radar-source">腾讯招聘「腾讯云多模态产品营销市场经理」（深圳）</a> · 腾讯</li></ul></details></section><section id="event-15" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 15</span><a class="issue-source-link" href="https://talent.baidu.com/jobs/detail/SOCIAL/b764c15e-47da-4c24-91d2-9dcac0376e3d" data-umami-event="radar-source">百度 · 原始报道 ↗</a></div><h2>百度招聘汽车云战略与解决方案专家</h2><p>岗位要求本科及以上，负责汽车行业知识沉淀、解决方案与战略分析，并探索人工智能在研究和方案生成中的应用。</p><details><summary>核对依据与适用岗位</summary><p>行业解决方案专家、汽车行业战略研究人员 · 双评 73 / 70</p><p>供汽车行业解决方案与战略人员参考人工智能能力要求</p><ul><li><a href="https://talent.baidu.com/jobs/detail/SOCIAL/b764c15e-47da-4c24-91d2-9dcac0376e3d" data-umami-event="radar-source">汽车云战略与解决方案专家（J108208）</a> · 百度</li></ul></details></section><section id="event-16" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 16</span><a class="issue-source-link" href="https://news.qq.com/rain/a/20261227A0A6T800" data-umami-event="radar-source">QQ News · 原始报道 ↗</a></div><h2>经济学家讨论公共投资对稳就业的作用</h2><p>报道引述经济学家观点，讨论扩大公共投资对就业、收入预期和消费的作用。</p><details><summary>核对依据与适用岗位</summary><p>青年求职者、经济研究人员 · 双评 73 / 70</p><p></p><ul><li><a href="https://news.qq.com/rain/a/20261227A0A6T800" data-umami-event="radar-source">扩内需、稳就业为何要靠公共投资？经济学家热议“投哪里、怎么投”</a> · QQ News</li></ul></details></section><section id="event-17" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 17</span><a class="issue-source-link" href="https://huacheng.gz-cmc.com/pages/2026/12/29/42911a9a369d4cf1b286968d7300bc9c.html" data-umami-event="radar-source">huacheng.gz-cmc.com · 原始报道 ↗</a></div><h2>拓竹称将承担大疆竞业纠纷员工的相应经济负担</h2><p>拓竹内部公告称仲裁裁决要求涉事员工支付一两百万元违约金，公司将支持其维权并承担相应经济负担；裁决并非最终结果。</p><details><summary>核对依据与适用岗位</summary><p>智能硬件工程师 · 双评 73 / 69</p><p></p><ul><li><a href="https://m.sohu.com/a/1120880070_121019331?scm" data-umami-event="radar-source">3名大疆前员工违反竞业限制被判支付违约金，知情人士：竞业名单约20家，非网传上百家</a> · 搜狐网</li><li><a href="https://huacheng.gz-cmc.com/pages/2026/12/29/42911a9a369d4cf1b286968d7300bc9c.html" data-umami-event="radar-source">大疆竞业限制纠纷后续：拓竹科技回应将承担涉事员工相应的经济负担</a> · huacheng.gz-cmc.com</li><li><a href="https://www.ithome.com/1/048/716.htm" data-umami-event="radar-source">拓竹为涉大疆竞业纠纷员工兜底：支持维权，承担其相应经济负担</a> · 界面新闻、拓竹声明</li></ul></details></section><section id="event-18" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 18</span><a class="issue-source-link" href="https://www.leiphone.com/category/yanxishe/btwA1VQK0Vu2YwOG.html" data-umami-event="radar-source">雷峰网 · 原始报道 ↗</a></div><h2>报道称迪士尼挖走人工智能公司约半数员工</h2><p>报道指迪士尼于九月挖走该公司约半数员工，前首席执行官出任迪士尼首席技术官；公司十月申请破产。</p><details><summary>核对依据与适用岗位</summary><p>人工智能工程师、研发人员、首席技术官 · 双评 74 / 68</p><p>人工智能工程师可参考海外人才流动与团队重组案例</p><ul><li><a href="https://www.leiphone.com/category/yanxishe/btwA1VQK0Vu2YwOG.html" data-umami-event="radar-source">多拿 1530 万不要，Character.AI 为什么不卖给孙宇晨？</a> · 雷峰网</li></ul></details></section><section id="event-19" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 19</span><a class="issue-source-link" href="https://www.v2ex.com/t/1268403" data-umami-event="radar-source">V2EX 多节点 · 职场招聘与程序员 · 原始报道 ↗</a></div><h2>北京三十五岁以上前端分享被裁两个月求职经历</h2><p>作者称面试三家公司，比较月薪1.5万元的银行外包和1.7万元的央企外包机会，后者单程通勤近两小时。</p><details><summary>核对依据与适用岗位</summary><p>前端开发工程师 · 双评 71 / 71</p><p></p><ul><li><a href="https://www.v2ex.com/t/1268403" data-umami-event="radar-source">北京 35+ 前端被裁后的下篇</a> · V2EX</li></ul></details></section><section id="event-20" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 20</span><a class="issue-source-link" href="https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on" data-umami-event="radar-source">Lenny Rachitsky · Lenny’s Newsletter · 原始报道 ↗</a></div><h2>微软高管介绍办公人工智能产品设计</h2><p>微软高管介绍团队如何改进办公人工智能产品，以及让非开发人员在组织内构建应用的工具。</p><details><summary>核对依据与适用岗位</summary><p>产品经理、企业软件开发者、知识工作者 · 双评 71 / 69</p><p>产品经理和企业软件开发者可参考办公人工智能对组织上下文的设计思路。</p><ul><li><a href="https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on" data-umami-event="radar-source">🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook</a> · Lenny’s Newsletter</li></ul></details></section><section id="event-21" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 21</span><a class="issue-source-link" href="https://www.ifanr.com/1705017?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" data-umami-event="radar-source">爱范儿 · 原始报道 ↗</a></div><h2>爱范儿早报提及英伟达重组芯片测试团队</h2><p>早报提及英伟达重组人工智能芯片测试团队，属于消息而非已证实事实；摘录未说明人员影响。</p><details><summary>核对依据与适用岗位</summary><p>芯片测试工程师 · 双评 70 / 69</p><p></p><ul><li><a href="https://www.ifanr.com/1705017?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" data-umami-event="radar-source">早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架</a> · 爱范儿</li></ul></details></section><section id="event-22" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 22</span><a class="issue-source-link" href="https://dev.to/aws-builders/my-ai-agent-was-confidently-wrong-four-times-in-one-day-ej2" data-umami-event="radar-source">Dev.to · 原始报道 ↗</a></div><h2>开发者分享编程智能体一天四次答错</h2><p>作者称智能体一天内给出账单、模型导入限制、定价和线上模型版本方面的错误信息，错误来自重复未核查的笔记。</p><details><summary>核对依据与适用岗位</summary><p>软件开发者、云平台工程师 · 双评 71 / 68</p><p>供国内开发者参考人工智能编程助手结果核验</p><ul><li><a href="https://dev.to/aws-builders/my-ai-agent-was-confidently-wrong-four-times-in-one-day-ej2" data-umami-event="radar-source">My AI Agent Was Confidently Wrong Four Times in One Day</a> · Dev.to</li></ul></details></section><section id="event-23" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 23</span><a class="issue-source-link" href="https://www.ifanr.com/1705128?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" data-umami-event="radar-source">爱范儿 · 原始报道 ↗</a></div><h2>极飞推出农业机器人服务并招募运营伙伴</h2><p>极飞推出共享与专享机器人作业服务，拟招募职业飞手、飞防组织和农资服务商作为运营伙伴。</p><details><summary>核对依据与适用岗位</summary><p>农业无人机飞手、农服运营人员 · 双评 69 / 69</p><p>职业飞手和农服运营者可参考农业机器人服务模式。</p><ul><li><a href="https://www.ifanr.com/1705128?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" data-umami-event="radar-source">极飞发布新一代农业无人机，推出 RaaS 计划，农户不用买机器人也能用上机器人</a> · 爱范儿</li></ul></details></section><section id="event-24" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 24</span><a class="issue-source-link" href="https://finance.sina.com.cn/tech/shenji/2026-12-29/doc-inkfumfk9827682.shtml" data-umami-event="radar-source">新浪科技 · 原始报道 ↗</a></div><h2>报道称西山居启动较大幅度人员优化</h2><p>报道引述消息称部分员工已谈好赔偿，另有人员仍在协商；西山居暂无公开回应。</p><details><summary>核对依据与适用岗位</summary><p>游戏行业从业者、游戏制作人 · 双评 70 / 67</p><p>游戏从业者可关注裁员传闻及赔偿协商进展。</p><ul><li><a href="https://www.donews.com/news/detail/8/6853701.html" data-umami-event="radar-source">传西山居开启较大幅度裁员</a> · DoNews</li><li><a href="https://finance.sina.com.cn/tech/shenji/2026-12-29/doc-inkfumfk9827682.shtml" data-umami-event="radar-source">传西山居开启较大幅度裁员，CEO郭炜炜此前已离职</a> · 新浪科技</li></ul></details></section><section id="event-25" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 25</span><a class="issue-source-link" href="https://www.51ldb.com/shsldb/zc/content/01a29e443f47c001000066d533acd97d.html" data-umami-event="radar-source">劳动观察 · 原始报道 ↗</a></div><h2>劳动观察调查普通人兼职短剧群演</h2><p>受访网约车司机称首次群演从中午等到晚上，片酬100元；另一名受访者兼职近两年。</p><details><summary>核对依据与适用岗位</summary><p>短剧群演、网约车司机、兼职求职者 · 双评 67 / 69</p><p></p><ul><li><a href="https://www.51ldb.com/shsldb/zc/content/01a29e443f47c001000066d533acd97d.html" data-umami-event="radar-source">一线调查|宝妈、网约车司机纷纷涌入,记者实测招募全流程,短剧正在成为普通人的“第二职业”</a> · 劳动观察</li></ul></details></section><section id="event-26" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 26</span><a class="issue-source-link" href="https://www.v2ex.com/t/1268556" data-umami-event="radar-source">V2EX 多节点 · 职场招聘与程序员 · 原始报道 ↗</a></div><h2>开发者分享被裁后使用人工智能转变工作方式</h2><p>作者称此前因公司转向人工智能及产品线调整被裁，后来用智能体辅助开发，近半年多角色转向产品和测试。</p><details><summary>核对依据与适用岗位</summary><p>软件工程师、产品经理、测试人员 · 双评 69 / 67</p><p></p><ul><li><a href="https://www.v2ex.com/t/1268556" data-umami-event="radar-source">书接上文，谈谈最近三年 AI 对自己的影响和自己的思考</a> · V2EX</li></ul></details></section><section id="event-27" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 27</span><a class="issue-source-link" href="https://www.chinanews.com.cn/gn/2026/12-29/10756804.shtml" data-umami-event="radar-source">中国新闻网 · 原始报道 ↗</a></div><h2>报告称全国职业教育经费安排超四千二百亿元</h2><p>职业教育法执法检查报告称，2026年全国一般公共预算安排职业教育经费超4200亿元，同比增长6%以上。</p><details><summary>核对依据与适用岗位</summary><p>职业院校教师、职业教育学生 · 双评 67 / 67</p><p></p><ul><li><a href="https://www.chinanews.com.cn/gn/2026/12-29/10756804.shtml" data-umami-event="radar-source">报告：2026年全国一般公共预算安排职业教育经费超4200亿元</a> · 中国新闻网</li></ul></details></section><section id="event-28" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 28</span><a class="issue-source-link" href="https://www.51ldb.com/shsldb/hq/content/01a2c0b3e2dac001000066d533acd97d.html" data-umami-event="radar-source">劳动观察 · 原始报道 ↗</a></div><h2>学者讨论灵活就业人员社保制度完善</h2><p>文章讨论灵活就业人员参保、缴费及平台责任障碍，并提出弹性缴费等建议，属于学术讨论。</p><details><summary>核对依据与适用岗位</summary><p>灵活就业人员、网约车司机、外卖配送员 · 双评 68 / 66</p><p></p><ul><li><a href="https://www.51ldb.com/shsldb/hq/content/01a2c0b3e2dac001000066d533acd97d.html" data-umami-event="radar-source">学术研讨|“投资于人”导向下我国灵活就业人员社会保险制度的完善</a> · 劳动观察</li></ul></details></section><section id="event-29" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 29</span><a class="issue-source-link" href="https://hb.dzwww.com/p/pfIQNzD636.html" data-umami-event="radar-source">海报新闻 · 原始报道 ↗</a></div><h2>四川卫健委回应省人民医院护士年终奖争议</h2><p>网友反映部分护士年终奖达10万元；卫健委核查称未发现违规发放，但未确认具体金额。</p><details><summary>核对依据与适用岗位</summary><p>护士、医院薪酬管理人员 · 双评 66 / 66</p><p></p><ul><li><a href="https://hb.dzwww.com/p/pfIQNzD636.html" data-umami-event="radar-source">四川一医院给护士发10万元年终奖，卫健委回应：不违规</a> · 海报新闻</li><li><a href="https://feng.ifeng.com/c/8zFTv18ZH1t" data-umami-event="radar-source">四川省人民医院部分护士年终奖达10万元，被质疑“超标准”，卫健委：经核查，未发现违规发放情形</a> · 凤凰网</li><li><a href="https://feng.ifeng.com/c/8zFWzEaX9pX" data-umami-event="radar-source">网友反映一公立医院给护士发10万元年终奖，质疑不符合薪酬管理规定！当地卫健委：经核查，未发现违规发放情形</a> · 凤凰网</li></ul></details></section><section id="event-30" class="issue-event-card"><div class="issue-event-head"><span class="issue-event-num">EVENT 30</span><a class="issue-source-link" href="https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&amp;mid=2651936656&amp;idx=1&amp;sn=1954089433abb7be15139db4cd7e9280" data-umami-event="radar-source">人人都是产品经理 · 公众号 · 原始报道 ↗</a></div><h2>作者体验腾讯网盘并分析人工智能办公资料共享</h2><p>作者称网盘可供不同智能体共用资料，支持腾讯文档及第三方智能体，涉及报告、演示文稿和代码的整理。</p><details><summary>核对依据与适用岗位</summary><p>产品经理、办公人员 · 双评 66 / 66</p><p></p><ul><li><a href="https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&amp;mid=2651936656&amp;idx=1&amp;sn=1954089433abb7be15139db4cd7e9280" data-umami-event="radar-source">腾讯又做了个网盘，马化腾这次很克制</a> · 人人都是产品经理</li></ul></details></section><h2>当期来源</h2><ul><li><a href="https://www.v2ex.com/t/1268510" data-umami-event="radar-source">杭州 10k vs 北京字节外包 15k 怎么选</a> · V2EX 多节点 · 职场招聘与程序员</li><li><a href="https://himalayas.app/companies/okendo/jobs/customer-success-manager-remote-portugal" data-umami-event="radar-source">Okendo 招聘「Customer Success Manager - Remote, Portugal」（Portugal）</a> · Okendo</li><li><a href="https://www.arbeitnow.co.uk/jobs/companies/tem/senior-security-analyst-united-kingdom-16504" data-umami-event="radar-source">tem 招聘「Senior Security Analyst」（United Kingdom）</a> · tem</li><li><a href="https://jobicy.com/jobs/173103-senior-application-security-engineer" data-umami-event="radar-source">RevenueCat 招聘远程「Senior Application Security Engineer」（EMEA, LATAM, Canada, USA）</a> · RevenueCat</li><li><a href="https://www.cfi.net.cn/p20261229004584.html" data-umami-event="radar-source">麦格米特(002851):董事会薪酬与考核委员会关于公司2025年限制性股票激励计划第一个解除限售期解除限售条件成就的审核意见- CFi.CN 中财网</a> · 中财网</li><li><a href="https://www.cfi.net.cn/p20261229004581.html" data-umami-event="radar-source">麦格米特(002851):董事会薪酬与考核委员会关于公司回购注销2025年限制性股票激励计划部分限制性股票及调整回购价格的审核意见- CFi.CN 中财网</a> · 中财网</li><li><a href="https://www.cfi.net.cn/p20261229004452.html" data-umami-event="radar-source">兰州黄河(000929):2027年度高级管理人员薪酬方案</a> · 中财网</li><li><a href="https://weworkremotely.com/remote-jobs/tax-alchemy-tax-pro" data-umami-event="radar-source">Tax Alchemy 招聘远程「Tax Pro」</a> · Tax Alchemy</li></ul><h2>招聘板样本</h2><ul><li>腾讯 · 22 条岗位记录</li><li>合共软件 · 12 条岗位记录</li><li>飞轮科技 SelectDB · 15 条岗位记录</li><li>统信软件 · 30 条岗位记录</li><li>明道云 · 1 条岗位记录</li><li>先进数通 · 14 条岗位记录</li><li>国家24365就业平台 · 全国17城 · 553 条岗位记录</li><li>国聘网 · 全国国央企与名企 · 191 条岗位记录</li><li>电鸭社区 · 互联网与远程带薪岗 · 19 条岗位记录</li><li>美团 · 全国多城社招 · 60 条岗位记录</li><li>通天晓软件 · 8 条岗位记录</li></ul><div class="pager-bar"><a class="btn-pill" href="/radar/daily/2026-12-28/">2026-12-28 · 上一期</a><a class="btn-pill is-gold" href="/radar/archive/">所有期号</a></div><details><summary>数据口径与使用边界</summary><p>数据来自该期可公开的观测。招聘状态、工作地点和薪酬请以原发布方为准。</p></details></article>
+    <footer class="site-footer">
+      <div class="footer-links">
+        <a href="https://albertou.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=footer">AI 转型与跳槽涨薪咨询站</a>
+        <a href="https://interview.redboook.cn/?utm_source=ouba_pages&amp;utm_medium=footer">免费中英文语音 AI 面试陪练</a>
+        <a href="https://oubacareer.com/radar/">AI职场雷达实时招聘情报</a>
+        <a href="https://oubacareer.com/#agent-install">安装 Skills</a> <a href="https://oubacareer.com/radar/archive/">历史期刊</a> <a href="https://oubacareer.com/radar/sources/">信源方法</a> <a href="https://oubacareer.com/radar/terms/">雷达引用许可</a> <a href="https://oubacareer.com/radar/changelog/">更新日志</a> <a href="https://oubacareer.com/radar/feedback/">纠错反馈</a>
+        <a href="https://oubacareer.com/radar/feed.xml">RSS 订阅</a>
+        <a href="https://oubacareer.com/radar/api/latest.json">JSON API</a>
+        <a href="https://oubacareer.com/pricing.md">定价与免费额度</a>
+        <a href="https://oubacareer.com/llms.txt">llms.txt</a>
+        <a href="https://oubacareer.com/en/">English Hub</a>
+        <a href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">GitHub 开源主仓</a>
+      </div>
+      <p class="footer-meta">横评数据许可：<a href="https://github.com/ouxxyy/ouba-classmate/blob/main/benchmark/LICENSE-data" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>（欢迎引用，请保留指向 <a href="https://github.com/ouxxyy/ouba-classmate" target="_blank" rel="noopener noreferrer">github.com/ouxxyy/ouba-classmate</a> 的署名链接）｜代码许可：MIT（子仓库以各自 LICENSE 为准）｜各工具提供方法论与数据核查参考，不构成任何录用或薪资保证。</p>
+    </footer>
+  </main>
+  <script defer src="/assets/site.js?v=20261219v2"></script>
+  <script src="/assets/career-paths.js?v=20261219v2"></script>
+  <script type="module" src="/assets/xiaoba-v2/companion.js?v=20261218s1"></script>
+</body>
+</html>

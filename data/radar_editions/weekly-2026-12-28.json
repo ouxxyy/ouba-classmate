@@ -1,13 +1,13 @@
 {
   "date": "2026-12-28",
   "kind": "weekly",
-  "through": "2026-12-28T16:10:19.160Z",
+  "through": "2026-12-29T15:05:14.794Z",
   "partial": true,
   "revision": 1,
   "boards": [
     {
       "name": "腾讯",
-      "count": 21
+      "count": 22
     },
     {
       "name": "合共软件",
@@ -31,11 +31,11 @@
     },
     {
       "name": "国家24365就业平台 · 全国17城",
-      "count": 127
+      "count": 553
     },
     {
       "name": "国聘网 · 全国国央企与名企",
-      "count": 86
+      "count": 191
     },
     {
       "name": "电鸭社区 · 互联网与远程带薪岗",
@@ -46,58 +46,50 @@
       "count": 60
     },
     {
-      "name": "武汉迈维代谢生物科技股份有限公司",
-      "count": 9
-    },
-    {
       "name": "通天晓软件",
       "count": 8
-    },
-    {
-      "name": "合肥海威客科技有限公司",
-      "count": 5
     }
   ],
   "links": [
     {
-      "title": "Workiva 招聘远程「Senior HRIS Analyst」",
-      "url": "https://weworkremotely.com/remote-jobs/workiva-senior-hris-analyst",
-      "source": "Workiva"
-    },
-    {
-      "title": "gocomo GmbH 招聘「Senior Creator Marketing Manager (m/w/d)」（Berlin）",
-      "url": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/senior-creator-marketing-manager-berlin-481009",
-      "source": "gocomo GmbH"
-    },
-    {
-      "title": "23DATA GmbH 招聘「Cloud AI & Data Engineer – Snowflake m/w/d - remote - deutschlandweit」（Germany）",
-      "url": "https://himalayas.app/companies/23data-gmbh/jobs/cloud-ai-data-engineer-snowflake-m-w-d-remote-deutschlandweit",
-      "source": "23DATA GmbH"
-    },
-    {
-      "title": "The New York Times 招聘远程「Designer (Temporary)」（USA）",
-      "url": "https://jobicy.com/jobs/172467-designer-temporary",
-      "source": "The New York Times"
-    },
-    {
-      "title": "[深圳/香港] 招后端/全栈工程师，4-8k USD/月，AI + 金融社区",
-      "url": "https://www.v2ex.com/t/1268227",
-      "source": "V2EX 酷工作"
-    },
-    {
-      "title": "招聘<远程>Devops 工程师",
-      "url": "https://www.v2ex.com/t/1268165",
+      "title": "杭州 10k vs 北京字节外包 15k 怎么选",
+      "url": "https://www.v2ex.com/t/1268510",
       "source": "V2EX 多节点 · 职场招聘与程序员"
     },
     {
-      "title": "腾讯招聘「腾讯文档AI套件商业化高级产品经理」（深圳）",
-      "url": "https://careers.tencent.com/jobdesc.html?postId=2109982518328606720",
+      "title": "Okendo 招聘「Customer Success Manager - Remote, Portugal」（Portugal）",
+      "url": "https://himalayas.app/companies/okendo/jobs/customer-success-manager-remote-portugal",
+      "source": "Okendo"
+    },
+    {
+      "title": "tem 招聘「Senior Security Analyst」（United Kingdom）",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/tem/senior-security-analyst-united-kingdom-16504",
+      "source": "tem"
+    },
+    {
+      "title": "RevenueCat 招聘远程「Senior Application Security Engineer」（EMEA, LATAM, Canada, USA）",
+      "url": "https://jobicy.com/jobs/173103-senior-application-security-engineer",
+      "source": "RevenueCat"
+    },
+    {
+      "title": "Diaconia LLC 招聘远程「Help Desk Analyst」",
+      "url": "https://weworkremotely.com/remote-jobs/diaconia-llc-help-desk-analyst",
+      "source": "Diaconia LLC"
+    },
+    {
+      "title": "腾讯招聘「WorkBuddy-分发策略高级产品经理」（深圳）",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2092162749110071296",
       "source": "腾讯"
     },
     {
-      "title": "Klink Labs 招聘「(Senior) Business Development Manager」（Remote / Berlin）",
-      "url": "https://www.arbeitnow.com/jobs/companies/klink-labs/senior-business-development-manager-berlin-72329",
-      "source": "Klink Labs"
+      "title": "GitLab 招聘远程「Senior Manager of Public Sector, Professional Services」",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-of-public-sector-professional-services-gitlab-1139545",
+      "source": "GitLab"
+    },
+    {
+      "title": "麦格米特(002851):董事会薪酬与考核委员会关于公司2025年限制性股票激励计划第一个解除限售期解除限售条件成就的审核意见- CFi.CN 中财网",
+      "url": "https://www.cfi.net.cn/p20261229004584.html",
+      "source": "中财网"
     }
   ]
 }
