@@ -6,84 +6,84 @@
     "attribution": "AI职场雷达 · 欧八同学",
     "source": "https://oubacareer.com/radar/"
   },
-  "weekly_through": "2026-12-29T15:05:14.794Z",
-  "changes_through": "2026-12-29T15:05:14.794Z",
-  "issue_revision": 1,
-  "issue_cutoff": "2026-12-29T15:03:50.344Z",
+  "weekly_through": "2026-12-29T15:39:55.799Z",
+  "changes_through": "2026-12-29T15:39:55.799Z",
+  "issue_revision": 2,
+  "issue_cutoff": "2026-12-29T15:37:00.093Z",
   "creator_topics": [
     {
-      "title": "设备更新的机会，可能藏在生产线改造细节里",
+      "title": "设备更新的机会，先看谁能让生产线稳定运行",
       "angle": "国家政策红利",
-      "thesis": "政策支持改造生产线，懂设备、现场交付和运行维护的复合经验值得重点观察。",
-      "audience": "制造业工程师、设备运维人员及产业转岗者",
+      "thesis": "政策可能带来设备改造需求，具备调试、运维和安全协同能力的人更容易对接具体项目。",
+      "audience": "设备、制造、能源和工程从业者",
       "evidence": [
         {
           "title": "2027年设备更新政策",
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html"
         },
         {
-          "title": "杭州自动焊接机器人系统博士后",
-          "url": "https://www.iguopin.com/job/detail?id=233574028860725839"
+          "title": "生产安全事故隐患排查治理条例",
+          "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm"
         }
       ]
     },
     {
-      "title": "杭州样本中位数高于上海，就一定更适合跳槽吗？",
+      "title": "城市中位数之外：先比较岗位、样本和真实成本",
       "angle": "地域与薪资博弈",
-      "thesis": "小样本城市中位数只能用于发现线索，岗位结构与个人净收益才决定选择。",
-      "audience": "跨城求职者、工程与技术从业者",
+      "thesis": "小样本资源型地区可能出现较高报价，但城市选择要回到同岗位的税后收入与工作条件。",
+      "audience": "跨城求职者、能源与工程从业者",
       "evidence": [
         {
-          "title": "杭州计算机视觉博士后",
-          "url": "https://www.iguopin.com/job/detail?id=233577127780289236"
+          "title": "海口股权投资岗",
+          "url": "https://www.iguopin.com/job/detail?id=226751013615306912"
         },
         {
-          "title": "北京前端求职个案",
+          "title": "北京前端外包求职经历",
           "url": "https://www.v2ex.com/t/1268403"
         }
       ]
     },
     {
-      "title": "AI岗位的下一张入场券：让系统可运行、可评估",
+      "title": "从调用模型到负责结果：AI岗位正在考什么",
       "angle": "AI冲击与技能重构",
-      "thesis": "会使用模型只是起点，把模型接入业务并评估效果的能力更贴近当前岗位职责。",
-      "audience": "开发者、产品经理及希望转向AI应用的从业者",
+      "thesis": "可迁移的筹码是把模型接入业务，并能评测、治理和维护实际交付。",
+      "audience": "产品经理、开发工程师及AI转岗者",
       "evidence": [
         {
-          "title": "腾讯广州智能体应用研发岗位",
+          "title": "腾讯智能体分发策略岗位",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2092162749110071296"
+        },
+        {
+          "title": "腾讯智能体应用研发岗位",
           "url": "https://careers.tencent.com/jobdesc.html?postId=1934984932162117632"
         },
         {
-          "title": "腾讯深圳智能体分发策略岗位",
-          "url": "https://careers.tencent.com/jobdesc.html?postId=2092162749110071296"
+          "title": "美国初级程序员需求报道",
+          "url": "https://www.ithome.com/1/049/111.htm"
         }
       ]
     },
     {
-      "title": "高绩效也要准备预案：谈薪先算清确定收入",
+      "title": "组织调整时，谈薪先证明结果，再核实合同边界",
       "angle": "在职防风险与谈薪筹码",
-      "thesis": "面对组织调整和浮动薪酬，个人成果记录与合同条款同样重要。",
-      "audience": "互联网在职者、准备谈薪或跳槽者",
+      "thesis": "岗位稳定性、固定收入和竞业约束应与涨薪幅度一起评估。",
+      "audience": "在职员工、计划跳槽者",
       "evidence": [
         {
-          "title": "微博多部门裁员报道",
+          "title": "微博组织调整报道",
           "url": "https://www.huxiu.com/article/4918123.html"
         },
         {
-          "title": "京东采销薪酬报道",
-          "url": "https://www.tmtpost.com/8254777.html"
-        },
-        {
-          "title": "竞业纠纷",
+          "title": "拓竹与竞业纠纷",
           "url": "https://huacheng.gz-cmc.com/pages/2026/12/29/42911a9a369d4cf1b286968d7300bc9c.html"
         }
       ]
     },
     {
-      "title": "硬科技校招先看门槛：高薪岗位需要什么学历和作品？",
-      "angle": "应届生、国央企与硬科技切入",
-      "thesis": "全国招聘平台能提供跨地域线索，但高薪样本往往附带明确学历和专业要求。",
-      "audience": "应届毕业生、硕博研究生及硬科技转岗者",
+      "title": "校招看清门槛：硬科技高薪往往对应明确学历和专业",
+      "angle": "应届生与国央企硬科技",
+      "thesis": "国聘及全国就业平台提供硬科技入口，但高薪样本不能脱离学历、专业和招聘状态。",
+      "audience": "应届生、硕博毕业生及硬科技转岗者",
       "evidence": [
         {
           "title": "自动焊接机器人系统博士后",
@@ -92,42 +92,46 @@
         {
           "title": "数字IC设计工程师",
           "url": "https://www.ncss.cn/student/jobs/PcBvKhvAzQkeBnJrmEt7yJ/detail.html"
-        }
-      ]
-    },
-    {
-      "title": "AI热不等于人人高薪：岗位数量、披薪比例和门槛要一起看",
-      "angle": "反常识行业洞察",
-      "thesis": "AI岗位的较高中位数与普通求职者能否进入、能否拿到该薪资之间仍有距离。",
-      "audience": "考虑进入AI行业的求职者及薪资研究者",
-      "evidence": [
-        {
-          "title": "远程AI后端开发工程师",
-          "url": "https://eleduck.com/posts/3EfRWG"
         },
         {
-          "title": "美国初级程序员招聘报道",
-          "url": "https://www.ithome.com/1/049/111.htm"
+          "title": "基础教育高质量发展意见",
+          "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm"
         }
       ]
     },
     {
-      "title": "一边谈裁员，一边招智能体人才：技术人的机会如何重新分配？",
-      "angle": "职场内容创作选题",
-      "thesis": "把组织调整与新岗位职责并置，能解释技术岗位内部的分化，而非简单宣称行业整体扩招或萎缩。",
-      "audience": "职场内容创作者、职业咨询从业者",
+      "title": "同样是AI岗位，为何有人降薪、有人加价？",
+      "angle": "反常识行业洞察",
+      "thesis": "AI标签本身不能保证溢价，岗位职责和企业对可复用能力的要求更值得比较。",
+      "audience": "AI内容从业者、创意岗位求职者",
       "evidence": [
         {
-          "title": "微博组织调整报道",
+          "title": "AI影视岗位薪资分化",
+          "url": "https://m.21jingji.com/article/20261228/herald/18171f28a7cdab285fac8be9597aff5f.html"
+        },
+        {
+          "title": "AI交互方向产品经理",
+          "url": "https://eleduck.com/posts/pqfA73"
+        }
+      ]
+    },
+    {
+      "title": "可写选题：AI时代，企业究竟在减少什么、增加什么？",
+      "angle": "职场内容创作选题",
+      "thesis": "用组织调整、岗位职责和薪资分布共同解释变化，比用单一裁员或高薪案例制造焦虑更有价值。",
+      "audience": "职场、自媒体与产业内容创作者",
+      "evidence": [
+        {
+          "title": "微博调整报道",
           "url": "https://www.huxiu.com/article/4918123.html"
         },
         {
-          "title": "腾讯智能体应用研发岗位",
-          "url": "https://careers.tencent.com/jobdesc.html?postId=1934984932162117632"
+          "title": "京东远程运控人才培养计划",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfurpq1899489.shtml"
         },
         {
-          "title": "远程AI后端岗位",
-          "url": "https://eleduck.com/posts/3EfRWG"
+          "title": "腾讯智能体分发策略岗位",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2092162749110071296"
         }
       ]
     }
@@ -1252,22 +1256,22 @@
       "detail": "两次收录的岗位正文相同，结构化字段显示招聘渠道从「社招 · 硕士」变为「社招 · 硕士 · 16 薪」、薪资区间从 10000–20000 变为 20000–40000（CNY / month）。待核对招聘页和抽取方式。"
     }
   ],
-  "exported_at_utc": "2026-12-29T15:33:19Z",
-  "source_fingerprint": "2fa20df826e9d21999a4",
+  "exported_at_utc": "2026-12-29T15:56:19Z",
+  "source_fingerprint": "83ca011fb2764be2e50f",
   "latest_run": {
-    "run_id": "daily-2026-12-29-2300",
+    "run_id": "daily-2026-12-29-2300-retry",
     "trigger_kind": "scheduled",
-    "finished_at": "2026-12-29T15:05:14.794Z",
+    "finished_at": "2026-12-29T15:39:55.799Z",
     "status": "partial"
   },
   "date": "2026-12-29",
   "weekly_range": "2026-12-28 ~ 2026-12-29",
   "stats": {
-    "total_runs": 131,
-    "total_feed_items": 19921,
-    "daily_news_count": 1376,
-    "weekly_news_count": 2110,
-    "hot_candidates": 546,
+    "total_runs": 132,
+    "total_feed_items": 19945,
+    "daily_news_count": 1429,
+    "weekly_news_count": 2134,
+    "hot_candidates": 581,
     "board_count": 15,
     "public_board_count": 11,
     "topic_count": 14,
@@ -1279,8 +1283,8 @@
     "overall_median_monthly_cny": 8500,
     "national_policies_count": 20,
     "receipts_count": 115,
-    "receipts_ok": 109,
-    "receipts_failed": 6,
+    "receipts_ok": 112,
+    "receipts_failed": 3,
     "receipts_homepage_only": 0
   },
   "market_summary": {
@@ -2095,34 +2099,34 @@
     "covered_cities": 25
   },
   "overall_trend": {
-    "headline": "产业升级创造岗位，技术岗位的稳定性正在重估",
-    "executive_summary": "本期按公开展示口径筛选后有 941 条岗位记录，其中 770 条披露薪资，752 条可折算为人民币月薪。月薪中位数 8,500 元。设备更新政策支持工业和电子信息生产线向高端化、智能化、绿色化改造，岗位机会可能沿设备、软件、运维和安全环节展开。事件中，京东提出培养远程运控人才，腾讯招聘智能体应用研发与分发策略人员；与此同时，微博多部门裁员报道提醒我们，研发和产品岗位也不能仅凭技术标签判断稳定性。求职应同时比较行业场景、岗位职责和收入确定性，把AI使用能力与业务交付、设备运行或质量评估结合。",
+    "headline": "设备更新与AI重塑岗位，薪资机会更加分化",
+    "executive_summary": "本期按公开展示口径筛选后有 941 条岗位记录，其中 770 条披露薪资，752 条可折算为人民币月薪。月薪中位数 8,500 元。国家发改委、财政部支持工业和电子信息生产线设备升级，可能带动设备改造、运维及安全管理需求；科教领域则有基础教育高质量发展等政策，但具体招聘规模仍待观察。当天事件显示，微博多部门裁员为媒体报道，京东则宣布培养远程运控人才，反映组织收缩与新岗位培育并存。建议从业者围绕设备、行业流程或AI应用形成可验证的交付能力，同时比较合同、工时和稳定收入；政策方向与企业培养计划均不等于即时招聘承诺。",
     "regional_pay_insight": "城市对照只计单一城市岗位。小时、日薪、外币和周期不明的样本单列，分档左含右不含。",
     "risk_signals": [
-      "微博多部门裁员属于媒体报道；受访者提及的单条业务线裁员比例不能外推全公司，但研发、算法和产品人员仍需准备岗位变化预案。",
-      "美国初级程序员招聘需求下降的报道没有给出具体降幅，也不能直接套用中国市场；重复性编码能力单独构成的竞争力值得重新评估。",
-      "京东采销平均26薪为报道转述的方案，不能视为个人保证收入；比较报价时应核实固定工资、奖金条件和发放周期。",
-      "拓竹与大疆相关竞业纠纷尚非最终结果；跨公司跳槽前应核对协议、限制范围及补偿，必要时咨询专业人士。"
+      "媒体报道称微博研发、算法和产品等岗位受到年底调整影响；核心职能也需准备业绩证据与外部机会，报道中的个别业务线比例不能外推全公司。",
+      "阿里、字节等AI办公团队整合及腾讯优图团队调整说明业务归属可能变化；需关注汇报线、项目预算和绩效口径。",
+      "AI影视岗位存在薪资分化：报道中北京某岗位由20–35千元降至15–20千元，另有上海岗位提高报价；不能把单一案例视为行业普降。",
+      "跨公司跳槽需审查竞业协议；拓竹涉及的仲裁纠纷尚未最终结束。外包岗位还应核实通勤、合同主体、加班及社保。"
     ],
     "audience_actions": [
       {
         "group": "求职与跳槽者",
-        "advice": "列出目标城市三个真实岗位，比较固定月薪、奖金条件、社保、通勤和工作地点；硬件或互联网同行跳槽前核查竞业协议。"
+        "advice": "按目标岗位建立城市、固定月薪、薪数、社保、通勤及合同主体对照表；面试前核实岗位是否仍开放，并审查竞业限制。"
       },
       {
         "group": "在职稳盘与谈薪者",
-        "advice": "整理近两个季度可量化的交付、成本或质量成果，并记录AI工具实际节省的工作；谈薪时分别确认固定收入和绩效触发条件。"
+        "advice": "整理近两个季度的交付成果、成本或效率改善及业务责任变化；结合可比岗位薪资与固定薪酬、奖金条件谈判，保留书面确认。"
       },
       {
         "group": "应届生与转岗者",
-        "advice": "通过国家24365就业平台和国聘网筛选符合学历的研发、工程及教育岗位，针对一个岗位完成可展示的项目，并逐条核对招聘条件。"
+        "advice": "在国家24365和国聘网筛选专业、学历与地点匹配岗位，核实招聘状态；针对设备运维、数字IC或AI应用制作一个可展示的项目案例。"
       },
       {
         "group": "职场内容创作者",
-        "advice": "用城市薪资样本、岗位原文和事件报道组成证据链；标注披薪样本量、报道性质与政策推演边界，避免把个案写成行业定论。"
+        "advice": "用标薪样本量、岗位职责与企业事件交叉选题，明确区分报道、企业计划和已兑现结果；引用薪资时注明城市、学历和薪数。"
       }
     ],
-    "generated_at": "2026-12-29T15:32:59.883Z"
+    "generated_at": "2026-12-29T15:56:11.150Z"
   },
   "national_policies": [
     {
@@ -2130,27 +2134,36 @@
       "issuer": "国家发改委 · 重点政策通知与解读",
       "date": "2026-12-29",
       "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html",
-      "policy_core": "支持工业、电子信息领域利用高端化、智能化、绿色化设备升级现有生产线。",
-      "employment_transmission": "设备改造若形成具体项目，可能带动设备选型、安装调试、运维及数字化改造需求。现有样本中先进制造、能源与工程125岗，122个披薪岗位的月薪中位数为9500元；这一数字不能证明政策已经推高薪资。",
-      "strategic_advice": "有制造或自动化经验的人可整理设备改造、故障处理和节能成果，关注项目实际落地后的招聘，重点核对现场工作与出差要求。"
-    },
-    {
-      "title": "生产安全事故隐患排查治理条例",
-      "issuer": "中国政府网 · 国务院",
-      "date": "2026-12-15",
-      "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
-      "policy_core": "政策主题为生产安全事故隐患排查治理；输入仅提供标题和发布日期，具体条款待核。",
-      "employment_transmission": "若企业因此加强隐患排查与治理，可能增加安全管理、现场检查和整改跟踪工作。鄂尔多斯样本已有安健环工程师、合成氨安健环管理等岗位，但不能据此认定招聘由该条例直接造成，也无法推断薪资涨幅。",
-      "strategic_advice": "安全及工程从业者可对照岗位要求整理隐患识别、整改闭环和现场管理经历，并在行动前查阅条例原文及适用要求。"
+      "policy_core": "支持工业、电子信息领域在现有生产线上采用高端化、智能化、绿色化设备实施升级。",
+      "employment_transmission": "设备更新支持可能促使企业增加改造项目和设备投入，进而带来安装调试、运维及安全管理需求；快照中先进制造、能源与工程125岗、标薪中位数9500元，鄂尔多斯样本包括合成氨运行和安健环岗位。具体招聘及薪酬变化尚待验证。",
+      "strategic_advice": "梳理设备选型、调试、故障排查和安全管理经历，关注项目所在地及倒班要求，用可量化的改造或运维案例投递。"
     },
     {
       "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
       "issuer": "中国政府网 · 国务院",
       "date": "2026-12-02",
       "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
-      "policy_core": "意见提出深入推进基础教育高质量发展；输入摘录未展示具体措施。",
-      "employment_transmission": "若地方和学校配套投入教学质量建设，可能影响教师培训、学科教学及教育支持需求。儋州样本包含高中英语、物理及初中英语教师岗位，但现有信息无法确认这些岗位与政策的因果关系或薪资倾斜。",
-      "strategic_advice": "教育求职者可先核对教师资格、学科及学校招聘条件，准备教学设计和试讲材料，再跟踪当地具体实施与招聘公告。"
+      "policy_core": "政策标题及摘录指向深入推进基础教育高质量发展；所给摘录未展示具体实施措施。",
+      "employment_transmission": "教育质量导向可能影响地方学校的人才配置和培养需求，但不能据此推断新增编制或薪资上涨。快照中天津有中职教师岗位，儋州有中学教师岗位；城市薪资中位数不能直接代表教师薪资。",
+      "strategic_advice": "按学段和学科核对教师资格、招聘公告、编制及实际工作地点，准备试讲和教学案例。"
+    },
+    {
+      "title": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
+      "issuer": "中国政府网 · 国务院",
+      "date": "2026-12-28",
+      "url": "https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
+      "policy_core": "印发全民科学素质行动规划纲要实施方案；提供的摘录未包含完整任务与资金安排。",
+      "employment_transmission": "方案实施可能带动科普教育、内容和项目组织需求，实际岗位取决于地方项目和机构预算。快照中科教医疗与生物医药有132岗，但不能将其全部归因于该方案。",
+      "strategic_advice": "关注地方科普项目和学校、科研机构公开招聘，准备面向公众的专业知识转译作品，并核实岗位资金期限。"
+    },
+    {
+      "title": "生产安全事故隐患排查治理条例",
+      "issuer": "中国政府网 · 国务院",
+      "date": "2026-12-15",
+      "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+      "policy_core": "条例名称指向生产安全事故隐患排查治理；输入未提供具体条款，不能判断新增义务或实施时间。",
+      "employment_transmission": "企业对隐患排查和治理能力的需求可能受到重视，能源、化工和工程企业可关注安全管理岗位配置；鄂尔多斯快照包含合成氨安健环管理和安健环工程师岗位，但无法证明由该条例直接催生。",
+      "strategic_advice": "结合目标行业梳理隐患识别、整改闭环和现场安全经验，投递前核实岗位资质、工作环境与轮班安排。"
     },
     {
       "title": "中共中央办公厅印发《国家哲学社会科学发展“十五五”规划》",
@@ -2158,15 +2171,6 @@
       "date": "2026-12-28",
       "url": "https://www.gov.cn/zhengce/202612/content_7089847.htm",
       "policy_core": "中共中央办公厅印发《国家哲学社会科学发展“十五五”规划》 2026-12-28 18:22 来源: 新华社 字号:默认 大 超大 | 打印 收藏 | 新华社北京12月28日电 近日,中共中央办公厅印发了《国家哲学社会科学发展“十五五”规划》,并发出通知,要求各地区各部门结合实际认真贯彻落实。《国家哲学社会科学发展“十五五”规划》主要内容如",
-      "employment_transmission": "",
-      "strategic_advice": ""
-    },
-    {
-      "title": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
-      "issuer": "中国政府网 · 国务院",
-      "date": "2026-12-28",
-      "url": "https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
-      "policy_core": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知国办发〔2026〕34号各省、自治区、直辖市人民政府,国务院各部委、各直属机构:《全民科学素质行动规划纲要实施方案》已经国务院同意,现印发给你们,请结合实际认真贯彻执行。国务院办公厅 2026年12月23日 (此件公开发布)全民科学素质行动规划纲要实施方案为实现2030年全民科",
       "employment_transmission": "",
       "strategic_advice": ""
     },
@@ -18279,7 +18283,7 @@
       "score": 81,
       "score1": 81,
       "score2": 81,
-      "independent_sources": 1,
+      "independent_sources": 2,
       "roles": [
         "产品经理",
         "研发工程师",
@@ -18290,6 +18294,11 @@
       ],
       "domestic_relevance": "产品、研发和设计人员可参考组织调整中的岗位变化与交接压力。",
       "evidence": [
+        {
+          "title": "微博裁员：安稳日子是如何慢慢消失的",
+          "url": "https://www.bianews.com/news/details?id=251898",
+          "source": "鞭牛士 · 职场与组织"
+        },
         {
           "title": "微博启动多部门裁员，月活用户三年减少5400万",
           "url": "https://www.huxiu.com/article/4918123.html",
@@ -18307,7 +18316,7 @@
       "score": 79.5,
       "score1": 81,
       "score2": 78,
-      "independent_sources": 2,
+      "independent_sources": 4,
       "roles": [
         "远程运控工程师",
         "人工智能训练师",
@@ -18322,38 +18331,44 @@
           "source": "新浪科技"
         },
         {
+          "title": "刘强东，大动作！京东启动“涅槃计划”：在AI、机器人浪潮下力保一线员工岗位，“京东",
+          "url": "https://www.nbd.com.cn/articles/2026-12-29/4690583.html",
+          "source": "每日经济新闻 · 公司"
+        },
+        {
           "title": "刘强东内部启动“涅槃计划”：在 AI、机器人浪潮下力保京东一线员工岗位",
           "url": "https://www.ithome.com/1/049/324.htm",
           "source": "IT之家"
+        },
+        {
+          "title": "刘强东又有大动作，京东六大运营中心落地宿迁",
+          "url": "https://m.21jingji.com/article/20261229/herald/54a24a71bb9c07d69dbda3fd1fe5e8a6.html",
+          "source": "21世纪经济报道 · 公司"
         }
       ]
     },
     {
-      "title": "报道称京东采销全年平均薪酬为26薪",
-      "url": "https://www.tmtpost.com/8254777.html",
-      "source": "钛媒体 · 大公司",
-      "topic": "其他背景",
-      "published_at": "2026-12-28T04:53:00.000Z",
-      "excerpt": "报道援引传出的年终奖方案称采销平均26薪，并称采销智能体已承担选品、定价和补货等部分工作。",
-      "score": 79.5,
-      "score1": 81,
-      "score2": 78,
-      "independent_sources": 2,
+      "title": "雷峰网报道阿里字节腾讯整合人工智能办公团队",
+      "url": "https://www.leiphone.com/category/industrynews/tWWkJ2W2MUzyv2QJ.html",
+      "source": "雷峰网",
+      "topic": "AI 应用",
+      "published_at": "2026-12-29T02:28:00.000Z",
+      "excerpt": "报道描述字节将飞书产研团队并入豆包、销售组织并入火山引擎，阿里成立企业人工智能事业部。",
+      "score": 79,
+      "score1": 79,
+      "score2": 79,
+      "independent_sources": 1,
       "roles": [
-        "京东采销",
-        "采购人员"
+        "研发人员",
+        "产品经理",
+        "销售人员"
       ],
-      "domestic_relevance": "",
+      "domestic_relevance": "大厂产研和销售人员可参考人工智能办公业务整合方向。",
       "evidence": [
         {
-          "title": "京东最“贵”的一群人",
-          "url": "https://www.tmtpost.com/8254777.html",
-          "source": "钛媒体 · 大公司"
-        },
-        {
-          "title": "京东最“贵”的一群人",
-          "url": "https://www.36kr.com/p/4131146021676804?f=rss",
-          "source": "36氪 · 国内大厂文章"
+          "title": "阿里、字节、腾讯激战AI办公一年，企业有何改变？",
+          "url": "https://www.leiphone.com/category/industrynews/tWWkJ2W2MUzyv2QJ.html",
+          "source": "雷峰网"
         }
       ]
     },
@@ -18382,25 +18397,25 @@
       ]
     },
     {
-      "title": "报道称安克创新提供超千个岗位并重金招人",
-      "url": "https://m.21jingji.com/article/20261228/herald/c49e4492c9404562de08e1526eb2df7b.html",
+      "title": "报道发现部分人工智能影视导演岗位薪资下降",
+      "url": "https://m.21jingji.com/article/20261228/herald/18171f28a7cdab285fac8be9597aff5f.html",
       "source": "21世纪经济报道 · 公司",
-      "topic": "其他背景",
-      "published_at": "2026-12-28T02:18:00.000Z",
-      "excerpt": "记者称招聘网站上安克提供1200多个岗位，一般经理或工程师基础待遇为月薪3万至6万元、16个月薪酬；千人年薪百万为报道转述的预计。",
-      "score": 75.5,
-      "score1": 78,
-      "score2": 73,
+      "topic": "AI 应用",
+      "published_at": "2026-12-28T01:22:00.000Z",
+      "excerpt": "报道追踪四城招聘发现，某北京人工智能影视导演岗月薪由20至35千元降至15至20千元，另有上海公司提高薪资并要求沉淀技能与智能体规则。",
+      "score": 75,
+      "score1": 75,
+      "score2": 75,
       "independent_sources": 1,
       "roles": [
-        "硬件工程师",
-        "经理"
+        "人工智能影视导演",
+        "人工智能编剧"
       ],
-      "domestic_relevance": "硬件工程师和产品经理可参考报道中的招聘规模与薪酬信息。",
+      "domestic_relevance": "",
       "evidence": [
         {
-          "title": "深圳充电宝大厂，千名员工将年薪百万",
-          "url": "https://m.21jingji.com/article/20261228/herald/c49e4492c9404562de08e1526eb2df7b.html",
+          "title": "大睡理论破产：3月同岗降薪1万，AI导演不再吃香",
+          "url": "https://m.21jingji.com/article/20261228/herald/18171f28a7cdab285fac8be9597aff5f.html",
           "source": "21世纪经济报道 · 公司"
         }
       ]
@@ -18429,84 +18444,6 @@
       ]
     },
     {
-      "title": "报道称深度求索工程师用专业知识训练人工智能",
-      "url": "https://news.mydrivers.com/1/1176/1176474.htm",
-      "source": "快科技 · 业界",
-      "topic": "就业与工作",
-      "published_at": "2026-12-28T04:27:25.000Z",
-      "excerpt": "报道转述工程师年终总结称，人工智能已渗透算子设计和编写，他同时为模型构造训练数据并提供反馈。",
-      "score": 74.5,
-      "score1": 78,
-      "score2": 71,
-      "independent_sources": 1,
-      "roles": [
-        "机器学习系统工程师",
-        "算子开发工程师"
-      ],
-      "domestic_relevance": "机器学习系统工程师可参考算子开发中的人工智能应用",
-      "evidence": [
-        {
-          "title": "正亲手教AI取代自己！DeepSeek研究员自曝或将失业",
-          "url": "https://news.mydrivers.com/1/1176/1176474.htm",
-          "source": "快科技 · 业界"
-        }
-      ]
-    },
-    {
-      "title": "字节跳动通报第三季度辞退86名违规员工",
-      "url": "https://www.nbd.com.cn/articles/2026-12-28/4689349.html",
-      "source": "每日经济新闻 · 公司",
-      "topic": "其他背景",
-      "published_at": "2026-12-28T11:03:17.000Z",
-      "excerpt": "公司通报称第三季度86人因触犯红线被辞退，32人被实名通报，并明确员工不得从事经营性面试辅导等活动。",
-      "score": 74,
-      "score1": 75,
-      "score2": 73,
-      "independent_sources": 5,
-      "roles": [
-        "互联网企业员工",
-        "求职辅导从业者"
-      ],
-      "domestic_relevance": "互联网员工可参考公司对保密信息及经营性求职辅导的规定。",
-      "evidence": [
-        {
-          "title": "字节跳动通报 2026 年三季度内部违规案例：86 名员工触犯红线被辞退，有人因传播谣言被通报",
-          "url": "https://www.ithome.com/1/048/606.htm",
-          "source": "IT之家"
-        },
-        {
-          "title": "字节跳动三季度辞退86名员工 11人涉嫌刑事犯罪移交司法机关",
-          "url": "https://m.21jingji.com/article/20261228/herald/f4ad118e91b656b633348e26e5555712.html",
-          "source": "21世纪经济报道 · 公司"
-        },
-        {
-          "title": "字节跳动：辞退86人",
-          "url": "https://www.nbd.com.cn/articles/2026-12-28/4689349.html",
-          "source": "每日经济新闻 · 公司"
-        },
-        {
-          "title": "字节跳动通报 2026 年三季度内部违规案例：86 名员工被辞退",
-          "url": "https://www.donews.com/news/detail/1/6852680.html",
-          "source": "DoNews · 互联网商业"
-        },
-        {
-          "title": "字节跳动通报三季度违规案例：86人被辞退，11人移交司法机关",
-          "url": "https://tech.ifeng.com/c/8zEDfcuw0NG",
-          "source": "凤凰网科技 · 互联网"
-        },
-        {
-          "title": "字节跳动通报2026年三季度内部违规案例：86名员工触犯红线被辞退",
-          "url": "https://www.bianews.com/news/details?id=251807",
-          "source": "鞭牛士 · 职场与组织"
-        },
-        {
-          "title": "字节跳动通报：第三季度86名员工被辞退，其中11人涉嫌刑事犯罪",
-          "url": "https://finance.sina.com.cn/stock/roll/2026-12-28/doc-inkftcna5967020.shtml",
-          "source": "新京报"
-        }
-      ]
-    },
-    {
       "title": "雷峰网报道DeepSeek探索模型参与训练研发",
       "url": "https://www.leiphone.com/category/ai/CPCtyokc2C6eD7TF.html",
       "source": "雷峰网",
@@ -18527,6 +18464,31 @@
           "title": "DeepSeek 首次亮出 RSI 路线，野心已经延伸至下一代模型研发？",
           "url": "https://www.leiphone.com/category/ai/CPCtyokc2C6eD7TF.html",
           "source": "雷峰网"
+        }
+      ]
+    },
+    {
+      "title": "安克创新称预计约千名员工年收入超百万元",
+      "url": "https://m.21jingji.com/article/20261228/herald/c49e4492c9404562de08e1526eb2df7b.html",
+      "source": "21世纪经济报道 · 公司",
+      "topic": "其他背景",
+      "published_at": "2026-12-28T02:18:00.000Z",
+      "excerpt": "创始人预计约千名员工年收入过百万元；报道指招聘网站提供1200多个职位，一般经理或工程师月薪3万至6万元、按16个月计薪。",
+      "score": 73,
+      "score1": 73,
+      "score2": 73,
+      "independent_sources": 1,
+      "roles": [
+        "工程师",
+        "经理",
+        "招聘人员"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "深圳充电宝大厂，千名员工将年薪百万",
+          "url": "https://m.21jingji.com/article/20261228/herald/c49e4492c9404562de08e1526eb2df7b.html",
+          "source": "21世纪经济报道 · 公司"
         }
       ]
     },
@@ -18575,7 +18537,7 @@
       "score": 73,
       "score1": 72,
       "score2": 74,
-      "independent_sources": 2,
+      "independent_sources": 9,
       "roles": [
         "外卖骑手"
       ],
@@ -18587,9 +18549,77 @@
           "source": "新浪科技"
         },
         {
+          "title": "美团：2027年为骑手提供更多社保补贴 减轻骑手参保负担",
+          "url": "https://m.21jingji.com/article/20261229/herald/297bfad9164ab924c5840767e959681e.html",
+          "source": "21世纪经济报道 · 公司"
+        },
+        {
+          "title": "美团：2027年为骑手提供更多社保补贴，减轻骑手参保负担",
+          "url": "https://36kr.com/newsflashes/4132971071842050?f=rss",
+          "source": "36氪 · RSS"
+        },
+        {
+          "title": "美团宣布2027年加大骑手社保补贴！今年预计发放超100万笔养老保险补贴",
+          "url": "https://news.mydrivers.com/1/1176/1176768.htm",
+          "source": "快科技 · 业界"
+        },
+        {
+          "title": "美团宣布 2027 年继续加大骑手社保补贴，升级养老保险缴费服务机制",
+          "url": "https://www.ithome.com/1/049/110.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "美团宣布加大社保补贴为骑手参保减负，今年将发放超100万笔补贴",
+          "url": "https://www.meituan.com/news/NN261229201008930",
+          "source": "美团官方新闻"
+        },
+        {
+          "title": "美团：2027年将继续加大骑手社保补贴",
+          "url": "https://www.donews.com/news/detail/1/6853760.html",
+          "source": "DoNews · 互联网商业"
+        },
+        {
           "title": "美团：2027年为骑手提供更多社保补贴，减轻骑手参保负担",
           "url": "https://www.leiphone.com/category/industrynews/F3upzYpMCHGKavY6.html",
           "source": "雷峰网"
+        },
+        {
+          "title": "美团：前11月近14万名骑手领取美团养老保险补贴 ，预计全年发放将超100万笔！明年将向",
+          "url": "https://www.nbd.com.cn/articles/2026-12-29/4690321.html",
+          "source": "每日经济新闻 · 公司"
+        },
+        {
+          "title": "美团：2027年为骑手提供更多社保补贴 减轻骑手参保负担",
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593090.htm",
+          "source": "cnBeta"
+        },
+        {
+          "title": "美团：2026年前11月近14万名骑手领取美团养老保险补贴 ，预计全年发放将超100万笔",
+          "url": "https://www.nbd.com.cn/articles/2026-12-29/4690229.html",
+          "source": "每日经济新闻 · 公司"
+        }
+      ]
+    },
+    {
+      "title": "腾讯招聘人工智能分布式框架研发工程师",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2117825034327339008",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-29",
+      "excerpt": "岗位涉及基于Ray建设大模型分布式计算框架、多模态数据流水线及后训练基础设施。",
+      "score": 72.5,
+      "score1": 74,
+      "score2": 71,
+      "independent_sources": 1,
+      "roles": [
+        "人工智能分布式框架研发工程师"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "腾讯招聘「AI 分布式框架研发工程师-Ray（北京/深圳/上海）」（北京）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2117825034327339008",
+          "source": "腾讯"
         }
       ]
     },
@@ -18642,30 +18672,6 @@
       ]
     },
     {
-      "title": "百度招聘汽车云战略与解决方案专家",
-      "url": "https://talent.baidu.com/jobs/detail/SOCIAL/b764c15e-47da-4c24-91d2-9dcac0376e3d",
-      "source": "百度",
-      "topic": "招聘与内推",
-      "published_at": "2026-12-29",
-      "excerpt": "岗位要求本科及以上，负责汽车行业知识沉淀、解决方案与战略分析，并探索人工智能在研究和方案生成中的应用。",
-      "score": 71.5,
-      "score1": 73,
-      "score2": 70,
-      "independent_sources": 1,
-      "roles": [
-        "行业解决方案专家",
-        "汽车行业战略研究人员"
-      ],
-      "domestic_relevance": "供汽车行业解决方案与战略人员参考人工智能能力要求",
-      "evidence": [
-        {
-          "title": "汽车云战略与解决方案专家（J108208）",
-          "url": "https://talent.baidu.com/jobs/detail/SOCIAL/b764c15e-47da-4c24-91d2-9dcac0376e3d",
-          "source": "百度"
-        }
-      ]
-    },
-    {
       "title": "经济学家讨论公共投资对稳就业的作用",
       "url": "https://news.qq.com/rain/a/20261227A0A6T800",
       "source": "QQ News",
@@ -18706,6 +18712,11 @@
       "domestic_relevance": "",
       "evidence": [
         {
+          "title": "竞业限制该划清怎样的合理边界？大疆竞业案带来这些启示",
+          "url": "https://www.weibolj.com/news-126982-1-1.html",
+          "source": "丽江同城网"
+        },
+        {
           "title": "3名大疆前员工违反竞业限制被判支付违约金，知情人士：竞业名单约20家，非网传上百家",
           "url": "https://m.sohu.com/a/1120880070_121019331?scm",
           "source": "搜狐网"
@@ -18719,6 +18730,31 @@
           "title": "拓竹为涉大疆竞业纠纷员工兜底：支持维权，承担其相应经济负担",
           "url": "https://www.ithome.com/1/048/716.htm",
           "source": "界面新闻、拓竹声明"
+        }
+      ]
+    },
+    {
+      "title": "腾讯优图研究员倪辉宣布将于明年1月离职",
+      "url": "https://www.iheima.com/article-406019.html",
+      "source": "i黑马 · 大厂组织与人员变化",
+      "topic": "其他背景",
+      "published_at": "2026-12-29T03:41:00.000Z",
+      "excerpt": "倪辉宣布最后工作日为2027年1月15日；此前腾讯通知撤销优图实验室并调整团队归属。",
+      "score": 71,
+      "score1": 71,
+      "score2": 71,
+      "independent_sources": 1,
+      "roles": [
+        "人工智能研究员",
+        "计算机视觉工程师",
+        "移动端人工智能工程师"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "腾讯优图研究员倪辉宣布离职",
+          "url": "https://www.iheima.com/article-406019.html",
+          "source": "i黑马 · 大厂组织与人员变化"
         }
       ]
     },
@@ -18767,6 +18803,30 @@
           "title": "北京 35+ 前端被裁后的下篇",
           "url": "https://www.v2ex.com/t/1268403",
           "source": "V2EX"
+        }
+      ]
+    },
+    {
+      "title": "印度程序员称人工智能普及后团队缩至四人",
+      "url": "https://www.huxiu.com/article/4917690.html?f=rss",
+      "source": "虎嗅 · 原生RSS",
+      "topic": "工程与技能",
+      "published_at": "2026-12-28T10:00:38.000Z",
+      "excerpt": "一名印度程序员称，其团队从年初12人减至年底4人，客户转按人工智能辅助交付物计价，他本人转岗审核人工智能代码。",
+      "score": 71,
+      "score1": 71,
+      "score2": 71,
+      "independent_sources": 1,
+      "roles": [
+        "外包程序员",
+        "人工智能代码审核人员"
+      ],
+      "domestic_relevance": "国内外包程序员可参考人工智能介入后计价方式与代码审核岗位的变化。",
+      "evidence": [
+        {
+          "title": "这一年，那些人：被AI做空的印度程序员",
+          "url": "https://www.huxiu.com/article/4917690.html?f=rss",
+          "source": "虎嗅 · 原生RSS"
         }
       ]
     },
@@ -18843,6 +18903,30 @@
       ]
     },
     {
+      "title": "职场文章讨论人工智能提效后工作量增加",
+      "url": "https://www.fastcompany.com/91646771/ai-was-supposed-to-save-time-instead-its-creating-more-work-ai-productivity-innovation?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "FastCompany",
+      "topic": "AI 应用",
+      "published_at": "2026-12-29T11:04:00.000Z",
+      "excerpt": "文章援引超过6000名知识工作者的调查，称85%在至少一类工作上花费更多时间，并指出人工智能并非唯一原因。",
+      "score": 69.5,
+      "score1": 71,
+      "score2": 68,
+      "independent_sources": 1,
+      "roles": [
+        "知识工作者",
+        "管理人员"
+      ],
+      "domestic_relevance": "知识工作者和管理者可参考人工智能提效后的工作量变化。",
+      "evidence": [
+        {
+          "title": "AI was supposed to save time. Instead, it’s creating more work",
+          "url": "https://www.fastcompany.com/91646771/ai-was-supposed-to-save-time-instead-its-creating-more-work-ai-productivity-innovation?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+          "source": "FastCompany"
+        }
+      ]
+    },
+    {
       "title": "极飞推出农业机器人服务并招募运营伙伴",
       "url": "https://www.ifanr.com/1705128?utm_source=rss&utm_medium=rss&utm_campaign",
       "source": "爱范儿",
@@ -18876,13 +18960,18 @@
       "score": 68.5,
       "score1": 70,
       "score2": 67,
-      "independent_sources": 1,
+      "independent_sources": 2,
       "roles": [
         "游戏行业从业者",
         "游戏制作人"
       ],
       "domestic_relevance": "游戏从业者可关注裁员传闻及赔偿协商进展。",
       "evidence": [
+        {
+          "title": "传西山居开启较大幅度裁员，CEO 郭炜炜已在此前离职",
+          "url": "https://www.ithome.com/1/049/062.htm",
+          "source": "IT之家"
+        },
         {
           "title": "传西山居开启较大幅度裁员",
           "url": "https://www.donews.com/news/detail/8/6853701.html",
@@ -18892,6 +18981,11 @@
           "title": "传西山居开启较大幅度裁员，CEO郭炜炜此前已离职",
           "url": "https://finance.sina.com.cn/tech/shenji/2026-12-29/doc-inkfumfk9827682.shtml",
           "source": "新浪科技"
+        },
+        {
+          "title": "传西山居开启较大幅度裁员 CEO郭炜炜此前已离职",
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593084.htm",
+          "source": "cnBeta"
         }
       ]
     },
@@ -18991,64 +19085,6 @@
           "title": "学术研讨|“投资于人”导向下我国灵活就业人员社会保险制度的完善",
           "url": "https://www.51ldb.com/shsldb/hq/content/01a2c0b3e2dac001000066d533acd97d.html",
           "source": "劳动观察"
-        }
-      ]
-    },
-    {
-      "title": "四川卫健委回应省人民医院护士年终奖争议",
-      "url": "https://hb.dzwww.com/p/pfIQNzD636.html",
-      "source": "海报新闻",
-      "topic": "其他背景",
-      "published_at": "2026-12-29T00:54:00.000Z",
-      "excerpt": "网友反映部分护士年终奖达10万元；卫健委核查称未发现违规发放，但未确认具体金额。",
-      "score": 66,
-      "score1": 66,
-      "score2": 66,
-      "independent_sources": 2,
-      "roles": [
-        "护士",
-        "医院薪酬管理人员"
-      ],
-      "domestic_relevance": "",
-      "evidence": [
-        {
-          "title": "四川一医院给护士发10万元年终奖，卫健委回应：不违规",
-          "url": "https://hb.dzwww.com/p/pfIQNzD636.html",
-          "source": "海报新闻"
-        },
-        {
-          "title": "四川省人民医院部分护士年终奖达10万元，被质疑“超标准”，卫健委：经核查，未发现违规发放情形",
-          "url": "https://feng.ifeng.com/c/8zFTv18ZH1t",
-          "source": "凤凰网"
-        },
-        {
-          "title": "网友反映一公立医院给护士发10万元年终奖，质疑不符合薪酬管理规定！当地卫健委：经核查，未发现违规发放情形",
-          "url": "https://feng.ifeng.com/c/8zFWzEaX9pX",
-          "source": "凤凰网"
-        }
-      ]
-    },
-    {
-      "title": "作者体验腾讯网盘并分析人工智能办公资料共享",
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651936656&idx=1&sn=1954089433abb7be15139db4cd7e9280",
-      "source": "人人都是产品经理 · 公众号",
-      "topic": "其他背景",
-      "published_at": "2026-12-27T12:46:00.000Z",
-      "excerpt": "作者称网盘可供不同智能体共用资料，支持腾讯文档及第三方智能体，涉及报告、演示文稿和代码的整理。",
-      "score": 66,
-      "score1": 66,
-      "score2": 66,
-      "independent_sources": 1,
-      "roles": [
-        "产品经理",
-        "办公人员"
-      ],
-      "domestic_relevance": "",
-      "evidence": [
-        {
-          "title": "腾讯又做了个网盘，马化腾这次很克制",
-          "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651936656&idx=1&sn=1954089433abb7be15139db4cd7e9280",
-          "source": "人人都是产品经理"
         }
       ]
     }
@@ -19221,7 +19257,7 @@
     {
       "topic": "职业发展",
       "slug": "career-growth",
-      "count": 543,
+      "count": 544,
       "sources": 39,
       "items": [
         {
@@ -19230,6 +19266,13 @@
           "source": "creator-laozeng",
           "published_at": "2026-12-29T12:00:00.000Z",
           "excerpt": ""
+        },
+        {
+          "title": "字节跳动：员工不得出借工作账号，不得从事经营性求职辅导活动，包括收费帮人改简历、",
+          "url": "https://www.nbd.com.cn/articles/2026-12-29/4690593.html",
+          "source": "innews-career",
+          "published_at": "2026-12-29T11:13:30.000Z",
+          "excerpt": "字节跳动：员工不得出借工作账号，不得从事经营性求职辅导活动，包括收费帮人改简历、指导投递等，偶尔帮亲友改简历等不受限制 每日经济新闻 2026-12-29 19:13:30 每经编辑｜梁露月 12月29日，字节跳动企业纪律与职业道德委员会再发公开信，指出为帮助员工更好地理解《员工手册》要求，避免类似违规再次发生，特同步重点案件及合规提示，"
         },
         {
           "title": "拉神跳槽布里斯托尔城 牛津联官方公布进展",
@@ -19342,13 +19385,6 @@
           "source": "v2ex-feeds",
           "published_at": "2026-12-28T09:32:25.000Z",
           "excerpt": "今年在 BOSS 直聘上投递了超过 5 千份简历,才约到这一个面试机会,结果今天早上对方给我发消息: 你好,实在不好意思,有个突发情况,之前我们这边沟通好的面试刚刚在走内部审批和 HR 复核流程时,因为公司近期的硬性招聘标准/编制要求没能通过,原定的面试只能先取消了。非常抱歉给你添麻烦了,以后如果有合适的机会再联系,祝你求职顺利! 我本来"
-        },
-        {
-          "title": "项目经理快速晋升需要具备这四种能力！",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTE3NTgyNA==&mid=2650959992&idx=2&sn=fafd74cf6c4fa0e82189f73d354c5d93",
-          "source": "wx-pmclub",
-          "published_at": "2026-12-28T09:08:00.000Z",
-          "excerpt": "快来看看你具备了没有？"
         }
       ]
     },
@@ -19503,7 +19539,7 @@
     {
       "topic": "就业与工作",
       "slug": "employment-work",
-      "count": 1704,
+      "count": 1706,
       "sources": 36,
       "items": [
         {
@@ -19577,6 +19613,13 @@
           "excerpt": "Why Uttar Pradesh Doesn’t Need New Buildings to Create 30,000 AI Jobs"
         },
         {
+          "title": "刘强东，大动作！京东启动“涅槃计划”：在AI、机器人浪潮下力保一线员工岗位，“京东",
+          "url": "https://www.nbd.com.cn/articles/2026-12-29/4690583.html",
+          "source": "innews-career",
+          "published_at": "2026-12-29T11:02:32.000Z",
+          "excerpt": "每日经济新闻 2026-12-29 19:02:32 每经记者｜王郁彪 每经编辑｜段炼 记 者 | 王郁彪 编辑 | 段炼 杜 波 易启江 校对 | 张锦河 12月29日，京东集团宣布，将在江苏宿迁落地全球第一个智能体全球运控中心，同步启用京东集团机器人全球运控中心、京东集团无人机全球运控中心、京东集团无人车全球运控中心。加上已经运行的京"
+        },
+        {
           "title": "刘强东内部启动“涅槃计划”：在 AI、机器人浪潮下力保京东一线员工岗位",
           "url": "https://www.ithome.com/1/049/324.htm",
           "source": "ithome-career",
@@ -19603,20 +19646,13 @@
           "source": "devto-career",
           "published_at": "2026-12-29T08:26:56Z",
           "excerpt": "A career in data science is not one job. It is a group of jobs that work with the same data and hand..."
-        },
-        {
-          "title": "日本工会联合会会长：日本薪资水平“落后于世界”",
-          "url": "https://www.jpchinapress.com/static/content/CJ/2026-12-29/1587461001615548416.html",
-          "source": "gnews-cn-pay",
-          "published_at": "2026-12-29T08:22:45.000Z",
-          "excerpt": "日本工会联合会会长：日本薪资水平“落后于世界”"
         }
       ]
     },
     {
       "topic": "工程与技能",
       "slug": "engineering-skills",
-      "count": 576,
+      "count": 577,
       "sources": 29,
       "items": [
         {
@@ -19764,7 +19800,7 @@
     {
       "topic": "组织变化",
       "slug": "org-changes",
-      "count": 1042,
+      "count": 1045,
       "sources": 27,
       "items": [
         {
@@ -19773,6 +19809,13 @@
           "source": "gnews-en-career",
           "published_at": "2026-12-29T13:21:54.000Z",
           "excerpt": "Tech layoffs 2026: Tracking the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others"
+        },
+        {
+          "title": "微博裁员：安稳日子是如何慢慢消失的",
+          "url": "https://www.bianews.com/news/details?id=251898",
+          "source": "innews-career",
+          "published_at": "2026-12-29T12:14:00.000Z",
+          "excerpt": "12月份的一天，微博的员工李晴出差回来，走进办公室，觉得哪里不对劲。 人都在，话也都在说。只是中层领导和组长两三个人凑在一起，不知道在讨论什么。食堂里、电梯间，她偶尔听到有人问：“今天没接到通知，是安全了吧？”大家都不提那两个字，默默用“那件事”代指。 这两个字是“裁员”。 李晴说，很荒谬。 她在微博待了快十年。以前公司也有过裁员，同事间"
         },
         {
           "title": "Are layoffs getting worse? The answer depends on where you look",
@@ -19803,6 +19846,13 @@
           "excerpt": "传西山居开启较大幅度裁员 2026-12-29 15:01:55 131568 分享到 据新浪科技报道,近日有传闻称西山居公司整体开启较大幅度人员优化, 部分已经谈好赔偿 , 还有一部分人在谈赔偿方案 。 最新文章 汽车 比豪华更豪华,阿维塔T09重新定义50万级旗舰 阿维塔T09开启盲订 吴丽 2小时前 汽车 奕境X9华为乾崑全栈技术之"
         },
         {
+          "title": "传西山居开启较大幅度裁员，CEO 郭炜炜已在此前离职",
+          "url": "https://www.ithome.com/1/049/062.htm",
+          "source": "innews-career",
+          "published_at": "2026-12-29T06:22:01.000Z",
+          "excerpt": "感谢IT之家网友 补药吖、不一样的体验、华南吴彦祖 的线索投递！ IT之家 12 月 29 日消息，据新浪科技今天报道，近日有传闻称西山居公司整体开启较大幅度人员优化，部分已经谈好赔偿，还有一部分人在谈赔偿方案。据IT之家此前报道，西山居元老级人物、《剑网 3》系列制作人郭炜炜今年 8 月在微博宣布离职，他在文中感谢了金山软件董事长雷军、"
+        },
+        {
           "title": "换帅、裁员！北汽制造大洗牌",
           "url": "https://chejiahao.autohome.com.cn/info/27209059",
           "source": "gnews-cn-layoff",
@@ -19824,18 +19874,18 @@
           "excerpt": "12 月 29 日消息,《华尔街日报》昨日(12 月 28 日)发布博文,梳理了 2026 年 AI 对劳动力市场的实际影响,并展望 2027 年的走向。 初级程序员受冲击,资深人才更抢手 麻省理工学院经济学家林赛·雷蒙德(Lindsey Raymond)与微软研究院的埃莉诺·狄龙(Eleanor 本文链接"
         },
         {
+          "title": "传西山居开启较大幅度裁员 CEO郭炜炜此前已离职",
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593084.htm",
+          "source": "innews-career",
+          "published_at": "2026-12-29T03:52:20.000Z",
+          "excerpt": "近日，西山居公司整体开启较大幅度人员优化，部分已经谈好赔偿，还有一部分人还在谈赔偿方案。今年8月，金山集团高级副总裁、西山居CEO、《剑网3》系列制作人郭炜炜通过个人微博发文，宣布8月28日是其“在西山居任职的最后一天”，不再保留公司任何内部职务。 公开资料显示，西山居的产品矩阵以“剑侠情缘”系列为核心，同时向科幻、二次元、射击等赛道延伸"
+        },
+        {
           "title": "传西山居开启较大幅度裁员，CEO郭炜炜此前已离职",
           "url": "https://finance.sina.com.cn/tech/shenji/2026-12-29/doc-inkfumfk9827682.shtml",
           "source": "sina-career-roll",
           "published_at": "2026-12-29T03:31:25.000Z",
           "excerpt": "新浪科技讯 12月29日上午消息，有报道称，近日，西山居公司整体开启较大幅度人员优化，部分已经谈好赔偿，还有一部分人还在谈赔偿方案。 今年8月，金山集团高级副总裁、西山居CEO、《剑网3》系列制作人郭炜炜通过个人微博发文，宣布8月28日是其“在西山居任职的最后一天”，不再保留公司任何内部职务。 公开资料显示，西山居的产品矩阵以“剑侠情缘”"
-        },
-        {
-          "title": "Seattle Housing Market: Tax Changes and Tech Layoffs Could Be Driving High-End Listings",
-          "url": "https://www.yahoo.com/news/videos/seattle-housing-market-tax-changes-213451018.html",
-          "source": "gnews-en-career",
-          "published_at": "2026-12-28T21:34:51.000Z",
-          "excerpt": "Seattle Housing Market: Tax Changes and Tech Layoffs Could Be Driving High-End Listings"
         }
       ]
     },

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "kind": "daily",
-  "through": "2026-12-29T15:05:14.794Z",
+  "through": "2026-12-29T15:39:55.799Z",
   "partial": true,
   "revision": 1,
   "boards": [
@@ -1213,7 +1213,7 @@
     }
   ],
   "public_salary": {
-    "through": "2026-12-29T15:05:14.794Z",
+    "through": "2026-12-29T15:39:55.799Z",
     "boards": [
       "adtec",
       "eleduck-jobs",
@@ -1356,7 +1356,7 @@
       "score": 81,
       "score1": 81,
       "score2": 81,
-      "independent_sources": 1,
+      "independent_sources": 2,
       "roles": [
         "产品经理",
         "研发工程师",
@@ -1367,6 +1367,11 @@
       ],
       "domestic_relevance": "产品、研发和设计人员可参考组织调整中的岗位变化与交接压力。",
       "evidence": [
+        {
+          "title": "微博裁员：安稳日子是如何慢慢消失的",
+          "url": "https://www.bianews.com/news/details?id=251898",
+          "source": "鞭牛士 · 职场与组织"
+        },
         {
           "title": "微博启动多部门裁员，月活用户三年减少5400万",
           "url": "https://www.huxiu.com/article/4918123.html",
@@ -1384,7 +1389,7 @@
       "score": 79.5,
       "score1": 81,
       "score2": 78,
-      "independent_sources": 2,
+      "independent_sources": 4,
       "roles": [
         "远程运控工程师",
         "人工智能训练师",
@@ -1399,38 +1404,44 @@
           "source": "新浪科技"
         },
         {
+          "title": "刘强东，大动作！京东启动“涅槃计划”：在AI、机器人浪潮下力保一线员工岗位，“京东",
+          "url": "https://www.nbd.com.cn/articles/2026-12-29/4690583.html",
+          "source": "每日经济新闻 · 公司"
+        },
+        {
           "title": "刘强东内部启动“涅槃计划”：在 AI、机器人浪潮下力保京东一线员工岗位",
           "url": "https://www.ithome.com/1/049/324.htm",
           "source": "IT之家"
+        },
+        {
+          "title": "刘强东又有大动作，京东六大运营中心落地宿迁",
+          "url": "https://m.21jingji.com/article/20261229/herald/54a24a71bb9c07d69dbda3fd1fe5e8a6.html",
+          "source": "21世纪经济报道 · 公司"
         }
       ]
     },
     {
-      "title": "报道称京东采销全年平均薪酬为26薪",
-      "url": "https://www.tmtpost.com/8254777.html",
-      "source": "钛媒体 · 大公司",
-      "topic": "其他背景",
-      "published_at": "2026-12-28T04:53:00.000Z",
-      "excerpt": "报道援引传出的年终奖方案称采销平均26薪，并称采销智能体已承担选品、定价和补货等部分工作。",
-      "score": 79.5,
-      "score1": 81,
-      "score2": 78,
-      "independent_sources": 2,
+      "title": "雷峰网报道阿里字节腾讯整合人工智能办公团队",
+      "url": "https://www.leiphone.com/category/industrynews/tWWkJ2W2MUzyv2QJ.html",
+      "source": "雷峰网",
+      "topic": "AI 应用",
+      "published_at": "2026-12-29T02:28:00.000Z",
+      "excerpt": "报道描述字节将飞书产研团队并入豆包、销售组织并入火山引擎，阿里成立企业人工智能事业部。",
+      "score": 79,
+      "score1": 79,
+      "score2": 79,
+      "independent_sources": 1,
       "roles": [
-        "京东采销",
-        "采购人员"
+        "研发人员",
+        "产品经理",
+        "销售人员"
       ],
-      "domestic_relevance": "",
+      "domestic_relevance": "大厂产研和销售人员可参考人工智能办公业务整合方向。",
       "evidence": [
         {
-          "title": "京东最“贵”的一群人",
-          "url": "https://www.tmtpost.com/8254777.html",
-          "source": "钛媒体 · 大公司"
-        },
-        {
-          "title": "京东最“贵”的一群人",
-          "url": "https://www.36kr.com/p/4131146021676804?f=rss",
-          "source": "36氪 · 国内大厂文章"
+          "title": "阿里、字节、腾讯激战AI办公一年，企业有何改变？",
+          "url": "https://www.leiphone.com/category/industrynews/tWWkJ2W2MUzyv2QJ.html",
+          "source": "雷峰网"
         }
       ]
     },
@@ -1459,25 +1470,25 @@
       ]
     },
     {
-      "title": "报道称安克创新提供超千个岗位并重金招人",
-      "url": "https://m.21jingji.com/article/20261228/herald/c49e4492c9404562de08e1526eb2df7b.html",
+      "title": "报道发现部分人工智能影视导演岗位薪资下降",
+      "url": "https://m.21jingji.com/article/20261228/herald/18171f28a7cdab285fac8be9597aff5f.html",
       "source": "21世纪经济报道 · 公司",
-      "topic": "其他背景",
-      "published_at": "2026-12-28T02:18:00.000Z",
-      "excerpt": "记者称招聘网站上安克提供1200多个岗位，一般经理或工程师基础待遇为月薪3万至6万元、16个月薪酬；千人年薪百万为报道转述的预计。",
-      "score": 75.5,
-      "score1": 78,
-      "score2": 73,
+      "topic": "AI 应用",
+      "published_at": "2026-12-28T01:22:00.000Z",
+      "excerpt": "报道追踪四城招聘发现，某北京人工智能影视导演岗月薪由20至35千元降至15至20千元，另有上海公司提高薪资并要求沉淀技能与智能体规则。",
+      "score": 75,
+      "score1": 75,
+      "score2": 75,
       "independent_sources": 1,
       "roles": [
-        "硬件工程师",
-        "经理"
+        "人工智能影视导演",
+        "人工智能编剧"
       ],
-      "domestic_relevance": "硬件工程师和产品经理可参考报道中的招聘规模与薪酬信息。",
+      "domestic_relevance": "",
       "evidence": [
         {
-          "title": "深圳充电宝大厂，千名员工将年薪百万",
-          "url": "https://m.21jingji.com/article/20261228/herald/c49e4492c9404562de08e1526eb2df7b.html",
+          "title": "大睡理论破产：3月同岗降薪1万，AI导演不再吃香",
+          "url": "https://m.21jingji.com/article/20261228/herald/18171f28a7cdab285fac8be9597aff5f.html",
           "source": "21世纪经济报道 · 公司"
         }
       ]
@@ -1506,84 +1517,6 @@
       ]
     },
     {
-      "title": "报道称深度求索工程师用专业知识训练人工智能",
-      "url": "https://news.mydrivers.com/1/1176/1176474.htm",
-      "source": "快科技 · 业界",
-      "topic": "就业与工作",
-      "published_at": "2026-12-28T04:27:25.000Z",
-      "excerpt": "报道转述工程师年终总结称，人工智能已渗透算子设计和编写，他同时为模型构造训练数据并提供反馈。",
-      "score": 74.5,
-      "score1": 78,
-      "score2": 71,
-      "independent_sources": 1,
-      "roles": [
-        "机器学习系统工程师",
-        "算子开发工程师"
-      ],
-      "domestic_relevance": "机器学习系统工程师可参考算子开发中的人工智能应用",
-      "evidence": [
-        {
-          "title": "正亲手教AI取代自己！DeepSeek研究员自曝或将失业",
-          "url": "https://news.mydrivers.com/1/1176/1176474.htm",
-          "source": "快科技 · 业界"
-        }
-      ]
-    },
-    {
-      "title": "字节跳动通报第三季度辞退86名违规员工",
-      "url": "https://www.nbd.com.cn/articles/2026-12-28/4689349.html",
-      "source": "每日经济新闻 · 公司",
-      "topic": "其他背景",
-      "published_at": "2026-12-28T11:03:17.000Z",
-      "excerpt": "公司通报称第三季度86人因触犯红线被辞退，32人被实名通报，并明确员工不得从事经营性面试辅导等活动。",
-      "score": 74,
-      "score1": 75,
-      "score2": 73,
-      "independent_sources": 5,
-      "roles": [
-        "互联网企业员工",
-        "求职辅导从业者"
-      ],
-      "domestic_relevance": "互联网员工可参考公司对保密信息及经营性求职辅导的规定。",
-      "evidence": [
-        {
-          "title": "字节跳动通报 2026 年三季度内部违规案例：86 名员工触犯红线被辞退，有人因传播谣言被通报",
-          "url": "https://www.ithome.com/1/048/606.htm",
-          "source": "IT之家"
-        },
-        {
-          "title": "字节跳动三季度辞退86名员工 11人涉嫌刑事犯罪移交司法机关",
-          "url": "https://m.21jingji.com/article/20261228/herald/f4ad118e91b656b633348e26e5555712.html",
-          "source": "21世纪经济报道 · 公司"
-        },
-        {
-          "title": "字节跳动：辞退86人",
-          "url": "https://www.nbd.com.cn/articles/2026-12-28/4689349.html",
-          "source": "每日经济新闻 · 公司"
-        },
-        {
-          "title": "字节跳动通报 2026 年三季度内部违规案例：86 名员工被辞退",
-          "url": "https://www.donews.com/news/detail/1/6852680.html",
-          "source": "DoNews · 互联网商业"
-        },
-        {
-          "title": "字节跳动通报三季度违规案例：86人被辞退，11人移交司法机关",
-          "url": "https://tech.ifeng.com/c/8zEDfcuw0NG",
-          "source": "凤凰网科技 · 互联网"
-        },
-        {
-          "title": "字节跳动通报2026年三季度内部违规案例：86名员工触犯红线被辞退",
-          "url": "https://www.bianews.com/news/details?id=251807",
-          "source": "鞭牛士 · 职场与组织"
-        },
-        {
-          "title": "字节跳动通报：第三季度86名员工被辞退，其中11人涉嫌刑事犯罪",
-          "url": "https://finance.sina.com.cn/stock/roll/2026-12-28/doc-inkftcna5967020.shtml",
-          "source": "新京报"
-        }
-      ]
-    },
-    {
       "title": "雷峰网报道DeepSeek探索模型参与训练研发",
       "url": "https://www.leiphone.com/category/ai/CPCtyokc2C6eD7TF.html",
       "source": "雷峰网",
@@ -1604,6 +1537,31 @@
           "title": "DeepSeek 首次亮出 RSI 路线，野心已经延伸至下一代模型研发？",
           "url": "https://www.leiphone.com/category/ai/CPCtyokc2C6eD7TF.html",
           "source": "雷峰网"
+        }
+      ]
+    },
+    {
+      "title": "安克创新称预计约千名员工年收入超百万元",
+      "url": "https://m.21jingji.com/article/20261228/herald/c49e4492c9404562de08e1526eb2df7b.html",
+      "source": "21世纪经济报道 · 公司",
+      "topic": "其他背景",
+      "published_at": "2026-12-28T02:18:00.000Z",
+      "excerpt": "创始人预计约千名员工年收入过百万元；报道指招聘网站提供1200多个职位，一般经理或工程师月薪3万至6万元、按16个月计薪。",
+      "score": 73,
+      "score1": 73,
+      "score2": 73,
+      "independent_sources": 1,
+      "roles": [
+        "工程师",
+        "经理",
+        "招聘人员"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "深圳充电宝大厂，千名员工将年薪百万",
+          "url": "https://m.21jingji.com/article/20261228/herald/c49e4492c9404562de08e1526eb2df7b.html",
+          "source": "21世纪经济报道 · 公司"
         }
       ]
     },
@@ -1652,7 +1610,7 @@
       "score": 73,
       "score1": 72,
       "score2": 74,
-      "independent_sources": 2,
+      "independent_sources": 9,
       "roles": [
         "外卖骑手"
       ],
@@ -1664,9 +1622,77 @@
           "source": "新浪科技"
         },
         {
+          "title": "美团：2027年为骑手提供更多社保补贴 减轻骑手参保负担",
+          "url": "https://m.21jingji.com/article/20261229/herald/297bfad9164ab924c5840767e959681e.html",
+          "source": "21世纪经济报道 · 公司"
+        },
+        {
+          "title": "美团：2027年为骑手提供更多社保补贴，减轻骑手参保负担",
+          "url": "https://36kr.com/newsflashes/4132971071842050?f=rss",
+          "source": "36氪 · RSS"
+        },
+        {
+          "title": "美团宣布2027年加大骑手社保补贴！今年预计发放超100万笔养老保险补贴",
+          "url": "https://news.mydrivers.com/1/1176/1176768.htm",
+          "source": "快科技 · 业界"
+        },
+        {
+          "title": "美团宣布 2027 年继续加大骑手社保补贴，升级养老保险缴费服务机制",
+          "url": "https://www.ithome.com/1/049/110.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "美团宣布加大社保补贴为骑手参保减负，今年将发放超100万笔补贴",
+          "url": "https://www.meituan.com/news/NN261229201008930",
+          "source": "美团官方新闻"
+        },
+        {
+          "title": "美团：2027年将继续加大骑手社保补贴",
+          "url": "https://www.donews.com/news/detail/1/6853760.html",
+          "source": "DoNews · 互联网商业"
+        },
+        {
           "title": "美团：2027年为骑手提供更多社保补贴，减轻骑手参保负担",
           "url": "https://www.leiphone.com/category/industrynews/F3upzYpMCHGKavY6.html",
           "source": "雷峰网"
+        },
+        {
+          "title": "美团：前11月近14万名骑手领取美团养老保险补贴 ，预计全年发放将超100万笔！明年将向",
+          "url": "https://www.nbd.com.cn/articles/2026-12-29/4690321.html",
+          "source": "每日经济新闻 · 公司"
+        },
+        {
+          "title": "美团：2027年为骑手提供更多社保补贴 减轻骑手参保负担",
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593090.htm",
+          "source": "cnBeta"
+        },
+        {
+          "title": "美团：2026年前11月近14万名骑手领取美团养老保险补贴 ，预计全年发放将超100万笔",
+          "url": "https://www.nbd.com.cn/articles/2026-12-29/4690229.html",
+          "source": "每日经济新闻 · 公司"
+        }
+      ]
+    },
+    {
+      "title": "腾讯招聘人工智能分布式框架研发工程师",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2117825034327339008",
+      "source": "腾讯",
+      "topic": "招聘与内推",
+      "published_at": "2026-12-29",
+      "excerpt": "岗位涉及基于Ray建设大模型分布式计算框架、多模态数据流水线及后训练基础设施。",
+      "score": 72.5,
+      "score1": 74,
+      "score2": 71,
+      "independent_sources": 1,
+      "roles": [
+        "人工智能分布式框架研发工程师"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "腾讯招聘「AI 分布式框架研发工程师-Ray（北京/深圳/上海）」（北京）",
+          "url": "https://careers.tencent.com/jobdesc.html?postId=2117825034327339008",
+          "source": "腾讯"
         }
       ]
     },
@@ -1719,30 +1745,6 @@
       ]
     },
     {
-      "title": "百度招聘汽车云战略与解决方案专家",
-      "url": "https://talent.baidu.com/jobs/detail/SOCIAL/b764c15e-47da-4c24-91d2-9dcac0376e3d",
-      "source": "百度",
-      "topic": "招聘与内推",
-      "published_at": "2026-12-29",
-      "excerpt": "岗位要求本科及以上，负责汽车行业知识沉淀、解决方案与战略分析，并探索人工智能在研究和方案生成中的应用。",
-      "score": 71.5,
-      "score1": 73,
-      "score2": 70,
-      "independent_sources": 1,
-      "roles": [
-        "行业解决方案专家",
-        "汽车行业战略研究人员"
-      ],
-      "domestic_relevance": "供汽车行业解决方案与战略人员参考人工智能能力要求",
-      "evidence": [
-        {
-          "title": "汽车云战略与解决方案专家（J108208）",
-          "url": "https://talent.baidu.com/jobs/detail/SOCIAL/b764c15e-47da-4c24-91d2-9dcac0376e3d",
-          "source": "百度"
-        }
-      ]
-    },
-    {
       "title": "经济学家讨论公共投资对稳就业的作用",
       "url": "https://news.qq.com/rain/a/20261227A0A6T800",
       "source": "QQ News",
@@ -1783,6 +1785,11 @@
       "domestic_relevance": "",
       "evidence": [
         {
+          "title": "竞业限制该划清怎样的合理边界？大疆竞业案带来这些启示",
+          "url": "https://www.weibolj.com/news-126982-1-1.html",
+          "source": "丽江同城网"
+        },
+        {
           "title": "3名大疆前员工违反竞业限制被判支付违约金，知情人士：竞业名单约20家，非网传上百家",
           "url": "https://m.sohu.com/a/1120880070_121019331?scm",
           "source": "搜狐网"
@@ -1796,6 +1803,31 @@
           "title": "拓竹为涉大疆竞业纠纷员工兜底：支持维权，承担其相应经济负担",
           "url": "https://www.ithome.com/1/048/716.htm",
           "source": "界面新闻、拓竹声明"
+        }
+      ]
+    },
+    {
+      "title": "腾讯优图研究员倪辉宣布将于明年1月离职",
+      "url": "https://www.iheima.com/article-406019.html",
+      "source": "i黑马 · 大厂组织与人员变化",
+      "topic": "其他背景",
+      "published_at": "2026-12-29T03:41:00.000Z",
+      "excerpt": "倪辉宣布最后工作日为2027年1月15日；此前腾讯通知撤销优图实验室并调整团队归属。",
+      "score": 71,
+      "score1": 71,
+      "score2": 71,
+      "independent_sources": 1,
+      "roles": [
+        "人工智能研究员",
+        "计算机视觉工程师",
+        "移动端人工智能工程师"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "腾讯优图研究员倪辉宣布离职",
+          "url": "https://www.iheima.com/article-406019.html",
+          "source": "i黑马 · 大厂组织与人员变化"
         }
       ]
     },
@@ -1844,6 +1876,30 @@
           "title": "北京 35+ 前端被裁后的下篇",
           "url": "https://www.v2ex.com/t/1268403",
           "source": "V2EX"
+        }
+      ]
+    },
+    {
+      "title": "印度程序员称人工智能普及后团队缩至四人",
+      "url": "https://www.huxiu.com/article/4917690.html?f=rss",
+      "source": "虎嗅 · 原生RSS",
+      "topic": "工程与技能",
+      "published_at": "2026-12-28T10:00:38.000Z",
+      "excerpt": "一名印度程序员称，其团队从年初12人减至年底4人，客户转按人工智能辅助交付物计价，他本人转岗审核人工智能代码。",
+      "score": 71,
+      "score1": 71,
+      "score2": 71,
+      "independent_sources": 1,
+      "roles": [
+        "外包程序员",
+        "人工智能代码审核人员"
+      ],
+      "domestic_relevance": "国内外包程序员可参考人工智能介入后计价方式与代码审核岗位的变化。",
+      "evidence": [
+        {
+          "title": "这一年，那些人：被AI做空的印度程序员",
+          "url": "https://www.huxiu.com/article/4917690.html?f=rss",
+          "source": "虎嗅 · 原生RSS"
         }
       ]
     },
@@ -1920,6 +1976,30 @@
       ]
     },
     {
+      "title": "职场文章讨论人工智能提效后工作量增加",
+      "url": "https://www.fastcompany.com/91646771/ai-was-supposed-to-save-time-instead-its-creating-more-work-ai-productivity-innovation?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "FastCompany",
+      "topic": "AI 应用",
+      "published_at": "2026-12-29T11:04:00.000Z",
+      "excerpt": "文章援引超过6000名知识工作者的调查，称85%在至少一类工作上花费更多时间，并指出人工智能并非唯一原因。",
+      "score": 69.5,
+      "score1": 71,
+      "score2": 68,
+      "independent_sources": 1,
+      "roles": [
+        "知识工作者",
+        "管理人员"
+      ],
+      "domestic_relevance": "知识工作者和管理者可参考人工智能提效后的工作量变化。",
+      "evidence": [
+        {
+          "title": "AI was supposed to save time. Instead, it’s creating more work",
+          "url": "https://www.fastcompany.com/91646771/ai-was-supposed-to-save-time-instead-its-creating-more-work-ai-productivity-innovation?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+          "source": "FastCompany"
+        }
+      ]
+    },
+    {
       "title": "极飞推出农业机器人服务并招募运营伙伴",
       "url": "https://www.ifanr.com/1705128?utm_source=rss&utm_medium=rss&utm_campaign",
       "source": "爱范儿",
@@ -1953,13 +2033,18 @@
       "score": 68.5,
       "score1": 70,
       "score2": 67,
-      "independent_sources": 1,
+      "independent_sources": 2,
       "roles": [
         "游戏行业从业者",
         "游戏制作人"
       ],
       "domestic_relevance": "游戏从业者可关注裁员传闻及赔偿协商进展。",
       "evidence": [
+        {
+          "title": "传西山居开启较大幅度裁员，CEO 郭炜炜已在此前离职",
+          "url": "https://www.ithome.com/1/049/062.htm",
+          "source": "IT之家"
+        },
         {
           "title": "传西山居开启较大幅度裁员",
           "url": "https://www.donews.com/news/detail/8/6853701.html",
@@ -1969,6 +2054,11 @@
           "title": "传西山居开启较大幅度裁员，CEO郭炜炜此前已离职",
           "url": "https://finance.sina.com.cn/tech/shenji/2026-12-29/doc-inkfumfk9827682.shtml",
           "source": "新浪科技"
+        },
+        {
+          "title": "传西山居开启较大幅度裁员 CEO郭炜炜此前已离职",
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593084.htm",
+          "source": "cnBeta"
         }
       ]
     },
@@ -2070,65 +2160,7 @@
           "source": "劳动观察"
         }
       ]
-    },
-    {
-      "title": "四川卫健委回应省人民医院护士年终奖争议",
-      "url": "https://hb.dzwww.com/p/pfIQNzD636.html",
-      "source": "海报新闻",
-      "topic": "其他背景",
-      "published_at": "2026-12-29T00:54:00.000Z",
-      "excerpt": "网友反映部分护士年终奖达10万元；卫健委核查称未发现违规发放，但未确认具体金额。",
-      "score": 66,
-      "score1": 66,
-      "score2": 66,
-      "independent_sources": 2,
-      "roles": [
-        "护士",
-        "医院薪酬管理人员"
-      ],
-      "domestic_relevance": "",
-      "evidence": [
-        {
-          "title": "四川一医院给护士发10万元年终奖，卫健委回应：不违规",
-          "url": "https://hb.dzwww.com/p/pfIQNzD636.html",
-          "source": "海报新闻"
-        },
-        {
-          "title": "四川省人民医院部分护士年终奖达10万元，被质疑“超标准”，卫健委：经核查，未发现违规发放情形",
-          "url": "https://feng.ifeng.com/c/8zFTv18ZH1t",
-          "source": "凤凰网"
-        },
-        {
-          "title": "网友反映一公立医院给护士发10万元年终奖，质疑不符合薪酬管理规定！当地卫健委：经核查，未发现违规发放情形",
-          "url": "https://feng.ifeng.com/c/8zFWzEaX9pX",
-          "source": "凤凰网"
-        }
-      ]
-    },
-    {
-      "title": "作者体验腾讯网盘并分析人工智能办公资料共享",
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651936656&idx=1&sn=1954089433abb7be15139db4cd7e9280",
-      "source": "人人都是产品经理 · 公众号",
-      "topic": "其他背景",
-      "published_at": "2026-12-27T12:46:00.000Z",
-      "excerpt": "作者称网盘可供不同智能体共用资料，支持腾讯文档及第三方智能体，涉及报告、演示文稿和代码的整理。",
-      "score": 66,
-      "score1": 66,
-      "score2": 66,
-      "independent_sources": 1,
-      "roles": [
-        "产品经理",
-        "办公人员"
-      ],
-      "domestic_relevance": "",
-      "evidence": [
-        {
-          "title": "腾讯又做了个网盘，马化腾这次很克制",
-          "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651936656&idx=1&sn=1954089433abb7be15139db4cd7e9280",
-          "source": "人人都是产品经理"
-        }
-      ]
     }
   ],
-  "issue_revision": 1
+  "issue_revision": 2
 }
