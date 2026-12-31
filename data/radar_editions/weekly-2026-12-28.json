@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
   "kind": "weekly",
-  "through": "2026-12-31T15:35:54.340Z",
+  "through": "2026-12-31T16:02:49.418Z",
   "partial": true,
   "revision": 1,
   "boards": [
@@ -46,8 +46,16 @@
       "count": 60
     },
     {
+      "name": "武汉迈维代谢生物科技股份有限公司",
+      "count": 9
+    },
+    {
       "name": "通天晓软件",
       "count": 8
+    },
+    {
+      "name": "合肥海威客科技有限公司",
+      "count": 5
     }
   ],
   "links": [

@@ -6,10 +6,10 @@
     "attribution": "AI职场雷达 · 欧八同学",
     "source": "https://oubacareer.com/radar/"
   },
-  "weekly_through": "2026-12-31T15:35:54.340Z",
-  "changes_through": "2026-12-31T15:35:54.340Z",
-  "issue_revision": 2,
-  "issue_cutoff": "2026-12-31T15:35:12.346Z",
+  "weekly_through": "2026-12-31T16:02:49.418Z",
+  "changes_through": "2026-12-31T16:02:49.418Z",
+  "issue_revision": 3,
+  "issue_cutoff": "2026-12-31T16:00:12.755Z",
   "creator_topics": [
     {
       "title": "污染源普查启动，数据人才的机会藏在具体项目里",
@@ -1236,43 +1236,43 @@
       "observed": "2026-12-31T15:01:18.037Z"
     }
   ],
-  "exported_at_utc": "2026-12-31T15:50:21Z",
-  "source_fingerprint": "3259ea0bfa09b7f750cc",
+  "exported_at_utc": "2026-12-31T16:07:21Z",
+  "source_fingerprint": "97cf8e96de6e02388f06",
   "latest_run": {
-    "run_id": "daily-2026-12-31-2300-retry",
+    "run_id": "daily-2026-12-31-2300-retry-2",
     "trigger_kind": "scheduled",
-    "finished_at": "2026-12-31T15:35:54.340Z",
+    "finished_at": "2026-12-31T16:02:49.418Z",
     "status": "partial"
   },
   "date": "2026-12-31",
   "weekly_range": "2026-12-28 ~ 2026-12-31",
   "stats": {
-    "total_runs": 139,
-    "total_feed_items": 20914,
-    "daily_news_count": 1464,
-    "weekly_news_count": 3124,
+    "total_runs": 140,
+    "total_feed_items": 20919,
+    "daily_news_count": 1474,
+    "weekly_news_count": 3134,
     "hot_candidates": 661,
-    "board_count": 15,
-    "public_board_count": 11,
+    "board_count": 17,
+    "public_board_count": 13,
     "topic_count": 14,
-    "total_observed_jobs": 1026,
-    "market_total_jobs": 1026,
-    "distinct_employers": 369,
+    "total_observed_jobs": 1040,
+    "market_total_jobs": 1040,
+    "distinct_employers": 371,
     "jobs_with_salary": 856,
     "covered_cities": 28,
     "overall_median_monthly_cny": 8500,
     "national_policies_count": 20,
     "receipts_count": 115,
-    "receipts_ok": 109,
-    "receipts_failed": 6,
+    "receipts_ok": 111,
+    "receipts_failed": 4,
     "receipts_homepage_only": 0
   },
   "market_summary": {
     "as_of_day": "2026-12-31",
-    "total_jobs": 1026,
+    "total_jobs": 1040,
     "jobs_with_salary": 856,
     "monthly_samples": 839,
-    "distinct_employers": 369,
+    "distinct_employers": 371,
     "overall_median_monthly_cny": 8500,
     "salary_bands": [
       {
@@ -1304,7 +1304,7 @@
       {
         "sector": "其他岗位",
         "slug": "other",
-        "jobs": 416,
+        "jobs": 420,
         "with_salary": 369,
         "monthly_samples": 357,
         "median_monthly_cny": 8000,
@@ -1314,7 +1314,7 @@
       {
         "sector": "软件与硬科技研发",
         "slug": "software",
-        "jobs": 199,
+        "jobs": 204,
         "with_salary": 154,
         "monthly_samples": 151,
         "median_monthly_cny": 12000,
@@ -1324,7 +1324,7 @@
       {
         "sector": "产品运营与商业",
         "slug": "product",
-        "jobs": 150,
+        "jobs": 153,
         "with_salary": 90,
         "monthly_samples": 89,
         "median_monthly_cny": 8000,
@@ -1364,7 +1364,7 @@
       {
         "sector": "AI 与算法",
         "slug": "ai-algorithm",
-        "jobs": 19,
+        "jobs": 21,
         "with_salary": 8,
         "monthly_samples": 7,
         "median_monthly_cny": 18500,
@@ -1376,7 +1376,7 @@
       {
         "city": "北京",
         "slug": "beijing",
-        "jobs": 124,
+        "jobs": 125,
         "with_salary": 88,
         "monthly_samples": 85,
         "median_monthly_cny": 9500,
@@ -1408,7 +1408,7 @@
       {
         "city": "武汉",
         "slug": "wuhan",
-        "jobs": 29,
+        "jobs": 35,
         "with_salary": 14,
         "monthly_samples": 14,
         "median_monthly_cny": 7316,
@@ -1582,6 +1582,22 @@
         ]
       },
       {
+        "city": "长沙",
+        "slug": "changsha",
+        "jobs": 9,
+        "with_salary": 8,
+        "monthly_samples": 8,
+        "median_monthly_cny": 16250,
+        "p25_monthly_cny": 11875,
+        "p75_monthly_cny": 20000,
+        "sample_roles": [
+          "国际市场开发（西班牙语）",
+          "地下矿山井建技术专家",
+          "机械结构设计工程师",
+          "装备研发管理体系工程师"
+        ]
+      },
+      {
         "city": "济南",
         "slug": "jinan",
         "jobs": 8,
@@ -1598,19 +1614,19 @@
         ]
       },
       {
-        "city": "长沙",
-        "slug": "changsha",
-        "jobs": 8,
-        "with_salary": 8,
-        "monthly_samples": 8,
-        "median_monthly_cny": 16250,
-        "p25_monthly_cny": 11875,
-        "p75_monthly_cny": 20000,
+        "city": "合肥",
+        "slug": "hefei",
+        "jobs": 6,
+        "with_salary": 0,
+        "monthly_samples": 0,
+        "median_monthly_cny": null,
+        "p25_monthly_cny": null,
+        "p75_monthly_cny": null,
         "sample_roles": [
-          "国际市场开发（西班牙语）",
-          "地下矿山井建技术专家",
-          "机械结构设计工程师",
-          "装备研发管理体系工程师"
+          "美团小象超市线上店店长-合肥/铜陵",
+          "UI设计/美工",
+          "产品销售",
+          "软件测试工程师"
         ]
       },
       {
@@ -1753,19 +1769,6 @@
         "p75_monthly_cny": 8500,
         "sample_roles": [
           "【长期外包项目】英文商品资料采集、AI图片处理及数据库录入｜6000–11000元/月｜按件结算"
-        ]
-      },
-      {
-        "city": "合肥",
-        "slug": "hefei",
-        "jobs": 1,
-        "with_salary": 0,
-        "monthly_samples": 0,
-        "median_monthly_cny": null,
-        "p25_monthly_cny": null,
-        "p75_monthly_cny": null,
-        "sample_roles": [
-          "美团小象超市线上店店长-合肥/铜陵"
         ]
       },
       {
@@ -2034,7 +2037,7 @@
       {
         "sector": "其他岗位",
         "slug": "other",
-        "jobs": 401,
+        "jobs": 405,
         "with_salary": 362,
         "monthly_samples": 357,
         "median_monthly_cny": 8000,
@@ -2050,7 +2053,7 @@
       {
         "sector": "软件与硬科技研发",
         "slug": "software",
-        "jobs": 199,
+        "jobs": 204,
         "with_salary": 154,
         "monthly_samples": 151,
         "median_monthly_cny": 12000,
@@ -2066,7 +2069,7 @@
       {
         "sector": "产品运营与商业",
         "slug": "product",
-        "jobs": 149,
+        "jobs": 152,
         "with_salary": 90,
         "monthly_samples": 89,
         "median_monthly_cny": 8000,
@@ -2130,7 +2133,7 @@
       {
         "sector": "AI 与算法",
         "slug": "ai-algorithm",
-        "jobs": 19,
+        "jobs": 21,
         "with_salary": 8,
         "monthly_samples": 7,
         "median_monthly_cny": 18500,
@@ -2148,7 +2151,7 @@
   },
   "overall_trend": {
     "headline": "岗位重心转向可验证的AI应用与产业专业能力",
-    "executive_summary": "本期按公开展示口径筛选后有 1026 条岗位记录，其中 856 条披露薪资，839 条可折算为人民币月薪。月薪中位数 8,500 元。腾讯招聘同时强调AI产品的任务完成率、时间与质量评测，以及运营人员用AI制作试玩版本，显示企业更看重可验证的业务结果。求职者应把行业知识、交付案例和量化结果组合呈现，同时核实岗位薪资周期、工时及竞业限制。",
+    "executive_summary": "本期按公开展示口径筛选后有 1040 条岗位记录，其中 856 条披露薪资，839 条可折算为人民币月薪。月薪中位数 8,500 元。腾讯招聘同时强调AI产品的任务完成率、时间与质量评测，以及运营人员用AI制作试玩版本，显示企业更看重可验证的业务结果。求职者应把行业知识、交付案例和量化结果组合呈现，同时核实岗位薪资周期、工时及竞业限制。",
     "regional_pay_insight": "城市对照只计单一城市岗位。小时、日薪、外币和周期不明的样本单列，分档左含右不含。",
     "risk_signals": [
       "杭州世赞AI全栈岗位称前期每日有2至3小时在岗补贴；面试时应核实工时、补贴计算及实际加班安排，避免只比较月薪。",
@@ -19577,6 +19580,173 @@
       "items": []
     },
     {
+      "id": "verified-55e8f665585782d5365eeb87",
+      "name": "武汉迈维代谢生物科技股份有限公司",
+      "stock": 9,
+      "bands": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "local_only": false,
+      "items": [
+        {
+          "title": "多组学销售顾问",
+          "url": "https://join.metware.cn/",
+          "employer": "武汉迈维代谢生物科技股份有限公司",
+          "location": "全国各地",
+          "experience": "应届/校招",
+          "salary": "",
+          "monthly_cny": null,
+          "excerpt": "",
+          "published": "",
+          "updated": "",
+          "observed": "2026-12-31",
+          "city": "",
+          "region": "",
+          "sector": "产品运营与商业",
+          "source_kind": "雇主招聘板"
+        },
+        {
+          "title": "单细胞和时空多组学研发工程师",
+          "url": "https://join.metware.cn/",
+          "employer": "武汉迈维代谢生物科技股份有限公司",
+          "location": "武汉",
+          "experience": "应届/校招",
+          "salary": "",
+          "monthly_cny": null,
+          "excerpt": "",
+          "published": "",
+          "updated": "",
+          "observed": "2026-12-31",
+          "city": "武汉",
+          "region": "",
+          "sector": "软件与硬科技研发",
+          "source_kind": "雇主招聘板"
+        },
+        {
+          "title": "农学技术支持(单细胞时空)",
+          "url": "https://join.metware.cn/",
+          "employer": "武汉迈维代谢生物科技股份有限公司",
+          "location": "北京",
+          "experience": "应届/校招",
+          "salary": "",
+          "monthly_cny": null,
+          "excerpt": "",
+          "published": "",
+          "updated": "",
+          "observed": "2026-12-31",
+          "city": "北京",
+          "region": "",
+          "sector": "其他岗位",
+          "source_kind": "雇主招聘板"
+        },
+        {
+          "title": "医学技术支持",
+          "url": "https://join.metware.cn/",
+          "employer": "武汉迈维代谢生物科技股份有限公司",
+          "location": "武汉",
+          "experience": "应届/校招",
+          "salary": "",
+          "monthly_cny": null,
+          "excerpt": "",
+          "published": "",
+          "updated": "",
+          "observed": "2026-12-31",
+          "city": "武汉",
+          "region": "",
+          "sector": "其他岗位",
+          "source_kind": "雇主招聘板"
+        },
+        {
+          "title": "单细胞时空组学售后技术",
+          "url": "https://join.metware.cn/",
+          "employer": "武汉迈维代谢生物科技股份有限公司",
+          "location": "武汉",
+          "experience": "应届/校招",
+          "salary": "",
+          "monthly_cny": null,
+          "excerpt": "",
+          "published": "",
+          "updated": "",
+          "observed": "2026-12-31",
+          "city": "武汉",
+          "region": "",
+          "sector": "其他岗位",
+          "source_kind": "雇主招聘板"
+        },
+        {
+          "title": "多组学销售顾问",
+          "url": "https://join.metware.cn/",
+          "employer": "武汉迈维代谢生物科技股份有限公司",
+          "location": "长沙",
+          "experience": "",
+          "salary": "",
+          "monthly_cny": null,
+          "excerpt": "",
+          "published": "",
+          "updated": "",
+          "observed": "2026-12-31",
+          "city": "长沙",
+          "region": "",
+          "sector": "产品运营与商业",
+          "source_kind": "雇主招聘板"
+        },
+        {
+          "title": "生物医学知识图谱工程师",
+          "url": "https://join.metware.cn/",
+          "employer": "武汉迈维代谢生物科技股份有限公司",
+          "location": "武汉",
+          "experience": "应届/校招",
+          "salary": "",
+          "monthly_cny": null,
+          "excerpt": "",
+          "published": "",
+          "updated": "",
+          "observed": "2026-12-31",
+          "city": "武汉",
+          "region": "",
+          "sector": "软件与硬科技研发",
+          "source_kind": "雇主招聘板"
+        },
+        {
+          "title": "药物靶点发现算法工程师",
+          "url": "https://join.metware.cn/",
+          "employer": "武汉迈维代谢生物科技股份有限公司",
+          "location": "武汉",
+          "experience": "应届/校招",
+          "salary": "",
+          "monthly_cny": null,
+          "excerpt": "",
+          "published": "",
+          "updated": "",
+          "observed": "2026-12-31",
+          "city": "武汉",
+          "region": "",
+          "sector": "AI 与算法",
+          "source_kind": "雇主招聘板"
+        },
+        {
+          "title": "单细胞与空间多组学算法工程师",
+          "url": "https://join.metware.cn/",
+          "employer": "武汉迈维代谢生物科技股份有限公司",
+          "location": "武汉",
+          "experience": "应届/校招",
+          "salary": "",
+          "monthly_cny": null,
+          "excerpt": "",
+          "published": "",
+          "updated": "",
+          "observed": "2026-12-31",
+          "city": "武汉",
+          "region": "",
+          "sector": "AI 与算法",
+          "source_kind": "雇主招聘板"
+        }
+      ]
+    },
+    {
       "id": "verified-76be3cb0640f19fb85de9cb3",
       "name": "通天晓软件",
       "stock": 8,
@@ -19599,7 +19769,7 @@
           "excerpt": "",
           "published": "",
           "updated": "",
-          "observed": "2026-12-29",
+          "observed": "2026-12-31",
           "city": "武汉",
           "region": "",
           "sector": "产品运营与商业",
@@ -19616,7 +19786,7 @@
           "excerpt": "",
           "published": "",
           "updated": "",
-          "observed": "2026-12-29",
+          "observed": "2026-12-31",
           "city": "",
           "region": "",
           "sector": "产品运营与商业",
@@ -19633,7 +19803,7 @@
           "excerpt": "",
           "published": "",
           "updated": "",
-          "observed": "2026-12-29",
+          "observed": "2026-12-31",
           "city": "",
           "region": "",
           "sector": "其他岗位",
@@ -19650,7 +19820,7 @@
           "excerpt": "",
           "published": "",
           "updated": "",
-          "observed": "2026-12-29",
+          "observed": "2026-12-31",
           "city": "上海",
           "region": "",
           "sector": "其他岗位",
@@ -19667,7 +19837,7 @@
           "excerpt": "",
           "published": "",
           "updated": "",
-          "observed": "2026-12-29",
+          "observed": "2026-12-31",
           "city": "上海",
           "region": "",
           "sector": "产品运营与商业",
@@ -19684,7 +19854,7 @@
           "excerpt": "",
           "published": "",
           "updated": "",
-          "observed": "2026-12-29",
+          "observed": "2026-12-31",
           "city": "上海",
           "region": "",
           "sector": "产品运营与商业",
@@ -19701,7 +19871,7 @@
           "excerpt": "",
           "published": "",
           "updated": "",
-          "observed": "2026-12-29",
+          "observed": "2026-12-31",
           "city": "",
           "region": "",
           "sector": "其他岗位",
@@ -19718,8 +19888,107 @@
           "excerpt": "",
           "published": "",
           "updated": "",
-          "observed": "2026-12-29",
+          "observed": "2026-12-31",
           "city": "上海",
+          "region": "",
+          "sector": "软件与硬科技研发",
+          "source_kind": "雇主招聘板"
+        }
+      ]
+    },
+    {
+      "id": "verified-97db4428a7801b2cde481391",
+      "name": "合肥海威客科技有限公司",
+      "stock": 5,
+      "bands": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "local_only": false,
+      "items": [
+        {
+          "title": "UI设计/美工",
+          "url": "https://www.haivk.cn/join#:~:text=UI%E8%AE%BE%E8%AE%A1%2F%E7%BE%8E%E5%B7%A5",
+          "employer": "合肥海威客科技有限公司",
+          "location": "合肥",
+          "experience": "",
+          "salary": "",
+          "monthly_cny": null,
+          "excerpt": "",
+          "published": "",
+          "updated": "",
+          "observed": "2026-12-31",
+          "city": "合肥",
+          "region": "",
+          "sector": "其他岗位",
+          "source_kind": "雇主招聘板"
+        },
+        {
+          "title": "产品销售",
+          "url": "https://www.haivk.cn/join#:~:text=%E4%BA%A7%E5%93%81%E9%94%80%E5%94%AE",
+          "employer": "合肥海威客科技有限公司",
+          "location": "合肥",
+          "experience": "",
+          "salary": "",
+          "monthly_cny": null,
+          "excerpt": "",
+          "published": "",
+          "updated": "",
+          "observed": "2026-12-31",
+          "city": "合肥",
+          "region": "",
+          "sector": "产品运营与商业",
+          "source_kind": "雇主招聘板"
+        },
+        {
+          "title": "软件测试工程师",
+          "url": "https://www.haivk.cn/join#:~:text=%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "employer": "合肥海威客科技有限公司",
+          "location": "合肥",
+          "experience": "",
+          "salary": "",
+          "monthly_cny": null,
+          "excerpt": "",
+          "published": "",
+          "updated": "",
+          "observed": "2026-12-31",
+          "city": "合肥",
+          "region": "",
+          "sector": "软件与硬科技研发",
+          "source_kind": "雇主招聘板"
+        },
+        {
+          "title": "系统架构师",
+          "url": "https://www.haivk.cn/join#:~:text=%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E5%B8%88",
+          "employer": "合肥海威客科技有限公司",
+          "location": "合肥",
+          "experience": "",
+          "salary": "",
+          "monthly_cny": null,
+          "excerpt": "",
+          "published": "",
+          "updated": "",
+          "observed": "2026-12-31",
+          "city": "合肥",
+          "region": "",
+          "sector": "软件与硬科技研发",
+          "source_kind": "雇主招聘板"
+        },
+        {
+          "title": "软件开发工程师",
+          "url": "https://www.haivk.cn/join#:~:text=%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88",
+          "employer": "合肥海威客科技有限公司",
+          "location": "合肥",
+          "experience": "",
+          "salary": "",
+          "monthly_cny": null,
+          "excerpt": "",
+          "published": "",
+          "updated": "",
+          "observed": "2026-12-31",
+          "city": "合肥",
           "region": "",
           "sector": "软件与硬科技研发",
           "source_kind": "雇主招聘板"
@@ -19827,7 +20096,7 @@
       "score": 80,
       "score1": 80,
       "score2": 80,
-      "independent_sources": 5,
+      "independent_sources": 3,
       "roles": [
         "外卖骑手",
         "平台运营人员"
@@ -19853,21 +20122,6 @@
           "title": "外卖平台补贴“十条”出台，美团、淘宝闪购、京东外卖集体表态",
           "url": "https://www.cnbeta.com.tw/articles/tech/1593366.htm",
           "source": "cnBeta"
-        },
-        {
-          "title": "外卖补贴“十条”落地，平台不得强制商家骑手承担补贴成本",
-          "url": "https://36kr.com/newsflashes/4134668917434120?f=rss",
-          "source": "36氪 · RSS"
-        },
-        {
-          "title": "平台不得强制商家骑手承担补贴成本，市场监管总局发布外卖平台补贴行为规范十条",
-          "url": "https://www.ithome.com/1/050/008.htm",
-          "source": "IT之家"
-        },
-        {
-          "title": "外卖补贴“十条”出台，美团、淘宝闪购、京东集体表态",
-          "url": "https://tech.ifeng.com/c/8zHh2G79Qg4",
-          "source": "凤凰网科技 · 互联网"
         }
       ]
     },
@@ -19911,7 +20165,7 @@
       "score": 80,
       "score1": 80,
       "score2": 80,
-      "independent_sources": 1,
+      "independent_sources": 3,
       "roles": [
         "外卖骑手",
         "平台运营人员"
@@ -19927,6 +20181,21 @@
           "title": "平台不得要求商家外卖骑手承担补贴成本",
           "url": "https://www.workercn.cn/papers/grrb/2026/12/31/1/news-6.html",
           "source": "工人日报"
+        },
+        {
+          "title": "外卖补贴“十条”落地，平台不得强制商家骑手承担补贴成本",
+          "url": "https://36kr.com/newsflashes/4134668917434120?f=rss",
+          "source": "36氪 · RSS"
+        },
+        {
+          "title": "平台不得强制商家骑手承担补贴成本，市场监管总局发布外卖平台补贴行为规范十条",
+          "url": "https://www.ithome.com/1/050/008.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "外卖补贴“十条”出台，美团、淘宝闪购、京东集体表态",
+          "url": "https://tech.ifeng.com/c/8zHh2G79Qg4",
+          "source": "凤凰网科技 · 互联网"
         }
       ]
     },
@@ -19940,7 +20209,7 @@
       "score": 79.5,
       "score1": 78,
       "score2": 81,
-      "independent_sources": 3,
+      "independent_sources": 4,
       "roles": [
         "研发人员",
         "跳槽员工"
@@ -20485,7 +20754,7 @@
       "score": 69.5,
       "score1": 69,
       "score2": 70,
-      "independent_sources": 1,
+      "independent_sources": 2,
       "roles": [
         "港澳青年",
         "科技产业从业者"
@@ -20495,6 +20764,16 @@
         {
           "title": "国家发展改革委印发《广州南沙深化粤港澳全面合作发展规划》",
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261231_1410978.html",
+          "source": "国家发改委"
+        },
+        {
+          "title": "国务院办公厅关于同意《广州南沙深化粤港澳全面合作发展规划》的函",
+          "url": "https://www.gov.cn/zhengce/content/202612/content_7090037.htm",
+          "source": "中国政府网 · 国务院"
+        },
+        {
+          "title": "关于印发《广州南沙深化粤港澳全面合作发展规划》的通知(发改区域〔2026〕1901号)",
+          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261231_1410976.html",
           "source": "国家发改委"
         }
       ]
@@ -20541,6 +20820,11 @@
       ],
       "domestic_relevance": "自动驾驶研发人员可参考模型、仿真与车端团队的协作调整。",
       "evidence": [
+        {
+          "title": "消息称元戎启行调整研发架构，前DeepSeek核心研究员阮翀负责",
+          "url": "https://www.donews.com/news/detail/1/6856215.html",
+          "source": "DoNews · 互联网商业"
+        },
         {
           "title": "元戎启行回应研发架构升级：以物理AI基模为核心，首席科学家阮翀负责",
           "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfziza8883132.shtml",
@@ -20851,7 +21135,7 @@
     {
       "topic": "招聘与内推",
       "slug": "hiring",
-      "count": 9421,
+      "count": 9426,
       "sources": 36,
       "items": [
         {

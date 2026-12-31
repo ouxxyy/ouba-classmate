@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "kind": "daily",
-  "through": "2026-12-31T15:35:54.340Z",
+  "through": "2026-12-31T16:02:49.418Z",
   "partial": true,
   "revision": 1,
   "boards": [
@@ -44,6 +44,18 @@
     {
       "name": "美团 · 全国多城社招",
       "count": 60
+    },
+    {
+      "name": "武汉迈维代谢生物科技股份有限公司",
+      "count": 9
+    },
+    {
+      "name": "通天晓软件",
+      "count": 8
+    },
+    {
+      "name": "合肥海威客科技有限公司",
+      "count": 5
     }
   ],
   "links": [
@@ -1189,7 +1201,7 @@
     }
   ],
   "public_salary": {
-    "through": "2026-12-31T15:35:54.340Z",
+    "through": "2026-12-31T16:02:49.418Z",
     "boards": [
       "adtec",
       "eleduck-jobs",
@@ -1201,7 +1213,9 @@
       "selectdb",
       "tencent-ai-pm",
       "uniontech",
-      "verified-76be3cb0640f19fb85de9cb3"
+      "verified-55e8f665585782d5365eeb87",
+      "verified-76be3cb0640f19fb85de9cb3",
+      "verified-97db4428a7801b2cde481391"
     ],
     "groups": {
       "beijing": {
@@ -1248,13 +1262,13 @@
         "n": 9,
         "median": 16500
       },
-      "jinan": {
-        "n": 7,
-        "median": 5000
-      },
       "changsha": {
         "n": 8,
         "median": 16250
+      },
+      "jinan": {
+        "n": 7,
+        "median": 5000
       },
       "hangzhou": {
         "n": 5,
@@ -1394,7 +1408,7 @@
       "score": 80,
       "score1": 80,
       "score2": 80,
-      "independent_sources": 5,
+      "independent_sources": 3,
       "roles": [
         "外卖骑手",
         "平台运营人员"
@@ -1420,21 +1434,6 @@
           "title": "外卖平台补贴“十条”出台，美团、淘宝闪购、京东外卖集体表态",
           "url": "https://www.cnbeta.com.tw/articles/tech/1593366.htm",
           "source": "cnBeta"
-        },
-        {
-          "title": "外卖补贴“十条”落地，平台不得强制商家骑手承担补贴成本",
-          "url": "https://36kr.com/newsflashes/4134668917434120?f=rss",
-          "source": "36氪 · RSS"
-        },
-        {
-          "title": "平台不得强制商家骑手承担补贴成本，市场监管总局发布外卖平台补贴行为规范十条",
-          "url": "https://www.ithome.com/1/050/008.htm",
-          "source": "IT之家"
-        },
-        {
-          "title": "外卖补贴“十条”出台，美团、淘宝闪购、京东集体表态",
-          "url": "https://tech.ifeng.com/c/8zHh2G79Qg4",
-          "source": "凤凰网科技 · 互联网"
         }
       ]
     },
@@ -1478,7 +1477,7 @@
       "score": 80,
       "score1": 80,
       "score2": 80,
-      "independent_sources": 1,
+      "independent_sources": 3,
       "roles": [
         "外卖骑手",
         "平台运营人员"
@@ -1494,6 +1493,21 @@
           "title": "平台不得要求商家外卖骑手承担补贴成本",
           "url": "https://www.workercn.cn/papers/grrb/2026/12/31/1/news-6.html",
           "source": "工人日报"
+        },
+        {
+          "title": "外卖补贴“十条”落地，平台不得强制商家骑手承担补贴成本",
+          "url": "https://36kr.com/newsflashes/4134668917434120?f=rss",
+          "source": "36氪 · RSS"
+        },
+        {
+          "title": "平台不得强制商家骑手承担补贴成本，市场监管总局发布外卖平台补贴行为规范十条",
+          "url": "https://www.ithome.com/1/050/008.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "外卖补贴“十条”出台，美团、淘宝闪购、京东集体表态",
+          "url": "https://tech.ifeng.com/c/8zHh2G79Qg4",
+          "source": "凤凰网科技 · 互联网"
         }
       ]
     },
@@ -1507,7 +1521,7 @@
       "score": 79.5,
       "score1": 78,
       "score2": 81,
-      "independent_sources": 3,
+      "independent_sources": 4,
       "roles": [
         "研发人员",
         "跳槽员工"
@@ -2052,7 +2066,7 @@
       "score": 69.5,
       "score1": 69,
       "score2": 70,
-      "independent_sources": 1,
+      "independent_sources": 2,
       "roles": [
         "港澳青年",
         "科技产业从业者"
@@ -2062,6 +2076,16 @@
         {
           "title": "国家发展改革委印发《广州南沙深化粤港澳全面合作发展规划》",
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261231_1410978.html",
+          "source": "国家发改委"
+        },
+        {
+          "title": "国务院办公厅关于同意《广州南沙深化粤港澳全面合作发展规划》的函",
+          "url": "https://www.gov.cn/zhengce/content/202612/content_7090037.htm",
+          "source": "中国政府网 · 国务院"
+        },
+        {
+          "title": "关于印发《广州南沙深化粤港澳全面合作发展规划》的通知(发改区域〔2026〕1901号)",
+          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261231_1410976.html",
           "source": "国家发改委"
         }
       ]
@@ -2109,6 +2133,11 @@
       "domestic_relevance": "自动驾驶研发人员可参考模型、仿真与车端团队的协作调整。",
       "evidence": [
         {
+          "title": "消息称元戎启行调整研发架构，前DeepSeek核心研究员阮翀负责",
+          "url": "https://www.donews.com/news/detail/1/6856215.html",
+          "source": "DoNews · 互联网商业"
+        },
+        {
           "title": "元戎启行回应研发架构升级：以物理AI基模为核心，首席科学家阮翀负责",
           "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfziza8883132.shtml",
           "source": "新浪科技"
@@ -2116,5 +2145,5 @@
       ]
     }
   ],
-  "issue_revision": 2
+  "issue_revision": 3
 }
