@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "kind": "daily",
-  "through": "2026-12-31T15:05:23.340Z",
+  "through": "2026-12-31T15:35:54.340Z",
   "partial": true,
   "revision": 1,
   "boards": [
@@ -1189,7 +1189,7 @@
     }
   ],
   "public_salary": {
-    "through": "2026-12-31T15:05:23.340Z",
+    "through": "2026-12-31T15:35:54.340Z",
     "boards": [
       "adtec",
       "eleduck-jobs",
@@ -1394,23 +1394,13 @@
       "score": 80,
       "score1": 80,
       "score2": 80,
-      "independent_sources": 6,
+      "independent_sources": 5,
       "roles": [
         "外卖骑手",
         "平台运营人员"
       ],
       "domestic_relevance": "外卖骑手可关注平台不得转嫁补贴成本的规定",
       "evidence": [
-        {
-          "title": "淘宝闪购坚决拥护《外卖平台补贴行为规范十条》：逐条对照、逐项落实，自觉抵制“内卷式”竞争",
-          "url": "https://www.ithome.com/1/050/018.htm",
-          "source": "IT之家"
-        },
-        {
-          "title": "京东外卖坚决拥护《外卖平台补贴行为规范十条》：抵制“内卷式”竞争，保障商户与骑手权益",
-          "url": "https://www.ithome.com/1/050/023.htm",
-          "source": "IT之家"
-        },
         {
           "title": "市场监管总局关于发布外卖平台补贴行为规范十条的公告",
           "url": "https://www.samr.gov.cn/xw/zj/art/2026/art_351c7447805047c38ab0ac4e529852a0.html",
@@ -1430,11 +1420,6 @@
           "title": "外卖平台补贴“十条”出台，美团、淘宝闪购、京东外卖集体表态",
           "url": "https://www.cnbeta.com.tw/articles/tech/1593366.htm",
           "source": "cnBeta"
-        },
-        {
-          "title": "平台不得要求商家外卖骑手承担补贴成本",
-          "url": "https://www.workercn.cn/papers/grrb/2026/12/31/1/news-6.html",
-          "source": "工人日报"
         },
         {
           "title": "外卖补贴“十条”落地，平台不得强制商家骑手承担补贴成本",
@@ -1504,6 +1489,11 @@
           "title": "不再一味拼补贴！外卖补贴新规出炉：美团、淘宝闪购、京东三大平台集体表态",
           "url": "https://news.mydrivers.com/1/1177/1177146.htm",
           "source": "快科技 · 业界"
+        },
+        {
+          "title": "平台不得要求商家外卖骑手承担补贴成本",
+          "url": "https://www.workercn.cn/papers/grrb/2026/12/31/1/news-6.html",
+          "source": "工人日报"
         }
       ]
     },
@@ -1517,13 +1507,23 @@
       "score": 79.5,
       "score1": 78,
       "score2": 81,
-      "independent_sources": 2,
+      "independent_sources": 3,
       "roles": [
         "研发人员",
         "跳槽员工"
       ],
       "domestic_relevance": "",
       "evidence": [
+        {
+          "title": "是谁在为大疆「画地为牢」？三份仲裁裁决揭开竞业风波真相",
+          "url": "https://www.leiphone.com/category/weiwu/AQic7JpWPsDmhFo9.html",
+          "source": "雷峰网"
+        },
+        {
+          "title": "拓竹CEO炮轰大疆竞业限制为“霸凌”：竞业限制单位达202家",
+          "url": "https://mp.ofweek.com/ce/a856714490707",
+          "source": "维科号"
+        },
         {
           "title": "大疆的人才，大疆的对手",
           "url": "https://www.tmtpost.com/8259189.html",
@@ -1537,57 +1537,26 @@
       ]
     },
     {
-      "title": "报道称飞书负责人谢欣转岗字节宏观政策研究团队",
-      "url": "https://www.huxiu.com/article/4918920.html?f=rss",
-      "source": "虎嗅 · 原生RSS",
+      "title": "淘宝闪购称将落实外卖补贴规范并保障骑手权益",
+      "url": "https://www.ithome.com/1/050/018.htm",
+      "source": "IT之家",
       "topic": "其他背景",
-      "published_at": "2026-12-31T11:54:32.000Z",
-      "excerpt": "文章称飞书产品团队已并入豆包、商业化团队并入火山引擎，谢欣转岗后继续兼任飞书首席顾问。",
+      "published_at": "2026-12-30T12:52:51.000Z",
+      "excerpt": "报道引述规范称，平台不得要求或变相要求骑手承担补贴成本；淘宝闪购表示将逐项落实并关注骑手权益。",
       "score": 79,
       "score1": 79,
       "score2": 79,
-      "independent_sources": 3,
+      "independent_sources": 1,
       "roles": [
-        "企业高管",
-        "产品经理",
-        "商业化运营人员"
+        "外卖骑手",
+        "平台运营人员"
       ],
       "domestic_relevance": "",
       "evidence": [
         {
-          "title": "我所知道的谢欣，我所知道的飞书",
-          "url": "https://www.huxiu.com/article/4918920.html?f=rss",
-          "source": "虎嗅 · 原生RSS"
-        },
-        {
-          "title": "飞书CEO谢欣，内部转岗",
-          "url": "https://www.nbd.com.cn/articles/2026-12-31/4692746.html",
-          "source": "每日经济新闻 · 公司"
-        },
-        {
-          "title": "飞书CEO谢欣转岗字节跳动宏观政策研究团队 继续兼任首席顾问",
-          "url": "https://finance.sina.com.cn/stock/estate/integration/2026-12-31/doc-inkfzuqw8815271.shtml",
-          "source": "观点地产网"
-        },
-        {
-          "title": "消息称飞书CEO谢欣转岗，将继续兼任首席顾问",
-          "url": "https://www.donews.com/news/detail/1/6856425.html",
-          "source": "DoNews · 互联网商业"
-        },
-        {
-          "title": "曝飞书CEO谢欣转岗至宏观政策研究团队",
-          "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfzctn0982242.shtml",
-          "source": "新浪科技"
-        },
-        {
-          "title": "飞书CEO谢欣，内部转岗",
-          "url": "https://m.21jingji.com/article/20261231/herald/ec556214da1165540f3e22f1fde66897.html",
-          "source": "21世纪经济报道 · 公司"
-        },
-        {
-          "title": "带队打造飞书10年！CEO谢欣被曝将转岗 继续兼任首席顾问",
-          "url": "https://news.mydrivers.com/1/1177/1177345.htm",
-          "source": "快科技 · 业界"
+          "title": "淘宝闪购坚决拥护《外卖平台补贴行为规范十条》：逐条对照、逐项落实，自觉抵制“内卷式”竞争",
+          "url": "https://www.ithome.com/1/050/018.htm",
+          "source": "IT之家"
         }
       ]
     },
@@ -1760,31 +1729,6 @@
           "title": "OpenAI 最强模型 GPT-Ada：能造芯片、重写内核，不向公众开放",
           "url": "http://www.geekpark.net/news/376141",
           "source": "极客公园"
-        }
-      ]
-    },
-    {
-      "title": "元戎启行与轻舟智航回应年底人员调整传闻",
-      "url": "https://news.mydrivers.com/1/1177/1177348.htm",
-      "source": "驱动之家",
-      "topic": "组织变化",
-      "published_at": "2026-12-31T08:31:00.000Z",
-      "excerpt": "元戎启行称网传裁员30%不准确；报道援引知情人士称其多轮调整涉及约400人，双方对规模的说法尚未得到独立核实。",
-      "score": 72,
-      "score1": 73,
-      "score2": 71,
-      "independent_sources": 1,
-      "roles": [
-        "路测人员",
-        "软件测试工程师",
-        "自动驾驶研发人员"
-      ],
-      "domestic_relevance": "",
-      "evidence": [
-        {
-          "title": "两大智驾公司年底同时陷裁员风波！涉及年终奖、N+1补偿：双方回应",
-          "url": "https://news.mydrivers.com/1/1177/1177348.htm",
-          "source": "驱动之家"
         }
       ]
     },
@@ -1966,7 +1910,7 @@
       "score": 70.5,
       "score1": 73,
       "score2": 68,
-      "independent_sources": 2,
+      "independent_sources": 3,
       "roles": [
         "人工智能产品实习生",
         "产品经理"
@@ -2011,6 +1955,41 @@
           "title": "国务院关于做好自由贸易试验区第八批改革试点经验复制推广工作的通知",
           "url": "https://www.gov.cn/zhengce/content/202612/content_7090028.htm",
           "source": "中国政府网 · 国务院"
+        }
+      ]
+    },
+    {
+      "title": "元戎启行和轻舟智航回应裁员传闻",
+      "url": "https://news.mydrivers.com/1/1177/1177348.htm",
+      "source": "驱动之家",
+      "topic": "组织变化",
+      "published_at": "2026-12-31T08:31:00.000Z",
+      "excerpt": "两家公司称调整属组织优化；元戎启行否认网传30%比例，报道援引知情人士称其调整涉及约400人。",
+      "score": 70,
+      "score1": 70,
+      "score2": 70,
+      "independent_sources": 2,
+      "roles": [
+        "路测人员",
+        "软件测试人员",
+        "自动驾驶研发人员"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "两大智驾公司年底同时陷裁员风波！涉及年终奖、N+1补偿：双方回应",
+          "url": "https://news.mydrivers.com/1/1177/1177348.htm",
+          "source": "驱动之家"
+        },
+        {
+          "title": "元戎启行、轻舟智航被曝裁员，两家均已回应",
+          "url": "https://chejiahao.autohome.com.cn/info/27225563",
+          "source": "汽车之家"
+        },
+        {
+          "title": "元戎启行、轻舟智航回应裁员传闻，装车量均超65万辆",
+          "url": "https://chejiahao.autohome.com.cn/info/27229658",
+          "source": "汽车之家"
         }
       ]
     },
@@ -2073,7 +2052,7 @@
       "score": 69.5,
       "score1": 69,
       "score2": 70,
-      "independent_sources": 3,
+      "independent_sources": 1,
       "roles": [
         "港澳青年",
         "科技产业从业者"
@@ -2081,23 +2060,8 @@
       "domestic_relevance": "粤港澳青年及相关产业从业者可关注南沙创业就业和产业协作政策。",
       "evidence": [
         {
-          "title": "国家发展改革委：深化广州南沙与粤港澳全面合作",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758106.shtml",
-          "source": "中国新闻网"
-        },
-        {
           "title": "国家发展改革委印发《广州南沙深化粤港澳全面合作发展规划》",
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261231_1410978.html",
-          "source": "国家发改委"
-        },
-        {
-          "title": "国务院办公厅关于同意《广州南沙深化粤港澳全面合作发展规划》的函",
-          "url": "https://www.gov.cn/zhengce/content/202612/content_7090037.htm",
-          "source": "中国政府网 · 国务院"
-        },
-        {
-          "title": "关于印发《广州南沙深化粤港澳全面合作发展规划》的通知(发改区域〔2026〕1901号)",
-          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261231_1410976.html",
           "source": "国家发改委"
         }
       ]
@@ -2145,11 +2109,6 @@
       "domestic_relevance": "自动驾驶研发人员可参考模型、仿真与车端团队的协作调整。",
       "evidence": [
         {
-          "title": "消息称元戎启行调整研发架构，前DeepSeek核心研究员阮翀负责",
-          "url": "https://www.donews.com/news/detail/1/6856215.html",
-          "source": "DoNews · 互联网商业"
-        },
-        {
           "title": "元戎启行回应研发架构升级：以物理AI基模为核心，首席科学家阮翀负责",
           "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfziza8883132.shtml",
           "source": "新浪科技"
@@ -2157,5 +2116,5 @@
       ]
     }
   ],
-  "issue_revision": 1
+  "issue_revision": 2
 }
