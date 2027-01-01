@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "kind": "daily",
-  "through": "2027-01-01T15:04:51.288Z",
+  "through": "2027-01-01T15:29:34.817Z",
   "partial": true,
   "revision": 1,
   "boards": [
@@ -1219,7 +1219,7 @@
     }
   ],
   "public_salary": {
-    "through": "2027-01-01T15:04:51.288Z",
+    "through": "2027-01-01T15:29:34.817Z",
     "boards": [
       "adtec",
       "eleduck-jobs",
@@ -1494,6 +1494,31 @@
       ]
     },
     {
+      "title": "世界经济论坛调查预测印度人工智能岗位到2032年增长",
+      "url": "https://www.wocult.com/news/india-data-entry-ai-jobs-2032-wef-report",
+      "source": "Wocult",
+      "topic": "就业与工作",
+      "published_at": "2027-01-01T03:12:03.000Z",
+      "excerpt": "报道援引雇主调查称，到2032年印度人工智能与机器学习专家岗位预计增长60%，数据录入岗位预计减少35%；均为预测。",
+      "score": 74.5,
+      "score1": 79,
+      "score2": 70,
+      "independent_sources": 1,
+      "roles": [
+        "人工智能工程师",
+        "数据录入员",
+        "行政助理"
+      ],
+      "domestic_relevance": "数据录入、行政助理及人工智能从业者可参考印度雇主对岗位变化的预测。",
+      "evidence": [
+        {
+          "title": "AI jobs in India could grow 60 per cent by 2032 as data entry and admin roles shrink, WEF survey finds",
+          "url": "https://www.wocult.com/news/india-data-entry-ai-jobs-2032-wef-report",
+          "source": "Wocult"
+        }
+      ]
+    },
+    {
       "title": "金华推动三大配送平台推广骑手等灯补时",
       "url": "https://www.workercn.cn/papers/grrb/2027/01/01/6/news-1.html",
       "source": "工人日报",
@@ -1715,6 +1740,31 @@
       ]
     },
     {
+      "title": "一人公司创业者于峰转做人工智能游戏创作平台",
+      "url": "https://wap.eastmoney.com/a/202701013969884957.html",
+      "source": "东方财富",
+      "topic": "其他背景",
+      "published_at": "2027-01-01T13:28:21.000Z",
+      "excerpt": "于峰称因数字生命体项目研发和生产成本高，转向游戏创作平台；截至2026年12月初内测近一个月，注册用户超4000人。",
+      "score": 66,
+      "score1": 67,
+      "score2": 65,
+      "independent_sources": 1,
+      "roles": [
+        "一人公司创业者",
+        "游戏开发者",
+        "人工智能产品经理"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "探路“一人公司”｜OPC创业者于峰的2026年：反复试错修正，告别“闭门造车”",
+          "url": "https://wap.eastmoney.com/a/202701013969884957.html",
+          "source": "东方财富"
+        }
+      ]
+    },
+    {
       "title": "产品经理分享人工智能写需求文档的返工风险",
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651936762&idx=3&sn=fa76f2367b88ebcdb515cd46f891208e",
       "source": "人人都是产品经理 · 公众号",
@@ -1736,6 +1786,30 @@
           "title": "用AI写PRD后，产品经理的返工反而更多了",
           "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651936762&idx=3&sn=fa76f2367b88ebcdb515cd46f891208e",
           "source": "AI产品经理老猫"
+        }
+      ]
+    },
+    {
+      "title": "研究以职业自我介绍视频考察第一印象",
+      "url": "https://www.fastcompany.com/91661959/how-to-make-a-great-first-impression-according-to-science?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "FastCompany",
+      "topic": "其他背景",
+      "published_at": "2027-01-01T08:00:00.000Z",
+      "excerpt": "报道介绍525人录制90秒职业自我介绍，近1500名评审从亲和力、能力和道德品质等方面评分；摘要未给出完整结论。",
+      "score": 65.5,
+      "score1": 63,
+      "score2": 68,
+      "independent_sources": 1,
+      "roles": [
+        "求职者",
+        "招聘人员"
+      ],
+      "domestic_relevance": "求职者和招聘人员可参考职业自我介绍中的第一印象研究。",
+      "evidence": [
+        {
+          "title": "How to make a great first impression—according to science",
+          "url": "https://www.fastcompany.com/91661959/how-to-make-a-great-first-impression-according-to-science?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+          "source": "FastCompany"
         }
       ]
     },
@@ -1787,6 +1861,30 @@
       ]
     },
     {
+      "title": "深圳美团骑手安全激励活动收官，惠及超10万人",
+      "url": "https://www.workercn.cn/papers/grrb/2027/01/01/7/news-4.html",
+      "source": "工人日报",
+      "topic": "其他背景",
+      "published_at": "2027-01-01",
+      "excerpt": "美团在深圳开展32天安全激励活动，骑手满足单量和零闯灯条件可获奖励，多项机制惠及超10万人。",
+      "score": 61.5,
+      "score1": 61,
+      "score2": 62,
+      "independent_sources": 1,
+      "roles": [
+        "外卖骑手",
+        "配送平台运营人员"
+      ],
+      "domestic_relevance": "",
+      "evidence": [
+        {
+          "title": "深圳“不闯红灯”骑手安全激励活动收官",
+          "url": "https://www.workercn.cn/papers/grrb/2027/01/01/7/news-4.html",
+          "source": "工人日报"
+        }
+      ]
+    },
+    {
       "title": "飞鹤总裁蔡方良辞任，转任集团战略顾问",
       "url": "https://www.ifnews.com/article/2026/12/31/899060.html",
       "source": "国际金融报",
@@ -1832,31 +1930,7 @@
           "source": "GEICO"
         }
       ]
-    },
-    {
-      "title": "BEON.tech在巴西招聘安全工程师，月薪最高六千美元",
-      "url": "https://himalayas.app/companies/beon-tech/jobs/security-engineer",
-      "source": "BEON.tech",
-      "topic": "招聘与内推",
-      "published_at": "2027-01-01T12:19:52.000Z",
-      "excerpt": "岗位要求七年以上安全工程经验、应用安全与漏洞管理经验，并提及人工智能辅助安全工作；月薪最高6000美元。",
-      "score": 63.5,
-      "score1": 65,
-      "score2": 62,
-      "independent_sources": 1,
-      "roles": [
-        "安全工程师",
-        "应用安全工程师"
-      ],
-      "domestic_relevance": "安全工程师可参考应用安全经验、人工智能能力及薪资披露。",
-      "evidence": [
-        {
-          "title": "BEON.tech 招聘「Security Engineer」（Brazil）",
-          "url": "https://himalayas.app/companies/beon-tech/jobs/security-engineer",
-          "source": "BEON.tech"
-        }
-      ]
     }
   ],
-  "issue_revision": 1
+  "issue_revision": 2
 }
