@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
   "kind": "weekly",
-  "through": "2026-12-31T16:02:49.418Z",
+  "through": "2027-01-01T15:04:51.288Z",
   "partial": true,
   "revision": 1,
   "boards": [
@@ -31,11 +31,11 @@
     },
     {
       "name": "国家24365就业平台 · 全国17城",
-      "count": 557
+      "count": 555
     },
     {
       "name": "国聘网 · 全国国央企与名企",
-      "count": 274
+      "count": 276
     },
     {
       "name": "电鸭社区 · 互联网与远程带薪岗",
@@ -65,38 +65,38 @@
       "source": "V2EX 多节点 · 职场招聘与程序员"
     },
     {
-      "title": "Sand & Sky 招聘「Senior Ecommerce Manager」（London）",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/sand-sky/senior-ecommerce-manager-london-86873",
-      "source": "Sand & Sky"
-    },
-    {
       "title": "micro1 招聘「Senior Mechanical Design Engineer - Consumer Hardware」（Worldwide Remote）",
       "url": "https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware",
       "source": "micro1"
     },
     {
-      "title": "1Password 招聘远程「Senior Developer, Enterprise Tenants and Policies」（Canada, USA）",
-      "url": "https://jobicy.com/jobs/173831-senior-developer-enterprise-tenants-and-policies",
-      "source": "1Password"
+      "title": "Stratos 招聘「Senior Forward Deployed Engineer」（London）",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/stratos/senior-forward-deployed-engineer-london-367187",
+      "source": "Stratos"
     },
     {
-      "title": "腾讯招聘「WorkBuddy-分发策略高级产品经理」（深圳）",
-      "url": "https://careers.tencent.com/jobdesc.html?postId=2092162749110071296",
+      "title": "Anthropic 招聘远程「Community Engagement Manager, Data Centers (Ohio)」（USA）",
+      "url": "https://jobicy.com/jobs/174211-community-engagement-manager-data-centers-ohio",
+      "source": "Anthropic"
+    },
+    {
+      "title": "腾讯招聘「WorkBuddy-移动端高级开发工程师-深圳/北京」（深圳）",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2098253188510695424",
       "source": "腾讯"
     },
     {
-      "title": "ai 视频制作大量要人了，纯线上办公 AI 内容生成专员（视频剪辑）8-20k AI 内容编辑（AI 短剧生成师/ 画面生成方向）15-18k AI 短剧制作 8-22k",
-      "url": "https://www.v2ex.com/t/1268887",
-      "source": "V2EX 酷工作"
+      "title": "POS+ 招聘远程「Customer Implementation Analyst」",
+      "url": "https://weworkremotely.com/remote-jobs/pos-customer-implementation-analyst",
+      "source": "POS+"
     },
     {
-      "title": "前端程序员与后端开发转型做agent的区别在哪里？",
-      "url": "https://juejin.cn/post/7725342340353114139",
-      "source": "掘金 · 开发者职场与 AI 实战"
+      "title": "NVIDIA 招聘远程「Cybersecurity AI Product Engineer, Software Enterprise Products」",
+      "url": "https://remoteOK.com/remote-jobs/remote-cybersecurity-ai-product-engineer-software-enterprise-products-nvidia-1139622",
+      "source": "NVIDIA"
     },
     {
-      "title": "中国速度，世界共享！四个关键词回望中国AI这一年",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758254.shtml",
+      "title": "足迹·2026",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758746.shtml",
       "source": "中国新闻网"
     }
   ]

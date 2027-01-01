@@ -1,14 +1,14 @@
-AI职场雷达 · 2026-12-31
+AI职场雷达 · 2027-01-01
 
-1. 字节跳动公开禁止员工从事有偿求职辅导
-https://m.21jingji.com/article/20261231/herald/d4f395ccc4628994f1dca34d9e09cc0a.html
-2. 腾讯招聘 WorkBuddy 开发者工具产品经理
-https://careers.tencent.com/jobdesc.html?postId=2126226565829410816
-3. 人社部部署2027年落实就业优先政策
-https://www.zaobao.com.sg/news/china/story20261231-10228153?ref
-4. 市场监管总局发布外卖平台补贴行为规范十条
-https://www.cnbeta.com.tw/articles/tech/1593366.htm
-5. 检察公益诉讼法将劳动者群体权益保护纳入范围
-https://www.workercn.cn/papers/grrb/2026/12/30/3/news-6.html
+1. 报道称Codex关闭数据分析后仍上传本地代码改动
+https://www.huxiu.com/article/4919087.html?f=rss
+2. Snap高管称部分工程师早晨检查智能体夜间工作
+https://www.businessinsider.com/snap-svp-engineers-holding-standups-with-their-ai-agents-2026-12
+3. 教育部预计2027届高校毕业生达1299万人
+https://mp.weixin.qq.com/s?__biz=MjM5NDU5NTM4MQ==&mid=2653747741&idx=1&sn=df7df250a1091d2b26ebc57aca7414a2
+4. 小鹏汇天否认大规模裁员并称优化内部资源
+https://finance.ifeng.com/c/8zKWtftv3bO
+5. 腾讯在深圳招聘智能体全栈测试工程师
+https://careers.tencent.com/jobdesc.html?postId=2095061149577035776
 
-完整日报 https://oubacareer.com/radar/daily/2026-12-31/
+完整日报 https://oubacareer.com/radar/daily/2027-01-01/
